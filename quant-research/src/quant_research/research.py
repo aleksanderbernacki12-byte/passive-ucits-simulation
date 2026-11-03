@@ -108,6 +108,8 @@ def _measure(result: BacktestResult, market: Market, benchmark: pd.Series | None
     metrics["final_equity"] = float(result.equity.iloc[-1])
     metrics.update(trade_statistics(result.round_trips, result.fills, float(result.equity.mean()), years))
     metrics["annual_cost_share"] = metrics["total_costs"] / float(result.equity.mean()) / years
+    metrics["implicit_costs"] = result.total_implicit_costs
+    metrics["all_in_annual_cost_share"] = (metrics["total_costs"] + metrics["implicit_costs"]) / float(result.equity.mean()) / years
     metrics["rejected_orders"] = float(len(result.rejections))
     metrics["dividends_received"] = result.dividends_received
     return metrics

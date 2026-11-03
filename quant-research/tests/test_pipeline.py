@@ -68,7 +68,7 @@ def built(tmp_path_factory: pytest.TempPathFactory) -> tuple[Path, dict[str, obj
 class TestPipeline:
     def test_shipped_configuration_loads(self) -> None:
         config = load_config(ROOT / "config")
-        assert len(config["research"]["instruments"]) == 5  # type: ignore[index, arg-type]
+        assert len(config["research"]["instruments"]) == 5
 
     def test_snapshot_passes_quality_checks(self, built: tuple[Path, dict[str, object]]) -> None:
         folder, config = built
@@ -84,7 +84,7 @@ class TestPipeline:
         folder, config = built
         first = run_baseline_research(folder, config, tmp_path / "one", label="SYNTHETIC")
         second = run_baseline_research(folder, config, tmp_path / "two", label="SYNTHETIC")
-        assert first["baseline"]["metrics"] == second["baseline"]["metrics"]  # type: ignore[index, call-overload]
+        assert first["baseline"]["metrics"] == second["baseline"]["metrics"]
         text = (tmp_path / "one" / "reports" / "strategy_a_baseline.md").read_text()
         assert "SYNTHETIC" in text
         rows = (tmp_path / "one" / "experiments" / "registry.jsonl").read_text().splitlines()

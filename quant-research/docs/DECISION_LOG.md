@@ -19,7 +19,7 @@ Alla beslut 2026-11-03.
 | Basprofil för kostnad | Procent eller fast avgift | Fast avgift, eftersom automation är målet och API-tillgång talar för den. Båda redovisas. |
 | Slutprov | Köra eller inte | Inte kört. Strategin avvisades redan. |
 | Live-handel | | Finns inte. `LIVE_TRADING_ENABLED = False` och ingen nätverkskod i `execution/`. |
-| Git | Committa | Inte gjort. Användaren har inte bett om det i det här uppdraget. |
+| Git | Committa | Gjort efter användarens beslut, `a04e087`. |
 
 ## Ändring efter första resultatet
 **Volymtak 10 % per dag lades till efter den första baslinjen.** Skälet var att motorn saknade likviditetsgräns, vilket uppdraget förbjuder. Reglerna ändrades inte för att förbättra utfallet, men ändringen gjordes efter att resultatet setts:

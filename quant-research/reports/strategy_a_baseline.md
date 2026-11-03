@@ -2,7 +2,7 @@
 
 **Data:** REAL MARKET DATA. **Snapshot:** `20261103T155101`.
 **Period:** 2010-12-01 till 2022-12-30. Slutprovet är inte använt.
-**Kod:** `f181c47bd17fc5ab`. Figurerna är nettosiffror i SEK efter modellerade handelskostnader, före skatt.
+**Kod:** `c6db8500e271ad5b`. Figurerna är nettosiffror i SEK efter modellerade handelskostnader, före skatt.
 
 ## Utfall i obligatoriska kontroller
 
@@ -14,7 +14,7 @@
 | Alfa-t mot samma portfölj utan signal | -0.7851 | **Underkänd** |
 | Max Drawdown | 0.1531 | Godkänd |
 | Deflated Sharpe | 0.9712 | Godkänd |
-| Kostnad per år av kapitalet | 0.0085 | Godkänd |
+| Courtage och växling per år av kapitalet | 0.0085 | Godkänd |
 | Andel parameterval över T-bill | 1.0000 | Godkänd |
 | t-värde vid dubbel kostnad | 1.0936 | **Underkänd** |
 | Över T-bill i träningsperioden | 0.0333 | Godkänd |
@@ -41,7 +41,9 @@
 | Profit Factor | 2.84 | inf | inf |
 | Omsättning per år | 98.04 % | 25.91 % | 9.27 % |
 | Kostnader totalt (SEK) | 6 348 | 3 004 | 141 |
-| Kostnad per år av kapitalet | 0.85 % | 0.35 % | 0.01 % |
+| Courtage och växling per år av kapitalet | 0.85 % | 0.35 % | 0.01 % |
+| Spread och slippage totalt (SEK) | 1 899 | 552 | 251 |
+| All kostnad per år av kapitalet | 1.10 % | 0.42 % | 0.03 % |
 | t-värde över T-bill | 1.65 | 2.15 | 2.74 |
 
 Mot samma portfölj utan signal: alfa -0.65 % per år, alfa-t -0.79, beta 0.76.
@@ -94,4 +96,5 @@ Ingen vinnare väljs här.
 - En baslinje är ingen validering, och slutprovet återstår.
 - Deflated Sharpe räknar bara parametervalen här, som liknar varandra, och inte tidigare projekts försök. Den är därför en övre gräns för hur starkt beviset är.
 - Historiken är redan känd från tidigare projekt, så perioden är inte helt oberoende.
-- Kostnadsprofilerna är antaganden från andrahandskällor, se `docs/KNOWN_LIMITATIONS.md`.
+- Kostnadskontrollen är låst till courtage och växling. Räknat med spread och slippage är kostnaden högre, se raden "All kostnad" och `docs/AUDIT.md`.
+- Kostnadsprofilen `api_flat_fee` är frusen för den här körningen. De verifierade IBKR-kostnaderna finns i `docs/IBKR_COSTS.md`.

@@ -8,6 +8,7 @@ import pandas as pd
 import pytest
 
 from quant_research.data.market import MarketView, build_market
+from quant_research.data.model import InstrumentHistory
 from quant_research.data.providers import parse_riksbank, parse_yahoo_chart
 from quant_research.data.quality import check_history
 from quant_research.data.snapshot import load_snapshot, save_snapshot
@@ -90,10 +91,10 @@ class TestSnapshot:
             )
 
 
-def history_with(base: object, bars: pd.DataFrame) -> object:
+def history_with(base: InstrumentHistory, bars: pd.DataFrame) -> InstrumentHistory:
     from dataclasses import replace
 
-    return replace(base, bars=bars)  # type: ignore[type-var]
+    return replace(base, bars=bars)
 
 
 class TestQuality:
@@ -123,7 +124,7 @@ class TestQuality:
 
     def test_high_below_low(self) -> None:
         bars = self.clean()
-        bars.loc[DAYS[1], "high"] = bars.loc[DAYS[1], "low"] - 1.0
+        bars.loc[DAYS[1], "high"] = float(bars["low"].iloc[1]) - 1.0
         assert "inconsistent_ohlc" in self.codes(bars)
 
     def test_large_jump(self) -> None:

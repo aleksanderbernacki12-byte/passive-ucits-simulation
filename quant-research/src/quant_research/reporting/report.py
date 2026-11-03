@@ -30,7 +30,9 @@ COMPARISON_ROWS = (
     ("Profit Factor", "profit_factor", _number),
     ("Omsättning per år", "annual_turnover", _percent),
     ("Kostnader totalt (SEK)", "total_costs", lambda value: f"{value:,.0f}".replace(",", " ")),
-    ("Kostnad per år av kapitalet", "annual_cost_share", _percent),
+    ("Courtage och växling per år av kapitalet", "annual_cost_share", _percent),
+    ("Spread och slippage totalt (SEK)", "implicit_costs", lambda value: f"{value:,.0f}".replace(",", " ")),
+    ("All kostnad per år av kapitalet", "all_in_annual_cost_share", _percent),
     ("t-värde över T-bill", "excess_t_value", _number),
 )
 
@@ -59,7 +61,7 @@ def write_baseline_report(summary: dict[str, Any], path: Path) -> None:
         "alpha_over_no_signal_t_value": ("Alfa-t mot samma portfölj utan signal", "alpha_t_value"),
         "max_drawdown": ("Max Drawdown", "max_drawdown"),
         "deflated_sharpe": ("Deflated Sharpe", "deflated_sharpe"),
-        "annual_cost_share": ("Kostnad per år av kapitalet", "annual_cost_share"),
+        "annual_cost_share": ("Courtage och växling per år av kapitalet", "annual_cost_share"),
         "positive_parameter_share": ("Andel parameterval över T-bill", "positive_parameter_share"),
         "excess_t_value_at_stress_cost": ("t-värde vid dubbel kostnad", "excess_t_value_at_stress_cost"),
         "positive_excess_train": ("Över T-bill i träningsperioden", "positive_excess_train"),
@@ -110,7 +112,8 @@ def write_baseline_report(summary: dict[str, Any], path: Path) -> None:
         "- En baslinje är ingen validering, och slutprovet återstår.",
         "- Deflated Sharpe räknar bara parametervalen här, som liknar varandra, och inte tidigare projekts försök. Den är därför en övre gräns för hur starkt beviset är.",
         "- Historiken är redan känd från tidigare projekt, så perioden är inte helt oberoende.",
-        "- Kostnadsprofilerna är antaganden från andrahandskällor, se `docs/KNOWN_LIMITATIONS.md`.",
+        "- Kostnadskontrollen är låst till courtage och växling. Räknat med spread och slippage är kostnaden högre, se raden \"All kostnad\" och `docs/AUDIT.md`.",
+        "- Kostnadsprofilen `api_flat_fee` är frusen för den här körningen. De verifierade IBKR-kostnaderna finns i `docs/IBKR_COSTS.md`.",
         "",
     ]
     path.write_text("\n".join(lines))

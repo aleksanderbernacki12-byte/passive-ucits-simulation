@@ -1,7 +1,7 @@
 """Daily, strictly time-ordered simulation in SEK.
 
-Each day: dividends for shares held overnight, then pending orders at that session's open, then cash
-interest, then marking at the close. A month-end decision uses that day's close and can trade from the
+Each day: interest on the overnight cash, dividends for shares held overnight, then pending orders at that
+session's open, then marking at the close. A month-end decision uses that day's close and can trade from the
 next session, so a signal never meets the price that produced it.
 """
 
@@ -29,6 +29,7 @@ class BacktestConfig:
     cash_earns_rate: bool = False
     liquidate_at_end: bool = True
     start: pd.Timestamp | None = None
+    decision_months: frozenset[int] | None = None
 
 
 @dataclass(frozen=True)
@@ -40,6 +41,7 @@ class Fill:
     notional: float
     commission: float
     fx_fee: float
+    implicit_cost: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -80,6 +82,10 @@ class BacktestResult:
     @property
     def total_costs(self) -> float:
         return sum(fill.commission + fill.fx_fee for fill in self.fills)
+
+    @property
+    def total_implicit_costs(self) -> float:
+        return sum(fill.implicit_cost for fill in self.fills)
 
 
 def _validated(weights: dict[str, float], known: set[str]) -> dict[str, float]:
@@ -132,7 +138,7 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
 
         def charges(amount: float) -> tuple[float, float]:
             value = amount * price * fx
-            return costs.commission(value), value * costs.fx_rate_fee if foreign else 0.0
+            return costs.commission(value, fx), value * costs.fx_rate_fee if foreign else 0.0
 
         if quantity > 0.0:
             size = quantity
@@ -141,7 +147,8 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
             while size * price * fx + commission + fx_fee > cash and size > 0.0:
                 if instrument.fractional:
                     rate = 1.0 + (costs.fx_rate_fee if foreign else 0.0) + costs.commission_rate
-                    size = max((cash - costs.commission_minimum) / (price * fx * rate), 0.0)
+                    floor = max(costs.commission_minimum, costs.commission_minimum_listing * fx)
+                    size = max((cash - floor) / (price * fx * rate), 0.0)
                     commission, fx_fee = charges(size)
                     break
                 size -= step
@@ -152,7 +159,8 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
             quantity = size
         commission, fx_fee = charges(abs(quantity))
         notional = abs(quantity) * price * fx
-        fills.append(Fill(time, ids[column], quantity, price, notional, commission, fx_fee))
+        implicit = abs(quantity) * abs(price - reference) * fx
+        fills.append(Fill(time, ids[column], quantity, price, notional, commission, fx_fee, implicit))
         if quantity > 0.0:
             cash -= notional + commission + fx_fee
             if quantities[column] == 0.0:
@@ -193,6 +201,10 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
 
     for position, row in enumerate(rows):
         time = pd.Timestamp(calendar[row])
+        if config.cash_earns_rate and position > 0 and cash > 0.0:
+            days = (time - pd.Timestamp(calendar[row - 1])).days
+            cash *= 1.0 + float(market.rates[row - 1]) * days / DAYS_PER_YEAR
+
         for paying in np.flatnonzero((market.dividends[row] != 0.0) & (quantities > 0.0)):
             fx = float(mark_fx[row, paying])
             fee = costs.fx_rate_fee if instruments[paying].currency != BASE_CURRENCY else 0.0
@@ -237,10 +249,6 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
         for column, change, closing in sorted(planned, key=lambda item: item[1]):
             execute(row, column, change, float(market.open[row, column]), closing)
 
-        if config.cash_earns_rate and position > 0 and cash > 0.0:
-            days = (time - pd.Timestamp(calendar[row - 1])).days
-            cash *= 1.0 + float(market.rates[row - 1]) * days / DAYS_PER_YEAR
-
         if row == last and config.liquidate_at_end:
             pending = {}
             for held in np.flatnonzero(quantities > 0.0):
@@ -255,7 +263,8 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
         position_path[position] = quantities
 
         if row < last and pd.Timestamp(calendar[row + 1]).month != time.month:
-            pending = decide(row, equity)
+            if config.decision_months is None or time.month in config.decision_months:
+                pending = decide(row, equity)
 
     days_index = calendar[first : last + 1]
     return BacktestResult(

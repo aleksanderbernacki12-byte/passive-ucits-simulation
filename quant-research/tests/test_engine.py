@@ -269,3 +269,61 @@ class TestInstrumentRules:
         market = flat_market(DAYS, [item], price=333.0)
         fill = run_backtest(market, StaticWeights({"FRAC": 0.5}), config()).fills[0]
         assert fill.quantity == pytest.approx(5_000.0 / 333.0)
+
+
+class TestAuditFindings:
+    """Each test here failed against commit a04e087 and pins a defect found in the revision."""
+
+    def test_fill_reports_the_spread_and_slippage_paid_in_sek(self) -> None:
+        costs = CostModel(0.0, 0.0, 0.0, slippage_bps=5.0)
+        priced = Instrument("EURFUND", "EURFUND", "EUR", "equity", spread_bps=10.0)
+        result = run_backtest(flat_market(DAYS, [priced], eur_sek=10.0), StaticWeights({"EURFUND": 0.5}), config(costs=costs))
+        fill = result.fills[0]
+        # Half the 10 bps spread plus 5 bps slippage is 10 bps of the 100 EUR quote: 0.10 EUR or 1 SEK a share.
+        assert fill.implicit_cost == pytest.approx(fill.quantity * 1.0)
+        assert result.total_implicit_costs == pytest.approx(fill.implicit_cost)
+
+    def test_interest_is_earned_on_the_overnight_balance_and_not_on_todays_sale(self) -> None:
+        sale_day = pd.Timestamp("2024-03-01")
+        market = flat_market(DAYS, rate=0.0365)
+
+        class SellAtMarchOpen:
+            name = "sell"
+
+            def target_weights(self, view: MarketView) -> dict[str, float]:
+                return {"SEKFUND": 1.0} if view.at < pd.Timestamp("2024-02-20") else {}
+
+        result = run_backtest(market, SellAtMarchOpen(), config(cash_earns_rate=True))
+        dates = pd.DatetimeIndex(result.cash.index)
+        previous = pd.Timestamp(dates[int(dates.searchsorted(sale_day)) - 1])
+        # Fully invested overnight into the sale: only the few kronor of residual cash can earn the rate.
+        residual = float(result.cash.loc[previous])
+        days = (sale_day - previous).days
+        proceeds = float(result.positions["SEKFUND"].loc[previous]) * 100.0
+        assert result.cash.loc[sale_day] == pytest.approx(residual * (1.0 + 0.0365 * days / 365.0) + proceeds)
+
+    def test_annual_decisions_ignore_other_month_ends(self) -> None:
+        days = pd.bdate_range("2023-10-02", "2024-02-29")
+        closes = np.linspace(100.0, 300.0, len(days))
+        market = build_market([SEK], {"SEKFUND": history(SEK, days, closes)}, {}, pd.Series(0.0, index=days))
+        result = run_backtest(market, half(), config(rebalance_band=0.0, decision_months=frozenset({12})))
+        assert [fill.time for fill in result.fills] == [pd.Timestamp("2024-01-01")]
+
+
+class TestListingCurrencyMinimum:
+    def test_minimum_follows_the_listing_currency(self) -> None:
+        costs = CostModel(0.0005, 0.0, 0.0003, 0.0, commission_minimum_listing=3.0)
+        assert costs.commission(1_000.0, 10.0) == pytest.approx(30.0)
+        assert costs.commission(1_000.0, 11.0) == pytest.approx(33.0)
+        # 0.05 % takes over at 6 000 EUR, so 100 000 SEK at 10 SEK per EUR pays 50 SEK.
+        assert costs.commission(100_000.0, 10.0) == pytest.approx(50.0)
+
+    def test_stress_scales_the_listing_minimum(self) -> None:
+        costs = CostModel(0.0005, 0.0, 0.0003, 5.0, commission_minimum_listing=3.0).scaled(2.0)
+        assert costs.commission_minimum_listing == 6.0
+        assert costs.scaled(0.0).commission(1_000.0, 10.0) == 0.0
+
+    def test_engine_converts_the_minimum_at_the_trade_day_rate(self) -> None:
+        costs = CostModel(0.0, 0.0, 0.0, 0.0, spread_multiplier=0.0, commission_minimum_listing=3.0)
+        result = run_backtest(flat_market(DAYS, [EUR], eur_sek=11.0), StaticWeights({"EURFUND": 0.5}), config(costs=costs))
+        assert result.fills[0].commission == pytest.approx(33.0)

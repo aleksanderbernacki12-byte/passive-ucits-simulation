@@ -27,4 +27,4 @@ filterwarnings = ["error"]
 
 [tool.mypy]
 strict = true
-files = ["src"]
+files = ["src", "tests"]
