@@ -11,6 +11,9 @@ minimum_yield = 0.02
 minimum_median_turnover_sek = 20000000.0
 turnover_window = 60
 maximum_yield = 0.25
+price_grid = 0.001
+grid_window = 20
+grid_share = 0.95
 
 [costs]
 position_sek = 50000.0
@@ -41,6 +44,7 @@ date_check_seed = 20261104
 date_check_share = 0.95
 
 [universe]
+excluded = ["BETS-B.ST", "RATO-B.ST"]
 tickers = [
   "AAK.ST", "ADDT-B.ST", "AFRY.ST", "ALFA.ST", "ARJO-B.ST", "ASSA-B.ST", "ATCO-A.ST", "ATRLJ-B.ST", "AXFO.ST", "AZA.ST",
   "BALD-B.ST", "BEIJ-B.ST", "BETS-B.ST", "BILL.ST", "BOL.ST", "BURE.ST", "CAST.ST", "CATE.ST", "CLAS-B.ST", "COOR.ST",

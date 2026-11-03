@@ -1,0 +1,121 @@
+# Hand check of the frozen D2 sample against other sources, made before any return was calculated.
+
+[[check]]
+ticker = "CAST.ST"
+ex_date = "2011-03-25"
+matches = true
+source = "MFN X-dag 2011-03-25"
+
+[[check]]
+ticker = "FABG.ST"
+ex_date = "2011-03-31"
+matches = true
+source = "MFN X-dag; stämma 30 mars, avstämning 4 april"
+
+[[check]]
+ticker = "TEL2-B.ST"
+ex_date = "2013-05-14"
+matches = true
+source = "Tele2: sista dag med rätt 13 maj"
+
+[[check]]
+ticker = "GETI-B.ST"
+ex_date = "2014-03-21"
+matches = true
+source = "MFN X-dag"
+
+[[check]]
+ticker = "SHB-A.ST"
+ex_date = "2014-03-27"
+matches = true
+source = "Avstämning 31 mars, T+3 ger 27 mars. Härlett"
+
+[[check]]
+ticker = "HUSQ-B.ST"
+ex_date = "2014-04-11"
+matches = true
+source = "MFN X-dag; avstämning 15 april"
+
+[[check]]
+ticker = "RATO-B.ST"
+ex_date = "2017-04-07"
+matches = true
+source = "Avstämning 10 april, T+2. Datum rätt. Beloppet fel, se A4"
+
+[[check]]
+ticker = "BETS-B.ST"
+ex_date = "2018-04-20"
+matches = false
+source = "Ingen sådan utdelning. Inlösen med ex-dag 16 maj enligt Skatteverket"
+
+[[check]]
+ticker = "BILL.ST"
+ex_date = "2018-05-16"
+matches = true
+source = "MFN X-dag"
+
+[[check]]
+ticker = "HM-B.ST"
+ex_date = "2018-11-12"
+matches = true
+source = "H&M: avstämning 13 november. Ex-dag från tredje part"
+
+[[check]]
+ticker = "SHB-A.ST"
+ex_date = "2019-03-28"
+matches = true
+source = "Avstämning 29 mars, T+2. Härlett"
+
+[[check]]
+ticker = "DOM.ST"
+ex_date = "2019-04-10"
+matches = true
+source = "Bolagskalender X-dag; avstämning 11 april"
+
+[[check]]
+ticker = "INVE-B.ST"
+ex_date = "2019-05-09"
+matches = true
+source = "Avstämning 10 maj, T+2. Härlett"
+
+[[check]]
+ticker = "CAST.ST"
+ex_date = "2020-03-20"
+matches = true
+source = "MFN X-dag"
+
+[[check]]
+ticker = "HPOL-B.ST"
+ex_date = "2020-11-23"
+matches = true
+source = "MFN X-dag; avstämning 24 november"
+
+[[check]]
+ticker = "LOOMIS.ST"
+ex_date = "2020-12-11"
+matches = true
+source = "Kalender X-dag; avstämning 14 december"
+
+[[check]]
+ticker = "VOLV-B.ST"
+ex_date = "2021-04-01"
+matches = true
+source = "Avstämning 6 april, påsk och T+2. Härlett"
+
+[[check]]
+ticker = "SECU-B.ST"
+ex_date = "2021-05-06"
+matches = true
+source = "Bolagskalender X-dag; avstämning 7 maj"
+
+[[check]]
+ticker = "TELIA.ST"
+ex_date = "2021-10-27"
+matches = true
+source = "Kalender X-dag; avstämning 28 oktober"
+
+[[check]]
+ticker = "HOLM-B.ST"
+ex_date = "2022-03-31"
+matches = true
+source = "MFN X-dag"

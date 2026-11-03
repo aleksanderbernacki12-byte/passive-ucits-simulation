@@ -75,3 +75,30 @@ Rapporteras men ändrar inget beslut: position 100 000 kr, försäljning i öppn
 
 ## Oberoende kontroll
 En separat stdlib-omräkning från råfilerna ska stämma. Tester visar att framtida kurser inte ändrar filter. Ingen utomstående har granskat planen.
+
+## Tillägg före körning, 2026-11-04
+Låst efter datahämtning men **innan någon ex-dagsavkastning räknats eller setts**. Jag har sett datum, utdelningsbelopp, kursnivåer och direktavkastning, eftersom kontrollerna kräver det.
+
+**Vad som hittades:**
+1. **Falska utdelningar.** Stickprovet D2 gav 19 av 20. Betssons rad 2018-04-20 finns inte i verkligheten: Betsson delar ut via inlösen, med ex-dag 16 maj enligt Skatteverket.
+2. **Omskalade kurser.** Yahoo skalar om äldre kurser vid avknoppningar och emissioner men inte utdelningen. SCA visar 18 % direktavkastning 2010, verkligt cirka 2 %. Med en skala på 0,8 blir felet 0,75 procentenheter på en utdelning på 3 %, alltså samma storlek som effekten vi letar efter.
+
+**Tillägg:**
+- **A1:** `BETS-B.ST` tas bort helt.
+- **A2:** En händelse räknas bara om minst 95 % av slutkurserna under 20 handelsdagar till och med `t−2` ligger på ett prisnät om 0,001 kr. Riktiga affärer ligger på nätet, omskalade kurser inte. Kontrollen använder bara data före beslutet.
+- **A3:** Alla händelser med D/P minst 7 % efter filtret kontrolleras mot annan källa före körning. Fel rättas bort och redovisas.
+
+**Kvarvarande risk:** en omskalning med jämn faktor kan ligga kvar på nätet. Inlösen under andra namn kan finnas kvar. Därför rapporteras händelser med nästan inget kursfall som känslighet.
+
+**Bieffekt:** filtret tar bort äldre händelser i bolag med senare avknoppningar. Urvalet styrs av bolagshändelser och inte av utfall, men kan skilja sig från marknaden i övrigt.
+
+**Filtret av visas också som känslighet,** så att datafelets storlek blir synlig.
+
+**Utfall av kontrollerna, fortfarande före körning:**
+- **D2:** 19 av 20 datum stämmer, exakt på gränsen 95 %. Fem av dem är härledda ur avstämningsdag. Se `config/edge_e1_date_check.toml`.
+- **A3:** 6 av 7 stora utdelningar stämmer: Clas Ohlson 2018, Swedbank 2019 och 2022, SSAB 2022, Volvo 2022 och Tele2 2022.
+- **A4, nytt:** `RATO-B.ST` tas bort helt. Yahoo visar 4,00 kr 2017 mot beslutade 2,00 kr, och 0,50 kr 2019. Datumet stämde, så ett datumprov räcker inte.
+- **A5, nytt:** Efter körningen kontrolleras de 20 händelser som tjänade mest, både datum och belopp, mot annan källa. Felaktiga händelser tas bort och resultatet redovisas både före och efter. Beslutet baseras på det rättade resultatet, och felen kan bara sänka det.
+
+**Inte kontrollerat:** beloppen i händelser under 7 % utom i stickprovet. Ett okänt antal fel kan finnas kvar, åt båda håll.
+
