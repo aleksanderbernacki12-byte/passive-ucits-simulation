@@ -1,5 +1,7 @@
 # Förregistrering: E1, ex-utdelning på ISK
 
+**Utfall: avvisad, se [rapporten](EDGE_E1_REPORT.md).**
+
 **Låst i Git före första hämtningen av svenska aktiekurser.** Inga kurser, ex-dagsavkastningar eller stickprov av utfall för dessa aktier har setts i projektet. Jag har däremot läst studierna i [kartläggningen](EDGE_DISCOVERY_LANDSCAPE.md), där en svensk uppsats visar en positiv effekt. Planen är alltså inte oberoende av den.
 
 Exakta värden finns i `config/edge_e1.toml`. Vid skillnad gäller filen.
@@ -101,4 +103,3 @@ Låst efter datahämtning men **innan någon ex-dagsavkastning räknats eller se
 - **A5, nytt:** Efter körningen kontrolleras de 20 händelser som tjänade mest, både datum och belopp, mot annan källa. Felaktiga händelser tas bort och resultatet redovisas både före och efter. Beslutet baseras på det rättade resultatet, och felen kan bara sänka det.
 
 **Inte kontrollerat:** beloppen i händelser under 7 % utom i stickprovet. Ett okänt antal fel kan finnas kvar, åt båda håll.
-

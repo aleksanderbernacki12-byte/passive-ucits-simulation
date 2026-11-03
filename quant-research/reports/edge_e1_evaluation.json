@@ -1,0 +1,288 @@
+{
+  "hypothesis": "E1",
+  "snapshot": "E1-20261103T233356",
+  "period": [
+    "2010-01-01",
+    "2022-12-30"
+  ],
+  "holdout_used": false,
+  "decision": "rejected",
+  "metrics": {
+    "tickers": 40.0,
+    "events": 281.0,
+    "date_share": 0.95,
+    "gross_mean": -0.001230309249409233,
+    "gross_t": -0.5450068201683097,
+    "raw_mean": -0.0009324753691065773,
+    "net_mean": -0.005990309249409234,
+    "net_t": -4.872144206993913,
+    "stress_mean": -0.008990309249409233,
+    "net_first": -0.003642578028022088,
+    "net_second": -0.0077401710293251175,
+    "positive_year_share": 0.07692307692307693,
+    "slope": -0.20819376210425686,
+    "slope_t": -1.6917275554729114,
+    "median_drop_off": 1.045188651048818,
+    "placebo_mean": -0.0006102944719499088,
+    "placebo_t": -1.7546847021512992,
+    "placebo_count": 560.0,
+    "net_trimmed": -0.006764103439377776,
+    "net_without_best_ticker": -0.00692878009966634,
+    "annual_profit": -5716.050440637738,
+    "drawdown": 0.7715033167670056,
+    "capital_trades": 230.0
+  },
+  "gates": {
+    "D1_enough_data": true,
+    "D2_dates_verified": true,
+    "G1_gross_positive_t": false,
+    "G2_net_positive_t": false,
+    "G3_stress_positive": false,
+    "G4_both_periods": false,
+    "G5_positive_years": false,
+    "G6_rises_with_yield": false,
+    "G7_drop_off_below_one": false,
+    "G8_placebo_clean": false,
+    "G9_not_concentrated": false,
+    "G10_worth_trading": false
+  },
+  "dropped": {
+    "not_traded": 1,
+    "outside_period": 5,
+    "rescaled_price": 325,
+    "turnover_below_minimum": 102,
+    "yield_above_maximum": 2,
+    "yield_below_minimum": 286
+  },
+  "round_trip_base": 0.00476,
+  "round_trip_stress": 0.0077599999999999995,
+  "by_year": {
+    "2010": {
+      "events": 13.0,
+      "abnormal": 0.0016432161202426456,
+      "net": -0.0031167838797573548,
+      "drop_off": 1.0117499951490316
+    },
+    "2011": {
+      "events": 17.0,
+      "abnormal": 0.007676197595802579,
+      "net": 0.0029161975958025784,
+      "drop_off": 0.9509631337284532
+    },
+    "2012": {
+      "events": 17.0,
+      "abnormal": 0.0005342818693719012,
+      "net": -0.004225718130628099,
+      "drop_off": 1.0537553445897743
+    },
+    "2013": {
+      "events": 17.0,
+      "abnormal": 0.0019646538631157237,
+      "net": -0.0027953461368842767,
+      "drop_off": 0.9555457973449858
+    },
+    "2014": {
+      "events": 17.0,
+      "abnormal": -0.0020614928780573714,
+      "net": -0.006821492878057372,
+      "drop_off": 1.0421569711616763
+    },
+    "2015": {
+      "events": 18.0,
+      "abnormal": -0.002167981125955893,
+      "net": -0.006927981125955894,
+      "drop_off": 1.029494064143913
+    },
+    "2016": {
+      "events": 21.0,
+      "abnormal": 0.0006581237946401437,
+      "net": -0.004101876205359857,
+      "drop_off": 1.0572749698794761
+    },
+    "2017": {
+      "events": 24.0,
+      "abnormal": -0.001047250004112948,
+      "net": -0.0058072500041129495,
+      "drop_off": 0.9795092696249386
+    },
+    "2018": {
+      "events": 30.0,
+      "abnormal": 0.0023137370304152707,
+      "net": -0.0024462629695847296,
+      "drop_off": 1.0266052262587049
+    },
+    "2019": {
+      "events": 29.0,
+      "abnormal": -0.0037047567690580924,
+      "net": -0.008464756769058092,
+      "drop_off": 1.1434107070083757
+    },
+    "2020": {
+      "events": 18.0,
+      "abnormal": 0.00030167854109453885,
+      "net": -0.004458321458905463,
+      "drop_off": 1.1752309021810117
+    },
+    "2021": {
+      "events": 27.0,
+      "abnormal": -0.006127052304709458,
+      "net": -0.010887052304709455,
+      "drop_off": 1.000184945299246
+    },
+    "2022": {
+      "events": 33.0,
+      "abnormal": -0.007777197022574333,
+      "net": -0.012537197022574335,
+      "drop_off": 1.131648394215237
+    }
+  },
+  "sensitivity": {
+    "net_position_100k": -0.0046103092494092345,
+    "raw_sell_open_mean": 0.0034002128900103134,
+    "raw_sell_close_mean": -0.0009324753691065773,
+    "gross_any_yield": -0.001055540491279592,
+    "gross_any_yield_t": 0.13873829392597237,
+    "events_any_yield": 501.0,
+    "gross_turnover_50m": -0.0018038283669736391,
+    "net_turnover_50m": -0.0065638283669736406,
+    "events_turnover_50m": 217.0,
+    "gross_without_grid_filter": 0.0037008349986760356,
+    "events_without_grid_filter": 414.0,
+    "market_beta": 1.0642542910462855,
+    "market_alpha": -0.0012494463542376444,
+    "gross_high_yield": -0.002222741574004803,
+    "gross_low_yield": -0.00023078812249512242,
+    "win_rate_net": 0.29537366548042704,
+    "suspect_no_drop_share": 0.07473309608540925,
+    "gross_without_no_drop": -0.0041948296539353665,
+    "net_std": 0.018251491894445186,
+    "worst_net": -0.10551530984610898,
+    "best_net": 0.08605436586499703,
+    "annual_profit_stress": -8369.896594483891
+  },
+  "date_checks": [
+    {
+      "ticker": "CAST.ST",
+      "ex_date": "2011-03-25",
+      "matches": true,
+      "source": "MFN X-dag 2011-03-25"
+    },
+    {
+      "ticker": "FABG.ST",
+      "ex_date": "2011-03-31",
+      "matches": true,
+      "source": "MFN X-dag; st\u00e4mma 30 mars, avst\u00e4mning 4 april"
+    },
+    {
+      "ticker": "TEL2-B.ST",
+      "ex_date": "2013-05-14",
+      "matches": true,
+      "source": "Tele2: sista dag med r\u00e4tt 13 maj"
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "ex_date": "2014-03-21",
+      "matches": true,
+      "source": "MFN X-dag"
+    },
+    {
+      "ticker": "SHB-A.ST",
+      "ex_date": "2014-03-27",
+      "matches": true,
+      "source": "Avst\u00e4mning 31 mars, T+3 ger 27 mars. H\u00e4rlett"
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "ex_date": "2014-04-11",
+      "matches": true,
+      "source": "MFN X-dag; avst\u00e4mning 15 april"
+    },
+    {
+      "ticker": "RATO-B.ST",
+      "ex_date": "2017-04-07",
+      "matches": true,
+      "source": "Avst\u00e4mning 10 april, T+2. Datum r\u00e4tt. Beloppet fel, se A4"
+    },
+    {
+      "ticker": "BETS-B.ST",
+      "ex_date": "2018-04-20",
+      "matches": false,
+      "source": "Ingen s\u00e5dan utdelning. Inl\u00f6sen med ex-dag 16 maj enligt Skatteverket"
+    },
+    {
+      "ticker": "BILL.ST",
+      "ex_date": "2018-05-16",
+      "matches": true,
+      "source": "MFN X-dag"
+    },
+    {
+      "ticker": "HM-B.ST",
+      "ex_date": "2018-11-12",
+      "matches": true,
+      "source": "H&M: avst\u00e4mning 13 november. Ex-dag fr\u00e5n tredje part"
+    },
+    {
+      "ticker": "SHB-A.ST",
+      "ex_date": "2019-03-28",
+      "matches": true,
+      "source": "Avst\u00e4mning 29 mars, T+2. H\u00e4rlett"
+    },
+    {
+      "ticker": "DOM.ST",
+      "ex_date": "2019-04-10",
+      "matches": true,
+      "source": "Bolagskalender X-dag; avst\u00e4mning 11 april"
+    },
+    {
+      "ticker": "INVE-B.ST",
+      "ex_date": "2019-05-09",
+      "matches": true,
+      "source": "Avst\u00e4mning 10 maj, T+2. H\u00e4rlett"
+    },
+    {
+      "ticker": "CAST.ST",
+      "ex_date": "2020-03-20",
+      "matches": true,
+      "source": "MFN X-dag"
+    },
+    {
+      "ticker": "HPOL-B.ST",
+      "ex_date": "2020-11-23",
+      "matches": true,
+      "source": "MFN X-dag; avst\u00e4mning 24 november"
+    },
+    {
+      "ticker": "LOOMIS.ST",
+      "ex_date": "2020-12-11",
+      "matches": true,
+      "source": "Kalender X-dag; avst\u00e4mning 14 december"
+    },
+    {
+      "ticker": "VOLV-B.ST",
+      "ex_date": "2021-04-01",
+      "matches": true,
+      "source": "Avst\u00e4mning 6 april, p\u00e5sk och T+2. H\u00e4rlett"
+    },
+    {
+      "ticker": "SECU-B.ST",
+      "ex_date": "2021-05-06",
+      "matches": true,
+      "source": "Bolagskalender X-dag; avst\u00e4mning 7 maj"
+    },
+    {
+      "ticker": "TELIA.ST",
+      "ex_date": "2021-10-27",
+      "matches": true,
+      "source": "Kalender X-dag; avst\u00e4mning 28 oktober"
+    },
+    {
+      "ticker": "HOLM-B.ST",
+      "ex_date": "2022-03-31",
+      "matches": true,
+      "source": "MFN X-dag"
+    }
+  ],
+  "instruments": 78,
+  "missing": "GUNN.ST: HTTP Error 404: Not Found; HEMF.ST: HTTP Error 404: Not Found; ICA.ST: HTTP Error 404: Not Found; MEDA-A.ST: HTTP Error 404: Not Found; NYF.ST: HTTP Error 404: Not Found; SCV-B.ST: HTTP Error 404: Not Found; SWMA.ST: HTTP Error 404: Not Found",
+  "code_digest": "170e964e7ec9a71971849f038f2ecc86b9489a67dd4b8323043aae9fbffb1e79"
+}

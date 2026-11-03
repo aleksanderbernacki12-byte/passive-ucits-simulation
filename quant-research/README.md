@@ -72,3 +72,6 @@ Samma snapshot, konfiguration och kod ger identiska siffror. Snapshot-id och kod
 - [Beslutslogg](docs/DECISION_LOG.md)
 - [Kända begränsningar](docs/KNOWN_LIMITATIONS.md)
 - [Nästa steg](docs/NEXT_STEPS.md)
+
+## Edge Discovery, 2026-11-04
+Mekanismstyrd forskning. Hypoteser i `experiments/edge_hypotheses.json`. Börja med [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Ingen handelsbar fördel är hittad.

@@ -1,0 +1,397 @@
+{
+  "control_overnight_mean": 0.0008647963572129017,
+  "control_intraday_mean": -0.0001009890622682548,
+  "control_days": 20550,
+  "gross_mean": -0.001230309249409233,
+  "gross_median": -0.0017220078071729693,
+  "gross_ci95_years": [
+    -0.00299650122121804,
+    0.0017974487150972257
+  ],
+  "gross_bootstrap_ci95_years": [
+    -0.0026617806055296623,
+    0.001482299783390223
+  ],
+  "round_trip_base": 0.00476,
+  "round_trip_without_courtage": 0.002,
+  "net_without_courtage": -0.003230309249409233,
+  "trims": {
+    "gross_without_worst_1pct": -0.00040527846057466805,
+    "gross_without_worst_5pct": 0.0012484601308562215,
+    "gross_without_worst_10pct": 0.002628429376506569,
+    "gross_without_worst_20pct": 0.004671850792775317
+  },
+  "regimes": {
+    "2010_2019": 0.00034941281353897616,
+    "up_market": -0.0012965209120921282,
+    "down_market": -0.001125828460588518
+  },
+  "market_t_check": 0.5616865369614299,
+  "overnight_raw_mean": 0.0034002128900103134,
+  "overnight_raw_year_t": 7.808295325462727,
+  "ex_day_intraday_mean": -0.004486979988976702,
+  "worst_20": [
+    {
+      "ticker": "CLAS-B.ST",
+      "ex_date": "2022-01-10",
+      "dividend": 3.12,
+      "yield_signal": 0.02258,
+      "market": -0.03214,
+      "abnormal": -0.10076,
+      "drop_off": 5.41773
+    },
+    {
+      "ticker": "HPOL-B.ST",
+      "ex_date": "2019-04-29",
+      "dividend": 2.25,
+      "yield_signal": 0.02566,
+      "market": 0.00393,
+      "abnormal": -0.07492,
+      "drop_off": 3.69712
+    },
+    {
+      "ticker": "HPOL-B.ST",
+      "ex_date": "2017-05-02",
+      "dividend": 4.75,
+      "yield_signal": 0.04703,
+      "market": 0.01167,
+      "abnormal": -0.05737,
+      "drop_off": 2.18916
+    },
+    {
+      "ticker": "WIHL.ST",
+      "ex_date": "2021-04-28",
+      "dividend": 2.625,
+      "yield_signal": 0.0271,
+      "market": -0.0042,
+      "abnormal": -0.04588,
+      "drop_off": 2.68408
+    },
+    {
+      "ticker": "INDU-C.ST",
+      "ex_date": "2021-04-22",
+      "dividend": 8.25,
+      "yield_signal": 0.02564,
+      "market": 0.01089,
+      "abnormal": -0.04313,
+      "drop_off": 2.71074
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "ex_date": "2022-03-31",
+      "dividend": 11.25,
+      "yield_signal": 0.07059,
+      "market": -0.00451,
+      "abnormal": -0.04249,
+      "drop_off": 1.60346
+    },
+    {
+      "ticker": "TEL2-B.ST",
+      "ex_date": "2022-04-29",
+      "dividend": 16.4,
+      "yield_signal": 0.10779,
+      "market": 0.0102,
+      "abnormal": -0.03996,
+      "drop_off": 1.36845
+    },
+    {
+      "ticker": "PEAB-B.ST",
+      "ex_date": "2021-05-07",
+      "dividend": 4.5,
+      "yield_signal": 0.03609,
+      "market": 0.01111,
+      "abnormal": -0.03915,
+      "drop_off": 2.08587
+    },
+    {
+      "ticker": "SKF-B.ST",
+      "ex_date": "2020-03-27",
+      "dividend": 3.0,
+      "yield_signal": 0.02345,
+      "market": -0.02924,
+      "abnormal": -0.03694,
+      "drop_off": 2.71165
+    },
+    {
+      "ticker": "TELIA.ST",
+      "ex_date": "2020-04-03",
+      "dividend": 0.9,
+      "yield_signal": 0.02489,
+      "market": -0.00345,
+      "abnormal": -0.03626,
+      "drop_off": 2.50138
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "ex_date": "2016-04-07",
+      "dividend": 7.5,
+      "yield_signal": 0.04139,
+      "market": -0.01108,
+      "abnormal": -0.0344,
+      "drop_off": 1.837
+    },
+    {
+      "ticker": "TELIA.ST",
+      "ex_date": "2021-04-13",
+      "dividend": 1.0,
+      "yield_signal": 0.02606,
+      "market": 0.01052,
+      "abnormal": -0.03319,
+      "drop_off": 2.27361
+    },
+    {
+      "ticker": "SKF-B.ST",
+      "ex_date": "2022-03-25",
+      "dividend": 7.0,
+      "yield_signal": 0.04248,
+      "market": 0.00237,
+      "abnormal": -0.03191,
+      "drop_off": 1.73289
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "ex_date": "2021-10-04",
+      "dividend": 9.35275,
+      "yield_signal": 0.04623,
+      "market": -0.01115,
+      "abnormal": -0.03187,
+      "drop_off": 1.68487
+    },
+    {
+      "ticker": "BOL.ST",
+      "ex_date": "2019-05-06",
+      "dividend": 8.75,
+      "yield_signal": 0.03213,
+      "market": -0.01018,
+      "abnormal": -0.02956,
+      "drop_off": 1.9138
+    },
+    {
+      "ticker": "JM.ST",
+      "ex_date": "2015-04-22",
+      "dividend": 8.0,
+      "yield_signal": 0.02664,
+      "market": -0.00138,
+      "abnormal": -0.02857,
+      "drop_off": 2.00172
+    },
+    {
+      "ticker": "LOOMIS.ST",
+      "ex_date": "2019-05-09",
+      "dividend": 10.0,
+      "yield_signal": 0.02887,
+      "market": -0.01246,
+      "abnormal": -0.02754,
+      "drop_off": 1.95
+    },
+    {
+      "ticker": "SKF-B.ST",
+      "ex_date": "2010-04-30",
+      "dividend": 3.5,
+      "yield_signal": 0.02376,
+      "market": 0.00547,
+      "abnormal": -0.0258,
+      "drop_off": 2.12399
+    },
+    {
+      "ticker": "TEL2-B.ST",
+      "ex_date": "2021-04-23",
+      "dividend": 3.0,
+      "yield_signal": 0.02525,
+      "market": 0.00466,
+      "abnormal": -0.02566,
+      "drop_off": 2.03865
+    },
+    {
+      "ticker": "NCC-B.ST",
+      "ex_date": "2022-11-07",
+      "dividend": 3.0,
+      "yield_signal": 0.03083,
+      "market": 0.01394,
+      "abnormal": -0.02483,
+      "drop_off": 1.8361
+    }
+  ],
+  "best_20": [
+    {
+      "ticker": "TREL-B.ST",
+      "ex_date": "2011-04-20",
+      "dividend": 1.75,
+      "yield_signal": 0.02754,
+      "market": 0.00761,
+      "abnormal": 0.09081,
+      "drop_off": -2.45354
+    },
+    {
+      "ticker": "LOOMIS.ST",
+      "ex_date": "2016-05-03",
+      "dividend": 7.0,
+      "yield_signal": 0.03142,
+      "market": -0.00485,
+      "abnormal": 0.06455,
+      "drop_off": -0.85365
+    },
+    {
+      "ticker": "AFRY.ST",
+      "ex_date": "2019-05-16",
+      "dividend": 5.0,
+      "yield_signal": 0.02717,
+      "market": 0.01295,
+      "abnormal": 0.05605,
+      "drop_off": -1.11214
+    },
+    {
+      "ticker": "ERIC-B.ST",
+      "ex_date": "2010-04-14",
+      "dividend": 2.0,
+      "yield_signal": 0.02628,
+      "market": 0.00016,
+      "abnormal": 0.0444,
+      "drop_off": -0.69384
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "ex_date": "2013-04-25",
+      "dividend": 3.0,
+      "yield_signal": 0.03565,
+      "market": 0.0143,
+      "abnormal": 0.04307,
+      "drop_off": -0.27617
+    },
+    {
+      "ticker": "BOL.ST",
+      "ex_date": "2020-04-29",
+      "dividend": 7.0,
+      "yield_signal": 0.03441,
+      "market": 0.02582,
+      "abnormal": 0.03989,
+      "drop_off": -0.15348
+    },
+    {
+      "ticker": "ALFA.ST",
+      "ex_date": "2010-04-27",
+      "dividend": 2.5,
+      "yield_signal": 0.02281,
+      "market": -0.02201,
+      "abnormal": 0.03976,
+      "drop_off": -0.70184
+    },
+    {
+      "ticker": "HPOL-B.ST",
+      "ex_date": "2018-04-25",
+      "dividend": 1.95,
+      "yield_signal": 0.02447,
+      "market": -0.00183,
+      "abnormal": 0.03692,
+      "drop_off": -0.61876
+    },
+    {
+      "ticker": "WIHL.ST",
+      "ex_date": "2016-04-29",
+      "dividend": 1.3125,
+      "yield_signal": 0.03125,
+      "market": -0.01575,
+      "abnormal": 0.0336,
+      "drop_off": -0.05779
+    },
+    {
+      "ticker": "LOOMIS.ST",
+      "ex_date": "2018-05-04",
+      "dividend": 9.0,
+      "yield_signal": 0.02845,
+      "market": 0.00228,
+      "abnormal": 0.03021,
+      "drop_off": -0.09511
+    },
+    {
+      "ticker": "AZA.ST",
+      "ex_date": "2018-03-21",
+      "dividend": 2.1,
+      "yield_signal": 0.02333,
+      "market": -0.00274,
+      "abnormal": 0.02874,
+      "drop_off": -0.23167
+    },
+    {
+      "ticker": "BOL.ST",
+      "ex_date": "2022-04-29",
+      "dividend": 10.5,
+      "yield_signal": 0.02386,
+      "market": 0.0102,
+      "abnormal": 0.0286,
+      "drop_off": -0.15828
+    },
+    {
+      "ticker": "AZA.ST",
+      "ex_date": "2020-03-18",
+      "dividend": 2.3,
+      "yield_signal": 0.03181,
+      "market": -0.03683,
+      "abnormal": 0.02738,
+      "drop_off": 0.11777
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "ex_date": "2017-04-28",
+      "dividend": 4.25,
+      "yield_signal": 0.02056,
+      "market": 0.00433,
+      "abnormal": 0.02698,
+      "drop_off": -0.30769
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "ex_date": "2022-10-10",
+      "dividend": 2.0,
+      "yield_signal": 0.03195,
+      "market": 0.00369,
+      "abnormal": 0.02523,
+      "drop_off": 0.2322
+    },
+    {
+      "ticker": "DIOS.ST",
+      "ex_date": "2020-06-26",
+      "dividend": 1.65,
+      "yield_signal": 0.02619,
+      "market": 0.00313,
+      "abnormal": 0.02405,
+      "drop_off": 0.08825
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "ex_date": "2012-04-20",
+      "dividend": 2.5,
+      "yield_signal": 0.03516,
+      "market": 0.00641,
+      "abnormal": 0.02366,
+      "drop_off": 0.27614
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "ex_date": "2018-04-26",
+      "dividend": 4.5,
+      "yield_signal": 0.02195,
+      "market": 0.01151,
+      "abnormal": 0.02289,
+      "drop_off": -0.03511
+    },
+    {
+      "ticker": "THULE.ST",
+      "ex_date": "2017-04-27",
+      "dividend": 9.2,
+      "yield_signal": 0.05928,
+      "market": 0.00022,
+      "abnormal": 0.02255,
+      "drop_off": 0.60172
+    },
+    {
+      "ticker": "SEB-A.ST",
+      "ex_date": "2011-03-25",
+      "dividend": 1.5,
+      "yield_signal": 0.02705,
+      "market": 0.00176,
+      "abnormal": 0.02154,
+      "drop_off": 0.19874
+    }
+  ]
+}

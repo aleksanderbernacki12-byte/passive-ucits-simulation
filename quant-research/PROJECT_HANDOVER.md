@@ -1,6 +1,6 @@
 # Projektöverlämning: quant-research
 
-**Status 2026-11-03: forskningen är pausad efter beslut.** All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
+**Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
 ## Forskningsresultat
 **Ingen av de undersökta aktiva strategierna har hittills visat en tillräckligt robust nettofördel under testade förutsättningar.**
@@ -11,6 +11,7 @@ Plattformen gjorde det den byggdes för: den prövade idéer mot låsta kriterie
 |---|---|---|
 | Strategi A, tidsseriemomentum | **Avvisad** i testad konfiguration | t 1,65, alfa-t −0,79. CAGR 3,69 % |
 | Strategi B, tvärsnittsmomentum på ETF:er | **Avvisad** i testad konfiguration | 6 av 14 kontroller underkända, alfa-t −0,52. CAGR 4,71 % |
+| E1, ex-utdelning på ISK (2026-11-04) | **Avvisad** i testad konfiguration | Brutto −0,12 %, t −0,55. Netto −0,60 % per affär |
 | Strategi C, kort mean reversion | **Inte empiriskt testad** | Inte implementerad. Bara en kostnadsberäkning finns, så inget är sagt om dess fördel före kostnad |
 | Fast 50/30/20 | **Kandidat vald i efterhand, inte godkänd** | Robust enligt låst regel, ingen trovärdig fördel. CAGR 8,20 %, Sharpe 0,85 |
 | Globala aktier, 60/40 | Jämförelser, inte godkända | CAGR 12,12 % och 8,39 %, Sharpe 0,78 och 0,80 |
@@ -89,7 +90,7 @@ python3 -m venv .venv
 
 - **Slutversionen av koden** reproducerar alla rapporter, utom kodens kontrollsumma. Motorn har ändrats sedan körningarna på sätt som inte påverkar dem, vilket omkörningen visar.
 - **Miljö:** Python 3.14.4 och exakta versioner i [environment.lock.txt](config/environment.lock.txt).
-- **Experimentlogg:** `experiments/registry.jsonl` är append-only och har 469 rader, med omkörningar och avbrutna försök kvar.
+- **Experimentlogg:** `experiments/registry.jsonl` är append-only och hade 469 rader vid avslutningen, med omkörningar och avbrutna försök kvar.
 
 **Största risken: kursfilerna finns bara lokalt.** `data/raw/**/*.csv` och `../data/**/*.csv` ligger utanför Git, cirka 16 MB, eftersom Yahoo-data saknar licens för spridning. Checksummorna ligger i Git, så en ändring upptäcks, men försvunna filer går inte att återskapa exakt med ny hämtning. **Säkerhetskopiera `quant-research/data/raw/` och `data/` privat** om resultaten ska kunna köras om senare. Repot har inte heller någon fjärrkopia.
 
@@ -132,6 +133,7 @@ Mer i [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 .venv/bin/quant-research --root . baseline 20261103T155101  # Strategi A
 .venv/bin/quant-research --root . strategy-b 20261103T190013
 .venv/bin/quant-research --root . costs
+.venv/bin/quant-research --root . edge-e1 E1-20261103T233356
 .venv/bin/quant-research --root . portfolio
 python3 audit/check_strategy_a.py                           # separat bokföring
 python3 audit/check_strategy_b.py

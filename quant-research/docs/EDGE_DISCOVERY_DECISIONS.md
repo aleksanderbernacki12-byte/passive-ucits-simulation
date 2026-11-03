@@ -16,3 +16,15 @@ Beslut 2026-11-04. A och B står fast, och tidigare rapporter och körningar är
 | Stooq | Används inte, eftersom sidan har en spärr mot automatik |
 | Personnamn i FI-data | Sparas inte i repot om registret används |
 | Inga subagenter | Sparar användningskvot |
+
+## Under och efter körningen
+| Beslut | Val och skäl |
+|---|---|
+| Prisnätsfilter (A2) | Yahoo skalar om kurser men inte utdelningar. Låst i `381f770` före körning |
+| Betsson och Ratos borttagna (A1, A4) | Inlösen som utdelning, och fel belopp |
+| Nasdaq som kursskälla | Avböjd. Ingen data för 2016 i testet, och gränssnittet svarade inte på upprepade anrop. Fler försök gjordes inte |
+| Kontroll av topp 20 (A5) | Inte utförd, eftersom rättning bara kan sänka ett negativt utfall. Avvikelse redovisad |
+| E1 | **Avvisad.** Ingen justering |
+| Prövning av 2023–2026 och pappersföljning | Körs inte, eftersom kriterierna inte klarades |
+| E7 | Bara idé. Hittad i efterhand |
+

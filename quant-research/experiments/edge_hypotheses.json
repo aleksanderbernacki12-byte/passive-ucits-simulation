@@ -1,101 +1,258 @@
 {
-  "statuses": ["idea", "evidence_gathering", "data_blocked", "ready_for_preregistration", "testing", "rejected", "provisionally_supported", "forward_validation"],
+  "statuses": [
+    "idea",
+    "evidence_gathering",
+    "data_blocked",
+    "ready_for_preregistration",
+    "testing",
+    "rejected",
+    "provisionally_supported",
+    "forward_validation"
+  ],
   "hypotheses": [
     {
-      "id": "E1", "name": "Ex-dividend tax clientele on ISK", "status": "testing",
-      "research_source": ["Elton & Gruber 1970 [M]", "Rantapuska (Finland) [V]", "SSE thesis 2025 [V]", "Daunfeldt 2002, 2007 (against) [S]"],
+      "id": "E1",
+      "name": "Ex-dividend tax clientele on ISK",
+      "status": "rejected",
+      "research_source": [
+        "Elton & Gruber 1970 [M]",
+        "Rantapuska (Finland) [V]",
+        "SSE thesis 2025 [V]",
+        "Daunfeldt 2002, 2007 (against) [S]"
+      ],
       "mechanism": "Holders subject to withholding tax value dividends below capital; ISK holders do not pay separate tax on Swedish dividends.",
       "universe": "Frozen list of Swedish-domiciled shares in config/edge_e1.toml",
       "signal": "Ex-date within next trading day, D/P >= 2 %, 60 day median turnover >= SEK 20 million, known at t-2",
       "entry_exit": "Buy closing auction t-1, sell closing auction t",
-      "horizon": "1 trading day", "capital_requirement": "SEK 50,000 per position",
-      "data_prerequisites": ["Yahoo daily prices and dividends", "ex-date sample verified against other sources"],
+      "horizon": "1 trading day",
+      "capital_requirement": "SEK 50,000 per position",
+      "data_prerequisites": [
+        "Yahoo daily prices and dividends",
+        "ex-date sample verified against other sources"
+      ],
       "falsification": "Any gate in docs/EDGE_E1_PREREGISTRATION.md fails",
       "validation": "Year-clustered event study 2010-2022; then 2023-2026 check and paper season 2027 only if every gate passes",
-      "experiments": []
+      "experiments": [
+        {
+          "name": "edge_e1_frozen",
+          "snapshot": "E1-20261103T233356",
+          "report": "docs/EDGE_E1_REPORT.md",
+          "preregistration_commit": "ae76807",
+          "amendment_commit": "381f770",
+          "outcome": "rejected",
+          "gross_abnormal": -0.00123,
+          "gross_t": -0.55,
+          "net_abnormal": -0.00599,
+          "events": 281
+        }
+      ]
     },
     {
-      "id": "E2", "name": "Swedish dual-class relative value", "status": "ready_for_preregistration",
-      "research_source": ["Schultz & Shive 2010 [S]", "Rydqvist 1996 [S]"],
+      "id": "E2",
+      "name": "Swedish dual-class relative value",
+      "status": "ready_for_preregistration",
+      "research_source": [
+        "Schultz & Shive 2010 [S]",
+        "Rydqvist 1996 [S]"
+      ],
       "mechanism": "Flows hit the liquid class first; the price ratio between classes reverts, without any need to short.",
       "universe": "Companies with both share classes listed; list not yet frozen",
       "signal": "Not frozen. Ratio relative to own history, known at previous close",
       "entry_exit": "Not frozen. Move a holding to the relatively cheap class",
-      "horizon": "Days to weeks, unknown", "capital_requirement": "Unknown; two courtage per switch",
-      "data_prerequisites": ["Same-time prices for both classes", "spread estimate for illiquid class"],
+      "horizon": "Days to weeks, unknown",
+      "capital_requirement": "Unknown; two courtage per switch",
+      "data_prerequisites": [
+        "Same-time prices for both classes",
+        "spread estimate for illiquid class"
+      ],
       "falsification": "Profit vanishes with a one day delay or after spread on the illiquid class",
-      "validation": "Not frozen", "experiments": []
+      "validation": "Not frozen",
+      "experiments": []
     },
     {
-      "id": "E3", "name": "Payment-cycle timing through courtage-free index funds", "status": "data_blocked",
-      "research_source": ["Etula et al. 2020 [S]", "Harvey, Mazzoleni & Melone 2026 [V]", "Choi, Hong & Lou 2020 [S]"],
+      "id": "E3",
+      "name": "Payment-cycle timing through courtage-free index funds",
+      "status": "data_blocked",
+      "research_source": [
+        "Etula et al. 2020 [S]",
+        "Harvey, Mazzoleni & Melone 2026 [V]",
+        "Choi, Hong & Lou 2020 [S]"
+      ],
       "mechanism": "Pension funds sell before month-end payments; courtage-free funds could remove our cost disadvantage.",
       "universe": "Swedish index funds, not selected",
       "signal": "Calendar around month-end, not frozen",
       "entry_exit": "Not frozen. Depends on fund cut-off and settlement",
-      "horizon": "Days", "capital_requirement": "Any",
-      "data_prerequisites": ["Fund NAV history", "cut-off and settlement rules", "fund terms on frequent trading"],
+      "horizon": "Days",
+      "capital_requirement": "Any",
+      "data_prerequisites": [
+        "Fund NAV history",
+        "cut-off and settlement rules",
+        "fund terms on frequent trading"
+      ],
       "falsification": "No effect with real settlement lag in Swedish funds",
-      "validation": "Not frozen", "experiments": []
+      "validation": "Not frozen",
+      "experiments": []
     },
     {
-      "id": "E4", "name": "Insider purchases from the FI register", "status": "evidence_gathering",
-      "research_source": ["Cohen, Malloy & Pomorski 2012 [M]", "Swedish theses, mixed [S]"],
+      "id": "E4",
+      "name": "Insider purchases from the FI register",
+      "status": "evidence_gathering",
+      "research_source": [
+        "Cohen, Malloy & Pomorski 2012 [M]",
+        "Swedish theses, mixed [S]"
+      ],
       "mechanism": "Insiders may know more than the market; publication time is public.",
-      "universe": "Not frozen", "signal": "Not frozen", "entry_exit": "Not frozen",
-      "horizon": "Months", "capital_requirement": "Unknown",
-      "data_prerequisites": ["FI export with publication time", "prices including delisted companies"],
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "Months",
+      "capital_requirement": "Unknown",
+      "data_prerequisites": [
+        "FI export with publication time",
+        "prices including delisted companies"
+      ],
       "falsification": "Purchases show no abnormal return after publication and cost",
-      "validation": "Not frozen", "experiments": []
+      "validation": "Not frozen",
+      "experiments": []
     },
     {
-      "id": "E5", "name": "PEAD in Nordic shares", "status": "data_blocked",
-      "research_source": ["Martineau 2022 [S]", "Swedish theses [S]"],
-      "mechanism": "Underreaction to earnings news.", "universe": "Not frozen", "signal": "Not frozen", "entry_exit": "Not frozen",
-      "horizon": "Weeks", "capital_requirement": "Unknown",
-      "data_prerequisites": ["Point-in-time expectations", "announcement time stamps", "delisted companies"],
+      "id": "E5",
+      "name": "PEAD in Nordic shares",
+      "status": "data_blocked",
+      "research_source": [
+        "Martineau 2022 [S]",
+        "Swedish theses [S]"
+      ],
+      "mechanism": "Underreaction to earnings news.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "Weeks",
+      "capital_requirement": "Unknown",
+      "data_prerequisites": [
+        "Point-in-time expectations",
+        "announcement time stamps",
+        "delisted companies"
+      ],
       "falsification": "No drift after announcement net of cost",
-      "validation": "Not frozen", "experiments": []
+      "validation": "Not frozen",
+      "experiments": []
     },
     {
-      "id": "E6", "name": "Spin-offs in Sweden", "status": "idea",
-      "research_source": ["Nordic thesis 2001-2024 [S]"],
-      "mechanism": "Holders sell what they did not choose.", "universe": "Not frozen", "signal": "Not frozen", "entry_exit": "Not frozen",
-      "horizon": "Up to 36 months", "capital_requirement": "Unknown",
-      "data_prerequisites": ["Hand-collected events", "delisted companies"],
+      "id": "E6",
+      "name": "Spin-offs in Sweden",
+      "status": "idea",
+      "research_source": [
+        "Nordic thesis 2001-2024 [S]"
+      ],
+      "mechanism": "Holders sell what they did not choose.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "Up to 36 months",
+      "capital_requirement": "Unknown",
+      "data_prerequisites": [
+        "Hand-collected events",
+        "delisted companies"
+      ],
       "falsification": "No abnormal return against a fixed benchmark",
-      "validation": "Not frozen", "experiments": []
-    },
-    {
-      "id": "R1", "name": "Rebalancing timing through futures", "status": "rejected",
-      "research_source": ["Harvey, Mazzoleni & Melone 2026 [V]"],
-      "mechanism": "Predictable rebalancing flows.", "universe": "S&P 500 and Treasury futures", "signal": "Published threshold and calendar signals", "entry_exit": "Long-short futures",
-      "horizon": "1 day", "capital_requirement": "Futures account; not allowed under project constraints",
-      "data_prerequisites": [], "falsification": "Not applicable", "validation": "Rejected as inaccessible, not tested",
+      "validation": "Not frozen",
       "experiments": []
     },
     {
-      "id": "R2", "name": "ETF flow and premium reversal", "status": "rejected",
-      "research_source": ["Brown, Davies & Ringgenberg 2021 [S]"],
-      "mechanism": "Non-fundamental demand.", "universe": "ETFs", "signal": "Flows", "entry_exit": "Long-short",
-      "horizon": "Weeks", "capital_requirement": "Shorting required",
-      "data_prerequisites": [], "falsification": "Not applicable", "validation": "Rejected as inaccessible, not tested",
+      "id": "E7",
+      "name": "Overnight gain into the ex-day open, reversed intraday",
+      "status": "idea",
+      "research_source": [
+        "Sensitivity check in docs/EDGE_E1_REPORT.md, found after the fact"
+      ],
+      "mechanism": "None established. May be a data artefact in Yahoo open prices.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Buy close t-1, sell open t. Not frozen",
+      "horizon": "Overnight",
+      "capital_requirement": "Unknown; gross below current base cost",
+      "data_prerequisites": [
+        "Verified official open prices",
+        "a period not used in E1"
+      ],
+      "falsification": "No excess over control nights with official prices in a new period, after cost",
+      "validation": "Not frozen. Cannot be validated on the E1 sample",
       "experiments": []
     },
     {
-      "id": "R3", "name": "Overnight versus intraday", "status": "rejected",
-      "research_source": ["Lou, Polk & Skouras 2019 [S]"],
-      "mechanism": "Clientele differences by time of day.", "universe": "Shares", "signal": "Time of day", "entry_exit": "Daily round trip",
-      "horizon": "Hours", "capital_requirement": "Daily costs exceed the pattern",
-      "data_prerequisites": [], "falsification": "Not applicable", "validation": "Rejected on cost arithmetic, not tested",
+      "id": "R1",
+      "name": "Rebalancing timing through futures",
+      "status": "rejected",
+      "research_source": [
+        "Harvey, Mazzoleni & Melone 2026 [V]"
+      ],
+      "mechanism": "Predictable rebalancing flows.",
+      "universe": "S&P 500 and Treasury futures",
+      "signal": "Published threshold and calendar signals",
+      "entry_exit": "Long-short futures",
+      "horizon": "1 day",
+      "capital_requirement": "Futures account; not allowed under project constraints",
+      "data_prerequisites": [],
+      "falsification": "Not applicable",
+      "validation": "Rejected as inaccessible, not tested",
       "experiments": []
     },
     {
-      "id": "R4", "name": "Index additions and deletions", "status": "rejected",
-      "research_source": ["Greenwood & Sammon 2025 [S]", "Nordic theses [S]"],
-      "mechanism": "Forced index demand.", "universe": "Index members", "signal": "Announced changes", "entry_exit": "Around change",
-      "horizon": "Days", "capital_requirement": "Any",
-      "data_prerequisites": ["Historic constituents, not available freely"], "falsification": "Not applicable", "validation": "Rejected on documented decay and missing data, not tested",
+      "id": "R2",
+      "name": "ETF flow and premium reversal",
+      "status": "rejected",
+      "research_source": [
+        "Brown, Davies & Ringgenberg 2021 [S]"
+      ],
+      "mechanism": "Non-fundamental demand.",
+      "universe": "ETFs",
+      "signal": "Flows",
+      "entry_exit": "Long-short",
+      "horizon": "Weeks",
+      "capital_requirement": "Shorting required",
+      "data_prerequisites": [],
+      "falsification": "Not applicable",
+      "validation": "Rejected as inaccessible, not tested",
+      "experiments": []
+    },
+    {
+      "id": "R3",
+      "name": "Overnight versus intraday",
+      "status": "rejected",
+      "research_source": [
+        "Lou, Polk & Skouras 2019 [S]"
+      ],
+      "mechanism": "Clientele differences by time of day.",
+      "universe": "Shares",
+      "signal": "Time of day",
+      "entry_exit": "Daily round trip",
+      "horizon": "Hours",
+      "capital_requirement": "Daily costs exceed the pattern",
+      "data_prerequisites": [],
+      "falsification": "Not applicable",
+      "validation": "Rejected on cost arithmetic, not tested",
+      "experiments": []
+    },
+    {
+      "id": "R4",
+      "name": "Index additions and deletions",
+      "status": "rejected",
+      "research_source": [
+        "Greenwood & Sammon 2025 [S]",
+        "Nordic theses [S]"
+      ],
+      "mechanism": "Forced index demand.",
+      "universe": "Index members",
+      "signal": "Announced changes",
+      "entry_exit": "Around change",
+      "horizon": "Days",
+      "capital_requirement": "Any",
+      "data_prerequisites": [
+        "Historic constituents, not available freely"
+      ],
+      "falsification": "Not applicable",
+      "validation": "Rejected on documented decay and missing data, not tested",
       "experiments": []
     }
   ]

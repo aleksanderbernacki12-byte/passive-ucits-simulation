@@ -22,3 +22,7 @@ Bedömningarna är kvalitativa, utan påhittade sannolikheter eller väntade vin
 
 ## Avvisade trots attraktiv teori
 Terminer, ETF-arbitrage och blankning passar inte ett ISK utan hävstång, oavsett hur starkt stödet är.
+
+## Uppdatering efter E1
+**E1 är avvisad,** se [rapporten](EDGE_E1_REPORT.md). E2 är nu högst rankad, med kravet att kostnaden räknas först. Rangordningen i övrigt är oförändrad.
+

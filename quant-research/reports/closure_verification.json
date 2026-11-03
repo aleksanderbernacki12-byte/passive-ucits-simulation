@@ -60,11 +60,12 @@
     "control_scramble_inside_research_changes_strategy_a": true
   },
   "registry": {
-    "rows": 469,
+    "rows": 470,
     "rows_configured_with_dates_after_2022": [],
     "snapshots": [
       "20261103T155101",
-      "20261103T190013"
+      "20261103T190013",
+      "E1-20261103T233356"
     ]
   },
   "research_ends": {

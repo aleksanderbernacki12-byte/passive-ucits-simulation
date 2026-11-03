@@ -22,7 +22,9 @@ from quant_research.edge.ex_dividend import (
     simulate_capital,
     year_clustered_t,
 )
+from quant_research.data.snapshot import load_snapshot, save_snapshot
 from quant_research.edge.registry import load_hypotheses, validate_hypotheses
+from quant_research.research_edge import fetch_e1, run_e1
 
 SETTINGS = ExDividendSettings(
     first_event=pd.Timestamp("2010-01-01"),
@@ -228,3 +230,40 @@ def test_registry_is_valid_and_rejects_unknown_status(tmp_path: Path) -> None:
     duplicated["hypotheses"][1]["id"] = duplicated["hypotheses"][0]["id"]
     with pytest.raises(ValueError, match="duplicate"):
         validate_hypotheses(duplicated)
+
+
+class FakeProvider:
+    name = "fake"
+    licence_note = "synthetic"
+
+    def history(self, ticker: str, first: pd.Timestamp, last: pd.Timestamp) -> InstrumentHistory:
+        if ticker == "GONE":
+            raise ValueError("not found")
+        days = pd.bdate_range("2022-12-01", "2023-02-28")
+        return history(days, np.full(len(days), 100.0), {"2022-12-15": 3.0, "2023-02-01": 3.0})
+
+
+def e1_root(tmp_path: Path) -> Path:
+    (tmp_path / "config").mkdir()
+    text = (ROOT / "config" / "edge_e1.toml").read_text()
+    start = text.index("tickers = [")
+    (tmp_path / "config" / "edge_e1.toml").write_text(text[:start] + 'tickers = ["KEPT", "GONE"]\n')
+    return tmp_path
+
+
+def test_fetch_stops_at_the_research_cut_off_and_records_missing_names(tmp_path: Path) -> None:
+    root = e1_root(tmp_path)
+    folder = fetch_e1(root, FakeProvider())
+    snapshot = load_snapshot(folder)
+    assert list(snapshot.histories) == ["KEPT"]
+    assert snapshot.histories["KEPT"].bars.index.max() <= pd.Timestamp("2022-12-30")
+    assert snapshot.histories["KEPT"].dividends.index.max() <= pd.Timestamp("2022-12-30")
+    assert "GONE" in str(snapshot.manifest["sources"])
+
+
+def test_evaluation_refuses_a_snapshot_with_rows_after_the_research_period(tmp_path: Path) -> None:
+    root = e1_root(tmp_path)
+    days = pd.bdate_range("2022-12-01", "2023-01-31")
+    folder = save_snapshot(root / "data", "late", {"KEPT": history(days, np.full(len(days), 100.0))}, {}, "now")
+    with pytest.raises(ValueError, match="after the research period"):
+        run_e1(folder, root)

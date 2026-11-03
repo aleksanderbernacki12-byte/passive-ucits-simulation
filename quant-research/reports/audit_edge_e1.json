@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "events": {
+      "separate": 281.0,
+      "report": 281.0
+    },
+    "gross_mean": {
+      "separate": -0.001230309249409233,
+      "report": -0.001230309249409233
+    },
+    "gross_t": {
+      "separate": -0.5450068201683101,
+      "report": -0.5450068201683097
+    },
+    "net_mean": {
+      "separate": -0.005990309249409234,
+      "report": -0.005990309249409234
+    },
+    "round_trip": {
+      "separate": 0.00476,
+      "report": 0.00476
+    }
+  },
+  "largest_difference": 4.440892098500626e-16
+}
