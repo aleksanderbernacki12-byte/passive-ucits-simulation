@@ -1,0 +1,54 @@
+# Frozen before any Swedish share prices were downloaded. See docs/EDGE_E1_PREREGISTRATION.md.
+[period]
+first_event = "2010-01-01"
+last_event = "2022-12-30"
+fetch_first = "2009-06-01"
+fetch_last = "2022-12-30"
+split_year = 2017
+
+[filters]
+minimum_yield = 0.02
+minimum_median_turnover_sek = 20000000.0
+turnover_window = 60
+maximum_yield = 0.25
+
+[costs]
+position_sek = 50000.0
+courtage_rate = 0.00069
+courtage_minimum_sek = 69.0
+slippage_base = 0.0010
+slippage_stress = 0.0025
+
+[capital]
+total_sek = 100000.0
+maximum_positions = 2
+minimum_annual_profit_sek = 1000.0
+maximum_drawdown = 0.15
+
+[gates]
+gross_t = 3.0
+net_t = 2.0
+positive_year_share = 0.70
+slope_t = 2.0
+placebo_shift_days = 5
+placebo_t = 2.0
+placebo_share = 0.5
+trim_share = 0.01
+minimum_tickers = 30
+minimum_events = 200
+date_check_sample = 20
+date_check_seed = 20261104
+date_check_share = 0.95
+
+[universe]
+tickers = [
+  "AAK.ST", "ADDT-B.ST", "AFRY.ST", "ALFA.ST", "ARJO-B.ST", "ASSA-B.ST", "ATCO-A.ST", "ATRLJ-B.ST", "AXFO.ST", "AZA.ST",
+  "BALD-B.ST", "BEIJ-B.ST", "BETS-B.ST", "BILL.ST", "BOL.ST", "BURE.ST", "CAST.ST", "CATE.ST", "CLAS-B.ST", "COOR.ST",
+  "DIOS.ST", "DOM.ST", "EKTA-B.ST", "ELAN-B.ST", "ELUX-B.ST", "EPI-A.ST", "ERIC-B.ST", "ESSITY-B.ST", "EVO.ST", "FABG.ST",
+  "GETI-B.ST", "GUNN.ST", "HEMF.ST", "HEXA-B.ST", "HM-B.ST", "HMS.ST", "HOLM-B.ST", "HPOL-B.ST", "HUFV-A.ST", "HUSQ-B.ST",
+  "ICA.ST", "INDT.ST", "INDU-C.ST", "INTRUM.ST", "INVE-B.ST", "JM.ST", "KINV-B.ST", "LATO-B.ST", "LIFCO-B.ST", "LOOMIS.ST",
+  "LUMI.ST", "LUND-B.ST", "MEDA-A.ST", "MTG-B.ST", "NCC-B.ST", "NIBE-B.ST", "NOLA-B.ST", "NYF.ST", "ORES.ST", "PEAB-B.ST",
+  "RATO-B.ST", "SAAB-B.ST", "SAND.ST", "SCA-B.ST", "SCV-B.ST", "SEB-A.ST", "SECU-B.ST", "SHB-A.ST", "SKA-B.ST", "SKF-B.ST",
+  "SKIS-B.ST", "SOBI.ST", "SSAB-A.ST", "SVOL-B.ST", "SWEC-B.ST", "SWED-A.ST", "SWMA.ST", "TEL2-B.ST", "TELIA.ST", "THULE.ST",
+  "TREL-B.ST", "VITR.ST", "VOLV-B.ST", "WALL-B.ST", "WIHL.ST",
+]

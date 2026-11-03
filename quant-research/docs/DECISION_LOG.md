@@ -72,3 +72,6 @@ Den låsta planen finns i commit `40203da`, före körningen.
 | Strategi C | Inte empiriskt testad. Bara en kostnadsberäkning finns, så ingen slutsats dras om dess fördel före kostnad |
 | Bevarande | All kod, testinfrastruktur och dokumentation behålls. Inget raderas utan uttryckligt godkännande |
 | Kursfiler | Ligger kvar utanför Git, eftersom Yahoo-data saknar licens för spridning. De finns bara lokalt. Se `PROJECT_HANDOVER.md` |
+
+## Edge Discovery, 2026-11-04
+Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.md](EDGE_DISCOVERY_DECISIONS.md). A och B ändras inte.
