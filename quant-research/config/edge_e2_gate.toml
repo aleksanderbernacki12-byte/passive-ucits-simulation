@@ -1,0 +1,198 @@
+# Frozen before any A/B share prices were downloaded. See docs/EDGE_E2_COST_GATE.md.
+[period]
+first = "2009-01-01"
+measure_first = "2010-01-01"
+last = "2016-12-30"
+
+[measure]
+median_window = 250
+minimum_turnover_each_class_sek = 1000000.0
+price_grid = 0.001
+grid_window = 20
+grid_share = 0.95
+closure_share = 0.5
+minimum_days_between_positions = 20
+maximum_cycles_per_year = 12
+
+[decision]
+minimum_annual_profit_sek = 1000.0
+minimum_episodes_per_year = 6.0
+minimum_current_turnover_thin_class_sek = 1000000.0
+
+[capital]
+scenarios_sek = [50000.0, 100000.0]
+order_sizes_sek = [10000.0, 25000.0, 50000.0, 100000.0, 200000.0]
+
+[impact]
+daily_volatility = 0.015
+
+[[plan]]
+name = "Nordnet Mini"
+rate = 0.0025
+minimum = 1.0
+[[plan]]
+name = "Nordnet Liten"
+rate = 0.0015
+minimum = 39.0
+[[plan]]
+name = "Nordnet Mellan"
+rate = 0.00069
+minimum = 69.0
+[[plan]]
+name = "Nordnet Fast"
+rate = 0.0
+minimum = 99.0
+[[plan]]
+name = "IBKR Fixed"
+rate = 0.0005
+minimum = 49.0
+
+[[scenario]]
+name = "Bast, courtagefritt"
+plan = "none"
+spread_multiplier = 1.0
+use_historical_spread = false
+slippage = 0.0
+impact_coefficient = 0.0
+[[scenario]]
+name = "Optimistisk"
+plan = "IBKR Fixed"
+spread_multiplier = 1.0
+use_historical_spread = false
+slippage = 0.0
+impact_coefficient = 0.0
+[[scenario]]
+name = "Bas"
+plan = "Nordnet Mellan"
+spread_multiplier = 1.0
+use_historical_spread = true
+slippage = 0.0005
+impact_coefficient = 0.5
+[[scenario]]
+name = "Stress"
+plan = "Nordnet Mellan"
+spread_multiplier = 2.0
+use_historical_spread = true
+slippage = 0.001
+impact_coefficient = 1.0
+
+[[pair]]
+company = "ATCO"
+first = "ATCO-A.ST"
+second = "ATCO-B.ST"
+[[pair]]
+company = "ELUX"
+first = "ELUX-A.ST"
+second = "ELUX-B.ST"
+[[pair]]
+company = "EPI"
+first = "EPI-A.ST"
+second = "EPI-B.ST"
+[[pair]]
+company = "ERIC"
+first = "ERIC-A.ST"
+second = "ERIC-B.ST"
+[[pair]]
+company = "ESSITY"
+first = "ESSITY-A.ST"
+second = "ESSITY-B.ST"
+[[pair]]
+company = "HOLM"
+first = "HOLM-A.ST"
+second = "HOLM-B.ST"
+[[pair]]
+company = "HUSQ"
+first = "HUSQ-A.ST"
+second = "HUSQ-B.ST"
+[[pair]]
+company = "INDU"
+first = "INDU-A.ST"
+second = "INDU-C.ST"
+[[pair]]
+company = "INVE"
+first = "INVE-A.ST"
+second = "INVE-B.ST"
+[[pair]]
+company = "KINV"
+first = "KINV-A.ST"
+second = "KINV-B.ST"
+[[pair]]
+company = "NCC"
+first = "NCC-A.ST"
+second = "NCC-B.ST"
+[[pair]]
+company = "SCA"
+first = "SCA-A.ST"
+second = "SCA-B.ST"
+[[pair]]
+company = "SEB"
+first = "SEB-A.ST"
+second = "SEB-C.ST"
+[[pair]]
+company = "SKF"
+first = "SKF-A.ST"
+second = "SKF-B.ST"
+[[pair]]
+company = "SSAB"
+first = "SSAB-A.ST"
+second = "SSAB-B.ST"
+[[pair]]
+company = "SHB"
+first = "SHB-A.ST"
+second = "SHB-B.ST"
+[[pair]]
+company = "SVOL"
+first = "SVOL-A.ST"
+second = "SVOL-B.ST"
+[[pair]]
+company = "SWEC"
+first = "SWEC-A.ST"
+second = "SWEC-B.ST"
+[[pair]]
+company = "TEL2"
+first = "TEL2-A.ST"
+second = "TEL2-B.ST"
+[[pair]]
+company = "VOLV"
+first = "VOLV-A.ST"
+second = "VOLV-B.ST"
+[[pair]]
+company = "MTG"
+first = "MTG-A.ST"
+second = "MTG-B.ST"
+[[pair]]
+company = "RATO"
+first = "RATO-A.ST"
+second = "RATO-B.ST"
+[[pair]]
+company = "BONAV"
+first = "BONAV-A.ST"
+second = "BONAV-B.ST"
+[[pair]]
+company = "ACRI"
+first = "ACRI-A.ST"
+second = "ACRI-B.ST"
+[[pair]]
+company = "CAT"
+first = "CAT-A.ST"
+second = "CAT-B.ST"
+[[pair]]
+company = "HAKI"
+first = "HAKI-A.ST"
+second = "HAKI-B.ST"
+[[pair]]
+company = "MSON"
+first = "MSON-A.ST"
+second = "MSON-B.ST"
+[[pair]]
+company = "SAGA"
+first = "SAGA-A.ST"
+second = "SAGA-B.ST"
+[[pair]]
+company = "VPLAY"
+first = "VPLAY-A.ST"
+second = "VPLAY-B.ST"
+[[pair]]
+company = "STAR"
+first = "STAR-A.ST"
+second = "STAR-B.ST"
