@@ -7,6 +7,7 @@ from pathlib import Path
 
 from quant_research.data.providers import RiksbankProvider, YahooChartProvider
 from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
+from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
 from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
@@ -31,6 +32,9 @@ def main() -> None:
     e1_sample.add_argument("snapshot")
     e1_run = commands.add_parser("edge-e1", help="run the frozen E1 evaluation")
     e1_run.add_argument("snapshot")
+    commands.add_parser("fetch-e2-gate", help="download A/B shares for the E2 cost gate, stopping at the end of 2016")
+    e2_gate = commands.add_parser("e2-gate", help="run the frozen E2 cost gate, which holds no trading rule")
+    e2_gate.add_argument("snapshot")
     arguments = parser.parse_args()
 
     root: Path = arguments.root
@@ -43,6 +47,11 @@ def main() -> None:
         snapshot_id = datetime.now(UTC).strftime("%Y%m%dT%H%M%S")
         merged = with_strategy_b_instruments(config, load_strategy_b(root / "config"))
         print(fetch_snapshot(merged, data_root, snapshot_id, YahooChartProvider(), RiksbankProvider()))
+    elif arguments.command == "fetch-e2-gate":
+        print(fetch_e2_gate(root, YahooChartProvider()))
+    elif arguments.command == "e2-gate":
+        run_e2_gate(data_root / arguments.snapshot, root)
+        print(root / "reports" / "edge_e2_gate.md")
     elif arguments.command == "fetch-e1":
         print(fetch_e1(root, YahooChartProvider()))
     elif arguments.command == "e1-dates":

@@ -1,0 +1,245 @@
+{
+ "source": "Nasdaq Nordic share screener, one snapshot read 2026-11-04. Quotes after close; no prices stored.",
+ "quotes": {
+  "ATCO-A.ST": {
+   "half_spread": 0.0006648052120728626,
+   "turnover_sek": 1194660499.0
+  },
+  "ATCO-B.ST": {
+   "half_spread": 0.0004609002919035356,
+   "turnover_sek": 348366358.0
+  },
+  "ELUX-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 195328.0
+  },
+  "ELUX-B.ST": {
+   "half_spread": 0.001159132306673295,
+   "turnover_sek": 138838636.0
+  },
+  "EPI-A.ST": {
+   "half_spread": 0.000813669650122062,
+   "turnover_sek": 354704589.0
+  },
+  "EPI-B.ST": {
+   "half_spread": 0.000479156684235786,
+   "turnover_sek": 63298333.0
+  },
+  "ERIC-A.ST": {
+   "half_spread": 0.0036764705882352806,
+   "turnover_sek": 1722614.0
+  },
+  "ERIC-B.ST": {
+   "half_spread": 0.00046685340802991843,
+   "turnover_sek": 651792024.0
+  },
+  "ESSITY-A.ST": {
+   "half_spread": 0.0017793594306049821,
+   "turnover_sek": 3940861.0
+  },
+  "ESSITY-B.ST": {
+   "half_spread": 0.0003557452863749353,
+   "turnover_sek": 559813752.0
+  },
+  "HOLM-A.ST": {
+   "half_spread": 0.0033333333333333335,
+   "turnover_sek": 632808.0
+  },
+  "HOLM-B.ST": {
+   "half_spread": 0.0019867549668874927,
+   "turnover_sek": 57375707.0
+  },
+  "HUSQ-A.ST": {
+   "half_spread": 0.003110419906687447,
+   "turnover_sek": 100483.0
+  },
+  "HUSQ-B.ST": {
+   "half_spread": 0.0009316770186334652,
+   "turnover_sek": 20134284.0
+  },
+  "INDU-A.ST": {
+   "half_spread": 0.0009514747859181732,
+   "turnover_sek": 48610671.0
+  },
+  "INDU-C.ST": {
+   "half_spread": 0.00019102196752630895,
+   "turnover_sek": 135609811.0
+  },
+  "INVE-A.ST": {
+   "half_spread": 0.0008330358205402697,
+   "turnover_sek": 107211860.0
+  },
+  "INVE-B.ST": {
+   "half_spread": 0.0003505082369435814,
+   "turnover_sek": 1062898336.0
+  },
+  "KINV-A.ST": {
+   "half_spread": 0.01490602721970186,
+   "turnover_sek": 1921023.0
+  },
+  "KINV-B.ST": {
+   "half_spread": 0.00041180507892932245,
+   "turnover_sek": 52786279.0
+  },
+  "NCC-A.ST": {
+   "half_spread": 0.002652519893899204,
+   "turnover_sek": 2597853.0
+  },
+  "NCC-B.ST": {
+   "half_spread": 0.0005282620179609536,
+   "turnover_sek": 118063205.0
+  },
+  "SCA-A.ST": {
+   "half_spread": 0.002070393374741201,
+   "turnover_sek": 4713626.0
+  },
+  "SCA-B.ST": {
+   "half_spread": 0.0004128819157721244,
+   "turnover_sek": 190402152.0
+  },
+  "SEB-A.ST": {
+   "half_spread": 0.0004784688995215039,
+   "turnover_sek": 519837358.0
+  },
+  "SEB-C.ST": {
+   "half_spread": 0.002331002331002331,
+   "turnover_sek": 5576653.0
+  },
+  "SKF-A.ST": {
+   "half_spread": 0.0018181818181818182,
+   "turnover_sek": 1858233.0
+  },
+  "SKF-B.ST": {
+   "half_spread": 0.0001819836214741087,
+   "turnover_sek": 298849384.0
+  },
+  "SSAB-A.ST": {
+   "half_spread": 0.0006227942702927368,
+   "turnover_sek": 36495908.0
+  },
+  "SSAB-B.ST": {
+   "half_spread": 0.0008198401311744035,
+   "turnover_sek": 168062369.0
+  },
+  "SHB-A.ST": {
+   "half_spread": 0.0004805382027871398,
+   "turnover_sek": 384717024.0
+  },
+  "SHB-B.ST": {
+   "half_spread": 0.0008291873963515873,
+   "turnover_sek": 7243118.0
+  },
+  "SVOL-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 1155.0
+  },
+  "SVOL-B.ST": {
+   "half_spread": 0.001594896331738403,
+   "turnover_sek": 9240828.0
+  },
+  "SWEC-A.ST": {
+   "half_spread": 0.005272407732864675,
+   "turnover_sek": 133510.0
+  },
+  "SWEC-B.ST": {
+   "half_spread": 0.0010530010530009932,
+   "turnover_sek": 44581414.0
+  },
+  "TEL2-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 723161.0
+  },
+  "TEL2-B.ST": {
+   "half_spread": 0.0004725153567491122,
+   "turnover_sek": 179593027.0
+  },
+  "VOLV-A.ST": {
+   "half_spread": 0.0006476683937823466,
+   "turnover_sek": 8034093.0
+  },
+  "VOLV-B.ST": {
+   "half_spread": 0.0006489292667098917,
+   "turnover_sek": 728316286.0
+  },
+  "MTG-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 242.0
+  },
+  "MTG-B.ST": {
+   "half_spread": 0.0004185851820845304,
+   "turnover_sek": 17301394.0
+  },
+  "RATO-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 27537.0
+  },
+  "RATO-B.ST": {
+   "half_spread": 0.0009638554216867265,
+   "turnover_sek": 14551772.0
+  },
+  "BONAV-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 33462.0
+  },
+  "BONAV-B.ST": {
+   "half_spread": 0.003498950314905516,
+   "turnover_sek": 2142738.0
+  },
+  "ACRI-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 9670.0
+  },
+  "ACRI-B.ST": {
+   "half_spread": 0.004566210045662071,
+   "turnover_sek": 42213.0
+  },
+  "CAT-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 9945.0
+  },
+  "CAT-B.ST": {
+   "half_spread": 0.005743458838544982,
+   "turnover_sek": 532257.0
+  },
+  "HAKI-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 499.0
+  },
+  "HAKI-B.ST": {
+   "half_spread": 0.002610966057441198,
+   "turnover_sek": 24140.0
+  },
+  "MSON-A.ST": {
+   "half_spread": null,
+   "turnover_sek": null
+  },
+  "MSON-B.ST": {
+   "half_spread": 0.0031545741324920462,
+   "turnover_sek": 734438.0
+  },
+  "SAGA-A.ST": {
+   "half_spread": 0.002967359050445104,
+   "turnover_sek": 171823.0
+  },
+  "SAGA-B.ST": {
+   "half_spread": 0.00059276822762305,
+   "turnover_sek": 102649305.0
+  },
+  "VPLAY-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 233.0
+  },
+  "VPLAY-B.ST": {
+   "half_spread": 0.0032414910858995167,
+   "turnover_sek": 4385964.0
+  },
+  "STAR-A.ST": {
+   "half_spread": null,
+   "turnover_sek": 5219.0
+  },
+  "STAR-B.ST": {
+   "half_spread": 0.007667031763417298,
+   "turnover_sek": 357582.0
+  }
+ }
+}
