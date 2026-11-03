@@ -10,10 +10,12 @@
 - **Splits:** priserna är redan justerade för splits, så hela andelar i historien är en förenkling. Inga splits finns i det valda universumet.
 - **Aktier:** historiska indexmedlemmar saknas, så inga opartiska resultat för aktieurval är möjliga.
 
-## Kostnader (overifierade)
-- **Mäklaravgifter:** från andrahandskällor. Prislistor kunde inte hämtas.
+## Kostnader
+Vad som är bekräftat och inte finns i `IBKR_COSTS.md`.
+- **Mäklaravgifter:** IBKR:s avgifter är lästa från prislistorna 2026-11-03. Dagens pris används på hela historien. Profilerna `api_flat_fee` och `manual_low_percentage` tillhör den frusna körningen av Strategi A och bygger på andrahandskällor.
 - **Spread och slippage:** egna antaganden per fond, 10–20 punkter och 5 punkter.
-- **Tillgänglighet:** inte kontrollerad hos någon mäklare. Inte heller om fonderna kan handlas på den här börsen via en svensk mäklare.
+- **Tillgänglighet:** inte bekräftad. IBKR har ingen publik lista över fonder som får ligga på ISK, enligt det jag hittat.
+- **Handelsplats:** `IWDA.AS` handlas i Amsterdam, där en extra avgift på EUR 0,75 per avslut kan gälla. Det är inte med i jämförelsernas kostnader, vilket gynnar dem en aning.
 - **Valutaväxling:** kostnad räknas på varje affär, vilket är ett förenklat antagande.
 
 ## Utförande och bokföring
@@ -26,8 +28,10 @@
 ## Validering
 - **Slutprovet är inte rent:** se metoddokumentet.
 - **Få tillgångar och samvarierande kriser:** fem ETF:er och ungefär tolv år ger få oberoende händelser.
-- **Regimanalys och walk-forward:** funktionen för perioder finns, men ingen körning är gjord eftersom baslinjen inte väljer parametrar. Regimanalys saknas.
-- **Deflated Sharpe:** formeln kommer från andrahandskällor, och antalet försök räknar inte tidigare projekt.
+- **Regimanalys:** saknas. Walk-forward är körd för Strategi B, med åtta testår som till stor del är beroende av varandra genom marknaden.
+- **Deflated Sharpe:** formeln kommer från andrahandskällor. För Strategi A räknas inte tidigare projekt. Strategi B räknar 32 försök, men spridningen kommer från ett rutnät med liknande val, så den är ändå en övre gräns.
+- **Ingen oberoende granskning:** samma författare skrev motor, revision och rapporter.
+- **Universum i Strategi B:** valt med kunskap om historien, två fonder finns i Strategi A och en liknande idé har redan testats i `multi-asset-research`.
 
 ## Forskningsuppgifter
 Vissa källor kommer ur minnet och är markerade i `STRATEGY_ASSESSMENT.md`.

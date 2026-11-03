@@ -2,7 +2,7 @@
 
 **Låst före första körningen.** Inga avkastningar för de nya fonderna har beräknats när den här filen committas. Fonderna valdes på noteringsdatum, volym och namn. Alla värden finns i `config/strategy_b.toml`.
 
-**Inte helt förutsättningslöst:** fyra fonder finns också i tidigare försök, och projektet `multi-asset-research` testade en liknande idé på USA-noterade fonder och avvisade den med alfa-t 1,25. Författaren känner också till marknadshistorien.
+**Inte helt förutsättningslöst:** två fonder (`EXSA`, `4GLD`) finns också i Strategi A, och projektet `multi-asset-research` testade en liknande idé på USA-noterade fonder och avvisade den med alfa-t 1,25. Författaren känner också till marknadshistorien.
 
 ## Hypotes
 Fonder som gått starkast relativt andra under det senaste året fortsätter i snitt att gå bättre under nästa kvartal, så mycket att det ger mervärde **efter kostnader** mot samma universum utan rangordning.
@@ -76,3 +76,6 @@ Alla måste klaras. Efter körningen ändras inget av detta.
 - **Någon kontroll underkänd:** strategin avvisas i den här konfigurationen och justeras inte på samma data.
 - **Alla kontroller godkända:** undersöks vidare. Slutprovet körs inte i det här uppdraget, och kriterierna för det låses separat.
 - **Slutprovet 2023-01-01 till 2026-10-30:** används inte, oavsett utfall.
+
+## Rättelse efter låsningen
+Texten sa först "fyra fonder" i tidigare försök, vilket var fel. Två kan beläggas. Reglerna, fonderna och kontrollerna är oförändrade sedan `40203da`.

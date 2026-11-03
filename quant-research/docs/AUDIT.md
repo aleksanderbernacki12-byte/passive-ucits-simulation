@@ -31,3 +31,18 @@ Strategi A:s kontroll för kostnad är låst till det gamla måttet och visar fo
 - **Växelkurs vid öppning:** motorn använder dagens fixing, som egentligen publiceras senare samma dag. Det gäller priset vid affären och inte signalen, så det är ingen fördel i signalen.
 - **Justerad kurs:** `adj_close` från Yahoo är bakåtjusterad med senare utdelningar. Strategierna använder bara kvoter, och dem påverkar justeringen inte. Nivåer får inte användas.
 - **Slutprovet är bara orört i den här plattformen.** Tidigare rapporter i samma repo visar perioden 2023–2026, så kännedom om den finns.
+
+## Strategi B
+Samma kontroller kördes på den låsta körningen. Se `reports/audit_strategy_b.json` och `reports/audit_strategy_b_ledger.json`.
+
+| Fråga | Utfall |
+|---|---|
+| Separat bokföring | Slutvärde, kostnader och order lika för sju körningar, inklusive walk-forward |
+| Slutprovet | Förvanskade kurser ändrade inget. Inga affärer efter 2022-12-30 |
+| Look-ahead | Förvanskad framtid vid 10 datum ändrade inget tidigare |
+| Volymtak | Inga affärer över taket |
+| Omkörning | Identisk JSON. Efter en ren omstrukturering av walk-forward-urvalet är allt utom kodens kontrollsumma identiskt |
+
+**Avsiktliga fel:** 22 lades in i en kopia av koden, och 7 överlevde först: för kort lookback, kopplingen av tre kontroller, urvalets tidsgräns, kolumnval i `Market.select` och reglerna för jämförelseportföljen. Inget av dem fanns i den riktiga koden. Nya tester fångar nu alla.
+
+**Rapportens kodsumma:** `006bbb58` avser körningen före omstruktureringen. Den körningen behålls, eftersom planen tillåter en enda körning och resultatet är oförändrat.

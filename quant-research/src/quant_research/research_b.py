@@ -20,7 +20,7 @@ from quant_research.strategies.trend import TimeSeriesMomentum
 from quant_research.validation.experiments import ExperimentRegistry, file_digest
 from quant_research.validation.gates import evaluate_strategy_b_gates
 from quant_research.validation.statistics import block_bootstrap_sharpe_interval, deflated_sharpe_ratio
-from quant_research.validation.walk_forward import select_by_training_sharpe
+from quant_research.validation.walk_forward import plan_walk_forward
 
 GridKey = tuple[int, int, int]
 REPORT_NAME = "strategy_b_evaluation"
@@ -169,10 +169,7 @@ def run_strategy_b(folder: Path, config: dict[str, Any], settings: dict[str, Any
     rates = pd.Series(research.rates, index=research.calendar)
     schedule: list[tuple[pd.Timestamp, Strategy]] = []
     folds: list[dict[str, Any]] = []
-    for train_start, train_end, test_start, test_end in windows:
-        rows = int(research.calendar.searchsorted(train_end, side="right")) - 1
-        activation = pd.Timestamp(research.calendar[rows])
-        key = select_by_training_sharpe(grid_equities, rates, train_start, activation)
+    for (train_start, _, test_start, test_end), (activation, key) in zip(windows, plan_walk_forward(windows, research.calendar, grid_equities, rates)):
         schedule.append((activation, momentum(key)))
         folds.append(
             {

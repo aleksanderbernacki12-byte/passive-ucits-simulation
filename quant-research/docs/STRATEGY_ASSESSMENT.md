@@ -44,6 +44,8 @@ Ingen strategi har visat förväntad lönsamhet under de här villkoren. Priorit
 - **Efter baslinjen:** avvisad, se `reports/strategy_a_baseline.md`. Signalen slog inte samma portfölj utan signal.
 
 ## Strategi B: Tvärsnittsmomentum
+
+**Status 2026-11-03:** testad och avvisad, se [rapporten](STRATEGY_B_REPORT.md). Texten nedan skrevs före testet.
 - **Ekonomiskt skäl:** underreaktion och flockbeteende är förslag. Bevisen är bredare än för A.
 - **Data:** aktier kräver historiska indexmedlemmar, som vi saknar. ETF:er kräver bara kurser.
 - **Utförande:** enkelt på ETF:er. Aktier kräver fler och mindre order.
@@ -69,6 +71,8 @@ Ingen strategi har visat förväntad lönsamhet under de här villkoren. Priorit
 - **Händelsedrivet eller intradag:** utesluts av kapital, data och krav på utförande.
 
 ## Mäklarvillkor
+
+**Status 2026-11-03:** ersatt för IBKR av [IBKR_COSTS.md](IBKR_COSTS.md), som bygger på officiella prislistor. Texten nedan skrevs före det.
 Datum 2026-11-03. Prislistorna kunde inte hämtas direkt (403 respektive tomt svar), så uppgifterna kommer från andrahandskällor och **måste verifieras**.
 
 - **Avanza:** [jämförelsesida](https://isk-guiden.se/avanza-recension/) anger 0,25 % med minst 1 krona i Mini och [0,25 % valutaväxling](https://isk-guiden.se/avanza-vs-nordnet/). Jag hittade [ingen officiell handels-API](https://awesome.ecosyste.ms/projects/github.com%2Fvmorsell%2Favanza-sdk-go), bara inofficiella bibliotek. De används inte här.

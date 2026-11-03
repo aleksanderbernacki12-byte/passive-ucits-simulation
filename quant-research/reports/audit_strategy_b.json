@@ -1,0 +1,24 @@
+{
+  "last_session": "2022-12-30",
+  "holdout_tamper_changes_result": false,
+  "future_scramble_changes": 0,
+  "latest_fill": "2022-12-01",
+  "fills_over_volume_limit": 0,
+  "lowest_cash": 4.085593965817679,
+  "cash_flow_error": 5.820766091346741e-11,
+  "minimum_commission_sek": 25.1766,
+  "maximum_commission_sek": 33.3849,
+  "median_fill_value_sek": 19894.356838143274,
+  "walk_forward_yearly_without_last_fold": 0.06224064184933087,
+  "no_signal_yearly_without_last_fold": 0.07491181043660666,
+  "fixed_yearly_without_last_fold": 0.09908146708784482,
+  "grid_cagr_range": [
+    0.03328853856693437,
+    0.07565082092688735
+  ],
+  "grid_above_fixed_portfolio": 0,
+  "grid_above_world": 0,
+  "grid_with_all_in_cost_within_limit": 11,
+  "grid_with_drawdown_within_limit": 8,
+  "grid_with_t_at_least_2": 4
+}

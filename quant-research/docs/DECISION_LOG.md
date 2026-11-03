@@ -32,3 +32,19 @@ Alla beslut 2026-11-03.
 | Max Drawdown | 16,9 % | 15,3 % |
 
 Samma kontroller underkändes före och efter, så beslutet påverkades inte. Båda körningarna finns i experimentloggen.
+
+## Beslut under revision och Strategi B
+| Beslut | Val och skäl |
+|---|---|
+| Referensmäklare | IBKR, enligt användarens beslut. Basprofil Fixed på Xetra, eftersom den är förutsägbar och bekräftad. Tiered redovisas som känslighet |
+| Hämtning av prislistor | IBKR Ireland med vanlig `curl`, utan förfalskad identitet och utan inloggning |
+| Kvartalsvisa beslut | Valt från kostnadsberäkningen, innan resultat fanns. Månadsvis kostar 2,8 % per år på 50 000 kr |
+| Ingen absolut signal i B | B testar enbart relativ styrka. Absolut signal testades i A |
+| Fondurval | Regler för noteringsdatum och volym. Två felaktiga fonder upptäcktes vid namnkontroll innan någon avkastning beräknats: `SXR4` är USA och inte Japan, `IQQP` är europeisk fastighet och inte Stillahavsregionen |
+| Jämförelse mot utan signal | Lika vikt i alla fonder med tillräcklig historik, samma beslut och kostnader |
+| Kostnadskontroll | B låses mot all kostnad, med spread och slippage. A:s låsta kontroll ändras inte i efterhand |
+| Försök i Deflated Sharpe | 32: 18 här, 9 för A och 5 tidigare projekt |
+| Strategi B | Avvisad. Ingen justering. Slutprovet används inte |
+| Strategi C | Inte implementerad, enligt användarens beslut. Kostnadsberäkningen talar mot den |
+
+Den låsta planen finns i commit `40203da`, före körningen.

@@ -110,12 +110,12 @@ class Book:
         return growth
 
 
-def trend_weights(lookback: int, vol_days: int, risk: float, cap: float) -> Weights:
+def trend_weights(lookback: int, vol_days: int, risk: float, cap: float, names: list[str] | None = None) -> Weights:
     """Strategy A: beat cash over the lookback, then size by recent volatility."""
 
     def weights(book: Book, day: date) -> dict[str, float]:
         chosen: dict[str, float] = {}
-        for name in book.listings:
+        for name in names or book.listings:
             history = book.price_history(name, day)
             if len(history) <= lookback or (day - history[-1][0]).days > MAX_PRICE_AGE:
                 continue
@@ -133,16 +133,26 @@ def trend_weights(lookback: int, vol_days: int, risk: float, cap: float) -> Weig
     return weights
 
 
+def scheduled_weights(schedule: list[tuple[date, Weights]]) -> Weights:
+    """The latest activated rule for each decision day, as in walk-forward."""
+
+    def weights(book: Book, day: date) -> dict[str, float]:
+        current = [rule for start, rule in schedule if start <= day]
+        return current[-1](book, day)
+
+    return weights
+
+
 def fixed_weights(targets: dict[str, float]) -> Weights:
     return lambda book, day: dict(targets)
 
 
-def ranked_weights(lookback: int, skip: int, top: int) -> Weights:
+def ranked_weights(lookback: int, skip: int, top: int, names: list[str]) -> Weights:
     """Strategy B: equal weight in the `top` strongest over the lookback, leaving out the latest `skip` sessions."""
 
     def weights(book: Book, day: date) -> dict[str, float]:
         strengths: list[tuple[float, str]] = []
-        for name in book.listings:
+        for name in names:
             history = book.price_history(name, day)
             if len(history) <= lookback + skip or (day - history[-1][0]).days > MAX_PRICE_AGE:
                 continue
@@ -153,13 +163,13 @@ def ranked_weights(lookback: int, skip: int, top: int) -> Weights:
     return weights
 
 
-def equal_available_weights(lookback: int, skip: int) -> Weights:
+def equal_available_weights(lookback: int, skip: int, names: list[str]) -> Weights:
     """Strategy B's universe without the ranking: everything that has enough history, in equal parts."""
 
     def weights(book: Book, day: date) -> dict[str, float]:
         ready = [
             name
-            for name in book.listings
+            for name in names
             if len(history := book.price_history(name, day)) > lookback + skip and (day - history[-1][0]).days <= MAX_PRICE_AGE
         ]
         return {name: 1.0 / len(ready) for name in ready}

@@ -21,3 +21,17 @@ def select_by_training_sharpe(equities: dict[Key, pd.Series], rates: pd.Series, 
         if sharpe > best:
             best_key, best = key, sharpe
     return best_key
+
+
+Window = tuple[pd.Timestamp, pd.Timestamp, pd.Timestamp, pd.Timestamp]
+
+
+def plan_walk_forward(
+    windows: list[Window], calendar: pd.DatetimeIndex, equities: dict[Key, pd.Series], rates: pd.Series
+) -> list[tuple[pd.Timestamp, Key]]:
+    """For each window, the last session of its training and the parameters chosen from up to that close."""
+    plan: list[tuple[pd.Timestamp, Key]] = []
+    for train_start, train_end, _, _ in windows:
+        activation = pd.Timestamp(calendar[int(calendar.searchsorted(train_end, side="right")) - 1])
+        plan.append((activation, select_by_training_sharpe(equities, rates, train_start, activation)))
+    return plan

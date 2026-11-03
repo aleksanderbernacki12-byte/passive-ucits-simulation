@@ -21,7 +21,7 @@ from quant_research.reporting.metrics import compute_metrics, trade_statistics
 from quant_research.strategies.base import StaticWeights
 from quant_research.strategies.momentum import CrossSectionalMomentum, EqualWeightAvailable, ScheduledStrategy
 from quant_research.validation.gates import evaluate_strategy_b_gates
-from quant_research.validation.walk_forward import select_by_training_sharpe
+from quant_research.validation.walk_forward import plan_walk_forward, select_by_training_sharpe
 from quant_research.risk.limits import PortfolioLimits, check_weights
 from quant_research.strategies.trend import TimeSeriesMomentum
 from quant_research.validation.experiments import ExperimentRegistry, file_digest
@@ -369,6 +369,13 @@ class TestCrossSectionalMomentum:
         view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
         assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"B": 1.0}
 
+    def test_lookback_is_not_one_session_too_short(self) -> None:
+        # A halves on the very first session of the window, so a window one session shorter would hide the fall.
+        fall = [100.0] * 10 + [50.0] * 20
+        market = _ranked_market({"A": fall, "B": [100.0] * 29 + [99.0]}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"B": 1.0}
+
     def test_short_history_is_left_out_and_the_rest_stays_in_cash(self) -> None:
         young = [float("nan")] * 25 + [100.0, 200.0, 300.0, 400.0, 500.0]
         item = history(Instrument("Y", "Y", "SEK", "equity"), self.DAYS, young)
@@ -449,6 +456,46 @@ class TestWalkForward:
         changed = two.copy()
         changed.iloc[30:] = changed.iloc[30:] * 100.0
         assert select_by_training_sharpe({"one": one, "two": changed}, rates, pd.Timestamp(days[0]), end) == before
+
+    def test_plan_activates_on_the_last_training_session(self) -> None:
+        days = pd.bdate_range("2024-01-01", "2024-03-29")
+        one = pd.Series(np.linspace(100.0, 110.0, len(days)), index=days)
+        window = (pd.Timestamp("2024-01-01"), pd.Timestamp("2024-01-31"), pd.Timestamp("2024-02-01"), pd.Timestamp("2024-02-29"))
+        weekend = (pd.Timestamp("2024-01-01"), pd.Timestamp("2024-02-04"), pd.Timestamp("2024-02-05"), pd.Timestamp("2024-02-29"))
+        rates = pd.Series(0.0, index=days)
+        plan = plan_walk_forward([window, weekend], days, {"one": one}, rates)
+        assert [start for start, _ in plan] == [pd.Timestamp("2024-01-31"), pd.Timestamp("2024-02-02")]
+
+    def test_plan_is_blind_to_everything_after_each_training_window(self) -> None:
+        days = pd.bdate_range("2024-01-01", "2024-06-28")
+        rng = np.random.default_rng(9)
+        one = pd.Series(np.cumprod(1.0 + rng.normal(0.001, 0.004, len(days))) * 100.0, index=days)
+        two = pd.Series(np.cumprod(1.0 + rng.normal(0.001, 0.004, len(days))) * 100.0, index=days)
+        window = (pd.Timestamp("2024-01-01"), pd.Timestamp("2024-02-29"), pd.Timestamp("2024-03-01"), pd.Timestamp("2024-03-31"))
+        rates = pd.Series(0.0, index=days)
+        before = plan_walk_forward([window], days, {"one": one, "two": two}, rates)
+        for name, later_growth in (("one", np.linspace(1.0, 50.0, len(days))), ("two", np.linspace(1.0, 50.0, len(days)))):
+            changed = {"one": one.copy(), "two": two.copy()}
+            selected = changed[name]
+            selected.loc["2024-03-01":] = selected.loc["2024-03-01":] * later_growth[days.searchsorted(pd.Timestamp("2024-03-01")) :]
+            assert plan_walk_forward([window], days, changed, rates) == before
+
+    def test_market_selection_keeps_each_instruments_own_data(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=3)
+        first, second = Instrument("A", "A", "SEK", "equity"), Instrument("B", "B", "EUR", "equity")
+        market = build_market(
+            [first, second],
+            {
+                "A": history(first, days, [1.0, 2.0, 3.0], opens=[1.5, 2.5, 3.5], volumes=[10.0, 20.0, 30.0], dividends={"2024-01-02": 0.1}),
+                "B": history(second, days, [7.0, 8.0, 9.0], opens=[7.5, 8.5, 9.5], volumes=[70.0, 80.0, 90.0], dividends={"2024-01-03": 0.2}),
+            },
+            {"EUR": pd.Series(11.0, index=days)},
+            pd.Series(0.05, index=days),
+        )
+        chosen = market.select(["B"])
+        assert chosen.open[:, 0].tolist() == [7.5, 8.5, 9.5] and chosen.close[:, 0].tolist() == [7.0, 8.0, 9.0]
+        assert chosen.volume[:, 0].tolist() == [70.0, 80.0, 90.0] and chosen.fx[:, 0].tolist() == [11.0, 11.0, 11.0]
+        assert chosen.dividends[:, 0].tolist() == [0.0, 0.0, 0.2] and chosen.adjusted[:, 0].tolist() == market.adjusted[:, 1].tolist()
 
     def test_market_selection_keeps_the_shared_calendar(self) -> None:
         days = pd.bdate_range("2024-01-01", periods=5)

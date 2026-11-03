@@ -35,6 +35,9 @@ På 12,1 år motsvarar t = 2 en Sharpe på cirka 0,58. Om en strategis verkliga 
 
 **Nya kriterier före slutprovet:** ska läggas till innan det körs. Minst positiv avkastning över T-bill och Max Drawdown under 25 %. Med knappt fyra års data kan slutprovet bara avslöja fel, inte bevisa en edge.
 
+## Kontroller för Strategi B
+Strategi B har egna, strängare kontroller, låsta i `STRATEGY_B_PREREGISTRATION.md`. Skillnaden är att kostnaden räknar med spread och slippage, och att jämförelser mot 50/30/20 och walk-forward ingår.
+
 ## Steg 2: viktad jämförelse
 Används bara om minst två strategier klarar steg 1, och är inte implementerad än. Föreslagna vikter är rimliga, med en invändning: risk-justerad avkastning och nedsiderisk överlappar. Normaliseringen ska bestämmas före resultaten. Att vinna rankningen betyder inte att en strategi passar för riktiga pengar.
 

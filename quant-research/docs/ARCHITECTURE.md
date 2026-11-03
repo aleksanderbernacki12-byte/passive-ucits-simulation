@@ -12,7 +12,9 @@ quant-research/
 │   ├── reporting/          Nyckeltal och rapport
 │   ├── risk/               Portföljgränser
 │   ├── execution/          Simulerad mäklare
-│   └── research.py         Sätter ihop kedjan
+│   ├── research.py         Sätter ihop kedjan för Strategi A
+│   └── research_b.py       Sätter ihop kedjan för Strategi B och jämförelserna
+├── audit/                  Separat bokföring och revisionsskript, utan koppling till motorn
 ├── tests/, experiments/, reports/, docs/
 ```
 
@@ -28,14 +30,14 @@ Provider → snapshot → kvalitetskontroll → `Market` → `MarketView` → st
 - **Utförande:** `execution/` saknar nätverkskod och kan inte nå ett konto, och `research.py` importerar den inte.
 
 ## En dag i motorn
-1. Utdelningar för aktier ägda över natten.
-2. Väntande order vid öppningen. Försäljningar före köp. Kräver pris, volym och valutakurs.
-3. Ränta på kontanter, om den är påslagen, med gårdagens ränta.
+1. Ränta på kontanterna över natten, om den är påslagen, med gårdagens ränta.
+2. Utdelningar för aktier ägda över natten.
+3. Väntande order vid öppningen. Försäljningar före köp. Kräver pris, volym och valutakurs.
 4. Värdering vid stängning.
-5. Beslut om det är månadens sista dag. Ordern kan utföras först nästa handelsdag.
+5. Beslut om det är månadens sista dag och månaden ingår i `decision_months`. Ordern kan utföras först nästa handelsdag.
 
 ## Kostnader och begränsningar
-Pris ± halva spreaden och slippage, courtage med minimum och valutaavgift. Hela andelar, minsta order, band mot onödig handel, volymtak per dag. Otillräckliga kontanter minskar ordern eller avvisar den med skäl.
+Pris ± halva spreaden och slippage, courtage med minimum i SEK eller noteringsvalutan och valutaavgift. Varje affär redovisar också vad spread och slippage kostade. Hela andelar, minsta order, band mot onödig handel, volymtak per dag. Otillräckliga kontanter minskar ordern eller avvisar den med skäl.
 
 ## Beroenden
 Bara `numpy` och `pandas` vid körning. TOML läses med standardbiblioteket.

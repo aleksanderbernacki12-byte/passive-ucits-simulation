@@ -1,0 +1,65 @@
+{
+  "strategy_b": {
+    "ledger": 87206.3383173664,
+    "engine": 87206.3383173664,
+    "difference": 0.0,
+    "ledger_costs": 7155.374619676155,
+    "engine_costs": 7155.374619676157,
+    "ledger_orders": 119,
+    "engine_orders": 119.0
+  },
+  "no_signal": {
+    "ledger": 97347.69225831315,
+    "engine": 97347.69225831317,
+    "difference": -1.4551915228366852e-11,
+    "ledger_costs": 1646.0360848991102,
+    "engine_costs": 1646.0360848991102,
+    "ledger_orders": 46,
+    "engine_orders": 46.0
+  },
+  "fixed_portfolio": {
+    "ledger": 129557.66055323098,
+    "engine": 129557.66055323098,
+    "difference": 0.0,
+    "ledger_costs": 998.8285365058507,
+    "engine_costs": 998.8285365058509,
+    "ledger_orders": 24,
+    "engine_orders": 24.0
+  },
+  "strategy_a": {
+    "ledger": 76950.44870126095,
+    "engine": 76950.44870126095,
+    "difference": 0.0,
+    "ledger_costs": 7507.903640775793,
+    "engine_costs": 7507.903640775791,
+    "ledger_orders": 180,
+    "engine_orders": 180.0
+  },
+  "world": {
+    "ledger": 201160.20536932015,
+    "engine": 201160.20536932015,
+    "difference": 0.0,
+    "ledger_costs": 454.42038504765105,
+    "engine_costs": 454.42038504765105,
+    "ledger_orders": 2,
+    "engine_orders": 2.0
+  },
+  "oos_walk_forward": {
+    "ledger": 88691.13680862667,
+    "engine": 88691.13680862669,
+    "difference": -1.4551915228366852e-11,
+    "ledger_costs": 5632.635075683236,
+    "engine_costs": 5632.635075683235,
+    "ledger_orders": 103,
+    "engine_orders": 103.0
+  },
+  "oos_frozen_baseline": {
+    "ledger": 75391.66210683055,
+    "engine": 75391.66210683055,
+    "difference": 0.0,
+    "ledger_costs": 4756.135975348784,
+    "engine_costs": 4756.135975348785,
+    "ledger_orders": 80,
+    "engine_orders": 80.0
+  }
+}

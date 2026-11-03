@@ -8,6 +8,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
+from quant_research.backtesting.costs import CostModel
+from quant_research.backtesting.engine import BacktestConfig, run_backtest
 from quant_research.data.providers import RiksbankProvider, YahooChartProvider
 from quant_research.research import (
     build_research_market,
@@ -17,6 +19,7 @@ from quant_research.research import (
     run_baseline_research,
 )
 from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
+from quant_research.strategies.momentum import EqualWeightAvailable
 from quant_research.validation.gates import evaluate_gates
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -173,6 +176,37 @@ class TestStrategyBPipeline:
         assert len(summary["universe"]) == 13
         assert summary["fixed_portfolio"]["weights"] == {"WORLD": 0.50, "EURO_GOVT": 0.30, "GOLD": 0.20}
         assert summary["fixed_portfolio"]["decision_months"] == [12]
+
+    def test_gates_read_the_measures_they_name(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, _, _ = outcome
+        values, measured = summary["gate_values"], summary["measured"]
+        assert values["active_over_fixed_portfolio"] == measured["strategy_b"]["cagr"] - measured["fixed_portfolio"]["cagr"]
+        assert values["all_in_cost_share"] == measured["strategy_b"]["all_in_annual_cost_share"]
+        assert values["all_in_cost_share"] > measured["strategy_b"]["annual_cost_share"]
+        doubled = next(row for row in summary["cost_stress"] if row["multiplier"] == 2.0)
+        assert values["excess_t_value_at_stress_cost"] == doubled["excess_t_value"]
+        assert values["excess_t_value_at_stress_cost"] != measured["strategy_b"]["excess_t_value"]
+        assert values["alpha_t_value"] == summary["against_no_signal"]["alpha_t_value"]
+
+    def test_no_signal_uses_the_same_universe_decisions_and_costs(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, _, folder = outcome
+        config = load_config(ROOT / "config")
+        settings = load_strategy_b(ROOT / "config")
+        market = build_research_market(folder, with_strategy_b_instruments(config, settings)).select(list(summary["universe"]))
+        run = run_backtest(
+            market,
+            EqualWeightAvailable(252, 21),
+            BacktestConfig(
+                50_000.0,
+                CostModel(0.0005, 0.0, 0.0003, 5.0, commission_minimum_listing=3.0),
+                rebalance_band=0.25,
+                min_order_value=500.0,
+                max_volume_share=0.10,
+                start=pd.Timestamp("2010-12-01"),
+                decision_months=frozenset({2, 5, 8, 11}),
+            ),
+        )
+        assert float(run.equity.iloc[-1]) == summary["measured"]["no_signal"]["final_equity"]
 
     def test_a_conflicting_ticker_is_refused(self) -> None:
         config = load_config(ROOT / "config")

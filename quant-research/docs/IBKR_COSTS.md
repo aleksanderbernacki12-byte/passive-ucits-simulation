@@ -54,4 +54,4 @@ Se [ibkr_cost_load.md](../reports/ibkr_cost_load.md). Med Fixed, 15 punkters spr
 | Veckovis | 20,18 % | 13,31 % |
 | Daglig | 48,89 % | 32,26 % |
 
-**Strategi C:** väntar enligt beslut. Veckovis handel kostar 20 % per år på 50 000 kr, så strategin skulle behöva tjäna minst så mycket före kostnad för att gå jämnt ut. Det rättar också min tidigare uppskattning på 34–52 % per vecka, som byggde på andra antaganden. Full implementation är inte motiverad.
+**Strategi C:** väntar enligt beslut. Veckovis handel kostar 20 % per år på 50 000 kr, så strategin skulle behöva tjäna minst så mycket före kostnad för att gå jämnt ut. Det ersätter min tidigare uppskattning på 34–52 % per år, som byggde på andra antaganden. Full implementation är inte motiverad.
