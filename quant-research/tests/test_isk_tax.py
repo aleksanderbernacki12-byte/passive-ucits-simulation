@@ -180,11 +180,12 @@ class TestAccountInEngine:
 
     def test_one_sale_is_enough_because_it_counts_its_own_commission(self) -> None:
         costs = CostModel(0.0, 33.0, 0.0, 0.0, spread_multiplier=0.0)
-        # Volume splits the purchase into two orders, so 66 of commission leaves 109 934 with 34 in cash.
-        # Tax is about 412, so about 378 remains. Four shares give 400 before commission but 367 after, so five are sold.
+        # Volume splits the purchase into two orders, so 66 of commission leaves 109 934 with 34 in cash. The orders
+        # fill in January, so 1 January still counts 110 000. Tax is about 412, so about 378 remains.
+        # Four shares give 400 before commission but 367 after, so five are sold.
         account = IskAccount(RULES)
         result = run_backtest(flat_market(self.DAYS), StaticWeights({"SEKFUND": 1.0}), self.settings(account, costs=costs, initial_capital=110_000.0))
-        assert account.tax_paid[2022] == pytest.approx(109_934.0 * 0.0125 * 0.30)
+        assert account.tax_paid[2022] == pytest.approx((110_000.0 + 3 * 109_934.0) / 4.0 * 0.0125 * 0.30)
         assert [fill.quantity for fill in result.fills if fill.quantity < 0] == [-5]
 
     def test_tax_is_sold_from_the_largest_holding(self) -> None:
