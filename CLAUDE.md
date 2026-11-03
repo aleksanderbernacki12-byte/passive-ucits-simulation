@@ -41,3 +41,16 @@ Ta den befintliga backtestmotorn i `~/passive-ucits-simulation` och uppdatera de
 
 ## 3. Leverabel
 Skapa en ny rapport (`SEK_UCITS_REPORT.md`) som visar CAGR, Max Drawdown och Sharpe-kvot i SEK för en svensk investerare, och jämför resultatet med USD-versionen.
+
+# CLAUDE.md — Utökning med ISK-skatt och SEK-säkrad räntefond
+
+## 1. Uppdrag
+Uppdatera backtestmotorn i mappen `~/passive-ucits-simulation` för att inkludera:
+1. **ISK-schablonskatt:** Simulera en årlig skatt på portföljens totala värde baserat på historisk eller en standardiserad schablonskattnivå (t.ex. baserat på den faktiska statslåneräntan per år eller en konservativ fast snittyta, och redovisa nettoeffekten på CAGR och slutvärde).
+2. **Svensk / SEK-säkrad räntefond:** Ersätta den tidigare oskyddade ränteproxyn med en svensk räntefond (eller en SEK-hedgad global räntefond) för att eliminera valutarisk i krockkudden.
+
+## 2. Krav på koden & leverabel
+- Behåll full typning (`mypy --strict` måste vara helt ren).
+- Kör alla enhetstester (`pytest`) så de passerar grönt.
+- Uppdatera rapporten (eller skapa `NETTO_SEK_UCITS_REPORT.md`) som tydligt visar skillnaden före och efter ISK-skatt samt med den nya räntefonden.
+- Committa ändringarna i Git med ett tydligt meddelande.
