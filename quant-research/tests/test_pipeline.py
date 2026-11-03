@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 import pandas as pd
@@ -15,6 +16,7 @@ from quant_research.research import (
     quality_report,
     run_baseline_research,
 )
+from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
 from quant_research.validation.gates import evaluate_gates
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -131,3 +133,49 @@ class TestGates:
     )
     def test_each_failure_rejects(self, key: str, value: float) -> None:
         assert evaluate_gates({**self.GOOD, key: value}, self.LIMITS)["passed"] is False
+
+
+@pytest.fixture(scope="module")
+def outcome(tmp_path_factory: pytest.TempPathFactory) -> tuple[dict[str, Any], Path, Path]:
+    work = tmp_path_factory.mktemp("synthetic_b")
+    config = load_config(ROOT / "config")
+    settings = load_strategy_b(ROOT / "config")
+    merged = with_strategy_b_instruments(config, settings)
+    folder = fetch_snapshot(merged, work / "data", "synthetic", YahooChartProvider(fake_downloader), RiksbankProvider(fake_downloader))
+    return run_strategy_b(folder, config, settings, work, label="SYNTHETIC"), work, folder
+
+
+class TestStrategyBPipeline:
+    """SYNTHETIC random walks. This exercises the pipeline and says nothing about the strategy."""
+
+    def test_report_is_labelled_and_keeps_out_of_the_holdout(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, work, _ = outcome
+        text = (work / "reports" / "strategy_b_evaluation.md").read_text()
+        assert "SYNTHETIC" in text
+        assert summary["holdout_used"] is False
+        assert summary["research_end"] <= "2022-12-31"
+
+    def test_every_benchmark_and_gate_is_reported(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, _, _ = outcome
+        assert set(summary["measured"]) == {"strategy_b", "no_signal", "fixed_portfolio", "strategy_a", "world"}
+        assert len(summary["gates"]["checks"]) == 14
+        assert len(summary["grid"]) == 18
+
+    def test_walk_forward_covers_eight_years_and_trades_only_inside_them(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, _, _ = outcome
+        folds = summary["walk_forward"]["folds"]
+        assert len(folds) == 8
+        assert folds[0]["test_start"] == "2014-12-01" and folds[-1]["test_end"] == "2022-11-30"
+        assert all(fold["train_end"] < fold["test_start"] for fold in folds)
+
+    def test_universe_and_fixed_portfolio_match_the_frozen_definition(self, outcome: tuple[dict[str, Any], Path, Path]) -> None:
+        summary, _, _ = outcome
+        assert len(summary["universe"]) == 13
+        assert summary["fixed_portfolio"]["weights"] == {"WORLD": 0.50, "EURO_GOVT": 0.30, "GOLD": 0.20}
+        assert summary["fixed_portfolio"]["decision_months"] == [12]
+
+    def test_a_conflicting_ticker_is_refused(self) -> None:
+        config = load_config(ROOT / "config")
+        settings = {"instruments": [{"id": "GOLD", "ticker": "OTHER.DE", "currency": "EUR", "asset_class": "gold", "spread_bps": 1.0}]}
+        with pytest.raises(ValueError, match="means both"):
+            with_strategy_b_instruments(config, settings)

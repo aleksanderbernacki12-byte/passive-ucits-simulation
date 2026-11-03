@@ -47,6 +47,21 @@ class Market:
                 return position
         raise ValueError(f"unknown instrument {instrument_id}")
 
+    def select(self, instrument_ids: list[str]) -> "Market":
+        """The same calendar with fewer instruments, so strategies on different universes stay comparable."""
+        columns = [self.column(instrument_id) for instrument_id in instrument_ids]
+        return Market(
+            tuple(self.instruments[column] for column in columns),
+            self.calendar,
+            self.open[:, columns],
+            self.close[:, columns],
+            self.adjusted[:, columns],
+            self.volume[:, columns],
+            self.fx[:, columns],
+            self.dividends[:, columns],
+            self.rates,
+        )
+
     def truncated(self, end: pd.Timestamp) -> "Market":
         """Removes everything after `end`, which is how the final holdout stays out of research."""
         rows = int(self.calendar.searchsorted(end, side="right"))

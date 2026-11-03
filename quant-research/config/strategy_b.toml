@@ -1,0 +1,148 @@
+# Frozen before any return on these instruments was calculated. See docs/STRATEGY_B_PREREGISTRATION.md.
+# Selection used listing date, volume and fund names only. Spreads and slippage are unverified assumptions.
+
+[selection]
+latest_first_price = "2010-06-30"
+max_zero_volume_share_2011_2013 = 0.25
+min_median_traded_value_eur_2011_2013 = 25000.0
+venue = "Xetra, quoted in EUR"
+within_bucket = "highest median traded value, broad exposure rather than short maturity"
+
+[[instruments]]
+id = "US"
+ticker = "IUSA.DE"
+currency = "EUR"
+asset_class = "us_equity"
+spread_bps = 10.0
+
+[[instruments]]
+id = "EUROPE"
+ticker = "EXSA.DE"
+currency = "EUR"
+asset_class = "european_equity"
+spread_bps = 10.0
+
+[[instruments]]
+id = "EUROPE_SMALL"
+ticker = "EXSE.DE"
+currency = "EUR"
+asset_class = "european_small_equity"
+spread_bps = 20.0
+
+[[instruments]]
+id = "JAPAN"
+ticker = "IQQJ.DE"
+currency = "EUR"
+asset_class = "japanese_equity"
+spread_bps = 15.0
+
+[[instruments]]
+id = "ASIA_EX_JAPAN"
+ticker = "IQQF.DE"
+currency = "EUR"
+asset_class = "asian_equity"
+spread_bps = 20.0
+
+[[instruments]]
+id = "EM"
+ticker = "EUNM.DE"
+currency = "EUR"
+asset_class = "emerging_equity"
+spread_bps = 20.0
+
+[[instruments]]
+id = "GERMAN_GOVT"
+ticker = "EXHA.DE"
+currency = "EUR"
+asset_class = "government_bond"
+spread_bps = 10.0
+
+[[instruments]]
+id = "EURO_CORP"
+ticker = "EUN5.DE"
+currency = "EUR"
+asset_class = "corporate_bond"
+spread_bps = 15.0
+
+[[instruments]]
+id = "EURO_INFLATION"
+ticker = "IBCI.DE"
+currency = "EUR"
+asset_class = "inflation_bond"
+spread_bps = 15.0
+
+[[instruments]]
+id = "US_TREASURY"
+ticker = "IUSM.DE"
+currency = "EUR"
+asset_class = "government_bond"
+spread_bps = 15.0
+
+[[instruments]]
+id = "GOLD"
+ticker = "4GLD.DE"
+currency = "EUR"
+asset_class = "gold"
+spread_bps = 15.0
+
+[[instruments]]
+id = "COMMODITIES"
+ticker = "EXXY.DE"
+currency = "EUR"
+asset_class = "commodities"
+spread_bps = 20.0
+
+[[instruments]]
+id = "PROPERTY"
+ticker = "IQQ6.DE"
+currency = "EUR"
+asset_class = "property"
+spread_bps = 20.0
+
+[baseline]
+lookback_days = 252
+skip_days = 21
+top_n = 3
+
+# Quarterly decisions come from the cost arithmetic in reports/ibkr_cost_load.md and not from any result.
+# Decisions fall at the end of these months, so the first one matches the 2010-12-01 start.
+[decisions]
+months = [2, 5, 8, 11]
+sensitivity_monthly = true
+
+[grid]
+lookback_days = [126, 189, 252]
+skip_days = [0, 21]
+top_n = [2, 3, 4]
+
+[costs]
+base_profile = "fixed"
+capital_sensitivity_sek = [25000.0, 100000.0]
+cost_multipliers = [0.0, 1.0, 2.0, 3.0]
+
+# Exact definition of the passive benchmark. The first purchase follows the same 2010-11-30 decision as the others.
+[fixed_portfolio]
+weights = { WORLD = 0.50, EURO_GOVT = 0.30, GOLD = 0.20 }
+decision_months = [12]
+rebalance_band = 0.0
+
+[market_benchmark]
+instrument = "WORLD"
+
+[walk_forward]
+train_years = 4
+test_years = 1
+select_by = "highest net Sharpe over T-bill in the training window"
+
+[gates]
+min_excess_t_value = 2.0
+min_alpha_t_value = 2.0
+max_drawdown = 0.25
+min_deflated_sharpe = 0.95
+max_all_in_cost_share = 0.01
+min_positive_parameter_share = 0.67
+min_parameter_share_over_no_signal = 0.67
+stress_cost_multiplier = 2.0
+min_folds_over_no_signal = 0.5
+# Grid of 18 here, grid of 9 for Strategy A, and 5 hypotheses closed in earlier projects.
+counted_trials = 32

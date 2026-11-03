@@ -9,14 +9,19 @@ import pytest
 
 from quant_research.backtesting.costs import CostModel
 from quant_research.backtesting.engine import BacktestConfig, Fill, RoundTrip, run_backtest
-from quant_research.data.market import Instrument, MarketView, build_market
+from quant_research.data.market import Instrument, Market, MarketView, build_market
 from quant_research.execution.simulated import (
     LIVE_TRADING_ENABLED,
     KillSwitchEngaged,
     OrderRequest,
     SimulatedBroker,
 )
+from quant_research.reporting.cost_load import FrequencyCase, annual_load, order_cost
 from quant_research.reporting.metrics import compute_metrics, trade_statistics
+from quant_research.strategies.base import StaticWeights
+from quant_research.strategies.momentum import CrossSectionalMomentum, EqualWeightAvailable, ScheduledStrategy
+from quant_research.validation.gates import evaluate_strategy_b_gates
+from quant_research.validation.walk_forward import select_by_training_sharpe
 from quant_research.risk.limits import PortfolioLimits, check_weights
 from quant_research.strategies.trend import TimeSeriesMomentum
 from quant_research.validation.experiments import ExperimentRegistry, file_digest
@@ -294,3 +299,189 @@ class TestSimulatedExecution:
         assert restarted.positions() == {"A": 10.0}
         restarted.submit(self.order())
         assert restarted.positions() == {"A": 10.0} and restarted.cash() == pytest.approx(9_000.0)
+
+
+class TestCostLoad:
+    FIXED = CostModel(0.0005, 0.0, 0.0003, 5.0, commission_minimum_listing=3.0)
+
+    def test_small_order_pays_the_listing_minimum(self) -> None:
+        # 16 500 SEK at 11 SEK per EUR: 33 commission, 4.95 FX, and (15/2 + 5) bps = 20.625 of spread and slippage.
+        load = order_cost(16_500.0, self.FIXED, spread_bps=15.0, listing_fx=11.0)
+        assert load.commission == pytest.approx(33.0)
+        assert load.fx_fee == pytest.approx(4.95)
+        assert load.implicit == pytest.approx(20.625)
+        assert load.total == pytest.approx(58.575)
+
+    def test_large_order_pays_the_rate(self) -> None:
+        assert order_cost(110_000.0, self.FIXED, 15.0, 11.0).commission == pytest.approx(55.0)
+
+    def test_annual_load_is_orders_times_cost_over_capital(self) -> None:
+        # Monthly rotation of a third of three positions: 12 * 2 * (1/3) * 3 = 24 orders of 16 500 SEK.
+        result = annual_load(49_500.0, FrequencyCase("monthly", 24.0, 1.0 / 3.0), self.FIXED, 15.0, 11.0)
+        assert result["orders_per_year"] == 24.0
+        assert result["annual_cost_sek"] == pytest.approx(24 * 58.575)
+        assert result["annual_cost_share"] == pytest.approx(24 * 58.575 / 49_500.0)
+
+    def test_the_load_falls_with_capital_because_of_the_minimum(self) -> None:
+        case = FrequencyCase("monthly", 24.0, 1.0 / 3.0)
+        small = annual_load(50_000.0, case, self.FIXED, 15.0, 11.0)["annual_cost_share"]
+        large = annual_load(100_000.0, case, self.FIXED, 15.0, 11.0)["annual_cost_share"]
+        assert small > large
+
+
+def _ranked_market(paths: dict[str, list[float]], days: pd.DatetimeIndex) -> Market:
+    chosen = [Instrument(name, name, "SEK", "equity") for name in paths]
+    return build_market(
+        chosen,
+        {item.instrument_id: history(item, days, paths[item.instrument_id]) for item in chosen},
+        {},
+        pd.Series(0.0, index=days),
+    )
+
+
+class TestCrossSectionalMomentum:
+    DAYS = pd.bdate_range("2024-01-01", periods=30)
+
+    def _rising(self, rate: float) -> list[float]:
+        return [100.0 * (1.0 + rate) ** step for step in range(len(self.DAYS))]
+
+    def test_holds_the_strongest_in_equal_parts(self) -> None:
+        market = _ranked_market({"A": self._rising(0.01), "B": self._rising(0.03), "C": self._rising(0.02)}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 2).target_weights(view) == {"B": 0.5, "C": 0.5}
+
+    def test_negative_returns_are_still_held(self) -> None:
+        market = _ranked_market({"A": self._rising(-0.01), "B": self._rising(-0.03)}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"A": 1.0}
+
+    def test_skipped_sessions_do_not_count(self) -> None:
+        late_surge = [100.0] * 25 + [500.0] * 5
+        market = _ranked_market({"A": late_surge, "B": self._rising(0.001)}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 5, 1).target_weights(view) == {"B": 1.0}
+        assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"A": 1.0}
+
+    def test_lookback_counts_exactly_the_stated_sessions(self) -> None:
+        # A rises just before the window opens, so it looks strong only if the window is one session too long.
+        rise = [50.0] * 9 + [100.0] * 21
+        market = _ranked_market({"A": rise, "B": [100.0] * 29 + [100.5]}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"B": 1.0}
+
+    def test_short_history_is_left_out_and_the_rest_stays_in_cash(self) -> None:
+        young = [float("nan")] * 25 + [100.0, 200.0, 300.0, 400.0, 500.0]
+        item = history(Instrument("Y", "Y", "SEK", "equity"), self.DAYS, young)
+        for column in ("open", "high", "low", "close", "adj_close"):
+            item.bars[column] = item.bars[column].where(item.bars["close"].notna())
+        old = Instrument("A", "A", "SEK", "equity")
+        market = build_market(
+            [old, Instrument("Y", "Y", "SEK", "equity")],
+            {"A": history(old, self.DAYS, self._rising(0.0)), "Y": item},
+            {},
+            pd.Series(0.0, index=self.DAYS),
+        )
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 2).target_weights(view) == {"A": 0.5}
+
+    def test_ties_break_on_the_name_so_runs_are_repeatable(self) -> None:
+        market = _ranked_market({"B": self._rising(0.01), "A": self._rising(0.01)}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(20, 0, 1).target_weights(view) == {"A": 1.0}
+
+    def test_stale_prices_are_left_out(self) -> None:
+        stale = self._rising(0.05)
+        stale[-8:] = [float("nan")] * 8
+        item = history(Instrument("S", "S", "SEK", "equity"), self.DAYS, stale)
+        for column in ("open", "high", "low", "close", "adj_close"):
+            item.bars[column] = item.bars[column].where(item.bars["close"].notna())
+        old = Instrument("A", "A", "SEK", "equity")
+        market = build_market(
+            [old, Instrument("S", "S", "SEK", "equity")],
+            {"A": history(old, self.DAYS, self._rising(0.0)), "S": item},
+            {},
+            pd.Series(0.0, index=self.DAYS),
+        )
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert CrossSectionalMomentum(10, 0, 1).target_weights(view) == {"A": 1.0}
+
+    def test_no_signal_version_holds_everything_ready_in_equal_parts(self) -> None:
+        market = _ranked_market({"A": self._rising(-0.02), "B": self._rising(0.03)}, self.DAYS)
+        view = MarketView(market, pd.Timestamp(self.DAYS[-1]))
+        assert EqualWeightAvailable(20, 0).target_weights(view) == {"A": 0.5, "B": 0.5}
+
+
+class TestWalkForward:
+    def test_schedule_uses_the_strategy_activated_most_recently(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=10)
+        market = _ranked_market({"A": [100.0] * 10}, days)
+        first, second = StaticWeights({"A": 0.25}), StaticWeights({"A": 0.75})
+        scheduled = ScheduledStrategy([(pd.Timestamp(days[2]), first), (pd.Timestamp(days[5]), second)])
+        assert scheduled.target_weights(MarketView(market, pd.Timestamp(days[2]))) == {"A": 0.25}
+        assert scheduled.target_weights(MarketView(market, pd.Timestamp(days[4]))) == {"A": 0.25}
+        assert scheduled.target_weights(MarketView(market, pd.Timestamp(days[5]))) == {"A": 0.75}
+
+    def test_schedule_refuses_a_date_before_its_first_activation(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=10)
+        market = _ranked_market({"A": [100.0] * 10}, days)
+        scheduled = ScheduledStrategy([(pd.Timestamp(days[5]), StaticWeights({"A": 0.5}))])
+        with pytest.raises(ValueError, match="before the first"):
+            scheduled.target_weights(MarketView(market, pd.Timestamp(days[1])))
+
+    def test_selection_sees_only_the_training_window(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=60)
+        rng = np.random.default_rng(3)
+        noise = rng.normal(0.0, 0.002, 60)
+        good_early = pd.Series(np.cumprod(1.0 + np.where(np.arange(60) < 30, 0.002, -0.01) + noise) * 100.0, index=days)
+        good_late = pd.Series(np.cumprod(1.0 + np.where(np.arange(60) < 30, -0.002, 0.02) + noise) * 100.0, index=days)
+        rates = pd.Series(0.0, index=days)
+        chosen = select_by_training_sharpe({"early": good_early, "late": good_late}, rates, pd.Timestamp(days[0]), pd.Timestamp(days[29]))
+        assert chosen == "early"
+
+    def test_selection_ignores_later_values_entirely(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=60)
+        rng = np.random.default_rng(4)
+        one = pd.Series(np.cumprod(1.0 + rng.normal(0.001, 0.003, 60)) * 100.0, index=days)
+        two = pd.Series(np.cumprod(1.0 + rng.normal(0.001, 0.003, 60)) * 100.0, index=days)
+        rates = pd.Series(0.0, index=days)
+        end = pd.Timestamp(days[29])
+        before = select_by_training_sharpe({"one": one, "two": two}, rates, pd.Timestamp(days[0]), end)
+        changed = two.copy()
+        changed.iloc[30:] = changed.iloc[30:] * 100.0
+        assert select_by_training_sharpe({"one": one, "two": changed}, rates, pd.Timestamp(days[0]), end) == before
+
+    def test_market_selection_keeps_the_shared_calendar(self) -> None:
+        days = pd.bdate_range("2024-01-01", periods=5)
+        market = _ranked_market({"A": [100.0] * 5, "B": [100.0] * 5}, days)
+        chosen = market.select(["B"])
+        assert [item.instrument_id for item in chosen.instruments] == ["B"]
+        assert chosen.calendar.equals(market.calendar)
+        assert chosen.close.shape == (5, 1)
+
+
+class TestStrategyBGates:
+    GOOD = {
+        "excess_t_value": 2.5, "alpha_t_value": 2.5, "max_drawdown": 0.2, "deflated_sharpe": 0.97, "all_in_cost_share": 0.008,
+        "positive_parameter_share": 0.8, "parameter_share_over_no_signal": 0.8, "excess_t_value_at_stress_cost": 2.1,
+        "positive_excess_train": 0.02, "positive_excess_validation": 0.02, "active_over_fixed_portfolio": 0.01,
+        "walk_forward_excess": 0.02, "walk_forward_active_over_no_signal": 0.01, "folds_over_no_signal": 0.6,
+    }
+    LIMITS = {
+        "min_excess_t_value": 2.0, "min_alpha_t_value": 2.0, "max_drawdown": 0.25, "min_deflated_sharpe": 0.95, "max_all_in_cost_share": 0.01,
+        "min_positive_parameter_share": 0.67, "min_parameter_share_over_no_signal": 0.67, "min_folds_over_no_signal": 0.5,
+    }
+
+    def test_all_pass(self) -> None:
+        assert evaluate_strategy_b_gates(self.GOOD, self.LIMITS)["passed"] is True
+
+    @pytest.mark.parametrize(
+        "key,value",
+        [
+            ("excess_t_value", 1.9), ("alpha_t_value", 1.9), ("max_drawdown", 0.25), ("deflated_sharpe", 0.9), ("all_in_cost_share", 0.011),
+            ("positive_parameter_share", 0.5), ("parameter_share_over_no_signal", 0.5), ("excess_t_value_at_stress_cost", 1.9),
+            ("positive_excess_train", 0.0), ("positive_excess_validation", -0.01), ("active_over_fixed_portfolio", 0.0),
+            ("walk_forward_excess", 0.0), ("walk_forward_active_over_no_signal", -0.01), ("folds_over_no_signal", 0.4),
+        ],
+    )
+    def test_each_failure_rejects(self, key: str, value: float) -> None:
+        assert evaluate_strategy_b_gates({**self.GOOD, key: value}, self.LIMITS)["passed"] is False

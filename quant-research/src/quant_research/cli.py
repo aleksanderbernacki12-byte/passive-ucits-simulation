@@ -5,7 +5,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from quant_research.data.providers import RiksbankProvider, YahooChartProvider
-from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research
+from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
+from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
 
 
 def main() -> None:
@@ -13,10 +14,14 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=Path.cwd())
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("fetch", help="download a new data snapshot")
+    commands.add_parser("fetch-b", help="download a new data snapshot that also holds Strategy B's instruments")
+    strategy_b = commands.add_parser("strategy-b", help="run the frozen Strategy B evaluation on the research period")
+    strategy_b.add_argument("snapshot")
     check = commands.add_parser("check", help="run quality checks on a snapshot")
     check.add_argument("snapshot")
     baseline = commands.add_parser("baseline", help="run Strategy A on the research period")
     baseline.add_argument("snapshot")
+    commands.add_parser("costs", help="calculate the cost load of each trading frequency at IBKR")
     arguments = parser.parse_args()
 
     root: Path = arguments.root
@@ -25,12 +30,23 @@ def main() -> None:
     if arguments.command == "fetch":
         snapshot_id = datetime.now(UTC).strftime("%Y%m%dT%H%M%S")
         print(fetch_snapshot(config, data_root, snapshot_id, YahooChartProvider(), RiksbankProvider()))
+    elif arguments.command == "fetch-b":
+        snapshot_id = datetime.now(UTC).strftime("%Y%m%dT%H%M%S")
+        merged = with_strategy_b_instruments(config, load_strategy_b(root / "config"))
+        print(fetch_snapshot(merged, data_root, snapshot_id, YahooChartProvider(), RiksbankProvider()))
+    elif arguments.command == "strategy-b":
+        run_strategy_b(data_root / arguments.snapshot, config, load_strategy_b(root / "config"), root)
+        print(root / "reports" / "strategy_b_evaluation.md")
     elif arguments.command == "check":
-        report = quality_report(data_root / arguments.snapshot, config)
+        merged = with_strategy_b_instruments(config, load_strategy_b(root / "config"))
+        report = quality_report(data_root / arguments.snapshot, merged)
         for name, issues in report.items():
             print(name, "ok" if not issues else "")
             for issue in issues:
                 print(f"  {issue.severity:8} {issue.code:30} {issue.detail}")
+    elif arguments.command == "costs":
+        run_cost_load(config, root)
+        print(root / "reports" / "ibkr_cost_load.md")
     else:
         run_baseline_research(data_root / arguments.snapshot, config, root)
         print(root / "reports" / "strategy_a_baseline.md")

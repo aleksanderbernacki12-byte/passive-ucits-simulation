@@ -83,3 +83,60 @@ min_deflated_sharpe = 0.95
 max_annual_cost_share = 0.01
 min_positive_parameter_share = 0.67
 max_cost_multiplier_tested = 2.0
+
+# Read from IBKR Ireland's public price lists on 2026-11-03, see docs/IBKR_COSTS.md. Kept apart from cost_profiles,
+# which belong to the frozen Strategy A run. Slippage is still an assumption.
+[ibkr_profiles.fixed]
+description = "IBKR Fixed via SmartRouting, Germany and Netherlands: 0.05 %, at least EUR 3, third-party fees included"
+commission_rate = 0.0005
+commission_minimum = 0.0
+commission_minimum_listing = 3.0
+fx_rate_fee = 0.0003
+slippage_bps = 5.0
+
+[ibkr_profiles.tiered_xetra]
+description = "IBKR Tiered on Xetra: EUR 1.25 commission, 0.90 exchange, 0.02 clearing, 0.01 regulatory, rounded to EUR 2.25"
+commission_rate = 0.00058
+commission_minimum = 0.0
+commission_minimum_listing = 2.25
+fx_rate_fee = 0.0003
+slippage_bps = 5.0
+
+[ibkr_profiles.tiered_euronext]
+description = "IBKR Tiered on Euronext: EUR 1.25 commission, 1.20 ETF exchange fee, 0.10 clearing"
+commission_rate = 0.00056
+commission_minimum = 0.0
+commission_minimum_listing = 2.55
+fx_rate_fee = 0.0003
+slippage_bps = 5.0
+
+[cost_load]
+eur_sek = 11.0
+spread_bps = 15.0
+capitals_sek = [50000.0, 100000.0]
+
+# orders_per_year is the number of orders and order_share each order's part of the capital. These are planning cases.
+[[cost_load.cases]]
+name = "Årlig ombalansering, tre innehav"
+orders_per_year = 3.0
+order_share = 0.05
+
+[[cost_load.cases]]
+name = "Kvartalsvis rotation, tre innehav, en tredjedel byts"
+orders_per_year = 8.0
+order_share = 0.3333
+
+[[cost_load.cases]]
+name = "Månadsvis rotation, tre innehav, en tredjedel byts"
+orders_per_year = 24.0
+order_share = 0.3333
+
+[[cost_load.cases]]
+name = "Veckovis, fem innehav, 40 % byts"
+orders_per_year = 208.0
+order_share = 0.20
+
+[[cost_load.cases]]
+name = "Daglig, fem innehav, 20 % byts"
+orders_per_year = 504.0
+order_share = 0.20

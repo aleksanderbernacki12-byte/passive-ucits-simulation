@@ -17,6 +17,7 @@ from quant_research.data.market import Instrument, Market, build_market
 from quant_research.data.providers import PriceProvider, SeriesProvider
 from quant_research.data.quality import QualityIssue, check_history
 from quant_research.data.snapshot import load_snapshot, save_snapshot
+from quant_research.reporting.cost_load import FrequencyCase, annual_load, write_cost_load_report
 from quant_research.reporting.metrics import compute_metrics, excess_daily_returns, trade_statistics
 from quant_research.reporting.report import write_baseline_report
 from quant_research.strategies.base import StaticWeights, Strategy
@@ -51,13 +52,14 @@ def _split(config: dict[str, Any]) -> ResearchSplit:
     )
 
 
-def _cost_model(config: dict[str, Any], profile: str) -> CostModel:
-    values = config["research"]["cost_profiles"][profile]
+def _cost_model(config: dict[str, Any], profile: str, table: str = "cost_profiles") -> CostModel:
+    values = config["research"][table][profile]
     return CostModel(
         float(values["commission_rate"]),
         float(values["commission_minimum"]),
         float(values["fx_rate_fee"]),
         float(values["slippage_bps"]),
+        commission_minimum_listing=float(values.get("commission_minimum_listing", 0.0)),
     )
 
 
@@ -275,3 +277,20 @@ def run_baseline_research(folder: Path, config: dict[str, Any], output: Path, la
     (output / "reports" / "strategy_a_baseline.json").write_text(json.dumps(summary, indent=2, default=str) + "\n")
     write_baseline_report(summary, output / "reports" / "strategy_a_baseline.md")
     return summary
+
+
+def run_cost_load(config: dict[str, Any], output: Path) -> list[dict[str, Any]]:
+    """Planning figures for what a trading frequency costs at IBKR. No market data is involved."""
+    settings = config["research"]["cost_load"]
+    rows: list[dict[str, Any]] = []
+    for case_values in settings["cases"]:
+        case = FrequencyCase(case_values["name"], float(case_values["orders_per_year"]), float(case_values["order_share"]))
+        for profile in config["research"]["ibkr_profiles"]:
+            costs = _cost_model(config, profile, "ibkr_profiles")
+            for capital in settings["capitals_sek"]:
+                row = annual_load(float(capital), case, costs, float(settings["spread_bps"]), float(settings["eur_sek"]))
+                rows.append({"case": case.name, "profile": profile, "capital": float(capital), **row})
+    (output / "reports").mkdir(parents=True, exist_ok=True)
+    (output / "reports" / "ibkr_cost_load.json").write_text(json.dumps(rows, indent=2) + "\n")
+    write_cost_load_report(rows, settings, output / "reports" / "ibkr_cost_load.md")
+    return rows
