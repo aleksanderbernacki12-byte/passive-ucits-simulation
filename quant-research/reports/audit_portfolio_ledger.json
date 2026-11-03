@@ -1,0 +1,132 @@
+{
+  "candidate": {
+    "ledger": 129557.66055323098,
+    "engine": 129557.66055323098,
+    "difference": 0.0
+  },
+  "global_equity": {
+    "ledger": 199047.9437255146,
+    "engine": 199047.9437255146,
+    "difference": 0.0
+  },
+  "stock_bond_60_40": {
+    "ledger": 132363.38615954822,
+    "engine": 132363.38615954822,
+    "difference": 0.0
+  },
+  "stock_sek_bill_60_40": {
+    "ledger": 120525.20299839746,
+    "engine": 120525.20299839746,
+    "difference": 0.0
+  },
+  "sek_bill": {
+    "ledger": 51011.786388652894,
+    "engine": 51011.786388652894,
+    "difference": 0.0
+  },
+  "never_rebalanced": {
+    "ledger": 140293.8917959613,
+    "engine": 140293.8917959613,
+    "difference": 0.0
+  },
+  "quarterly": {
+    "ledger": 127167.49975421958,
+    "engine": 127167.49975421958,
+    "difference": 0.0
+  },
+  "monthly_with_band": {
+    "ledger": 133798.84792934917,
+    "engine": 133798.84792934917,
+    "difference": 0.0
+  },
+  "grid_0.3_0.0": {
+    "ledger": 95845.58218415774,
+    "engine": 95845.58218415774,
+    "difference": 0.0
+  },
+  "grid_0.4_0.1": {
+    "ledger": 111992.96638703253,
+    "engine": 111992.96638703253,
+    "difference": 0.0
+  },
+  "grid_0.5_0.2": {
+    "ledger": 129557.66055323098,
+    "engine": 129557.66055323098,
+    "difference": 0.0
+  },
+  "grid_0.6_0.3": {
+    "ledger": 148632.6700838881,
+    "engine": 148632.6700838881,
+    "difference": 0.0
+  },
+  "tax_outside_total": {
+    "ledger": 3898.861702469725,
+    "engine": 3898.861702469725,
+    "difference": 0.0
+  },
+  "tax_outside_final": {
+    "ledger": 129557.66055323098,
+    "engine": 129557.66055323098,
+    "difference": 0.0
+  },
+  "tax_inside_after_accrued": {
+    "ledger": 123959.828565095,
+    "engine": 123959.828565095,
+    "difference": 0.0
+  },
+  "tax_2012": {
+    "ledger": 255.42772458374748,
+    "engine": 255.42772458374742,
+    "difference": 5.684341886080802e-14
+  },
+  "tax_2013": {
+    "ledger": 239.9662102049966,
+    "engine": 239.9662102049966,
+    "difference": 0.0
+  },
+  "tax_2014": {
+    "ledger": 383.51451160955634,
+    "engine": 383.51451160955634,
+    "difference": 0.0
+  },
+  "tax_2015": {
+    "ledger": 194.27841759712203,
+    "engine": 194.27841759712203,
+    "difference": 0.0
+  },
+  "tax_2016": {
+    "ledger": 315.3611248657274,
+    "engine": 315.3611248657274,
+    "difference": 0.0
+  },
+  "tax_2017": {
+    "ledger": 307.90450220874936,
+    "engine": 307.90450220874936,
+    "difference": 0.0
+  },
+  "tax_2018": {
+    "ledger": 402.04594078120346,
+    "engine": 402.0459407812035,
+    "difference": -5.684341886080802e-14
+  },
+  "tax_2019": {
+    "ledger": 451.3701918895131,
+    "engine": 451.370191889513,
+    "difference": 5.684341886080802e-14
+  },
+  "tax_2020": {
+    "ledger": 413.46018021375045,
+    "engine": 413.46018021375045,
+    "difference": 0.0
+  },
+  "tax_2021": {
+    "ledger": 446.31517691579353,
+    "engine": 446.31517691579353,
+    "difference": 0.0
+  },
+  "tax_2022": {
+    "ledger": 489.21772159956515,
+    "engine": 489.21772159956515,
+    "difference": 0.0
+  }
+}

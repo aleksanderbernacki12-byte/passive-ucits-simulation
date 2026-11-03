@@ -48,3 +48,18 @@ Samma kontroller underkändes före och efter, så beslutet påverkades inte. B�
 | Strategi C | Inte implementerad, enligt användarens beslut. Kostnadsberäkningen talar mot den |
 
 Den låsta planen finns i commit `40203da`, före körningen.
+
+## Beslut i portföljgranskningen
+| Beslut | Val och skäl |
+|---|---|
+| Inriktning | Användarens beslut 2026-11-03: skatt, granskning av 50/30/20, bedömning av lågomsättning, och reviderad rekommendation. Strategi C byggs inte |
+| Frysta resultat | Strategi A och B ändras inte. Motorn fick valfria kontoflöden som inte påverkar dem, vilket är kontrollerat |
+| Skattekälla | Skatteverkets tabell för varje år. Regeln om statslåneränta används bara som kontroll |
+| Fribelopp | 150 000 kr 2025 och 300 000 kr 2026, aldrig bakåt |
+| Skatt för kontot | Den extra skatt kontot orsakar, med ISK före kapitalförsäkring och PEPP |
+| Betalningsdag | 3 maj året efter, antagande |
+| Plan före körning | Rutnät, byten, jämförelser och beslutsregler låsta i `5e26962` |
+| Data före perioden | USA-noterade fonder 2005-01 till 2010-11 från det tidigare projektet, enbart för att täcka 2008 |
+| CAGR | Räknas från startkapitalet i den nya granskningen. Frysta rapporter behåller sina tal, och skillnaden redovisas i `AUDIT.md` |
+| Klassning | `robust` enligt låst regel, men jag bedömer regeln som mild, se `PORTFOLIO_ROBUSTNESS.md`. Regeln ändras inte |
+| Rekommendation | Pausa strategiforskningen och välj eventuellt en enkel passiv lösning. Se `RESEARCH_DIRECTION_REVIEW.md` |

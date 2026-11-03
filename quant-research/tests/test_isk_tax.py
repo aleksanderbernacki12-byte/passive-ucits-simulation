@@ -20,7 +20,7 @@ from quant_research.tax.isk import (
 )
 from quant_research.tax.scenarios import project_account
 from tests.fixtures import flat_market, history, SEK
-from quant_research.data.market import build_market
+from quant_research.data.market import Instrument, build_market
 
 RULES = load_tax_rules(Path(__file__).resolve().parent.parent / "config" / "isk_tax.toml")
 FREE = CostModel(0.0, 0.0, 0.0, 0.0, spread_multiplier=0.0)
@@ -177,6 +177,29 @@ class TestAccountInEngine:
         sale = [fill for fill in result.fills if fill.quantity < 0][0]
         assert sale.time == pd.Timestamp("2023-05-03") and sale.commission == 33.0
         assert result.cash.loc["2023-05-03"] >= 0.0
+
+    def test_one_sale_is_enough_because_it_counts_its_own_commission(self) -> None:
+        costs = CostModel(0.0, 33.0, 0.0, 0.0, spread_multiplier=0.0)
+        # Volume splits the purchase into two orders, so 66 of commission leaves 109 934 with 34 in cash.
+        # Tax is about 412, so about 378 remains. Four shares give 400 before commission but 367 after, so five are sold.
+        account = IskAccount(RULES)
+        result = run_backtest(flat_market(self.DAYS), StaticWeights({"SEKFUND": 1.0}), self.settings(account, costs=costs, initial_capital=110_000.0))
+        assert account.tax_paid[2022] == pytest.approx(109_934.0 * 0.0125 * 0.30)
+        assert [fill.quantity for fill in result.fills if fill.quantity < 0] == [-5]
+
+    def test_tax_is_sold_from_the_largest_holding(self) -> None:
+        other = Instrument("OTHER", "OTHER", "SEK", "bond")
+        market = build_market(
+            [SEK, other],
+            {
+                "SEKFUND": history(SEK, self.DAYS, np.full(len(self.DAYS), 100.0)),
+                "OTHER": history(other, self.DAYS, np.full(len(self.DAYS), 100.0)),
+            },
+            {},
+            pd.Series(0.0, index=self.DAYS),
+        )
+        result = run_backtest(market, StaticWeights({"SEKFUND": 0.2, "OTHER": 0.8}), self.settings(IskAccount(RULES)))
+        assert [fill.instrument_id for fill in result.fills if fill.quantity < 0] == ["OTHER"]
 
     def test_sale_waits_for_a_day_with_trading(self) -> None:
         volumes = np.full(len(self.DAYS), 1000.0)

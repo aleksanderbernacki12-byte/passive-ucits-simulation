@@ -1,13 +1,14 @@
 # Nästa steg
 
-**Status:** revisionen, IBKR:s prislistor, 50/30/20 som jämförelse, Strategi B och walk-forward är klara. A och B är avvisade. Inget har kvalificerat sig för slutprovet.
+**Status:** strategiforskningen rekommenderas gå i viloläge. A och B är avvisade, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Inget har kvalificerat sig för slutprovet. Motivering finns i `RESEARCH_DIRECTION_REVIEW.md`.
 
-1. **Få svar från IBKR** på de sex frågorna i `IBKR_COSTS.md`. Viktigast är om fonderna får ligga på ISK.
-2. **Lägg till ISK-skatt** med reglerna från det tidigare projektet.
-3. **Testa hur känslig 50/30/20 är** för vikter, fonder och startdatum. Syftet är att mäta beroendet av guld och perioden, inte att hitta bästa vikt.
-4. **Lås en plan för en passiv portfölj** med kriterier, och kör sedan slutprovet en gång.
-5. **Pappersläge i minst 12 månader:** bara efter ett godkänt slutprov. Kräver enligt IBKR ett finansierat konto, så det är ett eget beslut. Ingen riktig handel utan nytt, uttryckligt beslut.
-6. **Stäng Strategi C** om inget nytt talar för den. Veckovis kostar cirka 20 % per år på 50 000 kr.
-7. **Vid behov:** regimanalys, likviddagar och börsernas kalendrar.
+**För dig att besluta:**
+1. **Risknivå:** hur stor nedgång du tål i kronor.
+2. **Genomförande:** jämför kostnaden hos 2–3 mäklare för det sparande du tänker göra, inklusive indexfonder utan courtage. Skicka frågorna i `IBKR_COSTS.md` bara om IBKR fortfarande är aktuellt.
+3. **Skatt:** kontrollera ditt sammanlagda sparande i ISK, kapitalförsäkring och PEPP mot 300 000 kr.
+
+**Forskning återupptas bara om** något av detta tillkommer: ny data, en specifik hypotes med ekonomisk motivering som låses före test, klart större kapital, eller väsentligt bättre handelsvillkor.
+
+**Görs inte nu:** Strategi C, mer avancerad riskstyrning, automatisk orderläggning, pappersläge eller körning av slutprovet.
 
 Implementera inte en live-adapter nu. Det finns ingen strategi som motiverar det.

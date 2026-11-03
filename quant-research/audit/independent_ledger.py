@@ -6,7 +6,7 @@ from numpy and pandas. The same author wrote both, so it catches coding errors a
 
 import csv
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, timedelta
 from pathlib import Path
 from statistics import stdev
@@ -187,6 +187,8 @@ class LedgerResult:
     implicit: float
     dividends: float
     fills: list[tuple[date, str, float]]
+    tax_by_year: dict[int, float] = field(default_factory=dict)
+    quarter_values: dict[tuple[int, int], float] = field(default_factory=dict)
 
 
 def simulate(
@@ -199,6 +201,10 @@ def simulate(
     volume_share: float,
     start: date,
     months: set[int] | None = None,
+    cash_interest: bool = False,
+    tax_rates: dict[int, float] | None = None,
+    deduct_tax: bool = False,
+    fixed_fx: bool = False,
 ) -> LedgerResult:
     first = next(row for row, day in enumerate(book.sessions) if day >= start)
     cash = capital
@@ -208,6 +214,13 @@ def simulate(
     orders: dict[str, float] = {}
     result = LedgerResult([], [], [], 0.0, 0.0, 0.0, 0.0, [])
 
+    quarter_values: dict[tuple[int, int], float] = {}
+    tax_owed = 0.0
+    frozen_rate = book.fx(next(iter(book.listings)), book.sessions[first - 1])
+
+    def rate_of(name: str, day: date) -> float | None:
+        return frozen_rate if fixed_fx else book.fx(name, day)
+
     def remember(row: int) -> None:
         """Marks are the last known close and rate, seen from `row`."""
         day = book.sessions[row]
@@ -215,7 +228,7 @@ def simulate(
             bar = book.bars[name].get(day)
             if bar and bar["close"] is not None and bar["close"] > 0.0:
                 last_close[name] = bar["close"]
-            rate = book.fx(name, day)
+            rate = rate_of(name, day)
             if rate is not None:
                 last_fx[name] = rate
 
@@ -267,9 +280,16 @@ def simulate(
     if first > 0:
         orders = decide(first - 1, cash)
 
+    equity = cash
     for row in range(first, len(book.sessions)):
         day = book.sessions[row]
         remember(row)
+        earlier = book.sessions[row - 1]
+        if cash_interest and row > first and cash > 0.0:
+            cash *= 1.0 + book.rate(earlier) * (day - earlier).days / 365.0
+        for quarter in (1, 4, 7, 10):
+            if earlier < date(day.year, quarter, 1) <= day and row > first:
+                quarter_values[(day.year, quarter)] = equity
         for name in book.listings:
             paid = book.dividends[name].get(day, 0.0)
             if paid != 0.0 and shares[name] > 0:
@@ -278,10 +298,48 @@ def simulate(
                 cash += payment
                 result.dividends += payment
 
+        if tax_rates is not None and row > first and earlier < date(day.year, 5, 3) <= day and day.year - 1 in tax_rates:
+            base = sum(quarter_values.get((day.year - 1, quarter), 0.0) for quarter in (1, 4, 7, 10)) / 4.0
+            amount = base * tax_rates[day.year - 1] * 0.30
+            result.tax_by_year[day.year - 1] = amount
+            if deduct_tax:
+                tax_owed += amount
+        while tax_owed > 1e-9:
+            paid_now = min(cash, tax_owed)
+            cash -= paid_now
+            tax_owed -= paid_now
+            if tax_owed <= 1e-9:
+                break
+            priced = {name: shares[name] * last_close[name] * last_fx[name] for name in book.listings if shares[name] > 0}
+            ready = [name for name in priced if (bar := book.bars[name].get(day)) and bar["open"] and bar["open"] > 0.0 and bar["volume"] and bar["volume"] > 0.0 and book.fx(name, day) is not None]
+            if not ready:
+                break
+            largest = max(ready, key=lambda name: priced[name])
+            quote = float(book.bars[largest][day]["open"] or 0.0)
+            rate = float(rate_of(largest, day) or 0.0)
+            impact = (book.listings[largest].spread_bps / 2.0 + costs.slippage_bps) / 10_000.0
+            unit = quote * (1.0 - impact) * rate
+            count = 1
+            while count < shares[largest]:
+                value = count * unit
+                if value * (1.0 - costs.fx_fee) - max(value * costs.rate, costs.minimum_sek, costs.minimum_listing * rate) >= tax_owed:
+                    break
+                count += 1
+            cap = math.floor(volume_share * float(book.bars[largest][day]["volume"] or 0.0))
+            count = min(count, cap)
+            if count < 1:
+                break
+            trade(day, largest, -count, quote, rate)
+            if count == cap:
+                paid_now = min(max(cash, 0.0), tax_owed)
+                cash -= paid_now
+                tax_owed -= paid_now
+                break
+
         today: list[tuple[str, int, float, float]] = []
         for name, target in list(orders.items()):
             bar = book.bars[name].get(day)
-            rate = book.fx(name, day)
+            rate = rate_of(name, day) if book.fx(name, day) is not None else None
             quote = bar["open"] if bar else None
             volume = bar["volume"] if bar else None
             if quote is None or quote <= 0.0 or volume is None or volume <= 0.0 or rate is None:
@@ -316,4 +374,5 @@ def simulate(
         if row + 1 < len(book.sessions) and book.sessions[row + 1].month != day.month:
             if months is None or day.month in months:
                 orders = decide(row, equity)
+    result.quarter_values = quarter_values
     return result

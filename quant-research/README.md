@@ -2,7 +2,7 @@
 
 Forskningsplattform för systematiska strategier för en svensk privatperson med under 100 000 kronor. Målet är att avgöra vad som går att försvara efter kostnader, inte att maximera en backtest. **Det finns ingen live-handel och ingen kod som når ett riktigt konto.**
 
-**Läge 2026-11-03:** Strategi A och Strategi B är avvisade på forskningsperioden, och slutprovet är oanvänt. Börja med [forskningsrapporten](docs/STRATEGY_B_REPORT.md) och [nästa steg](docs/NEXT_STEPS.md).
+**Läge 2026-11-03:** Strategi A och Strategi B är avvisade på forskningsperioden, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Slutprovet är oanvänt, och strategiforskningen rekommenderas gå i viloläge. Börja med [granskningen av inriktningen](docs/RESEARCH_DIRECTION_REVIEW.md).
 
 ## Installera
 ```bash
@@ -35,6 +35,7 @@ Strategi B och kostnadsberäkningen:
 .venv/bin/quant-research --root . fetch-b                 # snapshot med Strategi B:s fonder
 .venv/bin/quant-research --root . strategy-b <snapshot>
 .venv/bin/quant-research --root . costs
+.venv/bin/quant-research --root . portfolio               # 50/30/20, skatt och kapital, kräver ../data
 ```
 
 ## Kontrollera resultaten
@@ -43,6 +44,7 @@ python3 audit/check_strategy_a.py                         # separat bokföring, 
 python3 audit/check_strategy_b.py
 PYTHONPATH=src .venv/bin/python audit/run_audit.py        # slutprov, look-ahead, bokföring
 PYTHONPATH=src .venv/bin/python audit/run_audit_b.py
+python3 audit/check_portfolio.py
 ```
 
 ## Reproducera
@@ -55,6 +57,10 @@ Samma snapshot, konfiguration och kod ger identiska siffror. Snapshot-id och kod
 - **Avvisad eller godkänd:** en godkänd strategi har bara klarat forskningsperioden och är inte redo för riktiga pengar.
 
 ## Dokument
+- [Granskning av inriktningen](docs/RESEARCH_DIRECTION_REVIEW.md)
+- [Robusthet hos 50/30/20](docs/PORTFOLIO_ROBUSTNESS.md)
+- [ISK-skattemodell](docs/ISK_TAX_MODEL.md)
+- [Plan för portföljgranskningen](docs/PORTFOLIO_ROBUSTNESS_PLAN.md)
 - [Forskningsrapport, Strategi B](docs/STRATEGY_B_REPORT.md)
 - [Låst plan, Strategi B](docs/STRATEGY_B_PREREGISTRATION.md)
 - [IBKR:s kostnader och öppna frågor](docs/IBKR_COSTS.md)

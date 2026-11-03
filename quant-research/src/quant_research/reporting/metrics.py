@@ -112,3 +112,9 @@ def trade_statistics(
         "annual_turnover": traded / average_equity / 2.0 / years,
         "total_costs": sum(fill.commission + fill.fx_fee for fill in fills),
     }
+
+
+def cagr_from_capital(equity: pd.Series, initial_capital: float) -> float:
+    """Growth from the money put in. `compute_metrics` measures from the first close, which leaves out the first day."""
+    span_days = (pd.Timestamp(str(equity.index[-1])) - pd.Timestamp(str(equity.index[0]))).days
+    return float((float(equity.iloc[-1]) / initial_capital) ** (DAYS_PER_YEAR / span_days) - 1.0)

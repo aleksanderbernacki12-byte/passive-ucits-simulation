@@ -22,7 +22,8 @@ Vad som är bekräftat och inte finns i `IBKR_COSTS.md`.
 - **Likvid:** ingen T+2. Försäljningar kan betala köp samma dag.
 - **Delvis handel:** bara via volymtaket.
 - **Utdelningar:** bokas på x-dagen, utan källskatt eller fördröjning.
-- **Skatt:** ingen ISK-schablon i den här plattformen än. Siffrorna är före skatt.
+- **Skatt:** ISK-skatt finns i portföljgranskningen, se `ISK_TAX_MODEL.md`. Rapporterna för A och B är före skatt.
+- **CAGR i frysta rapporter:** räknas från första stängningen. Se `AUDIT.md`.
 - **Öppningen:** en verklig order vid öppningen kan få sämre pris än modellen.
 
 ## Validering
@@ -35,3 +36,11 @@ Vad som är bekräftat och inte finns i `IBKR_COSTS.md`.
 
 ## Forskningsuppgifter
 Vissa källor kommer ur minnet och är markerade i `STRATEGY_ASSESSMENT.md`.
+
+## Portföljgranskningen
+- **Valuta:** fast EUR/SEK tar inte bort USD-exponeringen i världsfonden och guldet. USD/SEK kan inte frysas med de här EUR-noterade fonderna, så effekten är en nedre gräns.
+- **T-bill som placering:** räntan är en proxy utan fondavgift. IBKR ger 0 % på SEK under 110 000 kr, så en verklig portfölj behöver en fond.
+- **Svensk obligationsfond:** ingår inte i motorn. Det tidigare projektet testade en, och kortare historik gör den svår att jämföra.
+- **Tiden före 2010:** USA-noterade fonder, annan metod och andra kostnader. Stöder bara en grov bild av 2008.
+- **Inflation:** ingen data, så inga inflationsregimer.
+- **Regimer:** indelningen är känd i efterhand och visar samband, inte orsak.

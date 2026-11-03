@@ -46,3 +46,30 @@ Samma kontroller kördes på den låsta körningen. Se `reports/audit_strategy_b
 **Avsiktliga fel:** 22 lades in i en kopia av koden, och 7 överlevde först: för kort lookback, kopplingen av tre kontroller, urvalets tidsgräns, kolumnval i `Market.select` och reglerna för jämförelseportföljen. Inget av dem fanns i den riktiga koden. Nya tester fångar nu alla.
 
 **Rapportens kodsumma:** `006bbb58` avser körningen före omstruktureringen. Den körningen behålls, eftersom planen tillåter en enda körning och resultatet är oförändrat.
+
+## Portföljgranskningen
+Se `reports/audit_portfolio_ledger.json`. Kör om med `python3 audit/check_portfolio.py`.
+
+| Fråga | Utfall |
+|---|---|
+| Separat bokföring | 26 kontroller, bland annat 50/30/20, jämförelserna, ombalansering, rutnätspunkter, T-bill-ränta och skatt per år. Största skillnad under ett öre |
+| Frysta resultat | Strategi A och B reproduceras oförändrade med den nya motorn, och samma separata kontroller stämmer |
+| Slutprovet | Körningarna slutar 2022-12-30. Data före perioden kapas 2010-11-30. Skatten för 2022 är en skuld utan marknadsdata från 2023 |
+
+**Nytt fel i tidigare kod: CAGR räknades från första dagens stängning, inte från startkapitalet.** Slutvärden, Sharpe och drawdown påverkas inte. Frysta rapporter ändras inte, så här är den rätta siffran för Strategi B:s körning:
+
+| Portfölj | CAGR i rapporten | CAGR från kapitalet |
+|---|---:|---:|
+| Strategi B | 4,69 % | 4,71 % |
+| Samma fonder utan signal | 5,69 % | 5,67 % |
+| Fast 50/30/20 | 8,18 % | 8,20 % |
+| Strategi A | 3,63 % | 3,63 % |
+| Världsindex | 12,13 % | 12,21 % |
+
+Inget beslut ändras. Underkännandena av A och B beror inte på så små skillnader. Portföljgranskningen använder den rätta beräkningen.
+
+**Andra rättelser före slutversionen:** T-billens Sharpe −0,23 var flyttalsbrus, eftersom kontot följer räntan exakt, och redovisas nu som noll. USD/SEK lades till, eftersom fast EUR/SEK underskattar valutaeffekten.
+
+**Körningar:** portföljgranskningen startades tre gånger på riktig data. Den första avbröts på en felaktig sökväg, innan något resultat visades. Den andra blev klar. Den tredje innehöll rättelserna ovan och gav samma klassning. Alla rader finns kvar i loggen med prefixet `p_`. Rapportens kodsumma avser den tredje körningen, före en typrättning och nya tester utan betydelse för resultaten.
+
+**Avsiktliga fel:** 30 prövades mot den nya koden, varav ett inte gick att applicera. Sju överlevde först: två i tvångsförsäljningen och fem i kopplingen av beslutsreglerna. Inget av dem fanns i den riktiga koden. Nya tester fångar nu alla sju, och besluten testas också med krav som inte kan klaras.

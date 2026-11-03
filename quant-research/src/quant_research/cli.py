@@ -1,10 +1,12 @@
 """Command line entry point. There is deliberately no command that touches a broker."""
 
 import argparse
+import json
 from datetime import UTC, datetime
 from pathlib import Path
 
 from quant_research.data.providers import RiksbankProvider, YahooChartProvider
+from quant_research.research_portfolio import load_robustness, run_portfolio_review
 from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
 
@@ -21,6 +23,7 @@ def main() -> None:
     check.add_argument("snapshot")
     baseline = commands.add_parser("baseline", help="run Strategy A on the research period")
     baseline.add_argument("snapshot")
+    commands.add_parser("portfolio", help="run the frozen review of the fixed 50/30/20 portfolio")
     commands.add_parser("costs", help="calculate the cost load of each trading frequency at IBKR")
     arguments = parser.parse_args()
 
@@ -44,6 +47,11 @@ def main() -> None:
             print(name, "ok" if not issues else "")
             for issue in issues:
                 print(f"  {issue.severity:8} {issue.code:30} {issue.detail}")
+    elif arguments.command == "portfolio":
+        settings = load_robustness(root / "config")
+        strategy_b = json.loads((root / "reports" / "strategy_b_evaluation.json").read_text())
+        run_portfolio_review(data_root / settings["snapshot"], config, settings, root / "config" / "isk_tax.toml", strategy_b, root.resolve().parent / "data", root)
+        print(root / "reports" / "portfolio_robustness.md")
     elif arguments.command == "costs":
         run_cost_load(config, root)
         print(root / "reports" / "ibkr_cost_load.md")

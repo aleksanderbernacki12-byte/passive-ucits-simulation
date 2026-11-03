@@ -88,6 +88,7 @@ class BacktestResult:
     dividends_received: float = 0.0
     flows: pd.Series = field(default_factory=lambda: pd.Series(dtype=float))
     unpaid_withdrawals: float = 0.0
+    initial_capital: float = 0.0
 
     @property
     def total_costs(self) -> float:
@@ -336,4 +337,5 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
         dividends_received=received,
         flows=pd.Series(flow_path, index=days_index),
         unpaid_withdrawals=owed,
+        initial_capital=config.initial_capital,
     )
