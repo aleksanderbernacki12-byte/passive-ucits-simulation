@@ -1,0 +1,11 @@
+# The baseline is chosen in advance. The grid measures sensitivity and is not used to pick a winner.
+
+[time_series_momentum.baseline]
+lookback_days = 252
+volatility_days = 63
+risk_per_asset = 0.03
+max_weight = 0.30
+
+[time_series_momentum.grid]
+lookback_days = [126, 189, 252]
+risk_per_asset = [0.02, 0.03, 0.04]

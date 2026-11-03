@@ -1,0 +1,41 @@
+# Arkitektur
+
+```text
+quant-research/
+├── config/                 Universum, kostnader, perioder, kriterier
+├── data/raw/<snapshot>/    Oföränderliga snapshots med checksummor
+├── src/quant_research/
+│   ├── data/               Providers, snapshot, kvalitet, marknad
+│   ├── strategies/         Tillgångsvikter från en marknadsvy
+│   ├── backtesting/        Bokföring, order, kostnader
+│   ├── validation/         Perioder, kriterier, statistik, experimentlogg
+│   ├── reporting/          Nyckeltal och rapport
+│   ├── risk/               Portföljgränser
+│   ├── execution/          Simulerad mäklare
+│   └── research.py         Sätter ihop kedjan
+├── tests/, experiments/, reports/, docs/
+```
+
+Tom mapp `portfolio/` finns kvar för framtida kod om portföljkonstruktion mellan strategier.
+
+## Dataflöde
+Provider → snapshot → kvalitetskontroll → `Market` → `MarketView` → strategi → vikter → motor → resultat → nyckeltal → rapport.
+
+## Viktiga gränser
+- **Tidskonsekvens:** en strategi får bara en `MarketView`, som inte kan returnera data efter sitt datum.
+- **Slutprov:** `ResearchSplit.research_market` skär bort perioden innan strategier körs. CLI:n saknar kommando för slutprovet.
+- **Priser:** signaler använder utdelningsjusterad kurs i SEK. Order använder handlad kurs och utdelningar bokas som kontanter.
+- **Utförande:** `execution/` saknar nätverkskod och kan inte nå ett konto, och `research.py` importerar den inte.
+
+## En dag i motorn
+1. Utdelningar för aktier ägda över natten.
+2. Väntande order vid öppningen. Försäljningar före köp. Kräver pris, volym och valutakurs.
+3. Ränta på kontanter, om den är påslagen, med gårdagens ränta.
+4. Värdering vid stängning.
+5. Beslut om det är månadens sista dag. Ordern kan utföras först nästa handelsdag.
+
+## Kostnader och begränsningar
+Pris ± halva spreaden och slippage, courtage med minimum och valutaavgift. Hela andelar, minsta order, band mot onödig handel, volymtak per dag. Otillräckliga kontanter minskar ordern eller avvisar den med skäl.
+
+## Beroenden
+Bara `numpy` och `pandas` vid körning. TOML läses med standardbiblioteket.

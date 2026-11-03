@@ -1,0 +1,34 @@
+# Beslutslogg
+
+Alla beslut 2026-11-03.
+
+| Beslut | Alternativ | Val och skäl |
+|---|---|---|
+| Plats | Egen mapp eller ersätta projektet | Undermapp i samma repo, eftersom användaren ville fortsätta projektet och de tidigare resultaten ska vara orörda. |
+| Konfiguration | YAML eller TOML | TOML, eftersom standardbiblioteket räcker och ett beroende slipper finnas. Avviker från föreslagna filnamn. |
+| Dataprovider | Betald eller gratis | Yahoo och Riksbanken för forskning. Licensen är svag, se begränsningar. |
+| Volym i data | Lita på eller ignorera | Noll volym betyder ingen handel den dagen, så ordern väntar. Signaler och värdering använder ändå kursen. Yahoo saknar volym för vissa äldre perioder. |
+| Universum | Flera | WORLD, EMERGING, EUROPE, EURO_GOVT, GOLD. Inte optimerat, men valt med kunskap om historien. |
+| Byte av fond | Behålla XACT OMXS30 | Bytt mot EXSA.DE före beräkning av avkastning: 2 490 dagars lucka och utdelningar som inte stämde med justerad kurs. |
+| Signalvaluta | Lokal valuta eller SEK | SEK, eftersom investeraren bär valutarisken. |
+| Signalgräns | Noll eller T-bill | Slå T-bill över samma period. |
+| Lookback | 6 eller 12 månader | 12 i baslinjen, från forskningen. Resten är känslighet. |
+| Riskstorlek | Flera | 3 % per tillgång, tak 30 %. Antagande och inte optimerat. |
+| Stop-loss och drawdown-spärr | Med eller utan | Utan i baslinjen. Tidigare projekt visade att spärrar gör kriterier nästan automatiska och kan låsa kapital. |
+| Kontanter | Ränta eller inte | Ingen ränta som standard. Fall med ränta redovisas. |
+| Basprofil för kostnad | Procent eller fast avgift | Fast avgift, eftersom automation är målet och API-tillgång talar för den. Båda redovisas. |
+| Slutprov | Köra eller inte | Inte kört. Strategin avvisades redan. |
+| Live-handel | | Finns inte. `LIVE_TRADING_ENABLED = False` och ingen nätverkskod i `execution/`. |
+| Git | Committa | Inte gjort. Användaren har inte bett om det i det här uppdraget. |
+
+## Ändring efter första resultatet
+**Volymtak 10 % per dag lades till efter den första baslinjen.** Skälet var att motorn saknade likviditetsgräns, vilket uppdraget förbjuder. Reglerna ändrades inte för att förbättra utfallet, men ändringen gjordes efter att resultatet setts:
+
+| Mått | Före | Efter |
+|---|---:|---:|
+| Slutvärde | 77 219 | 77 436 |
+| t-värde | 1,62 | 1,65 |
+| Alfa-t | −0,83 | −0,79 |
+| Max Drawdown | 16,9 % | 15,3 % |
+
+Samma kontroller underkändes före och efter, så beslutet påverkades inte. Båda körningarna finns i experimentloggen.

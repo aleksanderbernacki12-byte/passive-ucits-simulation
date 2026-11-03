@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "20261103T155030",
+  "retrieved_at": "2026-11-03T15:50:33.351854+00:00",
+  "instruments": {
+    "WORLD": {
+      "ticker": "IWDA.AS",
+      "currency": "EUR"
+    },
+    "EMERGING": {
+      "ticker": "IEMA.AS",
+      "currency": "EUR"
+    },
+    "SWEDEN": {
+      "ticker": "XACT-OMXS30.ST",
+      "currency": "SEK"
+    },
+    "EURO_GOVT": {
+      "ticker": "EUNH.DE",
+      "currency": "EUR"
+    },
+    "GOLD": {
+      "ticker": "4GLD.DE",
+      "currency": "EUR"
+    }
+  },
+  "series": [
+    "EURSEK",
+    "T_BILL"
+  ],
+  "sources": {
+    "yahoo_chart": "Unofficial public endpoint without a data licence or uptime promise. Suitable for private research only; history can change between downloads.",
+    "riksbank_swea": "Sveriges Riksbank open API. Check the current terms before redistributing."
+  },
+  "checksums": {
+    "EMERGING.csv": "ec9ec3951fbabf46421bace2acc6eaf56b9384a9552f39ee039e49ffef9d3d4e",
+    "EMERGING.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "EMERGING.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "EURO_GOVT.csv": "3a6ca0fbd43b4f80b79cc82270b53243655e0359952bb0e43e31784023753738",
+    "EURO_GOVT.dividends.csv": "bf0e399392b4accbcd148514273719676176eda65803e73e3e7bb0ce4a433c51",
+    "EURO_GOVT.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "GOLD.csv": "e135e2c8dbfe59866b4c40d372a3dba266e4a242bd188321f4bee3e5865fb1da",
+    "GOLD.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "GOLD.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SWEDEN.csv": "7685efe2d9fee80e676209d3e6eed1161c718770778af98f1f0bdccd13092572",
+    "SWEDEN.dividends.csv": "fc2846885750798c1a80ca5ccafaa6a541732ec30f1f3736c7099d3d17fe724e",
+    "SWEDEN.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "WORLD.csv": "24041002e8abf619fb0fcbe9f7a31786d4d1d3fe66f15f8dbf6ea02c47901175",
+    "WORLD.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "WORLD.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "series_EURSEK.csv": "e05f0ee64dfe3879959369d675e60991a30029ea3b7336b996d3fbeb159359ff",
+    "series_T_BILL.csv": "04aeacd0269e209e81b67a13877b715dcdf3f1780dd8663838935ab049ecca99"
+  }
+}

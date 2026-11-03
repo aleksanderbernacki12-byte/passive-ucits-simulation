@@ -1,0 +1,6 @@
+.venv/
+data/raw/**/*.csv
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+__pycache__/

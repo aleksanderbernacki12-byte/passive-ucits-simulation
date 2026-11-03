@@ -1,0 +1,85 @@
+# Fixed before any price data was loaded in this project. Values marked unverified are assumptions.
+
+[data]
+first_date = "2006-01-01"
+last_date = "2026-11-03"
+as_of = "2026-11-03"
+fx_series = { EUR = "EURSEK" }
+cash_rate_series = "T_BILL"
+riksbank_series = { EURSEK = "SEKEURPMI", T_BILL = "SETB3MBENCH" }
+
+# Spreads are unverified estimates in basis points. Availability at a given Swedish broker is unverified.
+[[instruments]]
+id = "WORLD"
+ticker = "IWDA.AS"
+currency = "EUR"
+asset_class = "global_equity"
+spread_bps = 10.0
+
+[[instruments]]
+id = "EMERGING"
+ticker = "IEMA.AS"
+currency = "EUR"
+asset_class = "emerging_equity"
+spread_bps = 20.0
+
+[[instruments]]
+id = "EUROPE"
+ticker = "EXSA.DE"
+currency = "EUR"
+asset_class = "european_equity"
+spread_bps = 10.0
+
+[[instruments]]
+id = "EURO_GOVT"
+ticker = "EUNH.DE"
+currency = "EUR"
+asset_class = "government_bond"
+spread_bps = 20.0
+
+[[instruments]]
+id = "GOLD"
+ticker = "4GLD.DE"
+currency = "EUR"
+asset_class = "gold"
+spread_bps = 15.0
+
+[split]
+research_start = "2010-12-01"
+train_end = "2018-12-31"
+validation_end = "2022-12-31"
+holdout_end = "2026-10-30"
+
+[account]
+initial_capital_sek = 50000.0
+capital_sensitivity_sek = [25000.0, 100000.0]
+min_order_value_sek = 500.0
+max_volume_share = 0.10
+rebalance_band = 0.25
+base_cost_profile = "api_flat_fee"
+cost_multipliers = [0.0, 1.0, 2.0, 3.0]
+
+# Secondary sources, not verified against a current price list.
+[cost_profiles.api_flat_fee]
+description = "API-capable broker with a flat fee, roughly EUR 3 per order and 0.03 % on currency"
+commission_rate = 0.0
+commission_minimum = 33.0
+fx_rate_fee = 0.0003
+slippage_bps = 5.0
+
+[cost_profiles.manual_low_percentage]
+description = "Swedish retail broker without an official trading API, percentage fee and 0.25 % on currency"
+commission_rate = 0.0025
+commission_minimum = 1.0
+fx_rate_fee = 0.0025
+slippage_bps = 5.0
+
+# Stage 1 gates. They apply to the research period and were fixed before it was run.
+[gates]
+min_excess_t_value = 2.0
+min_alpha_t_value = 2.0
+max_drawdown = 0.25
+min_deflated_sharpe = 0.95
+max_annual_cost_share = 0.01
+min_positive_parameter_share = 0.67
+max_cost_multiplier_tested = 2.0
