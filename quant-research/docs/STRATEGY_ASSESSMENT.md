@@ -55,6 +55,8 @@ Ingen strategi har visat förväntad lönsamhet under de här villkoren. Priorit
 - **Bevis:** hög för aktier, lägre för få breda ETF:er. Multi-asset-testet i det tidigare projektet visade ingen säker fördel.
 
 ## Strategi C: Kort mean reversion
+
+**Status 2026-11-03:** inte empiriskt testad och inte implementerad. Texten nedan är en bedömning före test. Kostnadsberäkningen finns i [IBKR_COSTS.md](IBKR_COSTS.md).
 - **Ekonomiskt skäl:** ersättning för att ge likviditet är det mest trovärdiga skälet. En privatperson köper dock likviditet snarare än säljer den.
 - **Data:** dagsdata räcker för ett första test, men öppningskurser från Yahoo är svaga.
 - **Utförande:** kräver hög disciplin och bra pris vid varje handel.

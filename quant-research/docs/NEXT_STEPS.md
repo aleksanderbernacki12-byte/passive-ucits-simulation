@@ -1,6 +1,6 @@
 # Nästa steg
 
-**Status:** strategiforskningen rekommenderas gå i viloläge. A och B är avvisade, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Inget har kvalificerat sig för slutprovet. Motivering finns i `RESEARCH_DIRECTION_REVIEW.md`.
+**Status:** strategiforskningen är pausad efter användarens beslut 2026-11-03. Se `../PROJECT_HANDOVER.md`. Strategi A och B är avvisade i testade konfigurationer, Strategi C är inte empiriskt testad, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Inget har kvalificerat sig för slutprovet.
 
 **För dig att besluta:**
 1. **Risknivå:** hur stor nedgång du tål i kronor.

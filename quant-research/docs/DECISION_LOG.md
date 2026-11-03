@@ -63,3 +63,12 @@ Den låsta planen finns i commit `40203da`, före körningen.
 | CAGR | Räknas från startkapitalet i den nya granskningen. Frysta rapporter behåller sina tal, och skillnaden redovisas i `AUDIT.md` |
 | Klassning | `robust` enligt låst regel, men jag bedömer regeln som mild, se `PORTFOLIO_ROBUSTNESS.md`. Regeln ändras inte |
 | Rekommendation | Pausa strategiforskningen och välj eventuellt en enkel passiv lösning. Se `RESEARCH_DIRECTION_REVIEW.md` |
+
+## Avslut
+| Beslut | Val och skäl |
+|---|---|
+| Paus | Användaren godkände 2026-11-03 att pausa strategiforskningen. Inga nya strategier, optimeringar eller livehandel |
+| Forskningsresultat | Ingen av de undersökta aktiva strategierna har hittills visat en tillräckligt robust nettofördel under testade förutsättningar |
+| Strategi C | Inte empiriskt testad. Bara en kostnadsberäkning finns, så ingen slutsats dras om dess fördel före kostnad |
+| Bevarande | All kod, testinfrastruktur och dokumentation behålls. Inget raderas utan uttryckligt godkännande |
+| Kursfiler | Ligger kvar utanför Git, eftersom Yahoo-data saknar licens för spridning. De finns bara lokalt. Se `PROJECT_HANDOVER.md` |

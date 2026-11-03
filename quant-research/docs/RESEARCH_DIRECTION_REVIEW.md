@@ -1,6 +1,8 @@
 # Granskning av forskningsinriktningen
 
-**Rekommendation: pausa strategiforskningen (D). Gör bara ett begränsat, avslutande steg för en passiv lösning (en del av A), utan fortsatt plattformsbygge.** Inget i materialet motiverar automatiserad handel med 50 000–100 000 kr. Det är ett giltigt utfall och inget misslyckande.
+**Status:** rekommendationen godkändes av användaren 2026-11-03, och strategiforskningen är pausad. Se [PROJECT_HANDOVER.md](../PROJECT_HANDOVER.md).
+
+**Rekommendation: pausa strategiforskningen (D). Gör bara ett begränsat, avslutande steg för en passiv lösning (en del av A), utan fortsatt plattformsbygge.** Inget i materialet motiverar automatiserad handel med 50 000–100 000 kr. Det är ett giltigt forskningsresultat.
 
 **Oberoende:** samma författare har skrivit kod, plan och den här granskningen. Separat kod kontrollerar räkningarna, men ingen utomstående har granskat antaganden eller slutsatser. Texten är forskning och ingen personlig rådgivning.
 

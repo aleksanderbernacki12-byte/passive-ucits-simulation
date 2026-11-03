@@ -2,7 +2,7 @@
 
 Forskningsplattform för systematiska strategier för en svensk privatperson med under 100 000 kronor. Målet är att avgöra vad som går att försvara efter kostnader, inte att maximera en backtest. **Det finns ingen live-handel och ingen kod som når ett riktigt konto.**
 
-**Läge 2026-11-03:** Strategi A och Strategi B är avvisade på forskningsperioden, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Slutprovet är oanvänt, och strategiforskningen rekommenderas gå i viloläge. Börja med [granskningen av inriktningen](docs/RESEARCH_DIRECTION_REVIEW.md).
+**Läge 2026-11-03:** Strategi A och Strategi B är avvisade på forskningsperioden, och 50/30/20 har ingen trovärdig fördel över enklare passiva alternativ. Slutprovet är oanvänt, och strategiforskningen är pausad. **Börja med [PROJECT_HANDOVER.md](PROJECT_HANDOVER.md).**
 
 ## Installera
 ```bash
@@ -45,6 +45,7 @@ python3 audit/check_strategy_b.py
 PYTHONPATH=src .venv/bin/python audit/run_audit.py        # slutprov, look-ahead, bokföring
 PYTHONPATH=src .venv/bin/python audit/run_audit_b.py
 python3 audit/check_portfolio.py
+.venv/bin/python audit/verify_closure.py               # kör om allt i en temporär mapp och jämför
 ```
 
 ## Reproducera

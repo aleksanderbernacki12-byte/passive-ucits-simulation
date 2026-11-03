@@ -12,7 +12,7 @@
 
 ## Kostnader
 Vad som är bekräftat och inte finns i `IBKR_COSTS.md`.
-- **Mäklaravgifter:** IBKR:s avgifter är lästa från prislistorna 2026-11-03. Dagens pris används på hela historien. Profilerna `api_flat_fee` och `manual_low_percentage` tillhör den frusna körningen av Strategi A och bygger på andrahandskällor.
+- **Mäklaravgifter:** IBKR:s publika avgifter är lästa från prislistorna 2026-11-03. Dagens pris används på hela historien. Profilerna `api_flat_fee` och `manual_low_percentage` tillhör den frusna körningen av Strategi A och bygger på andrahandskällor.
 - **Spread och slippage:** egna antaganden per fond, 10–20 punkter och 5 punkter.
 - **Tillgänglighet:** inte bekräftad. IBKR har ingen publik lista över fonder som får ligga på ISK, enligt det jag hittat.
 - **Handelsplats:** `IWDA.AS` handlas i Amsterdam, där en extra avgift på EUR 0,75 per avslut kan gälla. Det är inte med i jämförelsernas kostnader, vilket gynnar dem en aning.
@@ -44,3 +44,6 @@ Vissa källor kommer ur minnet och är markerade i `STRATEGY_ASSESSMENT.md`.
 - **Tiden före 2010:** USA-noterade fonder, annan metod och andra kostnader. Stöder bara en grov bild av 2008.
 - **Inflation:** ingen data, så inga inflationsregimer.
 - **Regimer:** indelningen är känd i efterhand och visar samband, inte orsak.
+
+## Reproducerbarhet
+- **Kursfiler bara lokalt:** de ligger utanför Git. Git har checksummorna, så en förändring upptäcks, men försvunna filer kan inte återskapas exakt, eftersom Yahoos historik kan ändras.
