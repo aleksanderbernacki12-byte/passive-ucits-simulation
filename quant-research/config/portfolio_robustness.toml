@@ -1,0 +1,90 @@
+# Frozen before any result in this analysis was calculated. See docs/PORTFOLIO_ROBUSTNESS_PLAN.md.
+# The 50/30/20 portfolio is a retrospective candidate, not an approved strategy. No winner is chosen from any grid.
+
+snapshot = "20261103T190013"
+capital_sek = 50000.0
+profile = "fixed"
+decision_months = [12]
+rebalance_band = 0.0
+
+[candidate]
+weights = { WORLD = 0.50, EURO_GOVT = 0.30, GOLD = 0.20 }
+
+[weight_grid]
+equity = [0.30, 0.40, 0.50, 0.60, 0.70]
+gold = [0.0, 0.10, 0.20, 0.30]
+equity_instrument = "WORLD"
+bond_instrument = "EURO_GOVT"
+gold_instrument = "GOLD"
+
+# One sleeve is swapped at a time. BILL means the bond or gold weight stays in cash earning the T-bill rate.
+[instrument_swaps]
+equity_region_mix = { WORLD = 0.0, US = 0.30, EUROPE = 0.10, JAPAN = 0.05, EM = 0.05, EURO_GOVT = 0.30, GOLD = 0.20 }
+equity_us_only = { US = 0.50, EURO_GOVT = 0.30, GOLD = 0.20 }
+equity_europe_only = { EUROPE = 0.50, EURO_GOVT = 0.30, GOLD = 0.20 }
+bond_german_govt = { WORLD = 0.50, GERMAN_GOVT = 0.30, GOLD = 0.20 }
+bond_euro_corp = { WORLD = 0.50, EURO_CORP = 0.30, GOLD = 0.20 }
+bond_inflation = { WORLD = 0.50, EURO_INFLATION = 0.30, GOLD = 0.20 }
+bond_us_treasury = { WORLD = 0.50, US_TREASURY = 0.30, GOLD = 0.20 }
+bond_sek_bill = { WORLD = 0.50, GOLD = 0.20 }
+gold_commodities = { WORLD = 0.50, EURO_GOVT = 0.30, COMMODITIES = 0.20 }
+gold_property = { WORLD = 0.50, EURO_GOVT = 0.30, PROPERTY = 0.20 }
+
+[gold_counterfactuals]
+pro_rata = { WORLD = 0.625, EURO_GOVT = 0.375 }
+to_bonds = { WORLD = 0.50, EURO_GOVT = 0.50 }
+to_equity = { WORLD = 0.70, EURO_GOVT = 0.30 }
+to_sek_bill = { WORLD = 0.50, EURO_GOVT = 0.30 }
+
+[rebalancing]
+never = { months = [], band = 0.0 }
+annual_december = { months = [12], band = 0.0 }
+annual_june = { months = [6], band = 0.0 }
+semiannual = { months = [6, 12], band = 0.0 }
+quarterly = { months = [3, 6, 9, 12], band = 0.0 }
+monthly = { months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], band = 0.0 }
+monthly_check_with_band = { months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], band = 0.25 }
+
+[sensitivity]
+start_years = [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018]
+cost_multipliers = [0.0, 1.0, 2.0, 3.0]
+capitals_sek = [25000.0, 50000.0, 100000.0]
+profiles = ["fixed", "tiered_xetra", "tiered_euronext"]
+rolling_years = 5
+
+[regimes]
+subperiods = [["2010-12-01", "2014-11-30"], ["2014-12-01", "2018-11-30"], ["2018-12-01", "2022-12-30"]]
+
+[regimes.stress]
+euro_crisis_2011 = ["2011-07-01", "2011-09-30"]
+gold_fall_2013 = ["2013-01-01", "2013-12-31"]
+china_oil_2015_2016 = ["2015-08-01", "2016-02-29"]
+late_2018 = ["2018-10-01", "2018-12-31"]
+covid_2020 = ["2020-02-20", "2020-03-23"]
+stocks_and_bonds_2022 = ["2022-01-01", "2022-12-30"]
+
+[benchmarks]
+global_equity = { WORLD = 1.0 }
+stock_bond_60_40 = { WORLD = 0.60, EURO_GOVT = 0.40 }
+stock_sek_bill_60_40 = { WORLD = 0.60 }
+equal_thirds = { WORLD = 0.3334, EURO_GOVT = 0.3333, GOLD = 0.3333 }
+
+# US funds in USD, converted with Riksbank USD/SEK, only as data proxies for the time before the research period.
+[presample]
+first = "2005-01-03"
+last = "2010-11-30"
+cost_per_side = 0.001
+equity = { SPY = 0.60, EFA = 0.40 }
+bond = "IEF"
+gold = "GLD"
+
+[verdict]
+neighbour_max_sharpe_change = 0.10
+neighbour_max_cagr_change = 0.01
+swap_max_sharpe_drop = 0.15
+swap_min_share_within = 0.75
+start_min_share_sharpe_over = 0.50
+start_share_required = 0.75
+gold_max_sharpe_drop = 0.15
+gold_max_excess_share = 0.3333
+advantage_min_alpha_t = 2.0

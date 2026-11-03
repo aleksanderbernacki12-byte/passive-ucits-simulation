@@ -7,6 +7,7 @@ next session, so a signal never meets the price that produced it.
 
 import math
 from dataclasses import dataclass, field
+from typing import Protocol
 
 import numpy as np
 import pandas as pd
@@ -17,6 +18,12 @@ from quant_research.strategies.base import Strategy
 
 WEIGHT_TOLERANCE = 1e-9
 DAYS_PER_YEAR = 365.0
+
+
+class AccountFlows(Protocol):
+    def flow(self, time: pd.Timestamp, prior_equity: float) -> float:
+        """Net money in (positive) or out (negative) at this session's open, given the previous close."""
+        ...
 
 
 @dataclass(frozen=True)
@@ -30,6 +37,7 @@ class BacktestConfig:
     liquidate_at_end: bool = True
     start: pd.Timestamp | None = None
     decision_months: frozenset[int] | None = None
+    account_flows: AccountFlows | None = None
 
 
 @dataclass(frozen=True)
@@ -78,6 +86,8 @@ class BacktestResult:
     rejections: list[Rejection] = field(default_factory=list)
     round_trips: list[RoundTrip] = field(default_factory=list)
     dividends_received: float = 0.0
+    flows: pd.Series = field(default_factory=lambda: pd.Series(dtype=float))
+    unpaid_withdrawals: float = 0.0
 
     @property
     def total_costs(self) -> float:
@@ -126,6 +136,9 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
     cash_path = np.empty(len(rows))
     exposure_path = np.empty(len(rows))
     position_path = np.empty((len(rows), len(ids)))
+    flow_path = np.zeros(len(rows))
+    owed = 0.0
+    prior_equity = config.initial_capital
 
     def execute(row: int, column: int, quantity: float, reference: float, closing: bool) -> None:
         nonlocal cash
@@ -196,6 +209,40 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
                     orders[column] = target * equity
         return orders
 
+    def settle_withdrawals(row: int) -> None:
+        """Pays from cash first, then sells whole shares of the largest holding that can trade today."""
+        nonlocal cash, owed
+        paid = min(cash, owed)
+        cash -= paid
+        owed -= paid
+        while owed > 1e-9:
+            values = quantities * marks[row] * mark_fx[row]
+            candidates = [int(column) for column in np.flatnonzero(quantities > 0.0) if tradable[row, column]]
+            if not candidates:
+                return
+            column = max(candidates, key=lambda item: float(values[item]))
+            instrument = instruments[column]
+            quote = float(market.open[row, column])
+            fx = float(market.fx[row, column])
+            price = quote * (1.0 - costs.price_impact(instrument.spread_bps))
+            fee = costs.fx_rate_fee if instrument.currency != BASE_CURRENCY else 0.0
+            shares = 1.0
+            while True:
+                value = shares * price * fx
+                if value * (1.0 - fee) - costs.commission(value, fx) >= owed or shares >= quantities[column]:
+                    break
+                shares += 1.0
+            limit = math.floor(config.max_volume_share * float(market.volume[row, column]))
+            shares = min(shares, float(limit))
+            if shares < 1.0:
+                return
+            execute(row, column, -shares, quote, shares == quantities[column])
+            paid = min(max(cash, 0.0), owed)
+            cash -= paid
+            owed -= paid
+            if shares == limit:
+                return
+
     if first > 0:
         pending = decide(first - 1, cash)
 
@@ -211,6 +258,16 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
             payment = float(quantities[paying] * market.dividends[row, paying] * fx * (1.0 - fee))
             cash += payment
             received += payment
+
+        if config.account_flows is not None:
+            net_flow = config.account_flows.flow(time, prior_equity)
+            flow_path[position] = net_flow
+            if net_flow >= 0.0:
+                cash += net_flow
+            else:
+                owed -= net_flow
+            if owed > 0.0:
+                settle_withdrawals(row)
 
         planned: list[tuple[int, float, bool]] = []
         for column, target_value in list(pending.items()):
@@ -261,6 +318,7 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
         cash_path[position] = cash
         exposure_path[position] = invested / equity if equity > 0.0 else 0.0
         position_path[position] = quantities
+        prior_equity = equity
 
         if row < last and pd.Timestamp(calendar[row + 1]).month != time.month:
             if config.decision_months is None or time.month in config.decision_months:
@@ -276,4 +334,6 @@ def run_backtest(market: Market, strategy: Strategy, config: BacktestConfig) -> 
         rejections=rejections,
         round_trips=trips,
         dividends_received=received,
+        flows=pd.Series(flow_path, index=days_index),
+        unpaid_withdrawals=owed,
     )

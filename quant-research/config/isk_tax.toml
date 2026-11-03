@@ -1,0 +1,46 @@
+# Read from Skatteverket on 2026-11-03: Skatt på investeringssparkonto, including the table of earlier years.
+# https://www.skatteverket.se/privat/skatter/vardepapper/investeringssparkontoisk.4.5fc8c94513259a4ba1d800037851.html
+# ISK did not exist before 2012, so no tax applies to earlier years. No rule may be applied to another year.
+
+tax_rate = 0.30
+
+[years]
+2012 = { schablon_rate = 0.0165, free_amount = 0.0 }
+2013 = { schablon_rate = 0.0149, free_amount = 0.0 }
+2014 = { schablon_rate = 0.0209, free_amount = 0.0 }
+2015 = { schablon_rate = 0.0090, free_amount = 0.0 }
+2016 = { schablon_rate = 0.0140, free_amount = 0.0 }
+2017 = { schablon_rate = 0.0125, free_amount = 0.0 }
+2018 = { schablon_rate = 0.0149, free_amount = 0.0 }
+2019 = { schablon_rate = 0.0151, free_amount = 0.0 }
+2020 = { schablon_rate = 0.0125, free_amount = 0.0 }
+2021 = { schablon_rate = 0.0125, free_amount = 0.0 }
+2022 = { schablon_rate = 0.0125, free_amount = 0.0 }
+2023 = { schablon_rate = 0.0294, free_amount = 0.0 }
+2024 = { schablon_rate = 0.0362, free_amount = 0.0 }
+2025 = { schablon_rate = 0.0296, free_amount = 150000.0 }
+2026 = { schablon_rate = 0.0355, free_amount = 300000.0 }
+
+# Riksgälden, government borrowing rate on 30 November, used only to check the current rule against the table.
+[statslaneranta_30_november]
+2018 = 0.0051
+2021 = 0.0023
+2022 = 0.0194
+2023 = 0.0262
+2024 = 0.0196
+2025 = 0.0255
+
+# Assumption: tax is paid on the last day that avoids cost interest on a small amount. Skatteverket states 3 May.
+[payment]
+month = 5
+day = 3
+
+# Prospective planning cases from 2027. These are assumptions and no forecast. No market data from 2023 on is used.
+[scenarios]
+capitals_sek = [50000.0, 100000.0, 300000.0, 500000.0]
+monthly_contributions_sek = [0.0, 2000.0]
+annual_returns = [0.02, 0.05, 0.08]
+statslaneranta = [0.015, 0.0255, 0.04]
+free_amounts_sek = [300000.0, 150000.0, 0.0]
+other_savings_sek = [0.0, 200000.0, 500000.0]
+years = 10
