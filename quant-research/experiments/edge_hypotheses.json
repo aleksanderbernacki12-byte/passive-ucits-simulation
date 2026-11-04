@@ -122,25 +122,33 @@
     {
       "id": "E4",
       "name": "Insider purchases from the FI register",
-      "status": "evidence_gathering",
+      "status": "data_blocked",
       "research_source": [
-        "Cohen, Malloy & Pomorski 2012 [M]",
-        "Swedish theses, mixed [S]"
+        "Cohen, Malloy & Pomorski 2012 [V]",
+        "Sjöholm & Skoog 2006 [V]",
+        "Smith & Wickström 2011 [V]",
+        "Segerström & Dilger 2014 [V]",
+        "Uppsala 2019 [V]",
+        "Alldredge & Blank 2019 [S]",
+        "Zhao 2026 [V, abstract]",
+        "donttrade 2026, blog [V]",
+        "Equibles 2026 [V]"
       ],
-      "mechanism": "Insiders may know more than the market; publication time is public.",
-      "universe": "Not frozen",
-      "signal": "Not frozen",
-      "entry_exit": "Not frozen",
-      "horizon": "Months",
-      "capital_requirement": "Unknown",
+      "mechanism": "Insiders may know more than the market. The weak link is underreaction after an open, immediate publication. Any edge rests on patience and small size, not speed.",
+      "universe": "Draft: Nasdaq Stockholm main list, order at most 1 % of 60-day turnover, delisted included. Not frozen",
+      "signal": "E4-A chosen: two or more different PDMRs with qualifying purchases within 30 days, dated when the second becomes public. E4-B not formulable without a proper baseline. E4-C waits. Not frozen",
+      "entry_exit": "Draft: next session open after publication, sell after 63 sessions. Not frozen",
+      "horizon": "3 months",
+      "capital_requirement": "50 000-100 000 SEK, at least 5 positions. Required excess about 0.9-1.6 % per trade at 3 months in liquid and mid-sized shares",
       "data_prerequisites": [
-        "FI export with publication time",
-        "prices including delisted companies"
+        "Full FI register: export stops at 1000 of 169 571 rows; a request to FI is drafted, not sent",
+        "Survivorship-free prices and corporate actions: Yahoo found 53 %, 0 of 14 on Spotlight, 23 % off by over 30 %",
+        "Session calendar and historical turnover"
       ],
-      "falsification": "Purchases show no abnormal return after publication and cost",
-      "validation": "Not frozen",
+      "falsification": "From next open after publication: no excess against same-stock placebo above the 95th percentile, or clusters no better than single purchases, or nothing net in the tradable universe",
+      "validation": "Draft: 2018-2022 main. 2023 onward is not treated as untouched and cannot give support alone",
       "experiments": [],
-      "notes": "FI CSV export confirmed with publication time. Act 2016:1306 lets FI remove data on persons no longer covered, so history may be incomplete. Delisted prices missing."
+      "notes": "No return test run. Audit on capped, December-heavy samples only, and no further exports to get round the cap. Status is today's and must never filter signals. Instrument type blank in 2016-2017 samples. Threshold moved to 20 000 EUR on 2024-12-04. Protocol draft in docs/EDGE_E4_DECISION.md."
     },
     {
       "id": "E5",

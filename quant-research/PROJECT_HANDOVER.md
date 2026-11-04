@@ -14,6 +14,7 @@ Plattformen gjorde det den byggdes för: den prövade idéer mot låsta kriterie
 | E1, ex-utdelning på ISK (2026-11-04) | **Avvisad** i testad konfiguration | Brutto −0,12 %, t −0,55. Netto −0,60 % per affär |
 | E2, byte mellan aktieslag (2026-11-04) | **Avvisad** i testad konfiguration | Relativ −0,31 %, netto Bas −1,86 % per episod, 35 episoder |
 | E8, inaktuella kurser i räntefonder (2026-11-04) | **Avvisad som handelsregel före backtest** | Handelsdagens rörelse ligger i ingångskursen, swing lyfter break-even till 2,6–3,2 %, villkor och skada på andra. [Beslut](docs/EDGE_E8_DECISION.md) |
+| E4, insynsköp (2026-11-04) | **Datablockerad.** E4-A vald, inget avkastningstest | FI:s export stoppar vid 1 000 rader, Yahoo täcker 53 %. [Beslut](docs/EDGE_E4_DECISION.md) |
 | Strategi C, kort mean reversion | **Inte empiriskt testad** | Inte implementerad. Bara en kostnadsberäkning finns, så inget är sagt om dess fördel före kostnad |
 | Fast 50/30/20 | **Kandidat vald i efterhand, inte godkänd** | Robust enligt låst regel, ingen trovärdig fördel. CAGR 8,20 %, Sharpe 0,85 |
 | Globala aktier, 60/40 | Jämförelser, inte godkända | CAGR 12,12 % och 8,39 %, Sharpe 0,78 och 0,80 |
@@ -138,6 +139,7 @@ Mer i [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 .venv/bin/quant-research --root . edge-e1 E1-20261103T233356
 .venv/bin/quant-research --root . edge-e2-t1 E2T1-20261104T001846
 .venv/bin/quant-research --root . edge-e8-economics
+.venv/bin/quant-research --root . edge-e4-audit E4FI-20261104T010118
 .venv/bin/quant-research --root . portfolio
 python3 audit/check_strategy_a.py                           # separat bokföring
 python3 audit/check_strategy_b.py

@@ -1,0 +1,63 @@
+# Cost gate only. Segment spreads and turnover are stated assumptions, because no historical bid and ask is free.
+# The liquid row is anchored on the 2026-11-04 Nasdaq snapshot in config/edge_e2_quotes_20261104.json.
+[gate]
+capital_sek = [50000.0, 100000.0]
+positions = [3, 5, 10, 20]
+hold_months = [3, 6]
+minimum_order_sek = 2000.0
+slippage = 0.0005
+impact_coefficient = 0.5
+daily_volatility = 0.025
+annual_hurdle_sek = 1000.0
+
+[[plan]]
+name = "Nordnet Mini"
+rate = 0.0025
+minimum = 1.0
+[[plan]]
+name = "Nordnet Liten"
+rate = 0.0015
+minimum = 39.0
+[[plan]]
+name = "Nordnet Mellan"
+rate = 0.00069
+minimum = 69.0
+[[plan]]
+name = "IBKR Fixed"
+rate = 0.0005
+minimum = 49.0
+
+[[segment]]
+name = "Likvid storbolag"
+half_spread = 0.0007
+daily_turnover_sek = 100000000.0
+[[segment]]
+name = "Medelstort"
+half_spread = 0.002
+daily_turnover_sek = 5000000.0
+[[segment]]
+name = "Litet, huvudlista"
+half_spread = 0.005
+daily_turnover_sek = 1000000.0
+[[segment]]
+name = "First North, likviditetsgarant"
+half_spread = 0.01
+daily_turnover_sek = 300000.0
+[[segment]]
+name = "Tunt, nära auktionsgräns"
+half_spread = 0.03
+daily_turnover_sek = 50000.0
+
+# Rows per publication year on FI's search page, read 2026-11-04. 2026 is the shown total 169571 less the other years.
+[register_rows]
+"2016" = 5355
+"2017" = 12458
+"2018" = 13897
+"2019" = 14178
+"2020" = 17045
+"2021" = 19805
+"2022" = 19684
+"2023" = 19376
+"2024" = 18093
+"2025" = 16523
+"2026" = 13157

@@ -1,0 +1,72 @@
+{
+ "retrieved_utc": "2026-11-04T01:01:18.411162+00:00",
+ "source": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search",
+ "files": [
+  {
+   "file": "fi_register_2016.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2016-01-01&Publiceringsdatum.To=2016-12-31&button=export&Page=1",
+   "bytes": 445192,
+   "sha256": "dd4023c72dfb8345d9321be2d577fce8fe6cc9583bc9f39e054e300cd7108966"
+  },
+  {
+   "file": "fi_register_2017.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2017-01-01&Publiceringsdatum.To=2017-12-31&button=export&Page=1",
+   "bytes": 460472,
+   "sha256": "9bc4b421bb7e27cd60813a2d0f8e52b934484212e39f584b00612f3c5c5c9c9b"
+  },
+  {
+   "file": "fi_register_2018.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2018-01-01&Publiceringsdatum.To=2018-12-31&button=export&Page=1",
+   "bytes": 494080,
+   "sha256": "66c7a33b66da35e9f2f02e91ee73955246d95613b0ac33c98b0264492f365af2"
+  },
+  {
+   "file": "fi_register_2019.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2019-01-01&Publiceringsdatum.To=2019-12-31&button=export&Page=1",
+   "bytes": 494436,
+   "sha256": "e4dbe2bd711d223e2f344e9cad12d2c6f1a859f8cfa275cf1489492daf9fa8f9"
+  },
+  {
+   "file": "fi_register_2020.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2020-01-01&Publiceringsdatum.To=2020-12-31&button=export&Page=1",
+   "bytes": 517208,
+   "sha256": "2f1cc1076408733b2ed66e680a9144a8e19b02b3a784db18a0ef4477a5c6aa9e"
+  },
+  {
+   "file": "fi_register_2021.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2021-01-01&Publiceringsdatum.To=2021-12-31&button=export&Page=1",
+   "bytes": 522846,
+   "sha256": "274955719b54e8e707d5042316047da3b53b754f8da412d9770e89aa25e5bb20"
+  },
+  {
+   "file": "fi_register_2022.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2022-01-01&Publiceringsdatum.To=2022-12-31&button=export&Page=1",
+   "bytes": 541826,
+   "sha256": "8b3fb39fbfeaa2881a3aff9e1dda134faa35f03147ed6108581d9c1b42b35d4d"
+  },
+  {
+   "file": "fi_register_2023.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2023-01-01&Publiceringsdatum.To=2023-12-31&button=export&Page=1",
+   "bytes": 514252,
+   "sha256": "ec498b2decba5d0acd96460be766bdb6beaa4b4148b5ef9f4004f64e87f25240"
+  },
+  {
+   "file": "fi_register_2024.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2024-01-01&Publiceringsdatum.To=2024-12-31&button=export&Page=1",
+   "bytes": 519356,
+   "sha256": "a8cc34d2372016c575e2e19c4d91fd5f55c041cdc05e15e77b769f75d9126d29"
+  },
+  {
+   "file": "fi_register_2025.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2025-01-01&Publiceringsdatum.To=2025-12-31&button=export&Page=1",
+   "bytes": 517622,
+   "sha256": "8f626ad2ae7f3c3f4526a4a63a23cdfa0f0261d9d74c7c45f92e1d0e18fd98ee"
+  },
+  {
+   "file": "fi_register_2026.csv",
+   "url": "https://marknadssok.fi.se/publiceringsklient/sv-SE/Search/Search?SearchFunctionType=Insyn&Utgivare=&PersonILedandeSt%C3%A4llningNamn=&Transaktionsdatum.From=&Transaktionsdatum.To=&Publiceringsdatum.From=2026-01-01&Publiceringsdatum.To=2026-12-31&button=export&Page=1",
+   "bytes": 517684,
+   "sha256": "d7849880a08d29ccb7e348f487c80abf25e9062d9083c6b91353d4c0111b52bd"
+  }
+ ]
+}

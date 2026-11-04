@@ -1,0 +1,50 @@
+{
+ "note": "Random sample of purchase ISINs from capped register samples up to 2022. No returns computed.",
+ "isins_available": 468,
+ "probed": 100,
+ "found_share": 0.53,
+ "history_at_event_share": 0.53,
+ "usable_share_by_venue": {
+  "FIRST NORTH SWEDEN": {
+   "mean": 0.619,
+   "count": 21
+  },
+  "FIRST NORTH SWEDEN - SME GROWTH MARKET": {
+   "mean": 0.75,
+   "count": 4
+  },
+  "NASDAQ STOCKHOLM AB": {
+   "mean": 0.714,
+   "count": 49
+  },
+  "NORDIC GROWTH MARKET": {
+   "mean": 0.0,
+   "count": 3
+  },
+  "NORDIC MTF": {
+   "mean": 0.0,
+   "count": 3
+  },
+  "NORDIC SME": {
+   "mean": 0.0,
+   "count": 3
+  },
+  "OMX NORDIC EXCHANGE STOCKHOLM AB": {
+   "mean": 1.0,
+   "count": 2
+  },
+  "SPOTLIGHT STOCK MARKET": {
+   "mean": 0.0,
+   "count": 14
+  },
+  "SVENSKA HANDELSBANKEN AB - SVEX": {
+   "mean": 0.0,
+   "count": 1
+  }
+ },
+ "usable_share_early_2016_2019": 0.622,
+ "usable_share_late_2020_2022": 0.476,
+ "level_ratio_median": 0.986,
+ "level_ratio_within_10pct_share": 0.604,
+ "level_ratio_off_by_over_30pct_share": 0.226
+}

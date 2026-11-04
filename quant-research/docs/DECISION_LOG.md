@@ -114,3 +114,19 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | E8 | **Avvisad som handelsregel före backtest,** med break-even och villkor som skäl. Inte ett statistiskt nej |
 | Fråga till Fondbolagens förening | Utkast klart, ej skickat. Rekommenderas inte nu |
 | Nästa | E4 genom en spärr för data och kostnad. Inte startad, väntar på användaren |
+
+## E4 och insynsköp, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| Testordning | Mekanism, data och kostnad före avkastning. Ingen avkastning beräknad |
+| Register | Exporten stoppar vid 1 000 rader. Inga uttag för att komma runt taket. 11 uttag gjorda, ett per år |
+| Stoppade anrop | Tolv extra små uttag och en läsning av Nasdaqs lista stoppades av säkerhetsspärren och gjordes inte om. Frekvenser är därför grova och spreadar antagna |
+| Personuppgifter | Råfiler lokalt utanför Git, saltad nyckel i kod, aggregat i rapporter |
+| Dagens status | Används aldrig som filter, eftersom det vore framåtblickande |
+| Kvalificerat köp | Fastställt före avkastning. Filtret släppte först inga köp 2016–2017 eftersom instrumenttyp saknas. Rättat, flaggat |
+| Prisprov | Yahoo: nivåer och täckning, ingen avkastning. Kördes med filtret före rättelsen, så urvalet är 2018–2022 |
+| Spärr | Tunna bolag och First North faller med antagna spreadar. Huvudlistan går vidare |
+| Val | E4-A. E4-B kan inte formuleras rent. E4-C väntar. Rangordning är en bedömning |
+| 2023 och senare | Ses inte som orört, enligt användarens instruktion |
+| E4 | **Datablockerad,** inte avvisad. Protokollutkast finns, inte fryst |
+| Fråga till FI | Utkast klart, ej skickat. Väntar på användaren |
