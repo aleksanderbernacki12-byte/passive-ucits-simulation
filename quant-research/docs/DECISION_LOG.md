@@ -130,3 +130,18 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | 2023 och senare | Ses inte som orört, enligt användarens instruktion |
 | E4 | **Datablockerad,** inte avvisad. Protokollutkast finns, inte fryst |
 | Fråga till FI | Utkast klart, ej skickat. Väntar på användaren |
+
+## Datavägar för E4 och global kartläggning, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| E4-A | Bevarad och datablockerad. Inget test på ofullständig data |
+| FI:s tak | Inga uttag eller försök att komma runt det. Frågan ändrad till begäran om allmän handling, ej skickad |
+| Leveranskontroller | Skrivna före leverans. Rapporterar fel, fyller aldrig i rader |
+| SEC | Anrop utan kontakt nekades med 403. Inte upprepat med annan identitet. Din e-post inte använd. Antal händelser därför inte mätt |
+| Tiingo | Bara öppna symbollistan hämtad, inga kurser. Prov från minnet är ingen täckningsgrad |
+| E11 | **Avvisad som handelsregel före test:** källskatt på bruttobeloppet enligt två lästa dokument. Öppnas igen bara vid skriftligt mäklarbesked |
+| E12 | Inte vald. Nytt stöd svagt, och svarar inte på E4 |
+| E10-T1 | **Vald och fryst före kurser.** Startår och väntetid bygger inte på uppmätt utfall, men väntetiden är påverkad av en läst sammanfattning |
+| Period | 2016–2022. Slutprovet från 2023 hämtas inte. Ingen del kallas orörd |
+| Rangordning | Bedömning. Inga vinstuppskattningar |
+| Avanzas prislista | Gick inte att läsa. Courtage från jämförelsesidor och märkt så |

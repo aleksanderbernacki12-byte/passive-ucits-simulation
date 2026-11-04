@@ -148,7 +148,7 @@
       "falsification": "From next open after publication: no excess against same-stock placebo above the 95th percentile, or clusters no better than single purchases, or nothing net in the tradable universe",
       "validation": "Draft: 2018-2022 main. 2023 onward is not treated as untouched and cannot give support alone",
       "experiments": [],
-      "notes": "No return test run. Audit on capped, December-heavy samples only, and no further exports to get round the cap. Status is today's and must never filter signals. Instrument type blank in 2016-2017 samples. Threshold moved to 20 000 EUR on 2024-12-04. Protocol draft in docs/EDGE_E4_DECISION.md."
+      "notes": "No return test run. Audit on capped, December-heavy samples only, and no further exports to get round the cap. Status is today's and must never filter signals. Instrument type blank in 2016-2017 samples. Threshold moved to 20 000 EUR on 2024-12-04. Protocol draft in docs/EDGE_E4_DECISION.md. Acquisition routes, fields, delivery checks and revised FI draft in docs/EDGE_E4_DATA_ACQUISITION.md. Not sent."
     },
     {
       "id": "E5",
@@ -341,6 +341,84 @@
       "falsification": "Not applicable",
       "validation": "Rejected on documented decay and missing data, not tested",
       "experiments": []
+    },
+    {
+      "id": "E10",
+      "name": "US spin-off subsidiaries after forced selling",
+      "status": "data_blocked",
+      "research_source": [
+        "Cusatis, Miles & Woolridge 1993 [S]",
+        "McConnell, Sibley & Xu 2015 [S]",
+        "Credit Suisse via blog [S]",
+        "Boyar 2010-2019, against [S]",
+        "Gothenburg thesis, Nordic, against [S]"
+      ],
+      "mechanism": "Holders who cannot or will not keep the subsidiary sell early. Long horizon and factor risk may leave the rest unarbitraged. Well known, so weak protection.",
+      "universe": "First regular-way session on NYSE, Nasdaq or AMEX, 2016-01-01 to 2021-11-30, classified from first Form 10-12B",
+      "signal": "Close of session 21 after the first regular-way session",
+      "entry_exit": "Buy at that close, sell 252 sessions later or at the last session",
+      "horizon": "12 months",
+      "capital_requirement": "50 000-100 000 SEK, 5 positions. Floor 2.2-3.9 % a year including the 1000 SEK hurdle, assumptions in reports/edge_e10_data_audit.json",
+      "data_prerequisites": [
+        "EDGAR index: requires a declared contact approved by the user",
+        "Tiingo free account for price series: not checked, listing file only",
+        "Kenneth French factors",
+        "Frozen coverage gate before any return"
+      ],
+      "falsification": "Eight requirements in docs/NEXT_EDGE_EXPERIMENT.md",
+      "validation": "Frozen run on 2016-2022, not an untouched sample. Forward paper log only if all pass. 2023 onward is not downloaded",
+      "experiments": [],
+      "notes": "Blocker is two free user steps and the unproven coverage gate. Event count not measured. No prices fetched."
+    },
+    {
+      "id": "E11",
+      "name": "Odd-lot priority in US issuer tender offers",
+      "status": "rejected",
+      "research_source": [
+        "TriNet 2023 offer [V]",
+        "Hilltop 2022 offer [V]",
+        "Lakonishok & Vermaelen 1990 [S]",
+        "Peyer & Vermaelen 2009 [S]",
+        "Kadapakkam et al 2020 [S]"
+      ],
+      "mechanism": "Holders under 100 shares escape proration, which large capital cannot use.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "Days",
+      "capital_requirement": "At most 99 shares per offer",
+      "data_prerequisites": [
+        "SC TO-I from EDGAR",
+        "Written broker confirmation of election and withholding"
+      ],
+      "falsification": "Broker and tax handling before any return",
+      "validation": "None run",
+      "experiments": [],
+      "notes": "Rejected as a trading rule before any test for this investor: tax is withheld from gross proceeds, so 15 % needs a 17.6 % gap unless refunded. Reopen only if a broker confirms otherwise in writing. Not a statistical no."
+    },
+    {
+      "id": "E12",
+      "name": "US insider purchase clusters",
+      "status": "idea",
+      "research_source": [
+        "Zhao 2026 [V, abstract]",
+        "donttrade 2026, blog [V]",
+        "Equibles 2026 [V]"
+      ],
+      "mechanism": "As E4-A. Recent US work finds little after day 1.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "3 months",
+      "capital_requirement": "About 1.9 % per trade at 50 000 SEK, assumed",
+      "data_prerequisites": [
+        "SEC insider data sets",
+        "Prices with failed firms, beyond the free symbol cap"
+      ],
+      "falsification": "E4-A protocol moved to the US",
+      "validation": "Not frozen",
+      "experiments": [],
+      "notes": "Would not answer E4 for Sweden. Not chosen."
     }
   ]
 }
