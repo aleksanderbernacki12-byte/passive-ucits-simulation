@@ -1,0 +1,11 @@
+{
+ "retrieved_utc": "2026-11-04T15:29:08.395298+00:00",
+ "source": "https://apimedia.tiingo.com/docs/tiingo/daily/supported_tickers.zip",
+ "files": [
+  {
+   "file": "supported_tickers.csv",
+   "bytes": 5049836,
+   "sha256": "478cd0ce62f37d0adfc086204d7a78001744063757f3619a53b9703f684c6fee"
+  }
+ ]
+}

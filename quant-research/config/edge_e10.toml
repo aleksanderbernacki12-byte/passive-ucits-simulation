@@ -1,0 +1,89 @@
+# Listing and cost audit only. Half spreads are stated assumptions. Courtage and exchange fee are from comparison sites.
+[cost]
+capital_sek = [50000.0, 100000.0]
+positions = 5
+stress = 2.0
+annual_hurdle_sek = 1000.0
+half_spread = { large = 0.0005, mid = 0.0015, small = 0.004 }
+
+# Written from memory to find failed and renamed spin-offs. It is a probe of a list, not a sample, and holds no returns.
+[[probe]]
+company = "Exelis"
+ticker = "XLS"
+spin_year = 2011
+[[probe]]
+company = "Engility"
+ticker = "EGL"
+spin_year = 2012
+[[probe]]
+company = "ADT Corp"
+ticker = "ADT"
+spin_year = 2012
+[[probe]]
+company = "Mallinckrodt"
+ticker = "MNKKQ"
+spin_year = 2013
+[[probe]]
+company = "Time Inc"
+ticker = "TIME"
+spin_year = 2014
+[[probe]]
+company = "Halyard, later Avanos"
+ticker = "AVNS"
+spin_year = 2014
+[[probe]]
+company = "Vectrus, later V2X"
+ticker = "VVX"
+spin_year = 2014
+[[probe]]
+company = "Civeo"
+ticker = "CVEO"
+spin_year = 2014
+[[probe]]
+company = "Knowles"
+ticker = "KN"
+spin_year = 2014
+[[probe]]
+company = "Rayonier Advanced Materials"
+ticker = "RYAM"
+spin_year = 2014
+[[probe]]
+company = "Navient"
+ticker = "NAVI"
+spin_year = 2014
+[[probe]]
+company = "Chemours"
+ticker = "CC"
+spin_year = 2015
+[[probe]]
+company = "CSRA"
+ticker = "CSRA"
+spin_year = 2015
+[[probe]]
+company = "Hewlett Packard Enterprise"
+ticker = "HPE"
+spin_year = 2015
+[[probe]]
+company = "Fortune Brands Innovations"
+ticker = "FBIN"
+spin_year = 2011
+[[probe]]
+company = "LSC Communications"
+ticker = "LKSDQ"
+spin_year = 2016
+[[probe]]
+company = "Versum Materials"
+ticker = "VSM"
+spin_year = 2016
+[[probe]]
+company = "Perspecta"
+ticker = "PRSP"
+spin_year = 2018
+[[probe]]
+company = "WPX Energy"
+ticker = "WPX"
+spin_year = 2011
+[[probe]]
+company = "Marathon Petroleum"
+ticker = "MPC"
+spin_year = 2011

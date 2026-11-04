@@ -1,0 +1,289 @@
+{
+ "snapshot": "E10TI-20261104T152908",
+ "note": "Listing dates and costs only. No price or return was fetched.",
+ "listed_exchanges": [
+  "NYSE",
+  "NASDAQ",
+  "AMEX",
+  "NYSE MKT"
+ ],
+ "listed_us_stock_rows": 16268,
+ "reused_listed_tickers": 739,
+ "listed_exits_per_year": {
+  "1997": 1,
+  "2006": 1,
+  "2007": 2,
+  "2008": 4,
+  "2009": 41,
+  "2010": 45,
+  "2011": 77,
+  "2012": 55,
+  "2013": 142,
+  "2014": 151,
+  "2015": 297,
+  "2016": 428,
+  "2017": 609,
+  "2018": 608,
+  "2019": 550,
+  "2020": 533,
+  "2021": 880,
+  "2022": 999,
+  "2023": 1162,
+  "2024": 595,
+  "2025": 432
+ },
+ "otc_exits_per_year": {
+  "2004": 1,
+  "2008": 1,
+  "2009": 7,
+  "2010": 4,
+  "2011": 8,
+  "2012": 12,
+  "2013": 29,
+  "2014": 18,
+  "2015": 22,
+  "2016": 44,
+  "2017": 829,
+  "2018": 1441,
+  "2019": 980,
+  "2020": 720,
+  "2021": 873,
+  "2022": 1171,
+  "2023": 1110,
+  "2024": 621,
+  "2025": 213
+ },
+ "probe_outcomes": {
+  "found": 19,
+  "wrong_asset_type": 1,
+  "not_found": 0
+ },
+ "probe": [
+  {
+   "company": "Exelis",
+   "ticker": "XLS",
+   "spin_year": 2011,
+   "outcome": "found",
+   "start": "2011-10-13",
+   "end": "2015-05-29"
+  },
+  {
+   "company": "Engility",
+   "ticker": "EGL",
+   "spin_year": 2012,
+   "outcome": "found",
+   "start": "2012-07-18",
+   "end": "2019-01-11"
+  },
+  {
+   "company": "ADT Corp",
+   "ticker": "ADT",
+   "spin_year": 2012,
+   "outcome": "found",
+   "start": "2012-09-28",
+   "end": "2020-05-01"
+  },
+  {
+   "company": "Mallinckrodt",
+   "ticker": "MNKKQ",
+   "spin_year": 2013,
+   "outcome": "found",
+   "start": "2013-06-17",
+   "end": "2022-07-18"
+  },
+  {
+   "company": "Time Inc",
+   "ticker": "TIME",
+   "spin_year": 2014,
+   "outcome": "wrong_asset_type",
+   "start": "2014-05-21",
+   "end": "2018-01-31"
+  },
+  {
+   "company": "Halyard, later Avanos",
+   "ticker": "AVNS",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-10-21",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Vectrus, later V2X",
+   "ticker": "VVX",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-09-16",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Civeo",
+   "ticker": "CVEO",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-05-19",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Knowles",
+   "ticker": "KN",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-02-14",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Rayonier Advanced Materials",
+   "ticker": "RYAM",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-06-16",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Navient",
+   "ticker": "NAVI",
+   "spin_year": 2014,
+   "outcome": "found",
+   "start": "2014-04-17",
+   "end": "2026-10-28"
+  },
+  {
+   "company": "Chemours",
+   "ticker": "CC",
+   "spin_year": 2015,
+   "outcome": "found",
+   "start": "2015-07-01",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "CSRA",
+   "ticker": "CSRA",
+   "spin_year": 2015,
+   "outcome": "found",
+   "start": "2015-11-30",
+   "end": "2018-04-04"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "spin_year": 2015,
+   "outcome": "found",
+   "start": "2015-10-19",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Fortune Brands Innovations",
+   "ticker": "FBIN",
+   "spin_year": 2011,
+   "outcome": "found",
+   "start": "2011-09-16",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "LSC Communications",
+   "ticker": "LKSDQ",
+   "spin_year": 2016,
+   "outcome": "found",
+   "start": "2016-10-03",
+   "end": "2021-03-16"
+  },
+  {
+   "company": "Versum Materials",
+   "ticker": "VSM",
+   "spin_year": 2016,
+   "outcome": "found",
+   "start": "2016-10-03",
+   "end": "2019-10-14"
+  },
+  {
+   "company": "Perspecta",
+   "ticker": "PRSP",
+   "spin_year": 2018,
+   "outcome": "found",
+   "start": "2018-06-01",
+   "end": "2021-05-06"
+  },
+  {
+   "company": "WPX Energy",
+   "ticker": "WPX",
+   "spin_year": 2011,
+   "outcome": "found",
+   "start": "2011-12-12",
+   "end": "2021-01-14"
+  },
+  {
+   "company": "Marathon Petroleum",
+   "ticker": "MPC",
+   "spin_year": 2011,
+   "outcome": "found",
+   "start": "2011-06-23",
+   "end": "2026-11-03"
+  }
+ ],
+ "cost": [
+  {
+   "segment": "large",
+   "half_spread": 0.0005,
+   "capital_sek": 50000.0,
+   "order_sek": 10000.0,
+   "round_trip": 0.012,
+   "round_trip_stress": 0.013,
+   "required_annual_excess": 0.032,
+   "required_annual_excess_stress": 0.033
+  },
+  {
+   "segment": "large",
+   "half_spread": 0.0005,
+   "capital_sek": 100000.0,
+   "order_sek": 20000.0,
+   "round_trip": 0.012,
+   "round_trip_stress": 0.013,
+   "required_annual_excess": 0.022,
+   "required_annual_excess_stress": 0.023
+  },
+  {
+   "segment": "mid",
+   "half_spread": 0.0015,
+   "capital_sek": 50000.0,
+   "order_sek": 10000.0,
+   "round_trip": 0.014,
+   "round_trip_stress": 0.017,
+   "required_annual_excess": 0.034,
+   "required_annual_excess_stress": 0.037
+  },
+  {
+   "segment": "mid",
+   "half_spread": 0.0015,
+   "capital_sek": 100000.0,
+   "order_sek": 20000.0,
+   "round_trip": 0.014,
+   "round_trip_stress": 0.017,
+   "required_annual_excess": 0.024,
+   "required_annual_excess_stress": 0.027
+  },
+  {
+   "segment": "small",
+   "half_spread": 0.004,
+   "capital_sek": 50000.0,
+   "order_sek": 10000.0,
+   "round_trip": 0.019,
+   "round_trip_stress": 0.027,
+   "required_annual_excess": 0.039,
+   "required_annual_excess_stress": 0.047
+  },
+  {
+   "segment": "small",
+   "half_spread": 0.004,
+   "capital_sek": 100000.0,
+   "order_sek": 20000.0,
+   "round_trip": 0.019,
+   "round_trip_stress": 0.027,
+   "required_annual_excess": 0.029,
+   "required_annual_excess_stress": 0.037
+  }
+ ],
+ "odd_lot_withholding_break_even": {
+  "treaty_15": 0.1765,
+  "default_30": 0.4286
+ }
+}

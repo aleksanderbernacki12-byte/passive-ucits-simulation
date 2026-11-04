@@ -11,6 +11,13 @@ EXPORT_ROW_LIMIT = 1000
 ROUTINE_YEARS = 3
 MARKET_OPEN_HOUR = 9
 OFF_MARKET_VENUE = "Utanför handelsplats"
+REGISTER_DELIVERY_COLUMNS = (
+    "record_id", "published", "trade_date", "issuer_key", "person_key", "isin", "nature", "first_report", "correction",
+    "corrects_record_id", "volume", "price", "currency", "venue",
+)
+PRICE_DELIVERY_COLUMNS = (
+    "isin", "session", "open_raw", "close_raw", "volume", "adjustment_factor", "listing_status", "terminal_value",
+)
 
 
 def normalise_export(text: str, salt: str) -> pd.DataFrame:
@@ -127,3 +134,55 @@ def required_excess(
     if trades_per_year <= 0.0:
         raise ValueError("a strategy without trades cannot clear a hurdle")
     return entry_exit_cost(order, market, scenario) + annual_hurdle / (trades_per_year * order)
+
+
+def validate_register_delivery(filings: pd.DataFrame) -> list[str]:
+    """Checks a full register before use. It reports gaps and never fills them, since a guessed row would look real."""
+    missing = [column for column in REGISTER_DELIVERY_COLUMNS if column not in filings.columns]
+    if missing:
+        return [f"missing column {column}" for column in missing]
+    issues: list[str] = []
+    if len(filings) == EXPORT_ROW_LIMIT:
+        issues.append(f"row count equals the export cap of {EXPORT_ROW_LIMIT}")
+    duplicates = int(filings["record_id"].duplicated().sum())
+    if duplicates:
+        issues.append(f"{duplicates} duplicate record ids")
+    if (filings["published"] == filings["published"].dt.normalize()).all():
+        issues.append("publication times carry no clock time")
+    early = int((filings["published"].dt.normalize() < filings["trade_date"]).sum())
+    if early:
+        issues.append(f"{early} rows are published before their trade date")
+    originals = filings.drop_duplicates("record_id").set_index("record_id")["published"]
+    corrections = filings[filings["correction"]]
+    original_times = corrections["corrects_record_id"].map(originals)
+    orphans = int(original_times.isna().sum())
+    if orphans:
+        issues.append(f"{orphans} corrections point to no delivered original")
+    not_later = int((corrections["published"] <= original_times).sum())
+    if not_later:
+        issues.append(f"{not_later} corrections are not published after their original")
+    return issues
+
+
+def validate_price_delivery(prices: pd.DataFrame, purchased_instruments: set[str]) -> list[str]:
+    """A price set without delisted shares fails outright: those are the outcomes a survivor sample hides."""
+    missing = [column for column in PRICE_DELIVERY_COLUMNS if column not in prices.columns]
+    if missing:
+        return [f"missing column {column}" for column in missing]
+    issues: list[str] = []
+    absent = len(purchased_instruments - set(prices["isin"]))
+    if absent:
+        issues.append(f"{absent} instruments have no prices")
+    delisted = prices[prices["listing_status"].str.startswith("delisted")]
+    if delisted.empty:
+        issues.append("no delisted instruments, so survivors only")
+    unresolved = int(delisted.groupby("isin")["terminal_value"].max().isna().sum())
+    if unresolved:
+        issues.append(f"{unresolved} delisted instruments lack a terminal value")
+    duplicates = int(prices.duplicated(["isin", "session"]).sum())
+    if duplicates:
+        issues.append(f"{duplicates} duplicate instrument sessions")
+    non_positive = int(((prices["open_raw"] <= 0.0) | (prices["close_raw"] <= 0.0)).sum())
+    if non_positive:
+        issues.append(f"{non_positive} rows with a non-positive raw price")
+    return issues

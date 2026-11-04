@@ -4,6 +4,8 @@
 
 **Oberoende.** Samma författare har gjort hela genomgången. Rangordningen är en bedömning, inte en beräkning.
 
+**Datavägar och reviderat utkast till FI:** se [EDGE_E4_DATA_ACQUISITION.md](EDGE_E4_DATA_ACQUISITION.md).
+
 ## Svaret på huvudfrågan
 | Fråga | Svar |
 |---|---|
