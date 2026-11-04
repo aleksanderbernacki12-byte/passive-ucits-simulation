@@ -242,10 +242,10 @@ def simulate_cash_case(
         start_balance = balance
         hold_days = calendar[(calendar >= entry_day) & (calendar <= exit_day)]
         for mark in hold_days:
-            equity.loc[mark] = start_balance + capital * (total_return(bought, entry_day, mark) if mark in bought.bars.index else 0.0) - capital * cycle / 2.0
+            equity.iloc[int(calendar.searchsorted(mark))] = start_balance + capital * (total_return(bought, entry_day, mark) if mark in bought.bars.index else 0.0) - capital * cycle / 2.0
         equity.iloc[position : int(calendar.searchsorted(entry_day))] = start_balance
         balance = start_balance + capital * (absolute - cycle)
-        equity.loc[exit_day] = balance
+        equity.iloc[int(calendar.searchsorted(exit_day))] = balance
         held_days += len(hold_days)
         rows.append(
             {

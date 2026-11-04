@@ -71,13 +71,13 @@ def _settings(config: dict[str, Any], threshold: float = 0.0, delay: int | None 
 
 def _market_returns(pairs: dict[str, Pair]) -> pd.Series:
     """Equal-weighted price return of the home classes. Skips dividends, which Yahoo may scale wrongly here."""
-    frame = pd.DataFrame({name: home.bars["close"].pct_change() for name, (home, _) in pairs.items()})
+    frame = pd.DataFrame({name: home.bars["close"].astype(float).pct_change() for name, (home, _) in pairs.items()})
     return frame.mean(axis=1, skipna=True)
 
 
 def _market_over(market: pd.Series, entry: pd.Timestamp, exit_day: pd.Timestamp) -> float:
     window = market[(market.index > entry) & (market.index <= exit_day)]
-    return float((1.0 + window).prod() - 1.0)
+    return float(np.prod(1.0 + window.to_numpy(float))) - 1.0
 
 
 def _owner_run(pairs: dict[str, Pair], config: dict[str, Any], scenarios: dict[str, tuple[CostScenario, bool]], capital: float, delay: int | None = None, swapped: bool = False) -> tuple[pd.DataFrame, dict[str, Any]]:
@@ -102,7 +102,7 @@ def _owner_run(pairs: dict[str, Pair], config: dict[str, Any], scenarios: dict[s
             continue
         for scenario_name, (scenario, base_spread) in scenarios.items():
             found[f"cost_{scenario_name}"] = _costs(row, base_spread).owner_cycle(capital, scenario)
-            found[f"net_{scenario_name}"] = found["relative"] - found[f"cost_{scenario_name}"]
+            found[f"net_{scenario_name}"] = found["relative"].to_numpy(float) - _costs(row, base_spread).owner_cycle(capital, scenario)
         rows.append(found)
     frame = pd.concat(rows, ignore_index=True) if rows else pd.DataFrame()
     return frame, {"pair_years": pair_years, "cancelled": cancelled, "thresholds": thresholds}
@@ -114,7 +114,7 @@ def _gates(frame: pd.DataFrame, info: dict[str, Any], delayed: pd.DataFrame, pla
     by_pair = (frame.groupby("pair")["net_Bas"].sum()).sort_values(ascending=False)
     positive = by_pair[by_pair > 0.0]
     best_pair = str(by_pair.index[0])
-    best_episode = int(net.idxmax())
+    best_episode = int(np.argmax(net.to_numpy(float)))
     annual = capital * float(net.sum()) / info["pair_years"]
     numbers = {
         "episodes": float(len(frame)),
@@ -132,7 +132,7 @@ def _gates(frame: pd.DataFrame, info: dict[str, Any], delayed: pd.DataFrame, pla
         "net_base_delay_2": float(delayed["net_Bas"].mean()) if not delayed.empty else float("nan"),
         "largest_pair_share_of_positive": float(positive.iloc[0] / positive.sum()) if len(positive) else 1.0,
         "net_without_best_pair": float(frame.loc[frame["pair"] != best_pair, "net_Bas"].mean()),
-        "net_without_best_episode": float(net.drop(best_episode).mean()),
+        "net_without_best_episode": float(np.delete(net.to_numpy(float), best_episode).mean()),
         "placebo_p95": float(np.percentile(placebo, limits["placebo_percentile"])),
         "placebo_mean": float(placebo.mean()),
         "placebo_share_above_observed": float((placebo >= frame["relative"].mean()).mean()),
@@ -254,7 +254,7 @@ def run_e2_t1(folder: Path, root: Path) -> dict[str, Any]:
             "market": float(cash.episodes["market"].mean()),
             "absolute_minus_market": float((cash.episodes["absolute"] - cash.episodes["market"]).mean()),
             "beta": float(np.polyfit(cash.episodes["market"].to_numpy(float), cash.episodes["absolute"].to_numpy(float), 1)[0]),
-            "market_over_period_buy_and_hold_annualized": float((1.0 + market[market.index >= pd.Timestamp(config["period"]["first_signal"])]).prod() ** (1.0 / cash.years) - 1.0),
+            "market_over_period_buy_and_hold_annualized": float(np.prod(1.0 + market[market.index >= pd.Timestamp(config["period"]["first_signal"])].dropna().to_numpy(float))) ** (1.0 / cash.years) - 1.0,
         }
     usable = {name: float((pair_deviation(home, other, _settings(config)).index >= pd.Timestamp(config["period"]["first_signal"])).sum()) for name, (home, other) in pairs.items()}
     result: dict[str, Any] = {
