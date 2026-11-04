@@ -41,7 +41,7 @@ Händelser från Kanadas skattemyndighets tabell, från 2020, utan koppling till
 | Direkt funna med rätt datum | **13** |
 | Funnen bara under senare symbol | 1: Loyalty Ventures, `LYLTQ`, med ett andra tvådagarsrad och separat `LYLTV` |
 | **Saknas som vanlig aktie** | **1: Victoria's Secret.** Bara `VSCO-W`, 21 juli till 2 augusti 2021 |
-| Serien börjar före utdelningsdagen | 11 av 13, upp till 19 dagar |
+| Serien börjar före utdelningsdagen | 9 av 13, upp till 19 dagar |
 | Försvunna bolag före 2023 i provet | **0, så provet säger inget om kravet på 85 %** |
 
 **Två följder:**
