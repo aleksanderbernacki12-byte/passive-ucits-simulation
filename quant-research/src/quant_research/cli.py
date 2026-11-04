@@ -1,6 +1,7 @@
 """Command line entry point. There is deliberately no command that touches a broker."""
 
 import argparse
+import os
 import json
 from datetime import UTC, datetime
 from pathlib import Path
@@ -9,7 +10,13 @@ from quant_research.data.providers import RiksbankProvider, YahooChartProvider
 from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
 from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
-from quant_research.research_edge_e10 import fetch_e10_ticker_list, run_e10_audit
+from quant_research.research_edge_e10 import (
+    fetch_e10_ticker_list,
+    run_e10_audit,
+    run_e10_gate,
+    run_independent_pilot,
+    run_tiingo_capabilities,
+)
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
@@ -47,6 +54,12 @@ def main() -> None:
     commands.add_parser("fetch-e10-tickers", help="download Tiingo's public ticker list, which holds no prices")
     e10_audit = commands.add_parser("edge-e10-audit", help="audit listing coverage and costs for E10, without returns")
     e10_audit.add_argument("snapshot")
+    e10_gate = commands.add_parser("edge-e10-gate", help="run the frozen E10 coverage gate, which stops before any return")
+    e10_gate.add_argument("ticker_snapshot")
+    e10_pilot = commands.add_parser("edge-e10-pilot", help="check an independent event table against the ticker list")
+    e10_pilot.add_argument("ticker_snapshot")
+    e10_capability = commands.add_parser("edge-e10-capability", help="check Tiingo on control instruments, no events")
+    e10_capability.add_argument("ticker_snapshot")
     commands.add_parser("edge-e8-economics", help="write the E8 break-even table from published coefficients")
     arguments = parser.parse_args()
 
@@ -73,6 +86,14 @@ def main() -> None:
     elif arguments.command == "edge-e10-audit":
         run_e10_audit(root, arguments.snapshot)
         print(root / "reports" / "edge_e10_data_audit.json")
+    elif arguments.command == "edge-e10-gate":
+        print(run_e10_gate(root, arguments.ticker_snapshot, os.environ)["status"])
+    elif arguments.command == "edge-e10-pilot":
+        run_independent_pilot(root, arguments.ticker_snapshot)
+        print(root / "reports" / "edge_e10_independent_pilot.json")
+    elif arguments.command == "edge-e10-capability":
+        folder = data_root / f"E10GATE-{arguments.ticker_snapshot.split('-')[1]}"
+        print(run_tiingo_capabilities(root, folder, os.environ)["answers"])
     elif arguments.command == "edge-e8-economics":
         run_e8_economics(root)
         print(root / "reports" / "edge_e8_economics.md")

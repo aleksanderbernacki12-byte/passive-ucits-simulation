@@ -2,9 +2,11 @@
 
 import hashlib
 import json
+import time
 import tomllib
 import urllib.request
 import zipfile
+from collections.abc import Callable, Mapping
 from datetime import UTC, datetime
 from io import BytesIO
 from pathlib import Path
@@ -12,9 +14,37 @@ from typing import Any
 
 import pandas as pd
 
+from quant_research.edge.e10_sources import (
+    DOCUMENT_SAMPLE,
+    PRICE_CUTOFF,
+    UNIVERSE_END,
+    UNIVERSE_START,
+    SecClient,
+    TiingoBudget,
+    TiingoClient,
+    Transport,
+    assess_capabilities,
+    classify_registration,
+    discontinued_on,
+    distribution_day,
+    document_check,
+    document_sample,
+    document_url,
+    evaluate_gate,
+    event_coverage,
+    filing_url,
+    form_index_url,
+    merge_filing_pages,
+    parse_submissions,
+    resolve_instrument,
+    submissions_url,
+    urllib_transport,
+)
 from quant_research.edge.spinoff import (
     LISTED_EXCHANGES,
+    REGISTRATION_FORMS,
     exits_per_year,
+    parse_form_index,
     parse_ticker_list,
     required_annual_excess,
     trade_cost,
@@ -25,6 +55,9 @@ TICKER_LIST_URL = "https://apimedia.tiingo.com/docs/tiingo/daily/supported_ticke
 OTC_EXCHANGES = ("PINK", "OTCMKTS", "OTCBB", "OTCQB", "OTCQX", "OTCGREY", "EXPM")
 STILL_TRADING_FROM = "2026-01-01"
 SPIN_YEAR_TOLERANCE = 1
+FIRST_INDEX_YEAR = 2014
+LAST_INDEX_YEAR = 2021
+CALENDAR_TICKER = "SPY"
 
 
 def fetch_e10_ticker_list(root: Path) -> Path:
@@ -129,4 +162,217 @@ def run_e10_audit(root: Path, snapshot: str) -> dict[str, Any]:
         },
     }
     (root / "reports" / "edge_e10_data_audit.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
+    return payload
+
+
+def run_independent_pilot(root: Path, snapshot: str) -> dict[str, Any]:
+    """Events from a tax authority's table against the vendor's list. Tickers are from memory, so it proves no coverage."""
+    config = tomllib.loads((root / "config" / "edge_e10.toml").read_text())
+    listing = pd.read_csv(root / "data" / "raw" / snapshot / "supported_tickers.csv", dtype=str, keep_default_na=False)
+    rows = []
+    for event in config["independent"]:
+        day = pd.Timestamp(event["day"])
+        match = resolve_instrument(listing, (event["ticker"],), day)
+        rows.append(
+            {
+                "company": event["company"],
+                "parent": event["parent"],
+                "tax_authority_day": event["day"],
+                "ticker_from_memory": event["ticker"],
+                "found": match is not None,
+                "asset_type": None if match is None else match.asset_type,
+                "exchange": None if match is None else match.exchange,
+                "vendor_start": None if match is None else f"{match.start:%Y-%m-%d}",
+                "start_gap_days": None if match is None else (match.start - day).days,
+                "vendor_end": None if match is None else f"{match.end:%Y-%m-%d}",
+            }
+        )
+    payload = {
+        "snapshot": snapshot,
+        "source": "Canada Revenue Agency, eligible spin-offs, table of approvals from 2020",
+        "note": "A vendor list check, not the frozen gate. No session dates or prices were requested.",
+        "events": len(rows),
+        "found": sum(row["found"] for row in rows),
+        "rows": rows,
+    }
+    (root / "reports" / "edge_e10_independent_pilot.json").write_text(json.dumps(payload, indent=1) + "\n")
+    return payload
+
+
+def run_tiingo_capabilities(
+    root: Path, folder: Path, environment: Mapping[str, str], transport: Transport = urllib_transport
+) -> dict[str, Any]:
+    """Prices are read only for frozen instruments outside the event list, and only the answers are written down."""
+    config = tomllib.loads((root / "config" / "edge_e10.toml").read_text())
+    controls = config["control"]
+    tickers = frozenset(str(control["ticker"]) for control in controls.values())
+    client = TiingoClient(environment, TiingoBudget(folder / "tiingo_budget.json"), tickers, transport)
+    frames = {
+        name: client.control_prices(control["ticker"], pd.Timestamp(control["start"]), pd.Timestamp(control["end"]))
+        for name, control in controls.items()
+    }
+    payload = {"controls": controls, "answers": assess_capabilities(frames)}
+    (root / "reports" / "edge_e10_tiingo_capabilities.json").write_text(json.dumps(payload, indent=1) + "\n")
+    return payload
+
+
+def _cached(path: Path, fetch: Callable[[], str]) -> str:
+    """Every answer is kept, so a run stopped by a limit resumes without asking twice."""
+    if path.exists():
+        return path.read_text()
+    text = fetch()
+    path.write_text(text)
+    return text
+
+
+def _decode(body: bytes) -> str:
+    return body.decode("utf-8", errors="replace")
+
+
+def _event_universe(
+    client: SecClient, cache: Path, first_year: int, last_year: int
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    indexes = []
+    for year in range(first_year, last_year + 1):
+        for quarter in range(1, 5):
+            url = form_index_url(year, quarter)
+            indexes.append(_cached(cache / f"form_{year}_{quarter}.idx", lambda: _decode(client.get(url))))
+    index = parse_form_index("\n".join(indexes))
+    registrations = index[index["form"].isin(REGISTRATION_FORMS)].sort_values("filed")
+    events: list[dict[str, Any]] = []
+    excluded: list[dict[str, Any]] = []
+    for cik, group in registrations.groupby("cik"):
+        cik_text = str(cik)
+        last = group.iloc[-1]
+        registration = _cached(cache / f"reg_{cik_text}.txt", lambda: _decode(client.get(filing_url(str(last["path"])))))
+        decision = classify_registration(registration)
+        summary = {"cik": cik_text, "company": str(last["company"]), "first_filed": f"{group.iloc[0]['filed']:%Y-%m-%d}"}
+        if decision.label != "spin_off":
+            excluded.append({**summary, "label": decision.label, "reason": decision.reason})
+            continue
+        if decision.exchange is None:
+            excluded.append({**summary, "label": "review_no_exchange", "reason": "no listed exchange in the text"})
+            continue
+        company = parse_submissions(
+            json.loads(_cached(cache / f"sub_{cik_text}.json", lambda: _decode(client.get(submissions_url(cik_text)))))
+        )
+        older = [
+            json.loads(_cached(cache / page, lambda: _decode(client.get(f"https://data.sec.gov/submissions/{page}"))))
+            for page in company.older_pages
+        ]
+        company = merge_filing_pages(company, older)
+        reports = company.filings[(company.filings["form"] == "8-K") & (company.filings["filed"] >= group.iloc[0]["filed"])]
+        day = None
+        for report in reports.head(3).itertuples():
+            url = document_url(cik_text, str(report.accession), str(report.document))
+            day = distribution_day(_cached(cache / f"8k_{report.accession}.txt", lambda: _decode(client.get(url))))
+            if day is not None:
+                break
+        if day is None:
+            excluded.append({**summary, "label": "review_no_distribution_day", "reason": "no date in the first 8-K forms"})
+            continue
+        if not UNIVERSE_START <= day <= UNIVERSE_END:
+            excluded.append({**summary, "label": "outside_period", "reason": f"{day:%Y-%m-%d}"})
+            continue
+        events.append(
+            {
+                **summary,
+                "parent": decision.parent,
+                "ratio": decision.ratio,
+                "exchange": decision.exchange,
+                "distribution_day": day,
+                "sec_symbols": [symbol for symbol in (decision.symbol, *company.tickers) if symbol],
+                "former_names": list(company.former_names),
+                "exit_day": discontinued_on(company.filings, day),
+            }
+        )
+    return events, excluded
+
+
+def run_e10_gate(
+    root: Path,
+    ticker_snapshot: str,
+    environment: Mapping[str, str],
+    sec_transport: Transport = urllib_transport,
+    tiingo_transport: Transport = urllib_transport,
+    sleep: Callable[[float], None] = time.sleep,
+) -> dict[str, Any]:
+    """The frozen gate on identifiers and dates. It stops before any return, whatever the outcome."""
+    client = SecClient(environment, sec_transport, sleep=sleep)
+    folder = root / "data" / "raw" / f"E10GATE-{ticker_snapshot.split('-')[1]}"
+    cache = folder / "cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    tiingo = TiingoClient(environment, TiingoBudget(folder / "tiingo_budget.json"), transport=tiingo_transport, sleep=sleep)
+    events, excluded = _event_universe(client, cache, FIRST_INDEX_YEAR, LAST_INDEX_YEAR)
+    listing = pd.read_csv(root / "data" / "raw" / ticker_snapshot / "supported_tickers.csv", dtype=str, keep_default_na=False)
+
+    def calendar_days() -> str:
+        days = tiingo.session_dates(CALENDAR_TICKER, UNIVERSE_START, PRICE_CUTOFF)
+        return json.dumps([] if days is None else [f"{day:%Y-%m-%d}" for day in days])
+
+    calendar = pd.DatetimeIndex(pd.to_datetime(json.loads(_cached(cache / "calendar.json", calendar_days))))
+    rows: list[dict[str, Any]] = []
+    for event in events:
+        day = event["distribution_day"]
+        match = resolve_instrument(listing, tuple(event["sec_symbols"]), day)
+        row = {key: event[key] for key in ("cik", "company", "distribution_day", "exit_day", "sec_symbols", "parent", "ratio")}
+        row.update(ticker=None, vendor_start=None, vendor_end=None, exited=event["exit_day"] is not None)
+        if match is None:
+            rows.append({**row, "priced": False, "exited_priced": False, "reason": "no instrument fits the date"})
+            continue
+        ticker = match.ticker
+
+        def metadata_text(symbol: str = ticker) -> str:
+            return json.dumps(tiingo.metadata(symbol))
+
+        metadata = json.loads(_cached(cache / f"meta_{ticker}_{day:%Y%m%d}.json", metadata_text))
+        start = pd.Timestamp(metadata["startDate"]).tz_localize(None) if metadata and metadata.get("startDate") else None
+        end = pd.Timestamp(metadata["endDate"]).tz_localize(None) if metadata and metadata.get("endDate") else None
+        sessions = None
+        if start is not None and end is not None:
+            first, last = start, end
+
+            def session_text(symbol: str = ticker) -> str:
+                days = tiingo.session_dates(symbol, first, last)
+                return json.dumps([] if days is None else [f"{value:%Y-%m-%d}" for value in days])
+
+            stored = json.loads(_cached(cache / f"days_{ticker}_{day:%Y%m%d}.json", session_text))
+            sessions = pd.DatetimeIndex(pd.to_datetime(stored))
+        coverage = event_coverage(start, end, sessions, calendar, day, event["exit_day"])
+        rows.append({**row, **coverage, "ticker": ticker, "vendor_start": start, "vendor_end": end})
+    frame = pd.DataFrame(rows)
+    checked = document_sample(frame) if len(frame) else frame
+    differences = [
+        {"cik": row["cik"], "company": row["company"], "differences": found}
+        for row in checked.to_dict("records")
+        if (found := document_check(row))
+    ]
+    reviews = sum(row["label"].startswith("review") for row in excluded)
+    result = evaluate_gate(
+        frame.drop(columns=["sec_symbols"]) if len(frame) else frame.assign(priced=[], exited=[], exited_priced=[]),
+        len(checked),
+        len(checked) - len(differences),
+        reviews,
+    )
+    labels = pd.Series([row["label"] for row in excluded], dtype=str).value_counts().to_dict()
+    payload = {
+        "status": result.status,
+        "stopped_before_returns": True,
+        "events": result.coverage.events,
+        "priced_share": round(result.coverage.priced_share, 4),
+        "exited": int(frame["exited"].sum()) if len(frame) else 0,
+        "exited_priced_share": round(result.coverage.exited_priced_share, 4),
+        "documents_checked": result.documents_checked,
+        "documents_required": DOCUMENT_SAMPLE,
+        "documents_matched": result.documents_matched,
+        "unresolved_for_review": result.unresolved_events,
+        "excluded_by_label": {str(key): int(value) for key, value in labels.items()},
+        "document_differences": differences,
+        "unpriced_reasons": pd.Series(
+            [row["reason"] for row in rows if not row["priced"]], dtype=str
+        ).value_counts().to_dict(),
+    }
+    (folder / "cache" / "events.json").write_text(frame.to_json(orient="records", date_format="iso"))
+    (folder / "cache" / "excluded.json").write_text(json.dumps(excluded, indent=1))
+    (root / "reports" / "edge_e10_gate.json").write_text(json.dumps(payload, indent=1) + "\n")
     return payload

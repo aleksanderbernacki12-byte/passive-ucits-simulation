@@ -4,3 +4,5 @@ data/raw/**/*.csv
 .mypy_cache/
 .pytest_cache/
 __pycache__/
+data/raw/E10GATE-*/cache/
+data/raw/E10GATE-*/tiingo_budget.json

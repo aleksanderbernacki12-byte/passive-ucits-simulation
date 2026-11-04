@@ -87,3 +87,95 @@ spin_year = 2011
 company = "Marathon Petroleum"
 ticker = "MPC"
 spin_year = 2011
+
+# Capability check only. None of these may be an E10 event. Fixed before any credential exists.
+[control.split]
+ticker = "AAPL"
+start = "2020-08-20"
+end = "2020-09-10"
+[control.spin_parent]
+ticker = "HPQ"
+start = "2015-10-20"
+end = "2015-11-20"
+[control.delisted]
+ticker = "WFM"
+start = "2017-08-01"
+end = "2017-08-31"
+
+# Canada Revenue Agency table of approvals from 2020, read 2026-11-04. Tickers are from memory.
+# Left out: VMware (already listed), EchoStar BSS (no listing), Alcon and the Swedish companies (foreign).
+[[independent]]
+company = "Kyndryl"
+parent = "IBM"
+day = "2021-11-03"
+ticker = "KD"
+[[independent]]
+company = "Loyalty Ventures"
+parent = "Alliance Data"
+day = "2021-11-05"
+ticker = "LYLT"
+[[independent]]
+company = "N-able"
+parent = "SolarWinds"
+day = "2021-07-19"
+ticker = "NABL"
+[[independent]]
+company = "Victoria's Secret"
+parent = "L Brands"
+day = "2021-08-02"
+ticker = "VSCO"
+[[independent]]
+company = "GXO Logistics"
+parent = "XPO"
+day = "2021-08-02"
+ticker = "GXO"
+[[independent]]
+company = "DT Midstream"
+parent = "DTE Energy"
+day = "2021-07-01"
+ticker = "DTM"
+[[independent]]
+company = "Organon"
+parent = "Merck"
+day = "2021-06-02"
+ticker = "OGN"
+[[independent]]
+company = "Viatris"
+parent = "Pfizer"
+day = "2020-11-16"
+ticker = "VTRS"
+[[independent]]
+company = "Concentrix"
+parent = "SYNNEX"
+day = "2020-12-01"
+ticker = "CNXC"
+[[independent]]
+company = "Vontier"
+parent = "Fortive"
+day = "2020-10-09"
+ticker = "VNT"
+[[independent]]
+company = "Arconic Corporation"
+parent = "Howmet"
+day = "2020-04-01"
+ticker = "ARNC"
+[[independent]]
+company = "American Outdoor Brands"
+parent = "Smith & Wesson"
+day = "2020-08-24"
+ticker = "AOUT"
+[[independent]]
+company = "Otis"
+parent = "United Technologies"
+day = "2020-04-03"
+ticker = "OTIS"
+[[independent]]
+company = "Carrier"
+parent = "United Technologies"
+day = "2020-04-03"
+ticker = "CARR"
+[[independent]]
+company = "Cerence"
+parent = "Nuance"
+day = "2019-10-01"
+ticker = "CRNC"
