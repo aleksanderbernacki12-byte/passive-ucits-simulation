@@ -1,0 +1,695 @@
+{
+  "hypothesis": "E2",
+  "snapshot": "E2GATE-20261103T235936",
+  "decision": "GO",
+  "optimistic_passes": true,
+  "base_passes": true,
+  "summary": {
+    "Bast, courtagefritt|50000": {
+      "episodes_per_year": 55.0,
+      "annual_profit": 13743.554111390478,
+      "annual_return": 0.2748710822278096,
+      "passes": true
+    },
+    "Bast, courtagefritt|100000": {
+      "episodes_per_year": 55.0,
+      "annual_profit": 27487.108222780957,
+      "annual_return": 0.2748710822278096,
+      "passes": true
+    },
+    "Optimistisk|50000": {
+      "episodes_per_year": 36.142857142857146,
+      "annual_profit": 11391.554111390476,
+      "annual_return": 0.22783108222780954,
+      "passes": true
+    },
+    "Optimistisk|100000": {
+      "episodes_per_year": 44.57142857142857,
+      "annual_profit": 25087.108222780953,
+      "annual_return": 0.2508710822278095,
+      "passes": true
+    },
+    "Bas|50000": {
+      "episodes_per_year": 10.714285714285714,
+      "annual_profit": 5354.401627923478,
+      "annual_return": 0.10708803255846956,
+      "passes": true
+    },
+    "Bas|100000": {
+      "episodes_per_year": 14.285714285714286,
+      "annual_profit": 12706.560059816855,
+      "annual_return": 0.12706560059816854,
+      "passes": true
+    },
+    "Stress|50000": {
+      "episodes_per_year": 2.7142857142857144,
+      "annual_profit": 1259.7809535971453,
+      "annual_return": 0.025195619071942905,
+      "passes": false
+    },
+    "Stress|100000": {
+      "episodes_per_year": 3.4285714285714284,
+      "annual_profit": 3034.4934891157727,
+      "annual_return": 0.030344934891157728,
+      "passes": false
+    }
+  },
+  "pairs": {
+    "ERIC": {
+      "days": 1032,
+      "share_of_trading_days": 0.5866969869243889,
+      "level_median": -0.029055890283654406,
+      "quantiles": {
+        "p50": 0.012962500069646412,
+        "p90": 0.04446313629078229,
+        "p95": 0.0629567857771128,
+        "p99": 0.11320454799517804
+      },
+      "ohlc_full_spread": [
+        0.009584088174818949,
+        0.007402828473372723
+      ],
+      "quote_half_spread": [
+        0.0036764705882352806,
+        0.00046685340802991843
+      ],
+      "turnover": [
+        1722614.0,
+        651792024.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.004143323996265199,
+          "round_trip": 0.008286647992530398,
+          "entry_exit_from_cash": 0.0009337068160598369,
+          "required_deviation": 0.016573295985060795,
+          "episodes": 59,
+          "break_even_closure_at_p95": 0.13162438155384532,
+          "break_even_closure_at_p99": 0.07320066321790683
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.004143323996265199,
+          "round_trip": 0.008286647992530398,
+          "entry_exit_from_cash": 0.0009337068160598369,
+          "required_deviation": 0.016573295985060795,
+          "episodes": 59,
+          "break_even_closure_at_p95": 0.13162438155384532,
+          "break_even_closure_at_p99": 0.07320066321790683
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.0061033239962652,
+          "round_trip": 0.0122066479925304,
+          "entry_exit_from_cash": 0.0028937068160598367,
+          "required_deviation": 0.0244132959850608,
+          "episodes": 42,
+          "break_even_closure_at_p95": 0.19388931378653676,
+          "break_even_closure_at_p99": 0.10782824726309002
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.005143323996265199,
+          "round_trip": 0.010286647992530398,
+          "entry_exit_from_cash": 0.0019337068160598368,
+          "required_deviation": 0.020573295985060795,
+          "episodes": 49,
+          "break_even_closure_at_p95": 0.163392204121545,
+          "break_even_closure_at_p99": 0.09086779793483703
+        },
+        "Bas|50000": {
+          "single_switch": 0.013596915986509348,
+          "round_trip": 0.027193831973018695,
+          "entry_exit_from_cash": 0.011294206199351745,
+          "required_deviation": 0.05438766394603739,
+          "episodes": 8,
+          "break_even_closure_at_p95": 0.43194441452734855,
+          "break_even_closure_at_p99": 0.2402185464684424
+        },
+        "Bas|100000": {
+          "single_switch": 0.01277339437075508,
+          "round_trip": 0.02554678874151016,
+          "entry_exit_from_cash": 0.009968624635245992,
+          "required_deviation": 0.05109357748302032,
+          "episodes": 8,
+          "break_even_closure_at_p95": 0.4057829259574016,
+          "break_even_closure_at_p99": 0.22566927914060775
+        },
+        "Stress|50000": {
+          "single_switch": 0.024433831973018696,
+          "round_trip": 0.04886766394603739,
+          "entry_exit_from_cash": 0.01982841239870349,
+          "required_deviation": 0.09773532789207479,
+          "episodes": 2,
+          "break_even_closure_at_p95": 0.776209638767846,
+          "break_even_closure_at_p99": 0.4316758011181575
+        },
+        "Stress|100000": {
+          "single_switch": 0.02416678874151016,
+          "round_trip": 0.04833357748302032,
+          "entry_exit_from_cash": 0.018557249270491984,
+          "required_deviation": 0.09666715496604064,
+          "episodes": 3,
+          "break_even_closure_at_p95": 0.7677262567713776,
+          "break_even_closure_at_p99": 0.4269579123718518
+        }
+      }
+    },
+    "INDU": {
+      "days": 1737,
+      "share_of_trading_days": 0.9874928936895964,
+      "level_median": 0.05781868086863606,
+      "quantiles": {
+        "p50": 0.013532318689714475,
+        "p90": 0.03672517927012061,
+        "p95": 0.044663287293108325,
+        "p99": 0.07463117349759503
+      },
+      "ohlc_full_spread": [
+        0.004437787916648,
+        0.0034375515187835015
+      ],
+      "quote_half_spread": [
+        0.0009514747859181732,
+        0.00019102196752630895
+      ],
+      "turnover": [
+        48610671.0,
+        135609811.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.0011424967534444822,
+          "round_trip": 0.0022849935068889643,
+          "entry_exit_from_cash": 0.0003820439350526179,
+          "required_deviation": 0.004569987013777929,
+          "episodes": 84,
+          "break_even_closure_at_p95": 0.05116044172685752,
+          "break_even_closure_at_p99": 0.030617145621629514
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.0011424967534444822,
+          "round_trip": 0.0022849935068889643,
+          "entry_exit_from_cash": 0.0003820439350526179,
+          "required_deviation": 0.004569987013777929,
+          "episodes": 84,
+          "break_even_closure_at_p95": 0.05116044172685752,
+          "break_even_closure_at_p99": 0.030617145621629514
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.0031024967534444823,
+          "round_trip": 0.006204993506888965,
+          "entry_exit_from_cash": 0.002342043935052618,
+          "required_deviation": 0.01240998701377793,
+          "episodes": 77,
+          "break_even_closure_at_p95": 0.13892827606190136,
+          "break_even_closure_at_p99": 0.08314211362479673
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.0021424967534444824,
+          "round_trip": 0.004284993506888965,
+          "entry_exit_from_cash": 0.001382043935052618,
+          "required_deviation": 0.00856998701377793,
+          "episodes": 84,
+          "break_even_closure_at_p95": 0.0959399490406554,
+          "break_even_closure_at_p99": 0.05741559868446994
+        },
+        "Bas|50000": {
+          "single_switch": 0.008082218596938176,
+          "round_trip": 0.016164437193876353,
+          "entry_exit_from_cash": 0.007485576864034972,
+          "required_deviation": 0.032328874387752705,
+          "episodes": 19,
+          "break_even_closure_at_p95": 0.3619177667733063,
+          "break_even_closure_at_p99": 0.21659095571366363
+        },
+        "Bas|100000": {
+          "single_switch": 0.00686150395810748,
+          "round_trip": 0.01372300791621496,
+          "entry_exit_from_cash": 0.006224880868345324,
+          "required_deviation": 0.02744601583242992,
+          "episodes": 31,
+          "break_even_closure_at_p95": 0.307254766675727,
+          "break_even_closure_at_p99": 0.18387769176183705
+        },
+        "Stress|50000": {
+          "single_switch": 0.013404437193876354,
+          "round_trip": 0.02680887438775271,
+          "entry_exit_from_cash": 0.012211153728069944,
+          "required_deviation": 0.05361774877550542,
+          "episodes": 5,
+          "break_even_closure_at_p95": 0.6002440933605305,
+          "break_even_closure_at_p99": 0.35921818097388775
+        },
+        "Stress|100000": {
+          "single_switch": 0.01234300791621496,
+          "round_trip": 0.02468601583242992,
+          "entry_exit_from_cash": 0.011069761736690649,
+          "required_deviation": 0.04937203166485984,
+          "episodes": 8,
+          "break_even_closure_at_p95": 0.5527138132584128,
+          "break_even_closure_at_p99": 0.3307735182969543
+        }
+      }
+    },
+    "INVE": {
+      "days": 1534,
+      "share_of_trading_days": 0.8720864127345083,
+      "level_median": -0.023083657207393027,
+      "quantiles": {
+        "p50": 0.004097390383566452,
+        "p90": 0.011406790929457405,
+        "p95": 0.014235200694285091,
+        "p99": 0.022381332277992265
+      },
+      "ohlc_full_spread": [
+        0.003233516388771202,
+        0.0027958229594344376
+      ],
+      "quote_half_spread": [
+        0.0008330358205402697,
+        0.0003505082369435814
+      ],
+      "turnover": [
+        107211860.0,
+        1062898336.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.0011835440574838511,
+          "round_trip": 0.0023670881149677023,
+          "entry_exit_from_cash": 0.0007010164738871629,
+          "required_deviation": 0.004734176229935405,
+          "episodes": 68,
+          "break_even_closure_at_p95": 0.16628414068780928,
+          "break_even_closure_at_p99": 0.105761716307446
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.0011835440574838511,
+          "round_trip": 0.0023670881149677023,
+          "entry_exit_from_cash": 0.0007010164738871629,
+          "required_deviation": 0.004734176229935405,
+          "episodes": 68,
+          "break_even_closure_at_p95": 0.16628414068780928,
+          "break_even_closure_at_p99": 0.105761716307446
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.003143544057483851,
+          "round_trip": 0.006287088114967702,
+          "entry_exit_from_cash": 0.0026610164738871626,
+          "required_deviation": 0.012574176229935403,
+          "episodes": 21,
+          "break_even_closure_at_p95": 0.4416578487363186,
+          "break_even_closure_at_p99": 0.2809076795285258
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.002183544057483851,
+          "round_trip": 0.004367088114967702,
+          "entry_exit_from_cash": 0.0017010164738871629,
+          "required_deviation": 0.008734176229935404,
+          "episodes": 40,
+          "break_even_closure_at_p95": 0.30678093050847727,
+          "break_even_closure_at_p99": 0.19512190162432347
+        },
+        "Bas|50000": {
+          "single_switch": 0.006988075978542553,
+          "round_trip": 0.013976151957085107,
+          "entry_exit_from_cash": 0.006658702827265927,
+          "required_deviation": 0.027952303914170213,
+          "episodes": 1,
+          "break_even_closure_at_p95": 0.9818022420081521,
+          "break_even_closure_at_p99": 0.6244557644509824
+        },
+        "Bas|100000": {
+          "single_switch": 0.005696471764137413,
+          "round_trip": 0.011392943528274826,
+          "entry_exit_from_cash": 0.0053213170638168805,
+          "required_deviation": 0.02278588705654965,
+          "episodes": 3,
+          "break_even_closure_at_p95": 0.8003359961653841,
+          "break_even_closure_at_p99": 0.509037772495679
+        },
+        "Stress|50000": {
+          "single_switch": 0.011216151957085106,
+          "round_trip": 0.022432303914170212,
+          "entry_exit_from_cash": 0.010557405654531851,
+          "required_deviation": 0.044864607828340425,
+          "episodes": 0,
+          "break_even_closure_at_p95": 1.5758333441112604,
+          "break_even_closure_at_p99": 1.002277417427383
+        },
+        "Stress|100000": {
+          "single_switch": 0.010012943528274827,
+          "round_trip": 0.020025887056549653,
+          "entry_exit_from_cash": 0.009262634127633762,
+          "required_deviation": 0.040051774113099306,
+          "episodes": 1,
+          "break_even_closure_at_p95": 1.4067864223782465,
+          "break_even_closure_at_p99": 0.8947584892540673
+        }
+      }
+    },
+    "SEB": {
+      "days": 1540,
+      "share_of_trading_days": 0.8754974417282547,
+      "level_median": 0.01422486853221816,
+      "quantiles": {
+        "p50": 0.021631241707227224,
+        "p90": 0.05909338699675132,
+        "p95": 0.07003309671810454,
+        "p99": 0.08710662858251574
+      },
+      "ohlc_full_spread": [
+        0.004819370110768381,
+        0.006241472938697301
+      ],
+      "quote_half_spread": [
+        0.0004784688995215039,
+        0.002331002331002331
+      ],
+      "turnover": [
+        519837358.0,
+        5576653.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.002809471230523835,
+          "round_trip": 0.00561894246104767,
+          "entry_exit_from_cash": 0.004662004662004662,
+          "required_deviation": 0.01123788492209534,
+          "episodes": 79,
+          "break_even_closure_at_p95": 0.08023267175611119,
+          "break_even_closure_at_p99": 0.06450648535575992
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.002809471230523835,
+          "round_trip": 0.00561894246104767,
+          "entry_exit_from_cash": 0.004662004662004662,
+          "required_deviation": 0.01123788492209534,
+          "episodes": 79,
+          "break_even_closure_at_p95": 0.08023267175611119,
+          "break_even_closure_at_p99": 0.06450648535575992
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.004769471230523835,
+          "round_trip": 0.00953894246104767,
+          "entry_exit_from_cash": 0.006622004662004662,
+          "required_deviation": 0.01907788492209534,
+          "episodes": 70,
+          "break_even_closure_at_p95": 0.13620620689448565,
+          "break_even_closure_at_p99": 0.10950880106686108
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.003809471230523835,
+          "round_trip": 0.00761894246104767,
+          "entry_exit_from_cash": 0.005662004662004662,
+          "required_deviation": 0.01523788492209534,
+          "episodes": 76,
+          "break_even_closure_at_p95": 0.10879059784711856,
+          "break_even_closure_at_p99": 0.087466850514485
+        },
+        "Bas|50000": {
+          "single_switch": 0.010074141890044729,
+          "round_trip": 0.020148283780089458,
+          "entry_exit_from_cash": 0.01142180356012749,
+          "required_deviation": 0.040296567560178916,
+          "episodes": 39,
+          "break_even_closure_at_p95": 0.2876965995262186,
+          "break_even_closure_at_p99": 0.23130597645623577
+        },
+        "Bas|100000": {
+          "single_switch": 0.00901876949446491,
+          "round_trip": 0.01803753898892982,
+          "entry_exit_from_cash": 0.010630123766577682,
+          "required_deviation": 0.03607507797785964,
+          "episodes": 46,
+          "break_even_closure_at_p95": 0.25755735265476076,
+          "break_even_closure_at_p99": 0.20707424087528467
+        },
+        "Stress|50000": {
+          "single_switch": 0.01738828378008946,
+          "round_trip": 0.03477656756017892,
+          "entry_exit_from_cash": 0.020083607120254983,
+          "required_deviation": 0.06955313512035784,
+          "episodes": 12,
+          "break_even_closure_at_p95": 0.49657332304125695,
+          "break_even_closure_at_p99": 0.39924134507439035
+        },
+        "Stress|100000": {
+          "single_switch": 0.01665753898892982,
+          "round_trip": 0.03331507797785964,
+          "entry_exit_from_cash": 0.01988024753315536,
+          "required_deviation": 0.06663015595571928,
+          "episodes": 12,
+          "break_even_closure_at_p95": 0.47570476730393135,
+          "break_even_closure_at_p99": 0.3824631778315287
+        }
+      }
+    },
+    "SKF": {
+      "days": 930,
+      "share_of_trading_days": 0.5287094940306992,
+      "level_median": 0.0,
+      "quantiles": {
+        "p50": 0.002424879912440822,
+        "p90": 0.00713417177762517,
+        "p95": 0.009519144823976953,
+        "p99": 0.017990035430637312
+      },
+      "ohlc_full_spread": [
+        0.009699300324117364,
+        0.006722562638880313
+      ],
+      "quote_half_spread": [
+        0.0018181818181818182,
+        0.0001819836214741087
+      ],
+      "turnover": [
+        1858233.0,
+        298849384.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.002000165439655927,
+          "round_trip": 0.004000330879311854,
+          "entry_exit_from_cash": 0.0003639672429482174,
+          "required_deviation": 0.008000661758623708,
+          "episodes": 38,
+          "break_even_closure_at_p95": 0.42024057342165505,
+          "break_even_closure_at_p99": 0.22236370210251102
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.002000165439655927,
+          "round_trip": 0.004000330879311854,
+          "entry_exit_from_cash": 0.0003639672429482174,
+          "required_deviation": 0.008000661758623708,
+          "episodes": 38,
+          "break_even_closure_at_p95": 0.42024057342165505,
+          "break_even_closure_at_p99": 0.22236370210251102
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.003960165439655927,
+          "round_trip": 0.007920330879311854,
+          "entry_exit_from_cash": 0.0023239672429482172,
+          "required_deviation": 0.015840661758623708,
+          "episodes": 11,
+          "break_even_closure_at_p95": 0.8320422712092809,
+          "break_even_closure_at_p99": 0.44026210564451734
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.003000165439655927,
+          "round_trip": 0.006000330879311854,
+          "entry_exit_from_cash": 0.0013639672429482173,
+          "required_deviation": 0.012000661758623708,
+          "episodes": 19,
+          "break_even_closure_at_p95": 0.6303434804561581,
+          "break_even_closure_at_p99": 0.3335363569708816
+        },
+        "Bas|50000": {
+          "single_switch": 0.013298200234318262,
+          "round_trip": 0.026596400468636525,
+          "entry_exit_from_cash": 0.010676584237564653,
+          "required_deviation": 0.05319280093727305,
+          "episodes": 0,
+          "break_even_closure_at_p95": 2.7939905275571757,
+          "break_even_closure_at_p99": 1.4783962250203486
+        },
+        "Bas|100000": {
+          "single_switch": 0.012467972952650086,
+          "round_trip": 0.024935945905300173,
+          "entry_exit_from_cash": 0.009376950615133012,
+          "required_deviation": 0.049871891810600345,
+          "episodes": 0,
+          "break_even_closure_at_p95": 2.619557362179339,
+          "break_even_closure_at_p99": 1.386097653973147
+        },
+        "Stress|50000": {
+          "single_switch": 0.02383640046863652,
+          "round_trip": 0.04767280093727304,
+          "entry_exit_from_cash": 0.0185931684751293,
+          "required_deviation": 0.09534560187454608,
+          "episodes": 0,
+          "break_even_closure_at_p95": 5.008097031699122,
+          "break_even_closure_at_p99": 2.649955922603994
+        },
+        "Stress|100000": {
+          "single_switch": 0.023555945905300173,
+          "round_trip": 0.04711189181060035,
+          "entry_exit_from_cash": 0.017373901230266026,
+          "required_deviation": 0.0942237836212007,
+          "episodes": 0,
+          "break_even_closure_at_p95": 4.949172712651063,
+          "break_even_closure_at_p99": 2.6187770442279428
+        }
+      }
+    },
+    "VOLV": {
+      "days": 1736,
+      "share_of_trading_days": 0.9869243888573053,
+      "level_median": 0.0,
+      "quantiles": {
+        "p50": 0.003895320821594901,
+        "p90": 0.024558836014217843,
+        "p95": 0.029315234853537393,
+        "p99": 0.03496380027048487
+      },
+      "ohlc_full_spread": [
+        0.004146918514797372,
+        0.003402279155819641
+      ],
+      "quote_half_spread": [
+        0.0006476683937823466,
+        0.0006489292667098917
+      ],
+      "turnover": [
+        8034093.0,
+        728316286.0
+      ],
+      "costs": {
+        "Bast, courtagefritt|50000": {
+          "single_switch": 0.0012965976604922382,
+          "round_trip": 0.0025931953209844764,
+          "entry_exit_from_cash": 0.0012978585334197834,
+          "required_deviation": 0.005186390641968953,
+          "episodes": 57,
+          "break_even_closure_at_p95": 0.08845896456025022,
+          "break_even_closure_at_p99": 0.07416800522034657
+        },
+        "Bast, courtagefritt|100000": {
+          "single_switch": 0.0012965976604922382,
+          "round_trip": 0.0025931953209844764,
+          "entry_exit_from_cash": 0.0012978585334197834,
+          "required_deviation": 0.005186390641968953,
+          "episodes": 57,
+          "break_even_closure_at_p95": 0.08845896456025022,
+          "break_even_closure_at_p99": 0.07416800522034657
+        },
+        "Optimistisk|50000": {
+          "single_switch": 0.003256597660492238,
+          "round_trip": 0.006513195320984476,
+          "entry_exit_from_cash": 0.0032578585334197834,
+          "required_deviation": 0.013026390641968952,
+          "episodes": 32,
+          "break_even_closure_at_p95": 0.2221778318858853,
+          "break_even_closure_at_p99": 0.1862839642887067
+        },
+        "Optimistisk|100000": {
+          "single_switch": 0.002296597660492238,
+          "round_trip": 0.004593195320984476,
+          "entry_exit_from_cash": 0.0022978585334197834,
+          "required_deviation": 0.009186390641968953,
+          "episodes": 44,
+          "break_even_closure_at_p95": 0.15668287646108445,
+          "break_even_closure_at_p99": 0.13137002515318336
+        },
+        "Bas|50000": {
+          "single_switch": 0.008188408651191005,
+          "round_trip": 0.01637681730238201,
+          "entry_exit_from_cash": 0.007286563450073993,
+          "required_deviation": 0.03275363460476402,
+          "episodes": 8,
+          "break_even_closure_at_p95": 0.5586452704268839,
+          "break_even_closure_at_p99": 0.46839351488364117
+        },
+        "Bas|100000": {
+          "single_switch": 0.007079225544142193,
+          "round_trip": 0.014158451088284386,
+          "entry_exit_from_cash": 0.005958043690344114,
+          "required_deviation": 0.02831690217656877,
+          "episodes": 12,
+          "break_even_closure_at_p95": 0.4829724598496922,
+          "break_even_closure_at_p99": 0.40494600068506914
+        },
+        "Stress|50000": {
+          "single_switch": 0.013616817302382012,
+          "round_trip": 0.027233634604764023,
+          "entry_exit_from_cash": 0.011813126900147986,
+          "required_deviation": 0.054467269209528046,
+          "episodes": 0,
+          "break_even_closure_at_p95": 0.9289925440074656,
+          "break_even_closure_at_p99": 0.7789094547526528
+        },
+        "Stress|100000": {
+          "single_switch": 0.012778451088284386,
+          "round_trip": 0.025556902176568773,
+          "entry_exit_from_cash": 0.010536087380688229,
+          "required_deviation": 0.051113804353137546,
+          "episodes": 0,
+          "break_even_closure_at_p95": 0.8717959212762332,
+          "break_even_closure_at_p99": 0.7309532138628235
+        }
+      }
+    }
+  },
+  "not_measured": {
+    "ATCO": "too few usable days in 2010-2016",
+    "ELUX": "no current quote in both classes",
+    "EPI": "too few usable days in 2010-2016",
+    "ESSITY": "too few usable days in 2010-2016",
+    "HOLM": "thin class turned over SEK 632,808 in the snapshot",
+    "HUSQ": "thin class turned over SEK 100,483 in the snapshot",
+    "KINV": "too few usable days in 2010-2016",
+    "NCC": "too few usable days in 2010-2016",
+    "SCA": "too few usable days in 2010-2016",
+    "SSAB": "too few usable days in 2010-2016",
+    "SHB": "too few usable days in 2010-2016",
+    "SVOL": "no current quote in both classes",
+    "SWEC": "thin class turned over SEK 133,510 in the snapshot",
+    "TEL2": "no current quote in both classes",
+    "MTG": "no current quote in both classes",
+    "RATO": "no current quote in both classes",
+    "BONAV": "no current quote in both classes",
+    "ACRI": "no current quote in both classes",
+    "CAT": "no current quote in both classes",
+    "HAKI": "no current quote in both classes",
+    "MSON": "no current quote in both classes",
+    "SAGA": "thin class turned over SEK 171,823 in the snapshot",
+    "VPLAY": "no current quote in both classes",
+    "STAR": "no current quote in both classes"
+  },
+  "order_sizes": {
+    "10000": {
+      "plan": "Nordnet Mini",
+      "courtage_round_trip": 0.01,
+      "liquid_pair_round_trip": 0.0112
+    },
+    "25000": {
+      "plan": "Nordnet Liten",
+      "courtage_round_trip": 0.00624,
+      "liquid_pair_round_trip": 0.0074399999999999996
+    },
+    "50000": {
+      "plan": "Nordnet Mellan",
+      "courtage_round_trip": 0.00552,
+      "liquid_pair_round_trip": 0.006719999999999999
+    },
+    "100000": {
+      "plan": "Nordnet Mellan",
+      "courtage_round_trip": 0.00276,
+      "liquid_pair_round_trip": 0.00396
+    },
+    "200000": {
+      "plan": "Nordnet Fast",
+      "courtage_round_trip": 0.00198,
+      "liquid_pair_round_trip": 0.0031799999999999997
+    }
+  },
+  "missing": "EPI-A.ST: HTTP Error 400: Bad Request; EPI-B.ST: HTTP Error 400: Bad Request; ESSITY-A.ST: HTTP Error 400: Bad Request; ESSITY-B.ST: HTTP Error 400: Bad Request; ACRI-B.ST: HTTP Error 400: Bad Request; VPLAY-A.ST: HTTP Error 400: Bad Request; VPLAY-B.ST: HTTP Error 400: Bad Request"
+}

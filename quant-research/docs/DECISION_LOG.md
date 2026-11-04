@@ -75,3 +75,14 @@ Den låsta planen finns i commit `40203da`, före körningen.
 
 ## Edge Discovery, 2026-11-04
 Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.md](EDGE_DISCOVERY_DECISIONS.md). A och B ändras inte.
+
+## E2-spärr och datagenomgång, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| Spärrens kriterier | Låsta i `7e2b807` före A/B-kurser |
+| Period för gapmått | Bara 2010–2016, så 2017–2022 är osedd för ett test |
+| Spreadar | En ögonblicksbild från Nasdaqs lista 2026-11-04. Bara spread och omsättning sparas. Kostnadsdata, inte signal. Gäller perioden efter 2023, och används inte för att välja signal |
+| Utfall | **GO enligt låst regel.** Regeln räknade varje månad som ett tillfälle. Ändras inte i efterhand, men en granskning visar 378–981 kr per år per separat tillfälle |
+| Köp av data | Inget. Se [leverantörsgenomgången](DATA_PROVIDER_DUE_DILIGENCE.md) |
+| Nästa experiment | E2-T1 på 2017–2022, se [beslutet](EDGE_NEXT_EXPERIMENT_DECISION.md). Inte körd, väntar på användarens godkännande |
+| E3 | Datablockerad: Yahoo har fondkurser först från mars 2022 |

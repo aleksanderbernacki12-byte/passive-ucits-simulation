@@ -1,0 +1,385 @@
+{
+  "snapshot_id": "E2GATE-20261103T235936",
+  "retrieved_at": "2026-11-03T23:59:36.680472+00:00",
+  "instruments": {
+    "ATCO-A.ST": {
+      "ticker": "ATCO-A.ST",
+      "currency": "SEK"
+    },
+    "ATCO-B.ST": {
+      "ticker": "ATCO-B.ST",
+      "currency": "SEK"
+    },
+    "ELUX-A.ST": {
+      "ticker": "ELUX-A.ST",
+      "currency": "SEK"
+    },
+    "ELUX-B.ST": {
+      "ticker": "ELUX-B.ST",
+      "currency": "SEK"
+    },
+    "ERIC-A.ST": {
+      "ticker": "ERIC-A.ST",
+      "currency": "SEK"
+    },
+    "ERIC-B.ST": {
+      "ticker": "ERIC-B.ST",
+      "currency": "SEK"
+    },
+    "HOLM-A.ST": {
+      "ticker": "HOLM-A.ST",
+      "currency": "SEK"
+    },
+    "HOLM-B.ST": {
+      "ticker": "HOLM-B.ST",
+      "currency": "SEK"
+    },
+    "HUSQ-A.ST": {
+      "ticker": "HUSQ-A.ST",
+      "currency": "SEK"
+    },
+    "HUSQ-B.ST": {
+      "ticker": "HUSQ-B.ST",
+      "currency": "SEK"
+    },
+    "INDU-A.ST": {
+      "ticker": "INDU-A.ST",
+      "currency": "SEK"
+    },
+    "INDU-C.ST": {
+      "ticker": "INDU-C.ST",
+      "currency": "SEK"
+    },
+    "INVE-A.ST": {
+      "ticker": "INVE-A.ST",
+      "currency": "SEK"
+    },
+    "INVE-B.ST": {
+      "ticker": "INVE-B.ST",
+      "currency": "SEK"
+    },
+    "KINV-A.ST": {
+      "ticker": "KINV-A.ST",
+      "currency": "SEK"
+    },
+    "KINV-B.ST": {
+      "ticker": "KINV-B.ST",
+      "currency": "SEK"
+    },
+    "NCC-A.ST": {
+      "ticker": "NCC-A.ST",
+      "currency": "SEK"
+    },
+    "NCC-B.ST": {
+      "ticker": "NCC-B.ST",
+      "currency": "SEK"
+    },
+    "SCA-A.ST": {
+      "ticker": "SCA-A.ST",
+      "currency": "SEK"
+    },
+    "SCA-B.ST": {
+      "ticker": "SCA-B.ST",
+      "currency": "SEK"
+    },
+    "SEB-A.ST": {
+      "ticker": "SEB-A.ST",
+      "currency": "SEK"
+    },
+    "SEB-C.ST": {
+      "ticker": "SEB-C.ST",
+      "currency": "SEK"
+    },
+    "SKF-A.ST": {
+      "ticker": "SKF-A.ST",
+      "currency": "SEK"
+    },
+    "SKF-B.ST": {
+      "ticker": "SKF-B.ST",
+      "currency": "SEK"
+    },
+    "SSAB-A.ST": {
+      "ticker": "SSAB-A.ST",
+      "currency": "SEK"
+    },
+    "SSAB-B.ST": {
+      "ticker": "SSAB-B.ST",
+      "currency": "SEK"
+    },
+    "SHB-A.ST": {
+      "ticker": "SHB-A.ST",
+      "currency": "SEK"
+    },
+    "SHB-B.ST": {
+      "ticker": "SHB-B.ST",
+      "currency": "SEK"
+    },
+    "SVOL-A.ST": {
+      "ticker": "SVOL-A.ST",
+      "currency": "SEK"
+    },
+    "SVOL-B.ST": {
+      "ticker": "SVOL-B.ST",
+      "currency": "SEK"
+    },
+    "SWEC-A.ST": {
+      "ticker": "SWEC-A.ST",
+      "currency": "SEK"
+    },
+    "SWEC-B.ST": {
+      "ticker": "SWEC-B.ST",
+      "currency": "SEK"
+    },
+    "TEL2-A.ST": {
+      "ticker": "TEL2-A.ST",
+      "currency": "SEK"
+    },
+    "TEL2-B.ST": {
+      "ticker": "TEL2-B.ST",
+      "currency": "SEK"
+    },
+    "VOLV-A.ST": {
+      "ticker": "VOLV-A.ST",
+      "currency": "SEK"
+    },
+    "VOLV-B.ST": {
+      "ticker": "VOLV-B.ST",
+      "currency": "SEK"
+    },
+    "MTG-A.ST": {
+      "ticker": "MTG-A.ST",
+      "currency": "SEK"
+    },
+    "MTG-B.ST": {
+      "ticker": "MTG-B.ST",
+      "currency": "SEK"
+    },
+    "RATO-A.ST": {
+      "ticker": "RATO-A.ST",
+      "currency": "SEK"
+    },
+    "RATO-B.ST": {
+      "ticker": "RATO-B.ST",
+      "currency": "SEK"
+    },
+    "BONAV-A.ST": {
+      "ticker": "BONAV-A.ST",
+      "currency": "SEK"
+    },
+    "BONAV-B.ST": {
+      "ticker": "BONAV-B.ST",
+      "currency": "SEK"
+    },
+    "ACRI-A.ST": {
+      "ticker": "ACRI-A.ST",
+      "currency": "SEK"
+    },
+    "CAT-A.ST": {
+      "ticker": "CAT-A.ST",
+      "currency": "SEK"
+    },
+    "CAT-B.ST": {
+      "ticker": "CAT-B.ST",
+      "currency": "SEK"
+    },
+    "HAKI-A.ST": {
+      "ticker": "HAKI-A.ST",
+      "currency": "SEK"
+    },
+    "HAKI-B.ST": {
+      "ticker": "HAKI-B.ST",
+      "currency": "SEK"
+    },
+    "MSON-A.ST": {
+      "ticker": "MSON-A.ST",
+      "currency": "SEK"
+    },
+    "MSON-B.ST": {
+      "ticker": "MSON-B.ST",
+      "currency": "SEK"
+    },
+    "SAGA-A.ST": {
+      "ticker": "SAGA-A.ST",
+      "currency": "SEK"
+    },
+    "SAGA-B.ST": {
+      "ticker": "SAGA-B.ST",
+      "currency": "SEK"
+    },
+    "STAR-A.ST": {
+      "ticker": "STAR-A.ST",
+      "currency": "SEK"
+    },
+    "STAR-B.ST": {
+      "ticker": "STAR-B.ST",
+      "currency": "SEK"
+    }
+  },
+  "series": [],
+  "sources": {
+    "prices": "yahoo_chart",
+    "licence": "Unofficial public endpoint without a data licence or uptime promise. Suitable for private research only; history can change between downloads.",
+    "missing": "EPI-A.ST: HTTP Error 400: Bad Request; EPI-B.ST: HTTP Error 400: Bad Request; ESSITY-A.ST: HTTP Error 400: Bad Request; ESSITY-B.ST: HTTP Error 400: Bad Request; ACRI-B.ST: HTTP Error 400: Bad Request; VPLAY-A.ST: HTTP Error 400: Bad Request; VPLAY-B.ST: HTTP Error 400: Bad Request"
+  },
+  "checksums": {
+    "ACRI-A.ST.csv": "bba37f3971d8ef252bd6bfdba224a2b57d57457ee8a0de3d463cb6a2e6884991",
+    "ACRI-A.ST.dividends.csv": "bed71d6eaeee3d73eeb4b0ad2bc40283990408a72a7d088c94f0bd468f3da435",
+    "ACRI-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ATCO-A.ST.csv": "0db6e11ffa84dececbfba2a2d9cd3180bc8e50f933c1edce96352126ab7004bc",
+    "ATCO-A.ST.dividends.csv": "be137aff0f64e5ef307997c91de6692cc84125ab5ac51cfa0304b963096c7a63",
+    "ATCO-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ATCO-B.ST.csv": "e7eb0a817e513b0e14797c09386e54faf9af68c952a1e77c6251dad97340c633",
+    "ATCO-B.ST.dividends.csv": "06388e7ba82d6f1e45baece47e32bd1a6d2d5d9d0e36e93dda19af04fbc99ae9",
+    "ATCO-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "BONAV-A.ST.csv": "89074c31e943779a7d395fa63079f1e2db0fccd54d420664081cb462fbfb4d74",
+    "BONAV-A.ST.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "BONAV-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "BONAV-B.ST.csv": "5322f96bb18388b67787d28977cd3b55ff15ed8acf3743f06b089af69ba49201",
+    "BONAV-B.ST.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "BONAV-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "CAT-A.ST.csv": "5e66142464d9b90e4f2c8288e110d67135e1614f3e0e8931d3a46c1d28abd4a4",
+    "CAT-A.ST.dividends.csv": "6ae08a97d695e5d7a04d695166c423736ff7f912a650a84eed672a2d521bc85e",
+    "CAT-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "CAT-B.ST.csv": "50f975487da5a037c50ba8eff8869f3e3b2ba9ab5a5ba2b0b62897bd3671f1e5",
+    "CAT-B.ST.dividends.csv": "6ae08a97d695e5d7a04d695166c423736ff7f912a650a84eed672a2d521bc85e",
+    "CAT-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ELUX-A.ST.csv": "0962e6084d90960a25a52510d57769b6916c8fa9d3b54f52361021bd510d0441",
+    "ELUX-A.ST.dividends.csv": "db1498d5bcf07654f37d0a5ad77d938ef564ba2d0bafb7aff0350125c6dd2e79",
+    "ELUX-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ELUX-B.ST.csv": "03bf74fb4beb1c1902b62acddb1906e43f212c29ee2205136a9a5a5c26d03646",
+    "ELUX-B.ST.dividends.csv": "197101d49b86039aa12b7bfd93d925bca62f42bbc6fb0df4c63cfabea8b4784e",
+    "ELUX-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ERIC-A.ST.csv": "773993fcea037cbf11829be1497067653bfd0147e609ac62c6ca6bf4bb566c3b",
+    "ERIC-A.ST.dividends.csv": "32e75f4bda8c737da3a0553e91a1d634cac312c5ebb36444505438a233f43a84",
+    "ERIC-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "ERIC-B.ST.csv": "82901719fdd68c68187e72e882deffb32440ff619956ecf30eea9cac0679af45",
+    "ERIC-B.ST.dividends.csv": "32e75f4bda8c737da3a0553e91a1d634cac312c5ebb36444505438a233f43a84",
+    "ERIC-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HAKI-A.ST.csv": "b49a4ae87d3d47a8668aad27afaf709fc83213308deacacdf3159d2ad5ac42db",
+    "HAKI-A.ST.dividends.csv": "9e5db644c2627c5fdbe1f053a36b581b71cf545d10ea05155a2c1d076d37da2c",
+    "HAKI-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HAKI-B.ST.csv": "19eb13eafb6d119efdc7cb0d6be4f2f4f4d37752bc494588c3c7ecf7e13e0de7",
+    "HAKI-B.ST.dividends.csv": "a652ed6c3cd93332ec025ba6ab27a37a79fcafd730ef102e38b32ffd38efa2ab",
+    "HAKI-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HOLM-A.ST.csv": "d86b48c1f77e427f819900b66812cb2d39b08c43e393b352bfa0219a87227a4a",
+    "HOLM-A.ST.dividends.csv": "cc9ca2c0d4107279c21e7b9bf6827264ac31384ecd499da5f1aa6cf65a7cb19e",
+    "HOLM-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HOLM-B.ST.csv": "4db9f813e9990ac305fbb660d87becc811f2640dea8d78fb5cc4b31b53e9b3f2",
+    "HOLM-B.ST.dividends.csv": "cc9ca2c0d4107279c21e7b9bf6827264ac31384ecd499da5f1aa6cf65a7cb19e",
+    "HOLM-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HUSQ-A.ST.csv": "4638416675d38ec88d39c9c22683b762d24b07b542a311562d19508467bd1baf",
+    "HUSQ-A.ST.dividends.csv": "98496280547aaded4a1292ae7afca37d303ca804b6bc45463b6cb83cd88cdf4b",
+    "HUSQ-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "HUSQ-B.ST.csv": "df94912863bc6cf12284266b154b988841401469efd701256d507b94c70ea41b",
+    "HUSQ-B.ST.dividends.csv": "98496280547aaded4a1292ae7afca37d303ca804b6bc45463b6cb83cd88cdf4b",
+    "HUSQ-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "INDU-A.ST.csv": "833622288316ef4b1e9d84b04233aa5e446176c533e222ed168b7d06c21c5fd0",
+    "INDU-A.ST.dividends.csv": "631ada2363eda7d5bbef7236f665941f4b7a6d485715cf7b9cb0ee518acb0ceb",
+    "INDU-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "INDU-C.ST.csv": "fcd41f9e92498f15beda4c2f52381e87cdc6a73ee688c9701a452ed0ebfb17a4",
+    "INDU-C.ST.dividends.csv": "631ada2363eda7d5bbef7236f665941f4b7a6d485715cf7b9cb0ee518acb0ceb",
+    "INDU-C.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "INVE-A.ST.csv": "59c82bc9e73b91682c7c5c6e9d7e049941879ce5a7b130bd3b3a46f010590dc3",
+    "INVE-A.ST.dividends.csv": "a72a9d8daca0d6056b9f47ae75b4d77c8ee3868eb138e149601b88693f0e414d",
+    "INVE-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "INVE-B.ST.csv": "05921dcf99deef85b932742bf6d7a196fca0ba438f3465aec260d8365400e713",
+    "INVE-B.ST.dividends.csv": "a72a9d8daca0d6056b9f47ae75b4d77c8ee3868eb138e149601b88693f0e414d",
+    "INVE-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "KINV-A.ST.csv": "656e99a60312481f170080c0acea963673ede35d762fee67e4919eca15bcc30e",
+    "KINV-A.ST.dividends.csv": "c7ea5ff94d5fbfc2439c265e0199c48cccf0df7eb0e0d658f8141c2989c61559",
+    "KINV-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "KINV-B.ST.csv": "6cded37e0c61871bd1c52e3941b19c6b17a0a4ebe589f6eaa23bc74a559af338",
+    "KINV-B.ST.dividends.csv": "c7ea5ff94d5fbfc2439c265e0199c48cccf0df7eb0e0d658f8141c2989c61559",
+    "KINV-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "MSON-A.ST.csv": "9216777c5b11abb1e3cb606a614e31b00aa89611d42f400f53c59447fb3289e4",
+    "MSON-A.ST.dividends.csv": "8493ec6bd9d2e80be8c280e28ea7463e4cb3d0b75af967456de21e2783d8f904",
+    "MSON-A.ST.splits.csv": "242716d8997b67acac2d87f1fc54bc911b8975028db05e52030adbf9ba350134",
+    "MSON-B.ST.csv": "de6dcff72bd9a4897b61f21fe996917b790db7d1cbb27a1d1b8251ed6e04d513",
+    "MSON-B.ST.dividends.csv": "3fe8f39bf57a176bec22e2bd0e35883fb51d6fb210e4d1e88aff10a46eb7506f",
+    "MSON-B.ST.splits.csv": "242716d8997b67acac2d87f1fc54bc911b8975028db05e52030adbf9ba350134",
+    "MTG-A.ST.csv": "33e73d56f566ea43d55390594592b40899eb89487c312b602ce372785741b73b",
+    "MTG-A.ST.dividends.csv": "f984d9d637900b8a7296f5032620f0fa91297a2c50e6d741ad983a963a271ed0",
+    "MTG-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "MTG-B.ST.csv": "ec25d1d91c3d4bc0ed01f56f3e587f8f4fcd95986864d09aa66047a422c2f33b",
+    "MTG-B.ST.dividends.csv": "697d2edd52a4bc327a35720bb191805b5b8c045acdb9bfc66045e060c411b121",
+    "MTG-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "NCC-A.ST.csv": "48ec57703e24bded1a28bd29c32eb53e403b92f5698445a1c8b78b833f3ccc6e",
+    "NCC-A.ST.dividends.csv": "48155e5169ab4da33b59af0a1083557489e64a39c2d39696593f45bf3d21f21e",
+    "NCC-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "NCC-B.ST.csv": "f94a9ac13ea9a3d50b39d5cfd6d3c4af8d3018c2076deb0924bb4d0ae0216e5e",
+    "NCC-B.ST.dividends.csv": "48155e5169ab4da33b59af0a1083557489e64a39c2d39696593f45bf3d21f21e",
+    "NCC-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "RATO-A.ST.csv": "e053ce1938ecb50f692d1039fa0082cc77efa9a54279f8335a724cf7c5099a69",
+    "RATO-A.ST.dividends.csv": "1c8eb3538c7dd0e565d1a0fe3666c4a3ff599f05092869dc7c0064b844a6b9ba",
+    "RATO-A.ST.splits.csv": "fff482bbf7112f4af68adb31715ff0ab02ad9839febd7ef6546bd923e32bfe3c",
+    "RATO-B.ST.csv": "d60331a819653cf62611ad9b7f6e439976f5124ca068379c957190b8342dc24c",
+    "RATO-B.ST.dividends.csv": "1c8eb3538c7dd0e565d1a0fe3666c4a3ff599f05092869dc7c0064b844a6b9ba",
+    "RATO-B.ST.splits.csv": "fff482bbf7112f4af68adb31715ff0ab02ad9839febd7ef6546bd923e32bfe3c",
+    "SAGA-A.ST.csv": "51ba53dd93cf71f77e7ff108ebdaaa7c83c0e48a96662df9ffa5425f953ad958",
+    "SAGA-A.ST.dividends.csv": "05b61a76525af702251b412d8329cb264afaa03e2d7631984677fc0d6e534b8a",
+    "SAGA-A.ST.splits.csv": "63a175d5e7425356a659ac4c64d09fd49f04a855e6b6da7e2b7e2232cc80c6fc",
+    "SAGA-B.ST.csv": "c8a3422c3c4c70cc56b1d6145646dce56924cb9b820c0872ae9aa74e5fa3848d",
+    "SAGA-B.ST.dividends.csv": "dad552c5dea28cc6f444f7d7fa2801f2e02605eb8dd820c3a4bcd1be06eb2abb",
+    "SAGA-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SCA-A.ST.csv": "5af0e9358cba38acd686cc99bb7a80ba33d70f8824e1f037c2a9cdff54ca2192",
+    "SCA-A.ST.dividends.csv": "1adabbcdfe5ac88aa0bd4c286e5c6f2c69ef2c1b652c104985e96f6280af682c",
+    "SCA-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SCA-B.ST.csv": "0896f236814fb35448501dd881a72c9de73028ff3595f24f755731ef9cba64ac",
+    "SCA-B.ST.dividends.csv": "1adabbcdfe5ac88aa0bd4c286e5c6f2c69ef2c1b652c104985e96f6280af682c",
+    "SCA-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SEB-A.ST.csv": "010b5b97adf65f0fe955af28c64b0f5c1dbe5e34a67e985e6bb0644c04625a95",
+    "SEB-A.ST.dividends.csv": "0178ed421dce3db103ac6e44ecae4be828b4effcc1d638e280e73d539d099f52",
+    "SEB-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SEB-C.ST.csv": "eadcbf6436d51d80c10010d5313fce99ca03c5066b22f1953c34a55963b14b24",
+    "SEB-C.ST.dividends.csv": "0178ed421dce3db103ac6e44ecae4be828b4effcc1d638e280e73d539d099f52",
+    "SEB-C.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SHB-A.ST.csv": "3b57fcddb3c0cd06ad390c6656771ca21398c414fd7a0181a1e5c6f216e19dbd",
+    "SHB-A.ST.dividends.csv": "727c86573049476c8f7bbd0f794b2b47a9c484aa985feb76dfcebadce3185e9c",
+    "SHB-A.ST.splits.csv": "b8f9abc26c5f1465646144026e0564bfdf31ef0ece3c83d64dc3b36e2a623cec",
+    "SHB-B.ST.csv": "7a66434f256624ace56115f7824538e4f4853e7ed54be218d129c65fd069aa08",
+    "SHB-B.ST.dividends.csv": "727c86573049476c8f7bbd0f794b2b47a9c484aa985feb76dfcebadce3185e9c",
+    "SHB-B.ST.splits.csv": "b8f9abc26c5f1465646144026e0564bfdf31ef0ece3c83d64dc3b36e2a623cec",
+    "SKF-A.ST.csv": "27860b24721fe5775f32bd4db776f00a26f16203e7dd8ccf4f9be1a0f380b5a0",
+    "SKF-A.ST.dividends.csv": "c7ed4a01ec3fe0945eb44916a4c717f3acc196b302b1e49357593dd73dfcae07",
+    "SKF-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SKF-B.ST.csv": "916906ff927c81355bd5fc53efdc57cb058720f6adfe67b8c9c638b3f10c7121",
+    "SKF-B.ST.dividends.csv": "c7ed4a01ec3fe0945eb44916a4c717f3acc196b302b1e49357593dd73dfcae07",
+    "SKF-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SSAB-A.ST.csv": "73cbf083a076a0d5acfbaa82bbe65f8f62e5a098ca00aafa4ea5dba0fd0769b2",
+    "SSAB-A.ST.dividends.csv": "a50da45c269813e0dc94fd81ccd61773bb800cb7c59edd5695d88fd2efd26b0c",
+    "SSAB-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SSAB-B.ST.csv": "58b4439b32523e6ee23e25b94f933d67d8f4925926f6bce75566aef2b8750154",
+    "SSAB-B.ST.dividends.csv": "4d47f1184066497fc16ad9b1a70432a4e7530b811db5203d057ee8c0019b6ccd",
+    "SSAB-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "STAR-A.ST.csv": "e160e51acac960da38152bd3663ee6631a092a809d54c04ed32f348019ffc7f5",
+    "STAR-A.ST.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "STAR-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "STAR-B.ST.csv": "68b03cdada33642059fcd8261911f0c566804a2b72885e2e652fa016716772b6",
+    "STAR-B.ST.dividends.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "STAR-B.ST.splits.csv": "6eede84f7df97a27da194400aead17e8a56729aae74e6b8fc62f61b17530a38e",
+    "SVOL-A.ST.csv": "efc35e0b11cc93d1e29da17cfed9bf59e21a641c722dc9fc0320b5bd885f8a8d",
+    "SVOL-A.ST.dividends.csv": "983ba6c9a3ddb376720e6c44ff25de5eecefb492c5f0b4e5bebad27efda085bc",
+    "SVOL-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SVOL-B.ST.csv": "5ade2422984004cdf23c093554a3e3d2848953ad150e65c12147260f220b17bd",
+    "SVOL-B.ST.dividends.csv": "983ba6c9a3ddb376720e6c44ff25de5eecefb492c5f0b4e5bebad27efda085bc",
+    "SVOL-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SWEC-A.ST.csv": "0d2551a73f712e913fbc4fe8e934f6672ab7c4d3dde1d4e53db844b6dc407c3c",
+    "SWEC-A.ST.dividends.csv": "61b85f883df6b26138cbee67680c3c474c1c116d6ce0e06fc966153acee97074",
+    "SWEC-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "SWEC-B.ST.csv": "61ba4b55d5a24c37b9d7e72e76b9df42dd35abfa8589138c79aab5066973b52d",
+    "SWEC-B.ST.dividends.csv": "c64a7aaa07bb2f104e6b754f22ded30fce6172f2bdd86400ca4ddb399a111b1a",
+    "SWEC-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "TEL2-A.ST.csv": "890859f212dd20327f04e49129e966f0b5a37b8c23292e44144e340d0179cfc9",
+    "TEL2-A.ST.dividends.csv": "ebd974c234705af4a299d5d77b7aefe053f9d254b79a31b0775a669f7d99a05e",
+    "TEL2-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "TEL2-B.ST.csv": "4e3b195439b79a7283aee94f17104d39e0f5055afe88a1739f7b29161b406d4c",
+    "TEL2-B.ST.dividends.csv": "7e05fc993eaf5b9a780043473b7a66907fc74f59d6b0cecfbf60f484dfa131c4",
+    "TEL2-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "VOLV-A.ST.csv": "efa6f1f565fa1aa80064a8f670055c571a4073a6a49b5890a556b3c5e65a3618",
+    "VOLV-A.ST.dividends.csv": "75003bb184b6166605b1378e3601aa8be9eceb095dd6cc65cae7ec205990b1a2",
+    "VOLV-A.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627",
+    "VOLV-B.ST.csv": "b5e37e1199acbfcef7e6a7b3d1da5d40087c68488a925dc17ccca6f9d2b6be82",
+    "VOLV-B.ST.dividends.csv": "75003bb184b6166605b1378e3601aa8be9eceb095dd6cc65cae7ec205990b1a2",
+    "VOLV-B.ST.splits.csv": "d64b3bbec2e7c27d5f2837b76e46441dedd74403a6fd40a025cdd3ad759c0627"
+  }
+}

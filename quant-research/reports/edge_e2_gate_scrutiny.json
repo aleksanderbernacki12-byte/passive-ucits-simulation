@@ -1,0 +1,208 @@
+{
+  "pairs": {
+    "ERIC": {
+      "days": 1032,
+      "Bas|50000": {
+        "episode_months": 8,
+        "separate_runs": 1,
+        "share_of_days_over_requirement": 0.07461240310077519
+      },
+      "Bas|100000": {
+        "episode_months": 8,
+        "separate_runs": 1,
+        "share_of_days_over_requirement": 0.08042635658914729
+      },
+      "Optimistisk|100000": {
+        "episode_months": 49,
+        "separate_runs": 11,
+        "share_of_days_over_requirement": 0.34011627906976744
+      }
+    },
+    "INDU": {
+      "days": 1737,
+      "Bas|50000": {
+        "episode_months": 19,
+        "separate_runs": 8,
+        "share_of_days_over_requirement": 0.12435233160621761
+      },
+      "Bas|100000": {
+        "episode_months": 31,
+        "separate_runs": 9,
+        "share_of_days_over_requirement": 0.17904432930339667
+      },
+      "Optimistisk|100000": {
+        "episode_months": 84,
+        "separate_runs": 1,
+        "share_of_days_over_requirement": 0.6511226252158895
+      }
+    },
+    "INVE": {
+      "days": 1534,
+      "Bas|50000": {
+        "episode_months": 1,
+        "separate_runs": 1,
+        "share_of_days_over_requirement": 0.003911342894393742
+      },
+      "Bas|100000": {
+        "episode_months": 3,
+        "separate_runs": 2,
+        "share_of_days_over_requirement": 0.00847457627118644
+      },
+      "Optimistisk|100000": {
+        "episode_months": 40,
+        "separate_runs": 11,
+        "share_of_days_over_requirement": 0.18839634941329855
+      }
+    },
+    "SEB": {
+      "days": 1540,
+      "Bas|50000": {
+        "episode_months": 39,
+        "separate_runs": 11,
+        "share_of_days_over_requirement": 0.2896103896103896
+      },
+      "Bas|100000": {
+        "episode_months": 46,
+        "separate_runs": 10,
+        "share_of_days_over_requirement": 0.33636363636363636
+      },
+      "Optimistisk|100000": {
+        "episode_months": 76,
+        "separate_runs": 5,
+        "share_of_days_over_requirement": 0.6227272727272727
+      }
+    },
+    "SKF": {
+      "days": 930,
+      "Bas|50000": {
+        "episode_months": 0,
+        "separate_runs": 0,
+        "share_of_days_over_requirement": 0.0
+      },
+      "Bas|100000": {
+        "episode_months": 0,
+        "separate_runs": 0,
+        "share_of_days_over_requirement": 0.0
+      },
+      "Optimistisk|100000": {
+        "episode_months": 19,
+        "separate_runs": 14,
+        "share_of_days_over_requirement": 0.03118279569892473
+      }
+    },
+    "VOLV": {
+      "days": 1736,
+      "Bas|50000": {
+        "episode_months": 8,
+        "separate_runs": 3,
+        "share_of_days_over_requirement": 0.02476958525345622
+      },
+      "Bas|100000": {
+        "episode_months": 12,
+        "separate_runs": 3,
+        "share_of_days_over_requirement": 0.05933179723502304
+      },
+      "Optimistisk|100000": {
+        "episode_months": 44,
+        "separate_runs": 8,
+        "share_of_days_over_requirement": 0.2897465437788018
+      }
+    }
+  },
+  "totals": {
+    "Bas|50000": {
+      "episode_months_per_year": 10.714285714285714,
+      "separate_runs_per_year": 3.4285714285714284,
+      "episodes_by_pair": {
+        "ERIC": 8,
+        "INDU": 19,
+        "INVE": 1,
+        "SEB": 39,
+        "SKF": 0,
+        "VOLV": 8
+      },
+      "capital": 50000.0
+    },
+    "Bas|100000": {
+      "episode_months_per_year": 14.285714285714286,
+      "separate_runs_per_year": 3.5714285714285716,
+      "episodes_by_pair": {
+        "ERIC": 8,
+        "INDU": 31,
+        "INVE": 3,
+        "SEB": 46,
+        "SKF": 0,
+        "VOLV": 12
+      },
+      "capital": 100000.0
+    },
+    "Optimistisk|100000": {
+      "episode_months_per_year": 44.57142857142857,
+      "separate_runs_per_year": 7.142857142857143,
+      "episodes_by_pair": {
+        "ERIC": 49,
+        "INDU": 84,
+        "INVE": 40,
+        "SEB": 76,
+        "SKF": 19,
+        "VOLV": 44
+      },
+      "capital": 100000.0
+    }
+  },
+  "profit_counting_each_run_once": {
+    "Bas|50000": {
+      "runs": 24,
+      "profit_per_year_peak_of_run": 2113.5595228817456,
+      "profit_per_year_first_touch": 377.9248173200939
+    },
+    "Bas|100000": {
+      "runs": 25,
+      "profit_per_year_peak_of_run": 4777.97558664481,
+      "profit_per_year_first_touch": 981.4519922028164
+    },
+    "Optimistisk|100000": {
+      "runs": 50,
+      "profit_per_year_peak_of_run": 6510.071728828434,
+      "profit_per_year_first_touch": 1606.8709244181082
+    }
+  },
+  "closure_needed_base_100k": {
+    "ERIC": {
+      "p50": 1.9708226502796091,
+      "p90": 0.5745611055063226,
+      "p95": 0.4057829259574016,
+      "p99": 0.22566927914060775
+    },
+    "INDU": {
+      "p50": 1.0140913934169629,
+      "p90": 0.3736675542215779,
+      "p95": 0.307254766675727,
+      "p99": 0.18387769176183705
+    },
+    "INVE": {
+      "p50": 2.780536502933405,
+      "p90": 0.9987860388370212,
+      "p95": 0.8003359961653841,
+      "p99": 0.509037772495679
+    },
+    "SEB": {
+      "p50": 0.8338651674768762,
+      "p90": 0.30523786003197684,
+      "p95": 0.25755735265476076,
+      "p99": 0.20707424087528467
+    },
+    "SKF": {
+      "p50": 10.28337353011444,
+      "p90": 3.49528251947991,
+      "p95": 2.619557362179339,
+      "p99": 1.386097653973147
+    },
+    "VOLV": {
+      "p50": 3.634732987792093,
+      "p90": 0.5765114877630045,
+      "p95": 0.4829724598496922,
+      "p99": 0.40494600068506914
+    }
+  }
+}

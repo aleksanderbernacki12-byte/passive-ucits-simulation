@@ -17,7 +17,7 @@ Kontrollerat 2026-11-04 med riktiga anrop där det anges. Hämtningarna öppnade
 | Insynshandel | FI, CSV-export med publiceringstid | **Finns**, kontrollerat. Innehåller personnamn, som inte ska sparas i repot |
 | Blankning | FI publicerar över 0,5 % dagligen [S] | Sannolikt, inte kontrollerat |
 | Stooq | Kräver att webbläsare löser en beräkningsspärr | **Används inte.** Spärren kringgås inte |
-| Nasdaq Nordic, webbgränssnitt | Dagliga kurser i närtid, ingen data för 2016 i testet. Betald historik, HistoricalView, 1 144 euro per månad enligt prislistan [S] | **Ingen fri historik** |
+| Nasdaq Nordic, webbgränssnitt | Dagliga kurser i närtid, ingen data för 2016 i testet. Betald historik, 436–986 euro per månad beroende på produkt, se [genomgången](DATA_PROVIDER_DUE_DILIGENCE.md) [S] | **Ingen fri historik** |
 | Mäklare | Nordnets prislista läst | Courtage bekräftat. Slutauktion på ISK inte bekräftat med mäklaren |
 
 ## Konsekvens per kandidat

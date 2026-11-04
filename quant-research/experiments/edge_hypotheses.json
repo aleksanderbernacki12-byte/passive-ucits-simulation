@@ -53,25 +53,37 @@
       "status": "ready_for_preregistration",
       "research_source": [
         "Schultz & Shive 2010 [S]",
-        "Rydqvist 1996 [S]"
+        "Rydqvist 1996 [S]",
+        "Volvo conversion terms [V]",
+        "Swedish takeover rules on equal price [S]"
       ],
       "mechanism": "Flows hit the liquid class first; the price ratio between classes reverts, without any need to short.",
-      "universe": "Companies with both share classes listed; list not yet frozen",
-      "signal": "Not frozen. Ratio relative to own history, known at previous close",
-      "entry_exit": "Not frozen. Move a holding to the relatively cheap class",
-      "horizon": "Days to weeks, unknown",
-      "capital_requirement": "Unknown; two courtage per switch",
+      "universe": "14 pairs with enough turnover in the 2026-11-04 quote snapshot; 6 measurable in 2010-2016",
+      "signal": "Absolute deviation of log(A/B) from its prior 250 day median at least 2 x round-trip cost; not yet frozen, see docs/EDGE_NEXT_EXPERIMENT_DECISION.md",
+      "entry_exit": "Hold cheap class from close one day after signal; exit at half the entry deviation with one day delay or after 60 days; not yet frozen",
+      "horizon": "Up to 60 trading days",
+      "capital_requirement": "SEK 50,000-100,000 held in one company; round trip 1.1-2.7 % at base cost",
       "data_prerequisites": [
-        "Same-time prices for both classes",
-        "spread estimate for illiquid class"
+        "Yahoo closes 2017-2022 with price grid filter",
+        "corporate actions by hand",
+        "closing bid and ask only to confirm"
       ],
-      "falsification": "Profit vanishes with a one day delay or after spread on the illiquid class",
-      "validation": "Not frozen",
-      "experiments": []
+      "falsification": "Seven conditions in docs/EDGE_NEXT_EXPERIMENT_DECISION.md",
+      "validation": "One run on unseen 2017-2022; bid/ask confirmation and forward test only if it survives",
+      "experiments": [
+        {
+          "name": "edge_e2_cost_gate",
+          "snapshot": "E2GATE-20261103T235936",
+          "report": "docs/EDGE_E2_COST_GATE.md",
+          "criteria_commit": "7e2b807",
+          "outcome": "GO under the locked rule, weak: 378-981 SEK a year counting each separate run once at first touch, assuming half the gap closes",
+          "note": "Not a backtest. No forward returns used. 2017 onward not downloaded."
+        }
+      ]
     },
     {
       "id": "E3",
-      "name": "Payment-cycle timing through courtage-free index funds",
+      "name": "Recurring investment and payment-cycle timing through courtage-free funds",
       "status": "data_blocked",
       "research_source": [
         "Etula et al. 2020 [S]",
@@ -85,13 +97,14 @@
       "horizon": "Days",
       "capital_requirement": "Any",
       "data_prerequisites": [
-        "Fund NAV history",
+        "Daily fund NAV from 2010; Yahoo holds Avanza Zero and Avanza Global only from March 2022",
         "cut-off and settlement rules",
         "fund terms on frequent trading"
       ],
       "falsification": "No effect with real settlement lag in Swedish funds",
       "validation": "Not frozen",
-      "experiments": []
+      "experiments": [],
+      "notes": "Avanza Global rules (2023): buy and redemption price set on the bank day after receipt, price unknown at order, no sale or redemption fee, no rule on frequent trading found."
     },
     {
       "id": "E4",
@@ -113,7 +126,8 @@
       ],
       "falsification": "Purchases show no abnormal return after publication and cost",
       "validation": "Not frozen",
-      "experiments": []
+      "experiments": [],
+      "notes": "FI CSV export confirmed with publication time. Act 2016:1306 lets FI remove data on persons no longer covered, so history may be incomplete. Delisted prices missing."
     },
     {
       "id": "E5",
@@ -157,7 +171,8 @@
       ],
       "falsification": "No abnormal return against a fixed benchmark",
       "validation": "Not frozen",
-      "experiments": []
+      "experiments": [],
+      "notes": "About 50 Nordic events in 24 years with up to 36 month horizon. Hard to falsify in reasonable time."
     },
     {
       "id": "E7",

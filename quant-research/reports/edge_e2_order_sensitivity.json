@@ -1,0 +1,167 @@
+{
+  "order_sizes": {
+    "ERIC": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.030188541711411505,
+        "order_share_of_thin_class": 0.0058051310392229485
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.027126852694850913,
+        "order_share_of_thin_class": 0.014512827598057372
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.027193831973018695,
+        "order_share_of_thin_class": 0.029025655196114743
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.02554678874151016,
+        "order_share_of_thin_class": 0.05805131039222949
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.026340747297845718,
+        "order_share_of_thin_class": 0.11610262078445897
+      }
+    },
+    "INDU": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.020219290409276582,
+        "order_share_of_thin_class": 0.00020571614820951556
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.016659173675823234,
+        "order_share_of_thin_class": 0.0005142903705237889
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.016164437193876353,
+        "order_share_of_thin_class": 0.0010285807410475778
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.01372300791621496,
+        "order_share_of_thin_class": 0.0020571614820951555
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.01339353495232121,
+        "order_share_of_thin_class": 0.004114322964190311
+      }
+    },
+    "INVE": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.018220215749627344,
+        "order_share_of_thin_class": 9.327326286476141e-05
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.014571141438240232,
+        "order_share_of_thin_class": 0.00023318315716190353
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.013976151957085107,
+        "order_share_of_thin_class": 0.00046636631432380707
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.011392943528274826,
+        "order_share_of_thin_class": 0.0009327326286476141
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.010862964565964573,
+        "order_share_of_thin_class": 0.0018654652572952283
+      }
+    },
+    "SEB": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.023761823854341023,
+        "order_share_of_thin_class": 0.001793190288153127
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.02040919101919775,
+        "order_share_of_thin_class": 0.004482975720382818
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.020148283780089458,
+        "order_share_of_thin_class": 0.008965951440765636
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.01803753898892982,
+        "order_share_of_thin_class": 0.01793190288153127
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.018175724510713233,
+        "order_share_of_thin_class": 0.03586380576306254
+      }
+    },
+    "SKF": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.029609008225283916,
+        "order_share_of_thin_class": 0.00538145646966769
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.026538904434148927,
+        "order_share_of_thin_class": 0.013453641174169225
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.026596400468636525,
+        "order_share_of_thin_class": 0.02690728234833845
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.024935945905300173,
+        "order_share_of_thin_class": 0.0538145646966769
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.025710937974275365,
+        "order_share_of_thin_class": 0.1076291293933538
+      }
+    },
+    "VOLV": {
+      "10000": {
+        "plan": "Nordnet Mini",
+        "round_trip": 0.02013398294768497,
+        "order_share_of_thin_class": 0.0012446955742234998
+      },
+      "25000": {
+        "plan": "Nordnet Liten",
+        "round_trip": 0.016713824379450702,
+        "order_share_of_thin_class": 0.0031117389355587496
+      },
+      "50000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.01637681730238201,
+        "order_share_of_thin_class": 0.006223477871117499
+      },
+      "100000": {
+        "plan": "Nordnet Mellan",
+        "round_trip": 0.014158451088284386,
+        "order_share_of_thin_class": 0.012446955742234998
+      },
+      "200000": {
+        "plan": "Nordnet Fast",
+        "round_trip": 0.014144436934147013,
+        "order_share_of_thin_class": 0.024893911484469997
+      }
+    }
+  },
+  "largest_difference_in_gate_cost_check": 0.0
+}

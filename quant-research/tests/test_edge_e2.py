@@ -157,3 +157,17 @@ def test_gate_decision_follows_the_locked_rule() -> None:
     assert gate_decision(optimistic_passes=True, base_passes=False) == "DATA-BLOCKED"
     assert gate_decision(optimistic_passes=True, base_passes=True) == "GO"
     assert gate_decision(optimistic_passes=False, base_passes=True) == "GO"
+
+
+def test_hand_calculated_round_trip_from_the_published_fee_schedule() -> None:
+    nordnet = FeePlan("Mellan", 0.00069, 69.0)
+    scenario = CostScenario("Bas", nordnet, 1.0, 0.0005, 0.5, 0.015)
+    first = LegMarket(half_spread=0.0016, daily_turnover=100_000_000.0)
+    second = LegMarket(half_spread=0.0014, daily_turnover=1_000_000_000.0)
+    fee_part = 4 * 69.0 / 100_000.0
+    spread_part = 2 * (0.0016 + 0.0014)
+    slippage_part = 4 * 0.0005
+    impact_part = 2 * 0.5 * 0.015 * (math.sqrt(0.001) + math.sqrt(0.0001))
+    expected = fee_part + spread_part + slippage_part + impact_part
+    assert round_trip_cost(100_000.0, first, second, scenario) == pytest.approx(expected)
+    assert expected == pytest.approx(0.0115, abs=0.0005)

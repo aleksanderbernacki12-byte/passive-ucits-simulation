@@ -1,5 +1,7 @@
 # Nästa steg i Edge Discovery
 
+**Uppdaterat 2026-11-04:** kostnadsspärren för E2 är klar. Se [beslutet om nästa experiment](EDGE_NEXT_EXPERIMENT_DECISION.md), som gäller före texten nedan.
+
 **Ingen handelsbar fördel är hittad. Ingenting är klart för riktiga pengar eller pappershandel.**
 
 ## Högst värde: E2, dubbla aktieslag, men räkna kostnaden först
