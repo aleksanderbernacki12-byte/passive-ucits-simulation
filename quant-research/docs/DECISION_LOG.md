@@ -86,3 +86,17 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Köp av data | Inget. Se [leverantörsgenomgången](DATA_PROVIDER_DUE_DILIGENCE.md) |
 | Nästa experiment | E2-T1 på 2017–2022, se [beslutet](EDGE_NEXT_EXPERIMENT_DECISION.md). Inte körd, väntar på användarens godkännande |
 | E3 | Datablockerad: Yahoo har fondkurser först från mars 2022 |
+
+## E2-T1 och E3, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| Rättning av E2-förslaget | Före test. Bara när ägt slag är dyrt, två startlägen hålls isär, inget byte mellan bolag i huvudfallet. Se [förregistreringen](EDGE_E2_T1_PREREGISTRATION.md) |
+| Frysning | `0dcc976`, före 2017–2022 |
+| Oberoende | Kvoterna var osedda, men parlistan bygger på omsättning 2026. Inte fullt oberoende |
+| E2 | **Avvisad.** Inga trösklar justeras |
+| Fall C | Redovisas, kan inte ge stöd |
+| Manuell kontroll av bolagshändelser | Slopad i planen, och öppet angiven. Prisnätet täcker omskalning |
+| E3 | Hålls isär som A och B. Inget lönsamhetstest. Datablockerad |
+| Avanzas gränssnitt | Bara kontroll av att data finns. Inte använt för forskning innan villkor lästs |
+| AP7-artikel | Låst bakom betalvägg, inte använd |
+| E8 | Ny kandidat. Väntar på användarens ställningstagande |

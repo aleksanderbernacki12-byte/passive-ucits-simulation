@@ -12,6 +12,7 @@ Plattformen gjorde det den byggdes för: den prövade idéer mot låsta kriterie
 | Strategi A, tidsseriemomentum | **Avvisad** i testad konfiguration | t 1,65, alfa-t −0,79. CAGR 3,69 % |
 | Strategi B, tvärsnittsmomentum på ETF:er | **Avvisad** i testad konfiguration | 6 av 14 kontroller underkända, alfa-t −0,52. CAGR 4,71 % |
 | E1, ex-utdelning på ISK (2026-11-04) | **Avvisad** i testad konfiguration | Brutto −0,12 %, t −0,55. Netto −0,60 % per affär |
+| E2, byte mellan aktieslag (2026-11-04) | **Avvisad** i testad konfiguration | Relativ −0,31 %, netto Bas −1,86 % per episod, 35 episoder |
 | Strategi C, kort mean reversion | **Inte empiriskt testad** | Inte implementerad. Bara en kostnadsberäkning finns, så inget är sagt om dess fördel före kostnad |
 | Fast 50/30/20 | **Kandidat vald i efterhand, inte godkänd** | Robust enligt låst regel, ingen trovärdig fördel. CAGR 8,20 %, Sharpe 0,85 |
 | Globala aktier, 60/40 | Jämförelser, inte godkända | CAGR 12,12 % och 8,39 %, Sharpe 0,78 och 0,80 |
@@ -134,6 +135,7 @@ Mer i [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 .venv/bin/quant-research --root . strategy-b 20261103T190013
 .venv/bin/quant-research --root . costs
 .venv/bin/quant-research --root . edge-e1 E1-20261103T233356
+.venv/bin/quant-research --root . edge-e2-t1 E2T1-20261104T001846
 .venv/bin/quant-research --root . portfolio
 python3 audit/check_strategy_a.py                           # separat bokföring
 python3 audit/check_strategy_b.py

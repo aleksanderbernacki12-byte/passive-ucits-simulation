@@ -1,5 +1,7 @@
 # Beslut om nästa experiment
 
+**Ersatt.** E2-T1 kördes med rättad logik och avvisades. Se [rapporten](EDGE_E2_T1_REPORT.md) och [nästa beslut](EDGE_NEXT_RESEARCH_DECISION.md).
+
 **Nästa experiment: E2-T1, ett låst test av dubbla aktieslag på osedda 2017–2022.** Inte för att E2 var högst rankad, utan för att det är billigast att falsifiera nu, och det enda alternativet med färdig data. Det är också svagt: testet har låg statistisk kraft, och väntad nytta är låg.
 
 ## Jämförelse, utan nya backtester

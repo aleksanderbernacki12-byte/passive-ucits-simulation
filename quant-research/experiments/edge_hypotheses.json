@@ -50,7 +50,7 @@
     {
       "id": "E2",
       "name": "Swedish dual-class relative value",
-      "status": "ready_for_preregistration",
+      "status": "rejected",
       "research_source": [
         "Schultz & Shive 2010 [S]",
         "Rydqvist 1996 [S]",
@@ -58,9 +58,9 @@
         "Swedish takeover rules on equal price [S]"
       ],
       "mechanism": "Flows hit the liquid class first; the price ratio between classes reverts, without any need to short.",
-      "universe": "14 pairs with enough turnover in the 2026-11-04 quote snapshot; 6 measurable in 2010-2016",
-      "signal": "Absolute deviation of log(A/B) from its prior 250 day median at least 2 x round-trip cost; not yet frozen, see docs/EDGE_NEXT_EXPERIMENT_DECISION.md",
-      "entry_exit": "Hold cheap class from close one day after signal; exit at half the entry deviation with one day delay or after 60 days; not yet frozen",
+      "universe": "14 frozen pairs and home classes in config/edge_e2_t1.toml",
+      "signal": "Home class dear: log(home/other) above its 250 day median by at least 2 x base round trip",
+      "entry_exit": "Owner switches to the other class at the close one day after signal; switches back after half the gap closes, with one day delay, or after 60 days",
       "horizon": "Up to 60 trading days",
       "capital_requirement": "SEK 50,000-100,000 held in one company; round trip 1.1-2.7 % at base cost",
       "data_prerequisites": [
@@ -68,8 +68,8 @@
         "corporate actions by hand",
         "closing bid and ask only to confirm"
       ],
-      "falsification": "Seven conditions in docs/EDGE_NEXT_EXPERIMENT_DECISION.md",
-      "validation": "One run on unseen 2017-2022; bid/ask confirmation and forward test only if it survives",
+      "falsification": "Eight requirements in docs/EDGE_E2_T1_PREREGISTRATION.md",
+      "validation": "One frozen run on 2017-2022; not fully independent, see preregistration",
       "experiments": [
         {
           "name": "edge_e2_cost_gate",
@@ -78,19 +78,32 @@
           "criteria_commit": "7e2b807",
           "outcome": "GO under the locked rule, weak: 378-981 SEK a year counting each separate run once at first touch, assuming half the gap closes",
           "note": "Not a backtest. No forward returns used. 2017 onward not downloaded."
+        },
+        {
+          "name": "edge_e2_t1_frozen",
+          "snapshot": "E2T1-20261104T001846",
+          "report": "docs/EDGE_E2_T1_REPORT.md",
+          "preregistration_commit": "0dcc976",
+          "outcome": "rejected",
+          "absolute": 0.03745,
+          "relative_gross": -0.00307,
+          "net_base": -0.01856,
+          "net_base_year_t": -4.54,
+          "episodes": 35,
+          "non_overlapping_clusters": 14
         }
       ]
     },
     {
       "id": "E3",
-      "name": "Recurring investment and payment-cycle timing through courtage-free funds",
+      "name": "Recurring investment flows and fund pricing mechanics",
       "status": "data_blocked",
       "research_source": [
         "Etula et al. 2020 [S]",
         "Harvey, Mazzoleni & Melone 2026 [V]",
         "Choi, Hong & Lou 2020 [S]"
       ],
-      "mechanism": "Pension funds sell before month-end payments; courtage-free funds could remove our cost disadvantage.",
+      "mechanism": "A: predictable flows move prices. B: fund pricing lets an investor act on known information. Treated separately.",
       "universe": "Swedish index funds, not selected",
       "signal": "Calendar around month-end, not frozen",
       "entry_exit": "Not frozen. Depends on fund cut-off and settlement",
@@ -101,10 +114,10 @@
         "cut-off and settlement rules",
         "fund terms on frequent trading"
       ],
-      "falsification": "No effect with real settlement lag in Swedish funds",
+      "falsification": "Defined in docs/EDGE_E3_DATA_FEASIBILITY.md before any test",
       "validation": "Not frozen",
       "experiments": [],
-      "notes": "Avanza Global rules (2023): buy and redemption price set on the bank day after receipt, price unknown at order, no sale or redemption fee, no rule on frequent trading found."
+      "notes": "A estimated at 0.05-0.08 % price impact under stated assumptions. B closed for equity funds because the price is unknown at order. Yahoo daily NAV only from March 2022; Avanza interface monthly and weekly, terms not read. No profitability test run."
     },
     {
       "id": "E4",
@@ -193,6 +206,54 @@
       ],
       "falsification": "No excess over control nights with official prices in a new period, after cost",
       "validation": "Not frozen. Cannot be validated on the E1 sample",
+      "experiments": []
+    },
+    {
+      "id": "E8",
+      "name": "Stale prices in Swedish corporate bond funds",
+      "status": "evidence_gathering",
+      "research_source": [
+        "Choi, Kronlund & Oh 2022 [S]",
+        "Chalmers, Edelen & Kadlec [S]",
+        "Riksbank staff memo 2020 [S]",
+        "FI on fund valuation [S]",
+        "Blume & Keim (against) [S]"
+      ],
+      "mechanism": "Rarely traded bonds are valued on old prices, so fund returns can be predicted over days and weeks, at the expense of remaining holders.",
+      "universe": "Not frozen. Must include closed funds",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen. Must use real settlement lag",
+      "horizon": "Days to weeks",
+      "capital_requirement": "Any; no courtage in funds",
+      "data_prerequisites": [
+        "Daily NAV about 2014-2022 with clear licence",
+        "cut-off, settlement and swing pricing per fund",
+        "terms on frequent trading"
+      ],
+      "falsification": "No weekly autocorrelation, or none left after real settlement lag and without March 2020",
+      "validation": "Not frozen. Reserves 2023 onward",
+      "experiments": [],
+      "notes": "Exit can be blocked, as in March 2020. Gain comes from other holders; user decision needed on acceptability."
+    },
+    {
+      "id": "E9",
+      "name": "Dividend reinvestment price pressure in the Swedish season",
+      "status": "idea",
+      "research_source": [
+        "Hartzmark & Solomon 2025 [S]"
+      ],
+      "mechanism": "Dividends paid on known dates are partly reinvested, lifting the market around payment.",
+      "universe": "Not frozen",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "horizon": "Days",
+      "capital_requirement": "Needs near zero trading cost",
+      "data_prerequisites": [
+        "Payment dates and amounts",
+        "low cost instrument with timely pricing"
+      ],
+      "falsification": "No excess return around large payment days, after real execution lag",
+      "validation": "Not frozen",
       "experiments": []
     },
     {
