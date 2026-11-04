@@ -1,0 +1,188 @@
+# Frozen before any 2017-2022 share-class prices were downloaded. See docs/EDGE_E2_T1_PREREGISTRATION.md.
+[period]
+fetch_first = "2014-01-01"
+first_signal = "2017-01-02"
+last = "2022-12-30"
+
+[signal]
+median_window = 250
+threshold_round_trips = 2.0
+exit_share = 0.5
+maximum_holding_days = 60
+execution_delay_days = 1
+minimum_turnover_each_class_sek = 1000000.0
+price_grid = 0.001
+grid_window = 20
+grid_share = 0.95
+maximum_days_waiting_for_trade = 5
+
+[capital]
+primary_sek = 100000.0
+secondary_sek = 50000.0
+daily_volatility = 0.015
+
+[gates]
+minimum_episodes = 10
+minimum_pairs = 3
+net_t = 2.0
+minimum_median_closure = 0.5
+minimum_annual_profit_sek = 1000.0
+sensitivity_delay_days = 2
+maximum_pair_share_of_profit = 0.5
+placebo_draws = 1000
+placebo_seed = 20261105
+placebo_percentile = 95.0
+
+[[pair]]
+company = "ATCO"
+home = "ATCO-A.ST"
+other = "ATCO-B.ST"
+quote_half_spread_home = 0.000665
+quote_half_spread_other = 0.000461
+estimated_half_spread_home = 0.002153
+estimated_half_spread_other = 0.002588
+turnover_home_sek = 1194660499
+turnover_other_sek = 348366358
+
+[[pair]]
+company = "EPI"
+home = "EPI-A.ST"
+other = "EPI-B.ST"
+quote_half_spread_home = 0.000814
+quote_half_spread_other = 0.000479
+estimated_half_spread_home = 0.001627
+estimated_half_spread_other = 0.000958
+turnover_home_sek = 354704589
+turnover_other_sek = 63298333
+
+[[pair]]
+company = "ERIC"
+home = "ERIC-B.ST"
+other = "ERIC-A.ST"
+quote_half_spread_home = 0.000467
+quote_half_spread_other = 0.003676
+estimated_half_spread_home = 0.002545
+estimated_half_spread_other = 0.004715
+turnover_home_sek = 651792024
+turnover_other_sek = 1722614
+
+[[pair]]
+company = "ESSITY"
+home = "ESSITY-B.ST"
+other = "ESSITY-A.ST"
+quote_half_spread_home = 0.000356
+quote_half_spread_other = 0.001779
+estimated_half_spread_home = 0.000711
+estimated_half_spread_other = 0.003559
+turnover_home_sek = 559813752
+turnover_other_sek = 3940861
+
+[[pair]]
+company = "INDU"
+home = "INDU-C.ST"
+other = "INDU-A.ST"
+quote_half_spread_home = 0.000191
+quote_half_spread_other = 0.000951
+estimated_half_spread_home = 0.001719
+estimated_half_spread_other = 0.002081
+turnover_home_sek = 135609811
+turnover_other_sek = 48610671
+
+[[pair]]
+company = "INVE"
+home = "INVE-B.ST"
+other = "INVE-A.ST"
+quote_half_spread_home = 0.000351
+quote_half_spread_other = 0.000833
+estimated_half_spread_home = 0.001445
+estimated_half_spread_other = 0.001735
+turnover_home_sek = 1062898336
+turnover_other_sek = 107211860
+
+[[pair]]
+company = "KINV"
+home = "KINV-B.ST"
+other = "KINV-A.ST"
+quote_half_spread_home = 0.000412
+quote_half_spread_other = 0.014906
+estimated_half_spread_home = 0.002005
+estimated_half_spread_other = 0.008426
+turnover_home_sek = 52786279
+turnover_other_sek = 1921023
+
+[[pair]]
+company = "NCC"
+home = "NCC-B.ST"
+other = "NCC-A.ST"
+quote_half_spread_home = 0.000528
+quote_half_spread_other = 0.002653
+estimated_half_spread_home = 0.001711
+estimated_half_spread_other = 0.007238
+turnover_home_sek = 118063205
+turnover_other_sek = 2597853
+
+[[pair]]
+company = "SCA"
+home = "SCA-B.ST"
+other = "SCA-A.ST"
+quote_half_spread_home = 0.000413
+quote_half_spread_other = 0.002070
+estimated_half_spread_home = 0.001927
+estimated_half_spread_other = 0.004951
+turnover_home_sek = 190402152
+turnover_other_sek = 4713626
+
+[[pair]]
+company = "SEB"
+home = "SEB-A.ST"
+other = "SEB-C.ST"
+quote_half_spread_home = 0.000478
+quote_half_spread_other = 0.002331
+estimated_half_spread_home = 0.002135
+estimated_half_spread_other = 0.003002
+turnover_home_sek = 519837358
+turnover_other_sek = 5576653
+
+[[pair]]
+company = "SKF"
+home = "SKF-B.ST"
+other = "SKF-A.ST"
+quote_half_spread_home = 0.000182
+quote_half_spread_other = 0.001818
+estimated_half_spread_home = 0.002355
+estimated_half_spread_other = 0.004851
+turnover_home_sek = 298849384
+turnover_other_sek = 1858233
+
+[[pair]]
+company = "SSAB"
+home = "SSAB-B.ST"
+other = "SSAB-A.ST"
+quote_half_spread_home = 0.000820
+quote_half_spread_other = 0.000623
+estimated_half_spread_home = 0.001773
+estimated_half_spread_other = 0.001888
+turnover_home_sek = 168062369
+turnover_other_sek = 36495908
+
+[[pair]]
+company = "SHB"
+home = "SHB-A.ST"
+other = "SHB-B.ST"
+quote_half_spread_home = 0.000481
+quote_half_spread_other = 0.000829
+estimated_half_spread_home = 0.002092
+estimated_half_spread_other = 0.002634
+turnover_home_sek = 384717024
+turnover_other_sek = 7243118
+
+[[pair]]
+company = "VOLV"
+home = "VOLV-B.ST"
+other = "VOLV-A.ST"
+quote_half_spread_home = 0.000649
+quote_half_spread_other = 0.000648
+estimated_half_spread_home = 0.001701
+estimated_half_spread_other = 0.002099
+turnover_home_sek = 728316286
+turnover_other_sek = 8034093
