@@ -368,7 +368,7 @@
       "falsification": "Eight requirements in docs/NEXT_EDGE_EXPERIMENT.md",
       "validation": "Frozen run on 2016-2022, not an untouched sample. Forward paper log only if all pass. 2023 onward is not downloaded",
       "experiments": [],
-      "notes": "Blocker is two free user steps and the unproven coverage gate. Event count not measured. No prices fetched."
+      "notes": "Protocol frozen in e495176. Adapters in 31642f9, tested only on fixtures. Coverage gate not run: SEC_USER_AGENT and TIINGO_API_TOKEN are missing. Tax-authority pilot: 13 of 15 direct on tickers from memory, Victoria's Secret absent as a share, no exits covered. No event price fetched. See docs/E10_DATA_COVERAGE_REPORT.md."
     },
     {
       "id": "E11",

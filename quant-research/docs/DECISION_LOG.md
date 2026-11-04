@@ -145,3 +145,15 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Period | 2016–2022. Slutprovet från 2023 hämtas inte. Ingen del kallas orörd |
 | Rangordning | Bedömning. Inga vinstuppskattningar |
 | Avanzas prislista | Gick inte att läsa. Courtage från jämförelsesidor och märkt så |
+
+## E10, adaptrar och täckningsspärr, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| Spärren | **Inte körd,** eftersom kontakt och nyckel saknas. Inga konton skapade, inga uppgifter påhittade |
+| Protokoll | `e495176` oförändrat, inklusive alla gränser |
+| E10-kurser | Ingen hämtningsfunktion finns. Bara datum, och svar med prisfält kastas innan de används |
+| Kontroller av Tiingo | AAPL, HPQ och WFM, utanför listan. Valda före alla uppgifter. Inte körda |
+| Tolkningar utanför protokollet | Datumfönster −30 till +15, 95 % börsdagar mot SPY, 15 dagar till Form 25, `needs_review` vid oklara fall. Valda utan utfall |
+| Rättelse före körning | Kontrollen mot SEC tillåter nu handel före utdelning, efter att listan visade upp till 19 dagar. Ändrar inga gränser |
+| Oberoende prov | CRA-tabellen. 13 av 15 direkt, med tickers från minnet. Ingen täckningsgrad |
+| Slutprovet | Tiingo stoppas vid 2022-12-30 |
