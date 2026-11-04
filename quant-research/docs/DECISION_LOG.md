@@ -100,3 +100,17 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Avanzas gränssnitt | Bara kontroll av att data finns. Inte använt för forskning innan villkor lästs |
 | AP7-artikel | Låst bakom betalvägg, inte använd |
 | E8 | Ny kandidat. Väntar på användarens ställningstagande |
+
+## E8 och inaktuella fondkurser, 2026-11-04
+| Beslut | Val och skäl |
+|---|---|
+| Testordning | Utförande och villkor före varje avkastningstest. Ingen backtest körd, ingen fondavkastning beräknad |
+| Stickprov på data | Yahoo: bara datum och antal rader, inga avkastningar. 2023 och senare inte använt |
+| Originalstudien | Fulltext låst. Bara abstract och referat, öppet angivet. Koefficienter tas från en kandidatuppsats och märks så |
+| Rättelse | 45 stängda fonder enligt FI ersätter tidigare 35 från Bloomberg |
+| Utförbar kurs | Handelsdagens avkastning ligger i ingångskursen, så signalen ger laggar från 2. Från 3 om kursen publiceras sent |
+| Villkor | Tystnad i ett dokument räknas inte som tillstånd. Ingen juridisk bedömning är gjord |
+| Kringgående | Inga upplägg för att undvika brytpunkt, swing, grind eller stängning |
+| E8 | **Avvisad som handelsregel före backtest,** med break-even och villkor som skäl. Inte ett statistiskt nej |
+| Fråga till Fondbolagens förening | Utkast klart, ej skickat. Rekommenderas inte nu |
+| Nästa | E4 genom en spärr för data och kostnad. Inte startad, väntar på användaren |

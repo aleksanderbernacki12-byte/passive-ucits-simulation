@@ -210,30 +210,33 @@
     },
     {
       "id": "E8",
-      "name": "Stale prices in Swedish corporate bond funds",
-      "status": "evidence_gathering",
+      "name": "Stale prices in Swedish and European bond funds",
+      "status": "rejected",
       "research_source": [
-        "Choi, Kronlund & Oh 2022 [S]",
+        "Choi, Kronlund & Oh 2022 [S, abstract only]",
+        "Pirttijärvi 2021, Aalto bachelor's thesis [V]",
+        "Kashyap, Chicago Booth [S]",
         "Chalmers, Edelen & Kadlec [S]",
-        "Riksbank staff memo 2020 [S]",
-        "FI on fund valuation [S]",
+        "FI-tillsyn 22, 2021 [V]",
+        "FI 2004:3 [V]",
+        "CSSF 04/146 [V]",
         "Blume & Keim (against) [S]"
       ],
       "mechanism": "Rarely traded bonds are valued on old prices, so fund returns can be predicted over days and weeks, at the expense of remaining holders.",
-      "universe": "Not frozen. Must include closed funds",
-      "signal": "Not frozen",
-      "entry_exit": "Not frozen. Must use real settlement lag",
-      "horizon": "Days to weeks",
+      "universe": "12 funds read in primary documents, 3 partly. See docs/EDGE_E8_FUND_TERMS.md",
+      "signal": "Fund's own NAV return known before cut-off: T-1, or T-2 if published late",
+      "entry_exit": "Order before cut-off on T, filled at unknown NAV T. Only returns from T+1 are owned. Not run",
+      "horizon": "2-5 bank days",
       "capital_requirement": "Any; no courtage in funds",
       "data_prerequisites": [
         "Daily NAV about 2014-2022 with clear licence",
         "cut-off, settlement and swing pricing per fund",
         "terms on frequent trading"
       ],
-      "falsification": "No weekly autocorrelation, or none left after real settlement lag and without March 2020",
-      "validation": "Not frozen. Reserves 2023 onward",
+      "falsification": "Capture coefficient from lag 2 onward below the break-even at the real swing, or no effect outside spring 2020. Stated in docs/EDGE_E8_DECISION.md; not run",
+      "validation": "None. Rejected before any backtest; the 2023 onward period was not used",
       "experiments": [],
-      "notes": "Exit can be blocked, as in March 2020. Gain comes from other holders; user decision needed on acceptability."
+      "notes": "Rejected on execution and economics, also blocked by terms and investor harm. Not a statistical no: stale NAVs may well exist in Swedish funds. Lag 1 lies in the entry price. 0.5 % swing lifts the break-even one-day fall to 2.6-3.2 %. 45 Swedish funds delayed redemption in spring 2020 (FI). Carnegie prohibits market timing. Coefficients come from EUR funds in a bachelor's thesis. Free daily NAV only from March 2022."
     },
     {
       "id": "E9",

@@ -9,6 +9,7 @@ from quant_research.data.providers import RiksbankProvider, YahooChartProvider
 from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
 from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
+from quant_research.research_edge_e8 import run_e8_economics
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
 from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
@@ -39,6 +40,7 @@ def main() -> None:
     commands.add_parser("fetch-e2-t1", help="download share classes for E2-T1, stopping at the end of 2022")
     e2_t1 = commands.add_parser("edge-e2-t1", help="run the frozen E2-T1 experiment")
     e2_t1.add_argument("snapshot")
+    commands.add_parser("edge-e8-economics", help="write the E8 break-even table from published coefficients")
     arguments = parser.parse_args()
 
     root: Path = arguments.root
@@ -56,6 +58,9 @@ def main() -> None:
     elif arguments.command == "edge-e2-t1":
         run_e2_t1(data_root / arguments.snapshot, root)
         print(root / "reports" / "edge_e2_t1.md")
+    elif arguments.command == "edge-e8-economics":
+        run_e8_economics(root)
+        print(root / "reports" / "edge_e8_economics.md")
     elif arguments.command == "fetch-e2-gate":
         print(fetch_e2_gate(root, YahooChartProvider()))
     elif arguments.command == "e2-gate":

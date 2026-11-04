@@ -1,0 +1,27 @@
+# Published coefficients and stated assumptions only. No Swedish NAV data and no backtest are used.
+# Coefficients: Pirttijärvi 2021, Aalto bachelor's thesis, tables 3 and 5. EUR corporate bond funds 2011-2020.
+
+[coefficients.all_days_full_sample]
+window_last_lag = 5
+lags = { 1 = 0.127, 2 = 0.119, 3 = 0.043, 4 = 0.014, 5 = 0.021 }
+
+[coefficients.all_days_investment_grade]
+window_last_lag = 5
+lags = { 1 = 0.057, 2 = 0.106, 3 = 0.045, 4 = 0.032, 5 = 0.026 }
+
+[coefficients.all_days_high_yield]
+window_last_lag = 5
+lags = { 1 = 0.179, 2 = 0.123, 3 = 0.040, 4 = 0.000, 5 = 0.021 }
+
+[coefficients.calm_days_full_sample]
+window_last_lag = 3
+lags = { 1 = 0.012, 2 = 0.080, 3 = 0.031 }
+
+[coefficients.turbulent_days_full_sample]
+window_last_lag = 3
+lags = { 1 = 0.252, 2 = 0.130, 3 = 0.039 }
+
+[assumptions]
+nav_days_before_execution = [1, 2]
+annual_carry = [0.03, 0.05]
+exit_swing = [0.0, 0.005, 0.01, 0.02]

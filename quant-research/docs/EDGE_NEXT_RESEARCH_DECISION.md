@@ -1,5 +1,7 @@
 # Beslut om nästa forskning
 
+**Uppdatering 2026-11-04:** E8 har prövats och avvisats som handelsregel före backtest. Se [E8-beslutet](EDGE_E8_DECISION.md). Texten nedan är kvar oförändrad som historik, och siffran om 35 stängda fonder ersätts av FI:s 45.
+
 **E2 är avvisad, E3 är svag och datablockerad. Nästa steg är att göra en ny mekanism, E8, testbar: inaktuella kurser i svenska räntefonder.** Det steget är dokument och datatillgång. Ingen backtest körs förrän förutsättningarna är klara och planen låst.
 
 ## Dina frågor
