@@ -62,7 +62,7 @@ Forskningsfrågan är densamma. Mätningen och populationen är ändrade. Avvisn
 | SHB | A | B |
 | VOLV | B | A |
 
-**Signal.** `avvikelse(t) = log(hemma/andra)` mot median över 250 föregående användbara dagar. Signal när avvikelsen är minst `2 × runda(Bas)` för paret. Andra Bas-kostnaden, inte den optimistiska, sätter kravet. Bara när avvikelsen tidigare legat under kravet efter en utgång, så att samma gap inte räknas igen.
+**Signal.** `avvikelse(t) = log(hemma/andra)` mot median över 250 föregående användbara dagar. Signal när avvikelsen är minst `2 × runda(Bas)` för paret. Bas-kostnaden, inte den optimistiska, sätter kravet. Bara när avvikelsen tidigare legat under kravet efter en utgång, så att samma gap inte räknas igen.
 
 **Användbar dag.** Båda slagen minst 1 miljon kronor i omsättning den dagen, och minst 95 % av 20 föregående slutkurser på prisnätet i båda.
 
