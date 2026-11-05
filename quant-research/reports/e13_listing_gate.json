@@ -1,0 +1,2034 @@
+{
+ "snapshot_sha256": "478cd0ce62f37d0adfc086204d7a78001744063757f3619a53b9703f684c6fee",
+ "layer": "listing metadata only, no series",
+ "sample_gate": {
+  "events": 28,
+  "overall": 0.9285714285714286,
+  "listed": 1.0,
+  "exited": 0.8888888888888888,
+  "exited_events": 18,
+  "survivor_gap": 0.11111111111111116,
+  "passed": false
+ },
+ "census_check": {
+  "events": 89,
+  "overall": 0.9101123595505618,
+  "listed": 0.9193548387096774,
+  "exited": 0.8888888888888888,
+  "exited_events": 27,
+  "survivor_gap": 0.03046594982078854,
+  "passed": true
+ },
+ "per_stratum_sample": {
+  "acquired": {
+   "sampled": 8,
+   "covered": 7,
+   "alias": 0
+  },
+  "bankrupt": {
+   "sampled": 8,
+   "covered": 7,
+   "alias": 5
+  },
+  "delisted_other": {
+   "sampled": 2,
+   "covered": 2,
+   "alias": 0
+  },
+  "listed": {
+   "sampled": 10,
+   "covered": 10,
+   "alias": 2
+  },
+  "other_corporate_action": {
+   "sampled": 20,
+   "covered": 18,
+   "alias": 5
+  },
+  "ticker_changed": {
+   "sampled": 10,
+   "covered": 9,
+   "alias": 7
+  },
+  "when_issued": {
+   "sampled": 23,
+   "covered": 21,
+   "alias": 7
+  }
+ },
+ "verdicts_census": {
+  "covered": 81,
+  "reused_symbol_only": 2,
+  "starts_late": 1,
+  "ends_early": 5
+ },
+ "not_covered": [
+  {
+   "company": "Pinnacle Entertainment (new)",
+   "first_symbol": "PNK",
+   "status": "acquired",
+   "verdict": "reused_symbol_only",
+   "day": "2016-04-28",
+   "exit_day": "2018-10-15"
+  },
+  {
+   "company": "Hertz (new)",
+   "first_symbol": "HTZ",
+   "status": "bankrupt",
+   "verdict": "starts_late",
+   "day": "2016-07-01",
+   "exit_day": "2020-10-30"
+  },
+  {
+   "company": "Versum Materials",
+   "first_symbol": "VSM",
+   "status": "listed",
+   "verdict": "ends_early",
+   "day": "2016-10-03",
+   "exit_day": null
+  },
+  {
+   "company": "Parkway",
+   "first_symbol": "PKY",
+   "status": "acquired",
+   "verdict": "reused_symbol_only",
+   "day": "2016-10-07",
+   "exit_day": "2017-10-12"
+  },
+  {
+   "company": "Apergy",
+   "first_symbol": "APY",
+   "status": "listed",
+   "verdict": "ends_early",
+   "day": "2018-05-09",
+   "exit_day": null
+  },
+  {
+   "company": "Spirit MTA",
+   "first_symbol": "SMTA",
+   "status": "listed",
+   "verdict": "ends_early",
+   "day": "2018-06-01",
+   "exit_day": null
+  },
+  {
+   "company": "Retail Value",
+   "first_symbol": "RVI",
+   "status": "listed",
+   "verdict": "ends_early",
+   "day": "2018-07-02",
+   "exit_day": null
+  },
+  {
+   "company": "Equitrans",
+   "first_symbol": "ETRN",
+   "status": "listed",
+   "verdict": "ends_early",
+   "day": "2018-11-13",
+   "exit_day": null
+  }
+ ],
+ "alias_matches": [
+  {
+   "company": "Manitowoc Foodservice",
+   "first_symbol": "MFS",
+   "symbol": "WBT",
+   "start": "2016-02-18",
+   "end": "2022-07-28"
+  },
+  {
+   "company": "Nuvectra",
+   "first_symbol": "NVTR",
+   "symbol": "NVTRQ",
+   "start": "2016-03-14",
+   "end": "2020-06-02"
+  },
+  {
+   "company": "Armstrong Flooring",
+   "first_symbol": "AFI",
+   "symbol": "AFIIQ",
+   "start": "2016-03-17",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "LSC Communications",
+   "first_symbol": "LKSD",
+   "symbol": "LKSDQ",
+   "start": "2016-10-03",
+   "end": "2021-03-16"
+  },
+  {
+   "company": "CONSOL Energy (new)",
+   "first_symbol": "CEIX",
+   "symbol": "CNR",
+   "start": "2017-11-14",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Mercantil Bank",
+   "first_symbol": "MBNAA",
+   "symbol": "AMTB",
+   "start": "2018-08-29",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "AgeX",
+   "first_symbol": "AGE",
+   "symbol": "SER",
+   "start": "2018-11-29",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Cyclerion",
+   "first_symbol": "CYCN",
+   "symbol": "KRSA",
+   "start": "2019-04-02",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Baudax Bio",
+   "first_symbol": "BXRX",
+   "symbol": "BXRXQ",
+   "start": "2019-11-22",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "MSG Entertainment",
+   "first_symbol": "MSGE",
+   "symbol": "SPHR",
+   "start": "2020-04-09",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Victoria's Secret",
+   "first_symbol": "VSCO",
+   "symbol": "VSXY",
+   "start": "2021-07-21",
+   "end": "2026-11-03"
+  },
+  {
+   "company": "Loyalty Ventures",
+   "first_symbol": "LYLT",
+   "symbol": "LYLTQ",
+   "start": "2021-11-02",
+   "end": "2023-06-27"
+  },
+  {
+   "company": "OceanPal",
+   "first_symbol": "OP",
+   "symbol": "SVRN",
+   "start": "2021-11-30",
+   "end": "2026-11-03"
+  }
+ ],
+ "rows": [
+  {
+   "id": "1644440",
+   "company": "GCP Applied Technologies",
+   "day": "2016-02-04",
+   "status": "acquired",
+   "exit_day": "2022-09-27",
+   "strata": [
+    "acquired",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "GCP",
+   "verdict": "covered",
+   "symbol": "GCP",
+   "alias_used": false,
+   "start": "2016-01-26",
+   "end": "2022-10-06",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1650962",
+   "company": "Manitowoc Foodservice",
+   "day": "2016-03-04",
+   "status": "acquired",
+   "exit_day": "2022-07-29",
+   "strata": [
+    "acquired",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "MFS",
+   "verdict": "covered",
+   "symbol": "WBT",
+   "alias_used": true,
+   "start": "2016-02-18",
+   "end": "2022-07-28",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1648893",
+   "company": "Nuvectra",
+   "day": "2016-03-14",
+   "status": "bankrupt",
+   "exit_day": "2019-12-17",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "NVTR",
+   "verdict": "covered",
+   "symbol": "NVTRQ",
+   "alias_used": true,
+   "start": "2016-03-14",
+   "end": "2020-06-02",
+   "exchange": "PINK",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1655075",
+   "company": "Armstrong Flooring",
+   "day": "2016-04-04",
+   "status": "bankrupt",
+   "exit_day": "2022-05-23",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "AFI",
+   "verdict": "covered",
+   "symbol": "AFIIQ",
+   "alias_used": true,
+   "start": "2016-03-17",
+   "end": "2026-11-03",
+   "exchange": "PINK",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1656239",
+   "company": "Pinnacle Entertainment (new)",
+   "day": "2016-04-28",
+   "status": "acquired",
+   "exit_day": "2018-10-15",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "PNK",
+   "verdict": "reused_symbol_only",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1650445",
+   "company": "Quorum Health",
+   "day": "2016-05-02",
+   "status": "bankrupt",
+   "exit_day": "2020-04-22",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "QHC",
+   "verdict": "covered",
+   "symbol": "QHC",
+   "alias_used": false,
+   "start": "2016-05-02",
+   "end": "2020-04-07",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1653477",
+   "company": "Ingevity",
+   "day": "2016-05-16",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "NGVT",
+   "verdict": "covered",
+   "symbol": "NGVT",
+   "alias_used": false,
+   "start": "2016-05-02",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1667313",
+   "company": "Zedge",
+   "day": "2016-06-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed"
+   ],
+   "in_sample": false,
+   "first_symbol": "ZDGE",
+   "verdict": "covered",
+   "symbol": "ZDGE",
+   "alias_used": false,
+   "start": "2016-05-26",
+   "end": "2026-11-03",
+   "exchange": "AMEX",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1657853",
+   "company": "Hertz (new)",
+   "day": "2016-07-01",
+   "status": "bankrupt",
+   "exit_day": "2020-10-30",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "HTZ",
+   "verdict": "starts_late",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1659166",
+   "company": "Fortive",
+   "day": "2016-07-05",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "FTV",
+   "verdict": "covered",
+   "symbol": "FTV",
+   "alias_used": false,
+   "start": "2016-07-01",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1671584",
+   "company": "Aptevo",
+   "day": "2016-08-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "APVO",
+   "verdict": "covered",
+   "symbol": "APVO",
+   "alias_used": false,
+   "start": "2016-07-20",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1673985",
+   "company": "AdvanSix",
+   "day": "2016-10-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "ASIX",
+   "verdict": "covered",
+   "symbol": "ASIX",
+   "alias_used": false,
+   "start": "2016-10-03",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1660690",
+   "company": "Versum Materials",
+   "day": "2016-10-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "VSM",
+   "verdict": "ends_early",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1669811",
+   "company": "Donnelley Financial",
+   "day": "2016-10-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "DFIN",
+   "verdict": "covered",
+   "symbol": "DFIN",
+   "alias_used": false,
+   "start": "2016-10-03",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1669812",
+   "company": "LSC Communications",
+   "day": "2016-10-03",
+   "status": "bankrupt",
+   "exit_day": "2020-01-14",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "LKSD",
+   "verdict": "covered",
+   "symbol": "LKSDQ",
+   "alias_used": true,
+   "start": "2016-10-03",
+   "end": "2021-03-16",
+   "exchange": "PINK",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1677761",
+   "company": "Parkway",
+   "day": "2016-10-07",
+   "status": "acquired",
+   "exit_day": "2017-10-12",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "PKY",
+   "verdict": "reused_symbol_only",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1670541",
+   "company": "Adient",
+   "day": "2016-10-31",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "ADNT",
+   "verdict": "covered",
+   "symbol": "ADNT",
+   "alias_used": false,
+   "start": "2016-10-31",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1673358",
+   "company": "Yum China",
+   "day": "2016-11-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "YUMC",
+   "verdict": "covered",
+   "symbol": "YUMC",
+   "alias_used": false,
+   "start": "2016-10-17",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1675149",
+   "company": "Alcoa",
+   "day": "2016-11-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "AA",
+   "verdict": "covered",
+   "symbol": "AA",
+   "alias_used": false,
+   "start": "2016-10-18",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1677203",
+   "company": "Quality Care Properties",
+   "day": "2016-11-01",
+   "status": "acquired",
+   "exit_day": "2018-07-27",
+   "strata": [
+    "acquired",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "QCP",
+   "verdict": "covered",
+   "symbol": "QCP",
+   "alias_used": false,
+   "start": "2016-11-01",
+   "end": "2018-07-27",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1679273",
+   "company": "Lamb Weston",
+   "day": "2016-11-10",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "LW",
+   "verdict": "covered",
+   "symbol": "LW",
+   "alias_used": false,
+   "start": "2016-11-10",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1679049",
+   "company": "International Seaways",
+   "day": "2016-12-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "INSW",
+   "verdict": "covered",
+   "symbol": "INSW",
+   "alias_used": false,
+   "start": "2016-12-01",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1677703",
+   "company": "Conduent",
+   "day": "2017-01-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "CNDT",
+   "verdict": "covered",
+   "symbol": "CNDT",
+   "alias_used": false,
+   "start": "2017-01-03",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1617406",
+   "company": "Park Hotels",
+   "day": "2017-01-04",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "PK",
+   "verdict": "covered",
+   "symbol": "PK",
+   "alias_used": false,
+   "start": "2017-01-04",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1674168",
+   "company": "Hilton Grand Vacations",
+   "day": "2017-01-04",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "HGV",
+   "verdict": "covered",
+   "symbol": "HGV",
+   "alias_used": false,
+   "start": "2017-01-04",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1681622",
+   "company": "Varex",
+   "day": "2017-01-30",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "VREX",
+   "verdict": "covered",
+   "symbol": "VREX",
+   "alias_used": false,
+   "start": "2017-01-20",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1681689",
+   "company": "Bioverativ",
+   "day": "2017-02-02",
+   "status": "acquired",
+   "exit_day": "2018-03-08",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "BIVV",
+   "verdict": "covered",
+   "symbol": "BIVV",
+   "alias_used": false,
+   "start": "2017-01-12",
+   "end": "2018-03-19",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1683606",
+   "company": "Cars.com",
+   "day": "2017-06-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "CARS",
+   "verdict": "covered",
+   "symbol": "CARS",
+   "alias_used": false,
+   "start": "2017-06-01",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1690334",
+   "company": "SEACOR Marine",
+   "day": "2017-06-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "SMHI",
+   "verdict": "covered",
+   "symbol": "SMHI",
+   "alias_used": false,
+   "start": "2017-06-02",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1689796",
+   "company": "JBG Smith",
+   "day": "2017-07-18",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "JBGS",
+   "verdict": "covered",
+   "symbol": "JBGS",
+   "alias_used": false,
+   "start": "2017-07-18",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1685040",
+   "company": "Brighthouse",
+   "day": "2017-08-07",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "BHF",
+   "verdict": "covered",
+   "symbol": "BHF",
+   "alias_used": false,
+   "start": "2017-07-17",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1709164",
+   "company": "Hamilton Beach Brands",
+   "day": "2017-10-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed"
+   ],
+   "in_sample": false,
+   "first_symbol": "HBB",
+   "verdict": "covered",
+   "symbol": "HBB",
+   "alias_used": false,
+   "start": "2017-09-26",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1710366",
+   "company": "CONSOL Energy (new)",
+   "day": "2017-11-29",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "CEIX",
+   "verdict": "covered",
+   "symbol": "CNR",
+   "alias_used": true,
+   "start": "2017-11-14",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1707092",
+   "company": "Delphi Technologies",
+   "day": "2017-12-05",
+   "status": "acquired",
+   "exit_day": "2020-10-02",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "DLPH",
+   "verdict": "covered",
+   "symbol": "DLPH",
+   "alias_used": false,
+   "start": "2017-12-05",
+   "end": "2020-10-02",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1720116",
+   "company": "Red Violet",
+   "day": "2018-03-27",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "RDVT",
+   "verdict": "covered",
+   "symbol": "RDVT",
+   "alias_used": false,
+   "start": "2018-03-26",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1713863",
+   "company": "Rafael Holdings",
+   "day": "2018-03-27",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed"
+   ],
+   "in_sample": false,
+   "first_symbol": "RFL",
+   "verdict": "covered",
+   "symbol": "RFL",
+   "alias_used": false,
+   "start": "2018-03-26",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1720635",
+   "company": "nVent",
+   "day": "2018-05-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "NVT",
+   "verdict": "covered",
+   "symbol": "NVT",
+   "alias_used": false,
+   "start": "2018-04-30",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1723089",
+   "company": "Apergy",
+   "day": "2018-05-09",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "APY",
+   "verdict": "ends_early",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1707178",
+   "company": "CorePoint Lodging",
+   "day": "2018-05-31",
+   "status": "acquired",
+   "exit_day": "2022-03-03",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "CPLG",
+   "verdict": "covered",
+   "symbol": "CPLG",
+   "alias_used": false,
+   "start": "2018-05-31",
+   "end": "2022-03-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1731388",
+   "company": "EuroDry",
+   "day": "2018-05-31",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed"
+   ],
+   "in_sample": false,
+   "first_symbol": "EDRY",
+   "verdict": "covered",
+   "symbol": "EDRY",
+   "alias_used": false,
+   "start": "2018-05-31",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1722684",
+   "company": "Wyndham Hotels",
+   "day": "2018-06-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "WH",
+   "verdict": "covered",
+   "symbol": "WH",
+   "alias_used": false,
+   "start": "2018-05-21",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1722992",
+   "company": "Spirit MTA",
+   "day": "2018-06-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "SMTA",
+   "verdict": "ends_early",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1724670",
+   "company": "Perspecta",
+   "day": "2018-06-01",
+   "status": "acquired",
+   "exit_day": "2021-05-07",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "PRSP",
+   "verdict": "covered",
+   "symbol": "PRSP",
+   "alias_used": false,
+   "start": "2018-06-01",
+   "end": "2021-05-06",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1733186",
+   "company": "Veoneer",
+   "day": "2018-07-02",
+   "status": "acquired",
+   "exit_day": "2022-04-01",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "VNE",
+   "verdict": "covered",
+   "symbol": "VNE",
+   "alias_used": false,
+   "start": "2018-06-11",
+   "end": "2022-04-01",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1735184",
+   "company": "Retail Value",
+   "day": "2018-07-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "RVI",
+   "verdict": "ends_early",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1734342",
+   "company": "Mercantil Bank",
+   "day": "2018-08-29",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "MBNAA",
+   "verdict": "covered",
+   "symbol": "AMTB",
+   "alias_used": true,
+   "start": "2018-08-29",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1738827",
+   "company": "KLX Energy",
+   "day": "2018-09-17",
+   "status": "delisted_other",
+   "exit_day": "2026-09-24",
+   "strata": [
+    "delisted_other",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "KLXE",
+   "verdict": "covered",
+   "symbol": "KLXE",
+   "alias_used": false,
+   "start": "2018-09-17",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1727263",
+   "company": "frontdoor",
+   "day": "2018-10-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "FTDR",
+   "verdict": "covered",
+   "symbol": "FTDR",
+   "alias_used": false,
+   "start": "2018-10-01",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1735707",
+   "company": "Garrett Motion",
+   "day": "2018-10-01",
+   "status": "bankrupt",
+   "exit_day": "2020-10-08",
+   "strata": [
+    "bankrupt",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "GTX",
+   "verdict": "covered",
+   "symbol": "GTX",
+   "alias_used": false,
+   "start": "2018-09-17",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1740332",
+   "company": "Resideo",
+   "day": "2018-10-29",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "REZI",
+   "verdict": "covered",
+   "symbol": "REZI",
+   "alias_used": false,
+   "start": "2018-10-15",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1739445",
+   "company": "Arcosa",
+   "day": "2018-11-01",
+   "status": "acquired",
+   "exit_day": "2026-10-23",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "ACA",
+   "verdict": "covered",
+   "symbol": "ACA",
+   "alias_used": false,
+   "start": "2018-10-30",
+   "end": "2026-10-23",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1747009",
+   "company": "Equitrans",
+   "day": "2018-11-13",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "ETRN",
+   "verdict": "ends_early",
+   "symbol": null,
+   "alias_used": false
+  },
+  {
+   "id": "1708599",
+   "company": "AgeX",
+   "day": "2018-11-29",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "AGE",
+   "verdict": "covered",
+   "symbol": "SER",
+   "alias_used": true,
+   "start": "2018-11-29",
+   "end": "2026-11-03",
+   "exchange": "AMEX",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1754301",
+   "company": "Fox Corp",
+   "day": "2019-03-21",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "FOXA",
+   "verdict": "covered",
+   "symbol": "FOXA",
+   "alias_used": false,
+   "start": "2019-03-12",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1751788",
+   "company": "Dow",
+   "day": "2019-04-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "DOW",
+   "verdict": "covered",
+   "symbol": "DOW",
+   "alias_used": false,
+   "start": "2019-03-20",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1755237",
+   "company": "Cyclerion",
+   "day": "2019-04-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "CYCN",
+   "verdict": "covered",
+   "symbol": "KRSA",
+   "alias_used": true,
+   "start": "2019-04-02",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1760965",
+   "company": "Kontoor",
+   "day": "2019-05-23",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "KTB",
+   "verdict": "covered",
+   "symbol": "KTB",
+   "alias_used": false,
+   "start": "2019-05-09",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1755672",
+   "company": "Corteva",
+   "day": "2019-06-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "CTVA",
+   "verdict": "covered",
+   "symbol": "CTVA",
+   "alias_used": false,
+   "start": "2019-05-24",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1745041",
+   "company": "IAA",
+   "day": "2019-06-28",
+   "status": "acquired",
+   "exit_day": "2023-03-21",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "IAA",
+   "verdict": "covered",
+   "symbol": "IAA",
+   "alias_used": false,
+   "start": "2019-06-17",
+   "end": "2023-03-20",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1766400",
+   "company": "Pennant",
+   "day": "2019-10-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "PNTG",
+   "verdict": "covered",
+   "symbol": "PNTG",
+   "alias_used": false,
+   "start": "2019-10-01",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1768267",
+   "company": "Cerence",
+   "day": "2019-10-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "CRNC",
+   "verdict": "covered",
+   "symbol": "CRNC",
+   "alias_used": false,
+   "start": "2019-09-16",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1780097",
+   "company": "Baudax Bio",
+   "day": "2019-11-22",
+   "status": "bankrupt",
+   "exit_day": "2024-02-15",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "BXRX",
+   "verdict": "covered",
+   "symbol": "BXRXQ",
+   "alias_used": true,
+   "start": "2019-11-22",
+   "end": "2026-11-03",
+   "exchange": "PINK",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1784254",
+   "company": "MediaCo",
+   "day": "2020-01-07",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "MDIA",
+   "verdict": "covered",
+   "symbol": "MDIA",
+   "alias_used": false,
+   "start": "2020-01-06",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1790982",
+   "company": "Arconic (new)",
+   "day": "2020-04-01",
+   "status": "acquired",
+   "exit_day": "2023-08-18",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "ARNC",
+   "verdict": "covered",
+   "symbol": "ARNC",
+   "alias_used": false,
+   "start": "2020-04-01",
+   "end": "2023-08-17",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1781335",
+   "company": "Otis",
+   "day": "2020-04-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "OTIS",
+   "verdict": "covered",
+   "symbol": "OTIS",
+   "alias_used": false,
+   "start": "2020-03-19",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1783180",
+   "company": "Carrier",
+   "day": "2020-04-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "CARR",
+   "verdict": "covered",
+   "symbol": "CARR",
+   "alias_used": false,
+   "start": "2020-03-19",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1795250",
+   "company": "MSG Entertainment",
+   "day": "2020-04-20",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "MSGE",
+   "verdict": "covered",
+   "symbol": "SPHR",
+   "alias_used": true,
+   "start": "2020-04-09",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1808997",
+   "company": "American Outdoor Brands",
+   "day": "2020-08-25",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "AOUT",
+   "verdict": "covered",
+   "symbol": "AOUT",
+   "alias_used": false,
+   "start": "2020-08-21",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1796898",
+   "company": "Maxeon",
+   "day": "2020-08-27",
+   "status": "delisted_other",
+   "exit_day": "2026-10-02",
+   "strata": [
+    "delisted_other",
+    "ticker_changed"
+   ],
+   "in_sample": true,
+   "first_symbol": "MAXN",
+   "verdict": "covered",
+   "symbol": "MAXN",
+   "alias_used": false,
+   "start": "2020-08-26",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1320350",
+   "company": "LENSAR",
+   "day": "2020-10-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "LNSR",
+   "verdict": "covered",
+   "symbol": "LNSR",
+   "alias_used": false,
+   "start": "2020-10-02",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1786842",
+   "company": "Vontier",
+   "day": "2020-10-09",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "VNT",
+   "verdict": "covered",
+   "symbol": "VNT",
+   "alias_used": false,
+   "start": "2020-09-25",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1803599",
+   "company": "Concentrix",
+   "day": "2020-12-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "CNXC",
+   "verdict": "covered",
+   "symbol": "CNXC",
+   "alias_used": false,
+   "start": "2020-11-24",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1821393",
+   "company": "Aaron's Company",
+   "day": "2020-12-01",
+   "status": "acquired",
+   "exit_day": "2024-10-04",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "AAN",
+   "verdict": "covered",
+   "symbol": "AAN",
+   "alias_used": false,
+   "start": "2020-11-25",
+   "end": "2024-10-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1820877",
+   "company": "Apartment Income REIT",
+   "day": "2020-12-15",
+   "status": "acquired",
+   "exit_day": "2024-06-28",
+   "strata": [
+    "acquired",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "AIRC",
+   "verdict": "covered",
+   "symbol": "AIRC",
+   "alias_used": false,
+   "start": "2020-12-15",
+   "end": "2024-06-28",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1824814",
+   "company": "Cognyte",
+   "day": "2021-02-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed"
+   ],
+   "in_sample": false,
+   "first_symbol": "CGNT",
+   "verdict": "covered",
+   "symbol": "CGNT",
+   "alias_used": false,
+   "start": "2021-02-02",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1837686",
+   "company": "Vimeo",
+   "day": "2021-05-25",
+   "status": "acquired",
+   "exit_day": "2025-11-24",
+   "strata": [
+    "acquired",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "VMEO",
+   "verdict": "covered",
+   "symbol": "VMEO",
+   "alias_used": false,
+   "start": "2021-05-25",
+   "end": "2025-11-24",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1821825",
+   "company": "Organon",
+   "day": "2021-06-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "OGN",
+   "verdict": "covered",
+   "symbol": "OGN",
+   "alias_used": false,
+   "start": "2021-05-14",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1842022",
+   "company": "DT Midstream",
+   "day": "2021-07-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "DTM",
+   "verdict": "covered",
+   "symbol": "DTM",
+   "alias_used": false,
+   "start": "2021-07-01",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1834488",
+   "company": "N-able",
+   "day": "2021-07-20",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": true,
+   "first_symbol": "NABL",
+   "verdict": "covered",
+   "symbol": "NABL",
+   "alias_used": false,
+   "start": "2021-07-19",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1852244",
+   "company": "GXO",
+   "day": "2021-08-02",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "GXO",
+   "verdict": "covered",
+   "symbol": "GXO",
+   "alias_used": false,
+   "start": "2021-07-22",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1856437",
+   "company": "Victoria's Secret",
+   "day": "2021-08-03",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "VSCO",
+   "verdict": "covered",
+   "symbol": "VSXY",
+   "alias_used": true,
+   "start": "2021-07-21",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1822993",
+   "company": "Jackson Financial",
+   "day": "2021-09-20",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "JXN",
+   "verdict": "covered",
+   "symbol": "JXN",
+   "alias_used": false,
+   "start": "2021-09-01",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1856485",
+   "company": "Sylvamo",
+   "day": "2021-10-01",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": false,
+   "first_symbol": "SLVM",
+   "verdict": "covered",
+   "symbol": "SLVM",
+   "alias_used": false,
+   "start": "2021-09-23",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1866633",
+   "company": "Consensus Cloud",
+   "day": "2021-10-08",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "CCSI",
+   "verdict": "covered",
+   "symbol": "CCSI",
+   "alias_used": false,
+   "start": "2021-10-08",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1867072",
+   "company": "Kyndryl",
+   "day": "2021-11-04",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "KD",
+   "verdict": "covered",
+   "symbol": "KD",
+   "alias_used": false,
+   "start": "2021-10-22",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1860782",
+   "company": "2seventy bio",
+   "day": "2021-11-05",
+   "status": "acquired",
+   "exit_day": "2025-05-13",
+   "strata": [
+    "acquired",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "TSVT",
+   "verdict": "covered",
+   "symbol": "TSVT",
+   "alias_used": false,
+   "start": "2021-11-03",
+   "end": "2025-05-13",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1870997",
+   "company": "Loyalty Ventures",
+   "day": "2021-11-08",
+   "status": "bankrupt",
+   "exit_day": "2023-03-20",
+   "strata": [
+    "bankrupt",
+    "ticker_changed",
+    "when_issued",
+    "other_corporate_action"
+   ],
+   "in_sample": true,
+   "first_symbol": "LYLT",
+   "verdict": "covered",
+   "symbol": "LYLTQ",
+   "alias_used": true,
+   "start": "2021-11-02",
+   "end": "2023-06-27",
+   "exchange": "PINK",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1873923",
+   "company": "Orion Office",
+   "day": "2021-11-15",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "when_issued"
+   ],
+   "in_sample": false,
+   "first_symbol": "ONL",
+   "verdict": "covered",
+   "symbol": "ONL",
+   "alias_used": false,
+   "start": "2021-11-15",
+   "end": "2026-11-03",
+   "exchange": "NYSE",
+   "asset_type": "Stock"
+  },
+  {
+   "id": "1869467",
+   "company": "OceanPal",
+   "day": "2021-11-30",
+   "status": "listed",
+   "exit_day": null,
+   "strata": [
+    "listed",
+    "ticker_changed"
+   ],
+   "in_sample": false,
+   "first_symbol": "OP",
+   "verdict": "covered",
+   "symbol": "SVRN",
+   "alias_used": true,
+   "start": "2021-11-30",
+   "end": "2026-11-03",
+   "exchange": "NASDAQ",
+   "asset_type": "Stock"
+  }
+ ]
+}

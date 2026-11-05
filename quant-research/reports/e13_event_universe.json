@@ -1,0 +1,53 @@
+{
+ "primary_events": 89,
+ "per_year": {
+  "2016": 22,
+  "2017": 12,
+  "2018": 19,
+  "2019": 9,
+  "2020": 12,
+  "2021": 15
+ },
+ "routes": {
+  "10-12B": 81,
+  "10-12G": 2,
+  "S-1": 1,
+  "20-F": 4,
+  "S-4": 1
+ },
+ "classes": {
+  "partial_stake_first_listing": 2,
+  "split_off_exchange": 6,
+  "reverse_morris_trust": 18,
+  "carve_out_then_distribution": 6,
+  "stake_in_listed_company": 5,
+  "corporate_reorganization": 9,
+  "non_tradable_or_otc": 10,
+  "non_us_primary_listing": 6,
+  "partnership_or_other_instrument": 5
+ },
+ "sec_side": 85,
+ "second_list_side": 88,
+ "in_both": 84,
+ "capture_recapture_floor": 89.0,
+ "only_in_second_list": [
+  "1731388",
+  "1796898",
+  "1824814",
+  "1869467"
+ ],
+ "partial_stake_sensitivity": 2,
+ "flags": {
+  "retained_stake": 1,
+  "merger_at_or_near_distribution": 3,
+  "equal_split_or_larger_half": 7,
+  "reit": 8,
+  "microcap_likely": 9
+ },
+ "e10_exclusions_carried_by_reference": {
+  "out_of_period": 18,
+  "not_completed_or_not_listed": 11,
+  "not_a_spin_off": 24
+ },
+ "distinct_parents": 82
+}

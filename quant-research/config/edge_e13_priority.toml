@@ -1,0 +1,112 @@
+# Written 2026-11-05 before ranking was run. Judgement ranges, not estimates from data. No alternative has been backtested.
+# events = effective independent events a first free-tier run could use. effect and cost are per holding period. sd likewise.
+# prior = chance the gross effect in the stated range is real after publication and competition.
+# data = chance the data step works without purchase. hours = author work plus the user's steps, through a frozen run.
+# Net gain per year on capital that makes active work worth doing against passive, about 3 000 kr on 100 000 kr. A judgement.
+worthwhile_net_per_year = 0.03
+forms = ["SC 13D", "SC 13D/A", "SC TO-T", "SC TO-I", "DEFM14A", "4", "10-K", "8-K", "10-12B", "10-12G"]
+
+[[candidate]]
+id = "E13 US spin-offs, 12 months"
+events = 51.0
+sd = 0.45
+cost = 0.03
+effect_low = 0.04
+effect_high = 0.134
+prior_low = 0.10
+prior_high = 0.30
+data_low = 0.5
+data_high = 0.8
+hours_low = 30
+hours_high = 60
+turns_per_year = 1.0
+
+[[candidate]]
+id = "E4-A Swedish insider clusters, 3 months"
+events = 500.0
+sd = 0.20
+cost = 0.012
+effect_low = 0.015
+effect_high = 0.04
+prior_low = 0.10
+prior_high = 0.30
+data_low = 0.05
+data_high = 0.25
+hours_low = 40
+hours_high = 80
+turns_per_year = 4.0
+
+[[candidate]]
+id = "E12 US insider clusters, 3 months"
+events = 800.0
+sd = 0.25
+cost = 0.019
+effect_low = 0.01
+effect_high = 0.03
+prior_low = 0.05
+prior_high = 0.15
+data_low = 0.6
+data_high = 0.8
+hours_low = 50
+hours_high = 100
+turns_per_year = 4.0
+
+[[candidate]]
+id = "Activist 13D after filing, 12 months"
+events = 200.0
+sd = 0.50
+cost = 0.03
+effect_low = 0.02
+effect_high = 0.10
+prior_low = 0.10
+prior_high = 0.25
+data_low = 0.5
+data_high = 0.8
+hours_low = 50
+hours_high = 100
+turns_per_year = 1.0
+
+[[candidate]]
+id = "PEAD from XBRL, small and mid, 60 days"
+events = 2000.0
+sd = 0.18
+cost = 0.012
+effect_low = 0.005
+effect_high = 0.02
+prior_low = 0.05
+prior_high = 0.15
+data_low = 0.5
+data_high = 0.8
+hours_low = 40
+hours_high = 80
+turns_per_year = 6.0
+
+[[candidate]]
+id = "10-K text change, Lazy Prices long side, 3 months"
+events = 1000.0
+sd = 0.20
+cost = 0.012
+effect_low = 0.005
+effect_high = 0.02
+prior_low = 0.05
+prior_high = 0.15
+data_low = 0.6
+data_high = 0.8
+hours_low = 60
+hours_high = 120
+turns_per_year = 4.0
+
+[[candidate]]
+id = "Cash merger arbitrage, small deals, to close"
+events = 300.0
+sd = 0.10
+cost = 0.015
+effect_low = 0.01
+effect_high = 0.03
+prior_low = 0.10
+prior_high = 0.25
+data_low = 0.4
+data_high = 0.7
+hours_low = 100
+hours_high = 200
+turns_per_year = 4.0

@@ -1,0 +1,157 @@
+id,company,parent,route,day,class,primary,symbol,reason,source
+1644440,GCP Applied Technologies,W R Grace,10-12B,2016-02-04,conventional_pro_rata,True,GCP,,
+1650962,Manitowoc Foodservice,Manitowoc,10-12B,2016-03-04,conventional_pro_rata,True,MFS,,
+1648893,Nuvectra,Greatbatch,10-12B,2016-03-14,conventional_pro_rata,True,NVTR,,
+1655075,Armstrong Flooring,Armstrong World,10-12B,2016-04-04,conventional_pro_rata,True,AFI,,
+1656239,Pinnacle Entertainment (new),Pinnacle,10-12B,2016-04-28,conventional_pro_rata,True,PNK,,
+1650445,Quorum Health,Community Health,10-12B,2016-05-02,conventional_pro_rata,True,QHC,,
+1653477,Ingevity,WestRock,10-12B,2016-05-16,conventional_pro_rata,True,NGVT,,
+1667313,Zedge,IDT,10-12G,2016-06-02,conventional_pro_rata,True,ZDGE,,
+1657853,Hertz (new),Hertz Global,10-12B,2016-07-01,conventional_pro_rata,True,HTZ,,
+1659166,Fortive,Danaher,10-12B,2016-07-05,conventional_pro_rata,True,FTV,,
+1671584,Aptevo,Emergent,10-12B,2016-08-01,conventional_pro_rata,True,APVO,,
+1673985,AdvanSix,Honeywell,10-12B,2016-10-03,conventional_pro_rata,True,ASIX,,
+1660690,Versum Materials,Air Products,10-12B,2016-10-03,conventional_pro_rata,True,VSM,,
+1669811,Donnelley Financial,RR Donnelley,10-12B,2016-10-03,conventional_pro_rata,True,DFIN,,
+1669812,LSC Communications,RR Donnelley,10-12B,2016-10-03,conventional_pro_rata,True,LKSD,,
+1677761,Parkway,Cousins,10-12B,2016-10-07,conventional_pro_rata,True,PKY,,
+1670541,Adient,Johnson Controls,10-12B,2016-10-31,conventional_pro_rata,True,ADNT,,
+1673358,Yum China,Yum Brands,10-12B,2016-11-01,conventional_pro_rata,True,YUMC,,
+1675149,Alcoa,Arconic old,10-12B,2016-11-01,conventional_pro_rata,True,AA,,
+1677203,Quality Care Properties,HCP,10-12B,2016-11-01,conventional_pro_rata,True,QCP,,
+1679273,Lamb Weston,Conagra,10-12B,2016-11-10,conventional_pro_rata,True,LW,,
+1679049,International Seaways,OSG,10-12B,2016-12-01,conventional_pro_rata,True,INSW,,
+1677703,Conduent,Xerox,10-12B,2017-01-03,conventional_pro_rata,True,CNDT,,
+1617406,Park Hotels,Hilton,10-12B,2017-01-04,conventional_pro_rata,True,PK,,
+1674168,Hilton Grand Vacations,Hilton,10-12B,2017-01-04,conventional_pro_rata,True,HGV,,
+1681622,Varex,Varian,10-12B,2017-01-30,conventional_pro_rata,True,VREX,,
+1681689,Bioverativ,Biogen,10-12B,2017-02-02,conventional_pro_rata,True,BIVV,,
+1683606,Cars.com,TEGNA,10-12B,2017-06-01,conventional_pro_rata,True,CARS,,
+1690334,SEACOR Marine,SEACOR,10-12B,2017-06-02,conventional_pro_rata,True,SMHI,,
+1689796,JBG Smith,Vornado,10-12B,2017-07-18,conventional_pro_rata,True,JBGS,,
+1685040,Brighthouse,MetLife,10-12B,2017-08-07,conventional_pro_rata,True,BHF,,
+1709164,Hamilton Beach Brands,NACCO,S-1,2017-10-02,conventional_pro_rata,True,HBB,,
+1710366,CONSOL Energy (new),CNX,10-12B,2017-11-29,conventional_pro_rata,True,CEIX,,
+1707092,Delphi Technologies,Aptiv,10-12B,2017-12-05,conventional_pro_rata,True,DLPH,,
+1720116,Red Violet,Cogint,10-12B,2018-03-27,conventional_pro_rata,True,RDVT,,
+1713863,Rafael Holdings,IDT,10-12G,2018-03-27,conventional_pro_rata,True,RFL,,
+1720635,nVent,Pentair,10-12B,2018-05-01,conventional_pro_rata,True,NVT,,
+1723089,Apergy,Dover,10-12B,2018-05-09,conventional_pro_rata,True,APY,,
+1707178,CorePoint Lodging,La Quinta,10-12B,2018-05-31,conventional_pro_rata,True,CPLG,,
+1731388,EuroDry,Euroseas,20-F,2018-05-31,conventional_pro_rata,True,EDRY,,
+1722684,Wyndham Hotels,Wyndham Worldwide,10-12B,2018-06-01,conventional_pro_rata,True,WH,,
+1722992,Spirit MTA,Spirit Realty,10-12B,2018-06-01,conventional_pro_rata,True,SMTA,,
+1724670,Perspecta,DXC,10-12B,2018-06-01,conventional_pro_rata,True,PRSP,,
+1733186,Veoneer,Autoliv,10-12B,2018-07-02,conventional_pro_rata,True,VNE,,
+1735184,Retail Value,DDR,10-12B,2018-07-02,conventional_pro_rata,True,RVI,,
+1734342,Mercantil Bank,Mercantil Servicios,10-12B,2018-08-29,conventional_pro_rata,True,MBNAA,,
+1738827,KLX Energy,KLX,10-12B,2018-09-17,conventional_pro_rata,True,KLXE,,
+1727263,frontdoor,ServiceMaster,10-12B,2018-10-01,conventional_pro_rata,True,FTDR,,
+1735707,Garrett Motion,Honeywell,10-12B,2018-10-01,conventional_pro_rata,True,GTX,,
+1740332,Resideo,Honeywell,10-12B,2018-10-29,conventional_pro_rata,True,REZI,,
+1739445,Arcosa,Trinity,10-12B,2018-11-01,conventional_pro_rata,True,ACA,,
+1747009,Equitrans,EQT,10-12B,2018-11-13,conventional_pro_rata,True,ETRN,,
+1708599,AgeX,BioTime,10-12B,2018-11-29,conventional_pro_rata,True,AGE,,
+1754301,Fox Corp,21st Century Fox,10-12B,2019-03-21,conventional_pro_rata,True,FOXA,,
+1751788,Dow,DowDuPont,10-12B,2019-04-02,conventional_pro_rata,True,DOW,,
+1755237,Cyclerion,Ironwood,10-12B,2019-04-02,conventional_pro_rata,True,CYCN,,
+1760965,Kontoor,VF,10-12B,2019-05-23,conventional_pro_rata,True,KTB,,
+1755672,Corteva,DowDuPont,10-12B,2019-06-03,conventional_pro_rata,True,CTVA,,
+1745041,IAA,KAR,10-12B,2019-06-28,conventional_pro_rata,True,IAA,,
+1766400,Pennant,Ensign,10-12B,2019-10-01,conventional_pro_rata,True,PNTG,,
+1768267,Cerence,Nuance,10-12B,2019-10-02,conventional_pro_rata,True,CRNC,,
+1780097,Baudax Bio,Recro,10-12B,2019-11-22,conventional_pro_rata,True,BXRX,,
+1784254,MediaCo,Emmis,10-12B,2020-01-07,conventional_pro_rata,True,MDIA,,
+1790982,Arconic (new),Howmet,10-12B,2020-04-01,conventional_pro_rata,True,ARNC,,
+1781335,Otis,United Technologies,10-12B,2020-04-03,conventional_pro_rata,True,OTIS,,
+1783180,Carrier,United Technologies,10-12B,2020-04-03,conventional_pro_rata,True,CARR,,
+1795250,MSG Entertainment,MSG Sports,10-12B,2020-04-20,conventional_pro_rata,True,MSGE,,
+1808997,American Outdoor Brands,Smith & Wesson,10-12B,2020-08-25,conventional_pro_rata,True,AOUT,,
+1796898,Maxeon,SunPower,20-F,2020-08-27,conventional_pro_rata,True,MAXN,,
+1320350,LENSAR,PDL,10-12B,2020-10-02,conventional_pro_rata,True,LNSR,,
+1786842,Vontier,Fortive,10-12B,2020-10-09,conventional_pro_rata,True,VNT,,
+1803599,Concentrix,SYNNEX,10-12B,2020-12-01,conventional_pro_rata,True,CNXC,,
+1821393,Aaron's Company,PROG,10-12B,2020-12-01,conventional_pro_rata,True,AAN,,
+1820877,Apartment Income REIT,Aimco,10-12B,2020-12-15,conventional_pro_rata,True,AIRC,,
+1824814,Cognyte,Verint,20-F,2021-02-02,conventional_pro_rata,True,CGNT,,
+1837686,Vimeo,IAC,S-4,2021-05-25,conventional_pro_rata,True,VMEO,,
+1821825,Organon,Merck,10-12B,2021-06-03,conventional_pro_rata,True,OGN,,
+1842022,DT Midstream,DTE,10-12B,2021-07-01,conventional_pro_rata,True,DTM,,
+1834488,N-able,SolarWinds,10-12B,2021-07-20,conventional_pro_rata,True,NABL,,
+1852244,GXO,XPO,10-12B,2021-08-02,conventional_pro_rata,True,GXO,,
+1856437,Victoria's Secret,L Brands,10-12B,2021-08-03,conventional_pro_rata,True,VSCO,,
+1822993,Jackson Financial,Prudential plc,10-12B,2021-09-20,conventional_pro_rata,True,JXN,,
+1856485,Sylvamo,International Paper,10-12B,2021-10-01,conventional_pro_rata,True,SLVM,,
+1866633,Consensus Cloud,Ziff Davis,10-12B,2021-10-08,conventional_pro_rata,True,CCSI,,
+1867072,Kyndryl,IBM,10-12B,2021-11-04,conventional_pro_rata,True,KD,,
+1860782,2seventy bio,bluebird,10-12B,2021-11-05,conventional_pro_rata,True,TSVT,,
+1870997,Loyalty Ventures,Alliance Data,10-12B,2021-11-08,conventional_pro_rata,True,LYLT,,
+1873923,Orion Office,Realty Income,10-12B,2021-11-15,conventional_pro_rata,True,ONL,,
+1869467,OceanPal,Diana Shipping,20-F,2021-11-30,conventional_pro_rata,True,OP,,
+OncoCyte,OncoCyte,,,,partial_stake_first_listing,False,,BioTime distributed a partial stake with first listing,E10 audit
+AquaBounty,AquaBounty,,,,partial_stake_first_listing,False,,"Intrexon distributed a partial stake, already listed abroad",E10 audit
+Elanco,Elanco,,,,split_off_exchange,False,,"Offering in 2018, then Lilly exchange offer 2019","full-text, memory"
+Envista,Envista,,,,split_off_exchange,False,,"Offering in 2019, then Danaher exchange offer","full-text, memory"
+Cannae,Cannae,,,,split_off_exchange,False,,FNF redeemed its tracking stock for the new shares,"full-text, memory"
+Liberty Expedia,Liberty Expedia,,,,split_off_exchange,False,,Redemption of a tracking stock slice,"full-text, memory"
+Liberty Latin America,Liberty Latin America,,,,split_off_exchange,False,,Liberty Global redeemed its LiLAC shares,"StockAnalysis, memory"
+GCI Liberty,GCI Liberty,,,,split_off_exchange,False,,Redemption together with a merger,"full-text, memory"
+Vistana / ILG,Vistana / ILG,,,,reverse_morris_trust,False,,Starwood unit merged into ILG at distribution,"E10 audit, StockAnalysis"
+Abacus / Leidos,Abacus / Leidos,,,,reverse_morris_trust,False,,Lockheed unit merged into Leidos,"full-text, memory"
+Galleria / Coty,Galleria / Coty,,,,reverse_morris_trust,False,,P&G beauty merged into Coty by exchange offer,"full-text, memory"
+GetGo / LogMeIn,GetGo / LogMeIn,,,,reverse_morris_trust,False,,Citrix unit merged into LogMeIn,"full-text, StockAnalysis"
+Everett / DXC,Everett / DXC,,,,reverse_morris_trust,False,,HPE services merged with CSC,"full-text, StockAnalysis"
+Seattle / Micro Focus,Seattle / Micro Focus,,,,reverse_morris_trust,False,,HPE software merged into Micro Focus,"full-text, StockAnalysis"
+CBS Radio / Entercom,CBS Radio / Entercom,,,,reverse_morris_trust,False,,"Exchange offer, then merger into Entercom","full-text, StockAnalysis"
+Stevens / Altra,Stevens / Altra,,,,reverse_morris_trust,False,,Fortive unit merged into Altra,"full-text, memory"
+Transportation Systems / Wabtec,Transportation Systems / Wabtec,,,,reverse_morris_trust,False,,GE unit merged into Wabtec,"full-text, StockAnalysis"
+HS Spinco / Covetrus,HS Spinco / Covetrus,,,,reverse_morris_trust,False,,Henry Schein unit merged with Vets First Choice,"full-text, StockAnalysis"
+Diamond S,Diamond S,,,,reverse_morris_trust,False,,CPLP distribution with merger into DSS,E10 audit
+Ingersoll-Rand HoldCo,Ingersoll-Rand HoldCo,,,,reverse_morris_trust,False,,Unit merged into Gardner Denver,"full-text, StockAnalysis"
+PF2 SpinCo / Change Healthcare,PF2 SpinCo / Change Healthcare,,,,reverse_morris_trust,False,,McKesson exchange offer and merger,"full-text, memory"
+ChampionX Holding,ChampionX Holding,,,,reverse_morris_trust,False,,Ecolab unit merged into Apergy,"full-text, memory"
+Upjohn / Viatris,Upjohn / Viatris,,,,reverse_morris_trust,False,,Pfizer unit merged with Mylan,"full-text, CRA, StockAnalysis"
+Nutrition & Biosciences / IFF,Nutrition & Biosciences / IFF,,,,reverse_morris_trust,False,,DuPont unit merged into IFF,"full-text, memory"
+Land Newco / Regal,Land Newco / Regal,,,,reverse_morris_trust,False,,Rexnord unit merged into Regal,"full-text, StockAnalysis"
+Rhino SpinCo,Rhino SpinCo,,,,reverse_morris_trust,False,,"Name only from search, role not read: treated as not primary until read",full-text
+Valvoline,Valvoline,,,,carve_out_then_distribution,False,,"Offering 2016, Ashland distribution 2017","StockAnalysis, memory"
+Arlo,Arlo,,,,carve_out_then_distribution,False,,"Offering 2018, Netgear distribution","StockAnalysis, memory"
+Livent,Livent,,,,carve_out_then_distribution,False,,"Offering 2018, FMC distribution 2019","StockAnalysis, memory"
+Newmark,Newmark,,,,carve_out_then_distribution,False,,"Offering 2017, BGC distribution 2018","StockAnalysis, memory"
+Venator,Venator,,,,carve_out_then_distribution,False,,"Huntsman offering first, later distribution not established",E10 audit
+Industrial Logistics,Industrial Logistics,,,,carve_out_then_distribution,False,,"Offering 2018, SIR distribution in December","StockAnalysis, memory"
+VMware,VMware,,,,stake_in_listed_company,False,,Dell distributed its stake in a listed company,"CRA, StockAnalysis"
+Evofem,Evofem,,,,stake_in_listed_company,False,,PDL distributed a stake in a listed company,StockAnalysis
+AlerisLife,AlerisLife,,,,stake_in_listed_company,False,,DHC distributed a stake in Five Star,"StockAnalysis, memory"
+Delek,Delek,,,,stake_in_listed_company,False,,CVR distributed a stake,StockAnalysis
+Baker Hughes,Baker Hughes,,,,stake_in_listed_company,False,,"GE transaction, not a holder distribution of a new share","StockAnalysis, memory"
+Black Knight,Black Knight,,,,corporate_reorganization,False,,FNF distribution with a holding reorganization of a listed company,"full-text, StockAnalysis"
+CommerceHub,CommerceHub,,,,corporate_reorganization,False,,Distribution from a tracking stock group,"full-text, StockAnalysis"
+IAC 2020,IAC 2020,,,,corporate_reorganization,False,,Match separation in which both sides were already priced,"full-text, StockAnalysis"
+Ashford 2019,Ashford 2019,,,,corporate_reorganization,False,,Holding reorganization,"StockAnalysis, memory"
+Altaba,Altaba,,,,corporate_reorganization,False,,Yahoo sale left an investment company,StockAnalysis
+Lennar class B,Lennar class B,,,,corporate_reorganization,False,,Stock dividend of a second class,StockAnalysis
+DISH 2019,DISH 2019,,,,corporate_reorganization,False,,EchoStar asset transfer,"StockAnalysis, memory"
+BrightSpire,BrightSpire,,,,corporate_reorganization,False,,"Combination of assets, not a distribution of a subsidiary","StockAnalysis, memory"
+Gaia,Gaia,,,,corporate_reorganization,False,,Registration and completion not established in the E10 audit,E10 audit
+Riviera Resources,Riviera Resources,,,,non_tradable_or_otc,False,,"Linn spin, OTC at distribution by memory, listing not established","full-text, memory"
+Telemynd,Telemynd,,,,non_tradable_or_otc,False,,Major exchange listing not established,E10 audit
+CEN Biotech,CEN Biotech,,,,non_tradable_or_otc,False,,Major exchange listing not established,E10 audit
+American Capital Income,American Capital Income,,,,non_tradable_or_otc,False,,Completion not established,E10 audit
+Sysorex,Sysorex,,,,non_tradable_or_otc,False,,"Inpixon spin to OTC, by memory","full-text, memory"
+BBX Capital,BBX Capital,,,,non_tradable_or_otc,False,,"Bluegreen Vacations Holding spin to OTC, by memory","StockAnalysis, memory"
+Fortitude Gold,Fortitude Gold,,,,non_tradable_or_otc,False,,OTC,StockAnalysis
+Amergent Hospitality,Amergent Hospitality,,,,non_tradable_or_otc,False,,"OTC, by memory","full-text, memory"
+Taronis Fuels,Taronis Fuels,,,,non_tradable_or_otc,False,,"OTC, by memory","full-text, memory"
+AccuStem,AccuStem,,,,non_tradable_or_otc,False,,OTC,StockAnalysis
+Alcon,Alcon,,,,non_us_primary_listing,False,,Swiss primary listing,StockAnalysis
+Ferrari,Ferrari,,,,non_us_primary_listing,False,,"Fiat distribution after offering, Milan and NYSE",StockAnalysis
+Technip Energies,Technip Energies,,,,non_us_primary_listing,False,,Paris,StockAnalysis
+Sendas,Sendas,,,,non_us_primary_listing,False,,Brazil,StockAnalysis
+XP / Itau,XP / Itau,,,,non_us_primary_listing,False,,"Brazilian parent, stake",StockAnalysis
+Getnet,Getnet,,,,non_us_primary_listing,False,,Brazil,StockAnalysis
+Brookfield Business,Brookfield Business,,,,partnership_or_other_instrument,False,,Partnership units,StockAnalysis
+Brookfield Infrastructure Corp,Brookfield Infrastructure Corp,,,,partnership_or_other_instrument,False,,"Exchangeable class, not a new business",StockAnalysis
+Brookfield Renewable Corp,Brookfield Renewable Corp,,,,partnership_or_other_instrument,False,,"Exchangeable class, not a new business",StockAnalysis
+QVC preferred,QVC preferred,,,,partnership_or_other_instrument,False,,Preferred dividend,StockAnalysis
+Occidental warrants,Occidental warrants,,,,partnership_or_other_instrument,False,,Warrants,StockAnalysis

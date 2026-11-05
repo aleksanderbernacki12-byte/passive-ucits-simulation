@@ -173,3 +173,19 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Styrka | 150 saknade styrkeberäkning. Författarens misstag, redovisat |
 | E13 | Förslag med eget ID. Inte fryst, inte kört |
 | Tolkningsändringar | Datum, dokument, börs och symbol. Inget utfall sett när de gjordes |
+
+## E13, genomförbarhet, 2026-11-05
+| Beslut | Val och skäl |
+|---|---|
+| Godkännande | Användaren godkände utredning, inte backtest. E10-T1 oförändrat |
+| Nyckel | Inte bytt. Inga autentiserade anrop. `edge-e13-series` spärrad |
+| Primär definition | Vanlig proportionell avknoppning med första notering, oberoende av formulär. 89 händelser |
+| Andra typer | Hålls isär, inte sammanslagna för urvalets skull |
+| Fryst urval | Commit `0ddde61`, före täckningsresultat. Gränser 90 %, 85 %, 10 punkter |
+| Symbolprov | **Föll** med 11,1 punkter. Handrättad status ger 9,4 men ändrar inte utfallet |
+| Mitt statusfel | Fem försvunna bolag stod som noterade. Redovisat, regeln ändras inte i efterhand |
+| Styrka | Riktiga datum, cirka 51 effektiva händelser. Inget lägsta antal valt |
+| Prioritering | Bedömningsintervall. Avgörandemått och känslighet tillagda efter första rangordningen, E13 rättad från 56 till 51 |
+| **Beslut** | **NO-GO, LOW-PRIORITY.** Hypotesen oprövad, inte förkastad |
+| Nästa | Nyckelbyte, datumsteg, FI-mejl, sedan förslag om E12. Inget startat |
+

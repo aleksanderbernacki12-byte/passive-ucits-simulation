@@ -1,9 +1,12 @@
 """E13 feasibility rules. Nothing here reads a return: these rules run before any outcome exists."""
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import pytest
 
+from quant_research.research_edge_e13 import count_form_rows, credential_digest, run_e13_series
 from quant_research.edge.e13 import (
     assign_status,
     capture_recapture,
@@ -16,6 +19,8 @@ from quant_research.edge.e13 import (
     overlap_share,
     rank_candidates,
     required_series_guard,
+    resolution_probability,
+    series_continuity,
     stratified_sample,
     validate_universe,
 )
@@ -199,3 +204,49 @@ def test_series_guard_refuses_a_retired_credential() -> None:
     assert required_series_guard("abc", "abc") is False
     assert required_series_guard("abc", "def") is True
     assert required_series_guard("", "def") is False
+
+
+def test_series_continuity_counts_gaps_after_the_distribution_only() -> None:
+    calendar = pd.bdate_range("2018-05-01", "2018-06-29")
+    sessions = calendar[(calendar >= pd.Timestamp("2018-05-10")) & (calendar != pd.Timestamp("2018-06-13"))]
+    result = series_continuity(sessions, calendar, DAY)
+    assert result["first"] == "2018-06-01"
+    assert result["share"] == pytest.approx(20 / 21)
+
+
+def test_series_continuity_with_no_sessions_after_the_distribution() -> None:
+    calendar = pd.bdate_range("2018-05-01", "2018-06-29")
+    assert series_continuity(calendar[:3], calendar, DAY)["sessions"] == 0
+
+
+def test_series_step_stops_before_any_call_while_the_credential_is_unchanged(tmp_path: Path) -> None:
+    retired = tmp_path / "retired.sha256"
+    retired.write_text(credential_digest("old value"))
+    with pytest.raises(PermissionError, match="not been replaced"):
+        run_e13_series(tmp_path, {"TIINGO_API_TOKEN": "old value"}, retired)
+    assert not (tmp_path / "data").exists()
+
+
+def test_series_step_stops_when_no_retired_record_exists(tmp_path: Path) -> None:
+    with pytest.raises(PermissionError):
+        run_e13_series(tmp_path, {"TIINGO_API_TOKEN": "x"}, tmp_path / "none")
+
+
+def test_form_rows_are_counted_by_exact_form() -> None:
+    text = "SC 13D           ACME 1 2019-01-01 x\nSC 13D/A         ACME 1 2019-01-01 x\n4                ACME\n"
+    assert count_form_rows([text], ("SC 13D", "4")) == {"SC 13D": 1, "4": 1}
+
+
+def test_resolution_rewards_a_tight_interval_over_a_wide_one() -> None:
+    generator = np.random.default_rng(3)
+    tight = resolution_probability(0.0, 0.02, 0.0, 0.0, 2000.0, 0.2, 0.012, 0.0075, generator, 20000)
+    wide = resolution_probability(0.0, 0.02, 0.0, 0.0, 50.0, 0.45, 0.03, 0.03, generator, 20000)
+    assert tight["no_edge"] > 0.9
+    assert wide["no_edge"] < 0.3
+    assert tight["edge"] == pytest.approx(0.0, abs=0.01)
+
+
+def test_resolution_finds_a_large_real_edge() -> None:
+    generator = np.random.default_rng(3)
+    result = resolution_probability(0.05, 0.05, 1.0, 1.0, 2000.0, 0.2, 0.012, 0.0075, generator, 20000)
+    assert result["edge"] > 0.99

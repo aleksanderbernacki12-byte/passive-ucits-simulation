@@ -1,0 +1,399 @@
+{
+ "form_rows_2019": {
+  "10-12B": 36,
+  "10-12G": 100,
+  "10-K": 6923,
+  "4": 364713,
+  "8-K": 66427,
+  "DEFM14A": 221,
+  "SC 13D": 2220,
+  "SC 13D/A": 7596,
+  "SC TO-I": 465,
+  "SC TO-T": 88
+ },
+ "note": "Inputs other than the form counts are judgement ranges. The ranking is a structured opinion.",
+ "candidates": [
+  {
+   "id": "E13 US spin-offs, 12 months",
+   "events": 51.0,
+   "sd": 0.45,
+   "cost": 0.03,
+   "effect_low": 0.04,
+   "effect_high": 0.134,
+   "prior_low": 0.1,
+   "prior_high": 0.3,
+   "data_low": 0.5,
+   "data_high": 0.8,
+   "hours_low": 30,
+   "hours_high": 60,
+   "turns_per_year": 1.0
+  },
+  {
+   "id": "E4-A Swedish insider clusters, 3 months",
+   "events": 500.0,
+   "sd": 0.2,
+   "cost": 0.012,
+   "effect_low": 0.015,
+   "effect_high": 0.04,
+   "prior_low": 0.1,
+   "prior_high": 0.3,
+   "data_low": 0.05,
+   "data_high": 0.25,
+   "hours_low": 40,
+   "hours_high": 80,
+   "turns_per_year": 4.0
+  },
+  {
+   "id": "E12 US insider clusters, 3 months",
+   "events": 800.0,
+   "sd": 0.25,
+   "cost": 0.019,
+   "effect_low": 0.01,
+   "effect_high": 0.03,
+   "prior_low": 0.05,
+   "prior_high": 0.15,
+   "data_low": 0.6,
+   "data_high": 0.8,
+   "hours_low": 50,
+   "hours_high": 100,
+   "turns_per_year": 4.0
+  },
+  {
+   "id": "Activist 13D after filing, 12 months",
+   "events": 200.0,
+   "sd": 0.5,
+   "cost": 0.03,
+   "effect_low": 0.02,
+   "effect_high": 0.1,
+   "prior_low": 0.1,
+   "prior_high": 0.25,
+   "data_low": 0.5,
+   "data_high": 0.8,
+   "hours_low": 50,
+   "hours_high": 100,
+   "turns_per_year": 1.0
+  },
+  {
+   "id": "PEAD from XBRL, small and mid, 60 days",
+   "events": 2000.0,
+   "sd": 0.18,
+   "cost": 0.012,
+   "effect_low": 0.005,
+   "effect_high": 0.02,
+   "prior_low": 0.05,
+   "prior_high": 0.15,
+   "data_low": 0.5,
+   "data_high": 0.8,
+   "hours_low": 40,
+   "hours_high": 80,
+   "turns_per_year": 6.0
+  },
+  {
+   "id": "10-K text change, Lazy Prices long side, 3 months",
+   "events": 1000.0,
+   "sd": 0.2,
+   "cost": 0.012,
+   "effect_low": 0.005,
+   "effect_high": 0.02,
+   "prior_low": 0.05,
+   "prior_high": 0.15,
+   "data_low": 0.6,
+   "data_high": 0.8,
+   "hours_low": 60,
+   "hours_high": 120,
+   "turns_per_year": 4.0
+  },
+  {
+   "id": "Cash merger arbitrage, small deals, to close",
+   "events": 300.0,
+   "sd": 0.1,
+   "cost": 0.015,
+   "effect_low": 0.01,
+   "effect_high": 0.03,
+   "prior_low": 0.1,
+   "prior_high": 0.25,
+   "data_low": 0.4,
+   "data_high": 0.7,
+   "hours_low": 100,
+   "hours_high": 200,
+   "turns_per_year": 4.0
+  }
+ ],
+ "resolution": [
+  {
+   "id": "PEAD from XBRL, small and mid, 60 days",
+   "data_mid": 0.65,
+   "hours_mid": 60.0,
+   "edge": 0.01,
+   "no_edge": 0.917,
+   "resolved": 0.927,
+   "resolved_per_100_hours": 1.005
+  },
+  {
+   "id": "E12 US insider clusters, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 75.0,
+   "edge": 0.006,
+   "no_edge": 0.773,
+   "resolved": 0.778,
+   "resolved_per_100_hours": 0.726
+  },
+  {
+   "id": "10-K text change, Lazy Prices long side, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 90.0,
+   "edge": 0.006,
+   "no_edge": 0.799,
+   "resolved": 0.805,
+   "resolved_per_100_hours": 0.626
+  },
+  {
+   "id": "Cash merger arbitrage, small deals, to close",
+   "data_mid": 0.55,
+   "hours_mid": 150.0,
+   "edge": 0.039,
+   "no_edge": 0.826,
+   "resolved": 0.865,
+   "resolved_per_100_hours": 0.317
+  },
+  {
+   "id": "Activist 13D after filing, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 75.0,
+   "edge": 0.032,
+   "no_edge": 0.322,
+   "resolved": 0.354,
+   "resolved_per_100_hours": 0.307
+  },
+  {
+   "id": "E13 US spin-offs, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 45.0,
+   "edge": 0.037,
+   "no_edge": 0.12,
+   "resolved": 0.157,
+   "resolved_per_100_hours": 0.226
+  },
+  {
+   "id": "E4-A Swedish insider clusters, 3 months",
+   "data_mid": 0.15,
+   "hours_mid": 60.0,
+   "edge": 0.085,
+   "no_edge": 0.459,
+   "resolved": 0.543,
+   "resolved_per_100_hours": 0.136
+  }
+ ],
+ "resolution_at_1_5_percent": [
+  {
+   "id": "PEAD from XBRL, small and mid, 60 days",
+   "data_mid": 0.65,
+   "hours_mid": 60.0,
+   "edge": 0.01,
+   "no_edge": 0.868,
+   "resolved": 0.878,
+   "resolved_per_100_hours": 0.951
+  },
+  {
+   "id": "E12 US insider clusters, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 75.0,
+   "edge": 0.006,
+   "no_edge": 0.653,
+   "resolved": 0.659,
+   "resolved_per_100_hours": 0.615
+  },
+  {
+   "id": "10-K text change, Lazy Prices long side, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 90.0,
+   "edge": 0.006,
+   "no_edge": 0.63,
+   "resolved": 0.636,
+   "resolved_per_100_hours": 0.495
+  },
+  {
+   "id": "Cash merger arbitrage, small deals, to close",
+   "data_mid": 0.55,
+   "hours_mid": 150.0,
+   "edge": 0.039,
+   "no_edge": 0.748,
+   "resolved": 0.787,
+   "resolved_per_100_hours": 0.289
+  },
+  {
+   "id": "Activist 13D after filing, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 75.0,
+   "edge": 0.032,
+   "no_edge": 0.195,
+   "resolved": 0.226,
+   "resolved_per_100_hours": 0.196
+  },
+  {
+   "id": "E13 US spin-offs, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 45.0,
+   "edge": 0.037,
+   "no_edge": 0.081,
+   "resolved": 0.118,
+   "resolved_per_100_hours": 0.17
+  },
+  {
+   "id": "E4-A Swedish insider clusters, 3 months",
+   "data_mid": 0.15,
+   "hours_mid": 60.0,
+   "edge": 0.085,
+   "no_edge": 0.325,
+   "resolved": 0.409,
+   "resolved_per_100_hours": 0.102
+  }
+ ],
+ "resolution_at_6_percent": [
+  {
+   "id": "PEAD from XBRL, small and mid, 60 days",
+   "data_mid": 0.65,
+   "hours_mid": 60.0,
+   "edge": 0.01,
+   "no_edge": 0.959,
+   "resolved": 0.969,
+   "resolved_per_100_hours": 1.05
+  },
+  {
+   "id": "E12 US insider clusters, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 75.0,
+   "edge": 0.006,
+   "no_edge": 0.908,
+   "resolved": 0.914,
+   "resolved_per_100_hours": 0.853
+  },
+  {
+   "id": "10-K text change, Lazy Prices long side, 3 months",
+   "data_mid": 0.7,
+   "hours_mid": 90.0,
+   "edge": 0.006,
+   "no_edge": 0.949,
+   "resolved": 0.955,
+   "resolved_per_100_hours": 0.743
+  },
+  {
+   "id": "Activist 13D after filing, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 75.0,
+   "edge": 0.032,
+   "no_edge": 0.613,
+   "resolved": 0.645,
+   "resolved_per_100_hours": 0.559
+  },
+  {
+   "id": "E13 US spin-offs, 12 months",
+   "data_mid": 0.65,
+   "hours_mid": 45.0,
+   "edge": 0.037,
+   "no_edge": 0.233,
+   "resolved": 0.269,
+   "resolved_per_100_hours": 0.389
+  },
+  {
+   "id": "Cash merger arbitrage, small deals, to close",
+   "data_mid": 0.55,
+   "hours_mid": 150.0,
+   "edge": 0.039,
+   "no_edge": 0.899,
+   "resolved": 0.938,
+   "resolved_per_100_hours": 0.344
+  },
+  {
+   "id": "E4-A Swedish insider clusters, 3 months",
+   "data_mid": 0.15,
+   "hours_mid": 60.0,
+   "edge": 0.085,
+   "no_edge": 0.688,
+   "resolved": 0.772,
+   "resolved_per_100_hours": 0.193
+  }
+ ],
+ "sensitivity_first_place_share": {
+  "e13_effect_capped_at_9_percent": {
+   "E13 US spin-offs, 12 months": 0.186,
+   "E4-A Swedish insider clusters, 3 months": 0.363,
+   "E12 US insider clusters, 3 months": 0.011,
+   "Activist 13D after filing, 12 months": 0.265,
+   "PEAD from XBRL, small and mid, 60 days": 0.06,
+   "10-K text change, Lazy Prices long side, 3 months": 0.004,
+   "Cash merger arbitrage, small deals, to close": 0.111
+  },
+  "all_priors_ten_to_twenty": {
+   "E13 US spin-offs, 12 months": 0.452,
+   "E4-A Swedish insider clusters, 3 months": 0.21,
+   "E12 US insider clusters, 3 months": 0.017,
+   "Activist 13D after filing, 12 months": 0.173,
+   "PEAD from XBRL, small and mid, 60 days": 0.08,
+   "10-K text change, Lazy Prices long side, 3 months": 0.006,
+   "Cash merger arbitrage, small deals, to close": 0.062
+  },
+  "all_data_steps_succeed": {
+   "E13 US spin-offs, 12 months": 0.274,
+   "E4-A Swedish insider clusters, 3 months": 0.587,
+   "E12 US insider clusters, 3 months": 0.002,
+   "Activist 13D after filing, 12 months": 0.083,
+   "PEAD from XBRL, small and mid, 60 days": 0.015,
+   "10-K text change, Lazy Prices long side, 3 months": 0.001,
+   "Cash merger arbitrage, small deals, to close": 0.038
+  },
+  "all_hours_equal": {
+   "E13 US spin-offs, 12 months": 0.348,
+   "E4-A Swedish insider clusters, 3 months": 0.214,
+   "E12 US insider clusters, 3 months": 0.008,
+   "Activist 13D after filing, 12 months": 0.203,
+   "PEAD from XBRL, small and mid, 60 days": 0.03,
+   "10-K text change, Lazy Prices long side, 3 months": 0.004,
+   "Cash merger arbitrage, small deals, to close": 0.193
+  }
+ },
+ "ranking": {
+  "E13 US spin-offs, 12 months": {
+   "share_first": 0.4832,
+   "median_score_per_100_hours": 0.0020822906282441274,
+   "low_score_per_100_hours": 0.00023717370689082065,
+   "high_score_per_100_hours": 0.00867251072834948
+  },
+  "E4-A Swedish insider clusters, 3 months": {
+   "share_first": 0.24,
+   "median_score_per_100_hours": 0.0010039464147025105,
+   "low_score_per_100_hours": 7.74892238689651e-05,
+   "high_score_per_100_hours": 0.004578214360944207
+  },
+  "Activist 13D after filing, 12 months": {
+   "share_first": 0.16885,
+   "median_score_per_100_hours": 0.000551577489183158,
+   "low_score_per_100_hours": 0.0,
+   "high_score_per_100_hours": 0.003833165147924211
+  },
+  "Cash merger arbitrage, small deals, to close": {
+   "share_first": 0.0637,
+   "median_score_per_100_hours": 0.0001486827647550784,
+   "low_score_per_100_hours": 0.0,
+   "high_score_per_100_hours": 0.0019834113971200257
+  },
+  "E12 US insider clusters, 3 months": {
+   "share_first": 0.0065,
+   "median_score_per_100_hours": 8.668361383235688e-06,
+   "low_score_per_100_hours": 0.0,
+   "high_score_per_100_hours": 0.0005292684361555814
+  },
+  "PEAD from XBRL, small and mid, 60 days": {
+   "share_first": 0.0354,
+   "median_score_per_100_hours": 6.974547594865371e-06,
+   "low_score_per_100_hours": 0.0,
+   "high_score_per_100_hours": 0.0013947441446307558
+  },
+  "10-K text change, Lazy Prices long side, 3 months": {
+   "share_first": 0.00235,
+   "median_score_per_100_hours": 4.607529450211428e-06,
+   "low_score_per_100_hours": 0.0,
+   "high_score_per_100_hours": 0.0003241898008138828
+  }
+ }
+}

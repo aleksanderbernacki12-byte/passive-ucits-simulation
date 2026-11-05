@@ -11,6 +11,15 @@ from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
 from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
 from quant_research.edge.e10_sources import redact_credentials
+from quant_research.research_edge_e13 import (
+    run_e13_cached_series,
+    run_e13_listing_gate,
+    run_e13_power,
+    run_e13_priority,
+    run_e13_sample,
+    run_e13_series,
+    write_universe_report,
+)
 from quant_research.research_edge_e10 import (
     fetch_e10_ticker_list,
     run_e10_audit,
@@ -27,12 +36,15 @@ from quant_research.research_b import load_strategy_b, run_strategy_b, with_stra
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
 
 
-E10_COMMANDS_WITH_CREDENTIALS = ("edge-e10-gate", "edge-e10-capability")
+E10_COMMANDS_WITH_CREDENTIALS = ("edge-e10-gate", "edge-e10-capability", "edge-e13-series")
 
 
 def _run_e10_with_credentials(arguments: argparse.Namespace) -> None:
     root: Path = arguments.root
-    if arguments.command == "edge-e10-gate":
+    if arguments.command == "edge-e13-series":
+        retired = Path.home() / ".config" / "quant-research" / "retired_tiingo.sha256"
+        print(run_e13_series(root, dict(os.environ), retired)["gate"]["passed"])
+    elif arguments.command == "edge-e10-gate":
         print(run_e10_gate_until_done(root, arguments.ticker_snapshot, os.environ)["status"])
     else:
         folder = root / "data" / "raw" / f"E10GATE-{arguments.ticker_snapshot.split('-')[1]}"
@@ -78,6 +90,13 @@ def main() -> None:
     e10_events = commands.add_parser("edge-e10-events", help="count the reviewed E10 event universe, without any request")
     e10_events.add_argument("gate_folder")
     commands.add_parser("edge-e10-power", help="write the E10 design review of statistical power, without returns")
+    commands.add_parser("edge-e13-universe", help="validate E13 event records and write counts, without any request")
+    commands.add_parser("edge-e13-sample", help="draw the frozen E13 coverage sample from SEC filings")
+    commands.add_parser("edge-e13-listing", help="check the E13 sample against the public ticker list, no series")
+    commands.add_parser("edge-e13-cached-series", help="read date series already cached by E10, no request")
+    commands.add_parser("edge-e13-series", help="dates for the frozen sample, refused until the Tiingo key is replaced")
+    commands.add_parser("edge-e13-power", help="write E13 power with real event dates and synthetic outcomes")
+    commands.add_parser("edge-e13-priority", help="rank E13 against alternatives from written ranges, no backtest")
     commands.add_parser("edge-e8-economics", help="write the E8 break-even table from published coefficients")
     arguments = parser.parse_args()
     if arguments.command in E10_COMMANDS_WITH_CREDENTIALS:
@@ -118,6 +137,20 @@ def main() -> None:
     elif arguments.command == "edge-e10-power":
         run_e10_power_review(root)
         print(root / "reports" / "e10_power_review.json")
+    elif arguments.command == "edge-e13-universe":
+        print(write_universe_report(root)["primary_events"])
+    elif arguments.command == "edge-e13-sample":
+        print(len(run_e13_sample(root, dict(os.environ))["sample"]))
+    elif arguments.command == "edge-e13-listing":
+        print(run_e13_listing_gate(root)["sample_gate"]["passed"])
+    elif arguments.command == "edge-e13-cached-series":
+        print(len(run_e13_cached_series(root)["rows"]))
+    elif arguments.command == "edge-e13-power":
+        run_e13_power(root)
+        print(root / "reports" / "e13_power.json")
+    elif arguments.command == "edge-e13-priority":
+        run_e13_priority(root, dict(os.environ))
+        print(root / "reports" / "e13_priority.json")
     elif arguments.command == "edge-e8-economics":
         run_e8_economics(root)
         print(root / "reports" / "edge_e8_economics.md")

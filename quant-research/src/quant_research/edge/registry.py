@@ -10,7 +10,7 @@ REQUIRED_FIELDS = (
 )
 ALLOWED_STATUSES = frozenset(
     {
-        "idea", "evidence_gathering", "data_blocked", "ready_for_preregistration", "testing", "rejected",
+        "idea", "evidence_gathering", "data_blocked", "low_priority", "ready_for_preregistration", "testing", "rejected",
         "provisionally_supported", "forward_validation",
     }
 )

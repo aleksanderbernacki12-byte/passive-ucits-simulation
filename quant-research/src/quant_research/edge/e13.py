@@ -249,6 +249,29 @@ def heavy_tail_study(
     }
 
 
+def resolution_probability(
+    effect_low: float,
+    effect_high: float,
+    prior_low: float,
+    prior_high: float,
+    events: float,
+    event_sd: float,
+    cost: float,
+    worthwhile: float,
+    generator: np.random.Generator,
+    draws: int,
+) -> dict[str, float]:
+    """A clear answer means the 95 % interval clears cost, or lies wholly below cost plus a net gain worth trading for."""
+    prior = generator.uniform(prior_low, prior_high, draws) if prior_high > 0 else np.zeros(draws)
+    real = generator.random(draws) < prior
+    truth = np.where(real, generator.uniform(effect_low, effect_high, draws), 0.0)
+    error = event_sd / math.sqrt(events)
+    estimate = truth + generator.standard_normal(draws) * error
+    edge = estimate - T_LIMIT * error > cost
+    no_edge = estimate + T_LIMIT * error < cost + worthwhile
+    return {"edge": float(edge.mean()), "no_edge": float(no_edge.mean()), "resolved": float((edge | no_edge).mean())}
+
+
 def rank_candidates(
     rows: Sequence[Mapping[str, Any]], generator: np.random.Generator, draws: int
 ) -> dict[str, dict[str, float]]:
@@ -262,7 +285,7 @@ def rank_candidates(
         distance = (effect - row["cost"]) / (row["sd"] / math.sqrt(row["events"])) - T_LIMIT
         power = 0.5 * (1.0 + np.vectorize(math.erf)(distance / math.sqrt(2.0)))
         net = np.clip(effect - row["cost"], 0.0, None)
-        scores[:, position] = data * prior * power * net / hours
+        scores[:, position] = data * prior * power * net * row.get("turns_per_year", 1.0) / hours
     first = scores.argmax(axis=1)
     return {
         str(row["id"]): {
@@ -272,6 +295,20 @@ def rank_candidates(
             "high_score_per_100_hours": float(np.quantile(scores[:, position], 0.9) * 100.0),
         }
         for position, row in enumerate(rows)
+    }
+
+
+def series_continuity(sessions: pd.DatetimeIndex, calendar: pd.DatetimeIndex, day: pd.Timestamp) -> dict[str, Any]:
+    """Dates from the distribution to the series end against a market calendar. Holds no prices."""
+    held = sessions[sessions >= day]
+    if len(held) == 0:
+        return {"sessions": 0, "share": 0.0, "first": None, "last": None}
+    expected = calendar[(calendar >= held.min()) & (calendar <= held.max())]
+    return {
+        "sessions": len(held),
+        "share": len(held) / len(expected) if len(expected) else 0.0,
+        "first": f"{held.min():%Y-%m-%d}",
+        "last": f"{held.max():%Y-%m-%d}",
     }
 
 

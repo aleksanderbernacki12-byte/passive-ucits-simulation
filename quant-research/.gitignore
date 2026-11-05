@@ -6,3 +6,7 @@ data/raw/**/*.csv
 __pycache__/
 data/raw/E10GATE-*/cache/
 data/raw/E10GATE-*/tiingo_budget.json
+data/raw/E13SERIES/
+reports/e13_cached_series.json
+reports/e13_series_gate.json
+data/raw/E13-form-counts/

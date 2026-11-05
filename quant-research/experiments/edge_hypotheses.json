@@ -3,6 +3,7 @@
     "idea",
     "evidence_gathering",
     "data_blocked",
+    "low_priority",
     "ready_for_preregistration",
     "testing",
     "rejected",
@@ -429,31 +430,133 @@
       "falsification": "E4-A protocol moved to the US",
       "validation": "Not frozen",
       "experiments": [],
-      "notes": "Would not answer E4 for Sweden. Not chosen."
+      "notes": "Would not answer E4 for Sweden. Not chosen. 2026-11-05: recommended next proposal in docs/NEXT_EDGE_PRIORITY.md, because it can also inform whether E4-A is worth its data effort. Not preregistered and not run. SEC publishes quarterly insider data sets from 2006."
     },
     {
       "id": "E13",
-      "name": "US spin-offs through all registration routes, proposal",
-      "status": "idea",
+      "name": "US conventional spin-offs, form-independent",
+      "status": "low_priority",
       "research_source": [
         "As E10",
         "Reviewed event audit 2026-11-05"
       ],
       "mechanism": "As E10. Forced selling after distribution.",
-      "universe": "Proposed: distributions with own major listing through 10-12B, 10-12G, S-1 or S-4, 2016-2022. Not frozen",
+      "universe": "89 conventional pro-rata first listings, 2016-01-01 to 2021-11-30, config/edge_e13_event_universe.toml. Other transaction classes need separate experiments. Not frozen for a return test",
       "signal": "Proposed: as E10-T1. Not frozen",
       "entry_exit": "Proposed: as E10-T1. Not frozen",
       "horizon": "12 months",
-      "capital_requirement": "50 000-100 000 SEK, 5 positions",
+      "capital_requirement": "50 000-100 000 SEK. Holding every event needs about 15 positions; five positions hold one event in three",
       "data_prerequisites": [
-        "Event list across routes",
-        "Tiingo series, after key rotation",
-        "Coverage gate"
+        "Rotated Tiingo credential",
+        "Frozen date step edge-e13-series",
+        "Stable identifier for spin-offs that keep the parent symbol",
+        "Longer history for any useful power"
       ],
-      "falsification": "Proposed: as E10-T1, event minimum set by power before prices",
-      "validation": "Forward paper log only if all history requirements pass",
+      "falsification": "No return test proposed. With about 51 effective events a null rules out only net effects of about 16-20 % a year",
+      "validation": "None available at useful power: about 15 events a year",
+      "experiments": [
+        {
+          "name": "edge_e13_feasibility",
+          "outcome": "no_go_low_priority",
+          "sampling_freeze_commit": "0ddde61",
+          "primary_events": 89,
+          "listing_gate_passed": false,
+          "sample_survivor_gap": 0.111,
+          "gap_limit": 0.1,
+          "series_step": "blocked_until_credential_rotated",
+          "note": "No return calculated. See docs/E13_RESEARCH_DECISION.md."
+        }
+      ],
+      "notes": "Hypothesis remains untested. Not rejected. Reopens with point-in-time history of several hundred events, for example CRSP through an affiliation. docs/E13_RESEARCH_DECISION.md."
+    },
+    {
+      "capital_requirement": "50 000-100 000 SEK",
+      "data_prerequisites": [
+        "Rotated Tiingo credential",
+        "Point-in-time universe with delisted companies"
+      ],
       "experiments": [],
-      "notes": "Not run. Written after the count was known and no return seen. Detects only large effects. Does not rescue E10-T1. docs/E13_SPINOFF_PROPOSAL.md."
+      "status": "idea",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "validation": "Not frozen",
+      "id": "E14",
+      "name": "Activist Schedule 13D after filing",
+      "research_source": [
+        "Brav et al. 2008 [S]",
+        "Greenwood & Schor 2009 [S]"
+      ],
+      "mechanism": "Activist pressure and takeover chance not fully priced after the filing.",
+      "universe": "First-time SC 13D with an activist purpose, 2016-2021. About 2 220 SC 13D rows in 2019, purpose not yet filtered",
+      "horizon": "12 months",
+      "falsification": "Not frozen. Returns may be concentrated in targets later acquired",
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Not run. Disclosure deadline changed in 2024, so history differs from today."
+    },
+    {
+      "capital_requirement": "50 000-100 000 SEK",
+      "data_prerequisites": [
+        "Rotated Tiingo credential",
+        "Point-in-time universe with delisted companies"
+      ],
+      "experiments": [],
+      "status": "idea",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "validation": "Not frozen",
+      "id": "E15",
+      "name": "PEAD from XBRL filings",
+      "research_source": [
+        "Martineau 2022 [S]"
+      ],
+      "mechanism": "Underreaction to earnings news.",
+      "universe": "US small and mid caps, not frozen",
+      "horizon": "60 days",
+      "falsification": "Not frozen",
+      "notes": "Best on chance of a clear answer in docs/NEXT_EDGE_PRIORITY.md, nearly always a no. The filing can come well after the earnings release, which weakens a filing-based signal. Not run."
+    },
+    {
+      "capital_requirement": "50 000-100 000 SEK",
+      "data_prerequisites": [
+        "Rotated Tiingo credential",
+        "Point-in-time universe with delisted companies"
+      ],
+      "experiments": [],
+      "status": "idea",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "validation": "Not frozen",
+      "id": "E16",
+      "name": "10-K text change, long side",
+      "research_source": [
+        "Cohen, Malloy & Nguyen, Lazy Prices [S]"
+      ],
+      "mechanism": "Investors overlook changes in long filings.",
+      "universe": "US filers with 10-K history, not frozen",
+      "horizon": "3 months",
+      "falsification": "Not frozen",
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Long side unclear. Not run."
+    },
+    {
+      "capital_requirement": "50 000-100 000 SEK",
+      "data_prerequisites": [
+        "Rotated Tiingo credential",
+        "Point-in-time universe with delisted companies"
+      ],
+      "experiments": [],
+      "status": "idea",
+      "signal": "Not frozen",
+      "entry_exit": "Not frozen",
+      "validation": "Not frozen",
+      "id": "E17",
+      "name": "Cash merger arbitrage in small deals",
+      "research_source": [
+        "Verdad via Alpha Architect [S]"
+      ],
+      "mechanism": "Deal-break risk premium and limited arbitrage capital in small deals.",
+      "universe": "Cash DEFM14A deals. 221 DEFM14A rows in 2019, deal type not yet filtered",
+      "horizon": "To close",
+      "falsification": "Not frozen",
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run."
     }
   ]
 }

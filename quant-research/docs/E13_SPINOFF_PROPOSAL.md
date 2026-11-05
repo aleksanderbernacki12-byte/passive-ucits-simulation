@@ -1,5 +1,7 @@
 # E13: förslag om avknoppningar via alla vägar
 
+> **Ersatt 2026-11-05 av [beslutet](E13_RESEARCH_DECISION.md): NO-GO, LOW-PRIORITY.** Texten nedan står kvar som den skrevs.
+
 **Förslag, inte fryst och inte kört. E13 är ett nytt experiment och räddar inte E10-T1.** Det kan bara upptäcka stora effekter, och det sägs öppet innan något utfall ses.
 
 ## Skillnader mot E10-T1
