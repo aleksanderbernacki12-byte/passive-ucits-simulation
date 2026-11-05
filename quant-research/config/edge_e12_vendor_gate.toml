@@ -1,0 +1,14 @@
+# Frozen 2026-11-05 before any CIK-level vendor check. A second gate beside the frozen listing gate, which stays unchanged.
+# Same 96 events as reports/e12_listing_gate.json. Identity is the issuer CIK from the SEC filing, never the symbol alone.
+[match]
+rule = "A vendor security counts when its SEC link carries the event issuer's CIK and its first and last price dates span the signal day plus 63 sessions, or end at a recorded delisting."
+symbol_only_matches_count = false
+
+[limits]
+overall = 0.90
+exited = 0.85
+survivor_gap = 0.10
+
+[order]
+first = "Sharadar TICKERS through the user's own free Nasdaq Data Link key, metadata only"
+then = "A purchase only if this gate passes and the user decides so"
