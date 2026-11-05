@@ -1,0 +1,32 @@
+# E12 signal definition, frozen 2026-11-05 before any full event count and before any price. Follows E4-A where the data allow.
+# Reasons are in docs/E12_MECHANISM.md. This defines what is counted. It is not a preregistration of a return test.
+[purchase]
+forms = ["4", "4/A"]
+transaction_code = "P"
+acquired_code = "A"
+counted_roles = ["Officer", "Director"]
+minimum_price = 0.0
+excluded_footnotes = "10b5|dividend reinvest|reinvestment plan|\\bdrip\\b|employee stock purchase|\\bespp\\b|stock purchase plan|private placement|public offering|underwrit|rights offering|registered direct|initial public|securities purchase agreement|subscription agreement|401\\(k\\)|gift"
+equity_title = "common|ordinary|class [a-z] (shares|stock)|shares"
+excluded_title = "preferred|warrant|option|note|unit|debenture|right"
+invalid_symbols = ["", "NONE", "N/A", "NA", "NULL", "-", "--", "NOT APPLICABLE", "NO SYMBOL"]
+
+[cluster]
+window_days = 30
+minimum_decisions = 2
+cooldown_days = 91
+
+[timing]
+rule = "Signal day is the FILING_DATE of the filing that brings the count to the minimum. Earliest order is the open of the first session after that day."
+
+[research_period]
+first_filing = "2006-01-01"
+last_signal = "2022-09-15"
+last_signal_reason = "A 3-month hold must end before the locked test period that starts on 2023-01-01."
+
+[coverage_sample]
+seed = "E12-coverage-20261105"
+per_cell = 12
+overall_limit = 0.90
+exited_limit = 0.85
+survivor_gap_limit = 0.10
