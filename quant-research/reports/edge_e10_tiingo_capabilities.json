@@ -1,0 +1,26 @@
+{
+ "controls": {
+  "split": {
+   "ticker": "AAPL",
+   "start": "2020-08-20",
+   "end": "2020-09-10"
+  },
+  "spin_parent": {
+   "ticker": "HPQ",
+   "start": "2015-10-20",
+   "end": "2015-11-20"
+  },
+  "delisted": {
+   "ticker": "WFM",
+   "start": "2017-08-01",
+   "end": "2017-08-31"
+  }
+ },
+ "answers": {
+  "original_and_adjusted_fields": true,
+  "split_factor_present": true,
+  "adjusted_differs_from_original": true,
+  "spin_off_shown_as_factor_or_cash": true,
+  "delisted_history_served": true
+ }
+}

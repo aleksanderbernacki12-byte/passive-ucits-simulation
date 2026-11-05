@@ -21,7 +21,9 @@ def symbol_number(symbol: str) -> int:
     return (ord(symbol[1]) - 65) * 676 + (ord(symbol[2]) - 65) * 26 + ord(symbol[3]) - 65
 
 
-def submissions(cik: str, tickers: list[str], forms: list[tuple[str, str]]) -> dict[str, object]:
+def submissions(
+    cik: str, tickers: list[str], forms: list[tuple[str, str]], items: list[str] | None = None
+) -> dict[str, object]:
     return {
         "cik": cik,
         "name": f"COMPANY {cik}",
@@ -33,6 +35,7 @@ def submissions(cik: str, tickers: list[str], forms: list[tuple[str, str]]) -> d
                 "accessionNumber": [f"0000-17-{index:06d}" for index in range(len(forms))],
                 "filingDate": [day for _, day in forms],
                 "form": [form for form, _ in forms],
+                "items": items if items is not None else ["2.01" if form == "8-K" else "" for form, _ in forms],
                 "primaryDocument": [f"doc{index}.htm" for index in range(len(forms))],
             },
             "files": [],
@@ -57,7 +60,7 @@ class FakeNet:
 
     def index(self) -> str:
         rows = [
-            f"10-12B      COMPANY {self._cik(n):<50}{self._cik(n):<12}2016-11-01  edgar/data/{self._cik(n)}/reg.txt"
+            f"10-12B      COMPANY {self._cik(n):<50}{self._cik(n):<12}2016-11-01  edgar/data/{self._cik(n)}/0000000000-16-000001.txt"
             for n in range(self.companies)
         ]
         return "\n".join(rows)
@@ -67,9 +70,15 @@ class FakeNet:
         if "form.idx" in url:
             body = self.index() if "2016/QTR4" in url else ""
             return Response(200, body.encode())
-        if url.endswith("reg.txt"):
-            cik = url.split("/")[-2]
-            return Response(200, SPIN_TEXT.replace("NEWC", letter_symbol(int(cik) - 1_000_000)).encode())
+        if url.endswith("/index.json"):
+            listing = {"directory": {"item": [{"name": "form10.htm", "size": "100"}, {"name": "ex99-1.htm", "size": "900"}]}}
+            return Response(200, json.dumps(listing).encode())
+        if url.endswith("form10.htm"):
+            return Response(200, b"<p>Form 10</p>")
+        if url.endswith("ex99-1.htm"):
+            cik = url.split("/")[-3]
+            text = SPIN_TEXT.replace("NEWC", letter_symbol(int(cik) - 1_000_000))
+            return Response(200, f"<html><p>{text}</p></html>".encode())
         if "submissions/CIK" in url:
             number = int(url.split("CIK")[1].split(".")[0]) - 1_000_000
             forms = [("10-12B", "2016-11-01"), ("8-K", "2017-04-04")]

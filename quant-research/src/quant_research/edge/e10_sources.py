@@ -1,12 +1,13 @@
 """E10 access to SEC and Tiingo. Tiingo calls cover metadata and session dates only: event prices have no function here."""
 
 import gzip
+import html
 import json
 import re
 import time
 import urllib.error
 import urllib.request
-from collections.abc import Callable, Mapping
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field, replace
 from datetime import UTC, datetime
 from pathlib import Path
@@ -38,6 +39,10 @@ DOCUMENT_SAMPLE = 20
 DOCUMENT_MATCHES_REQUIRED = 18
 DOCUMENT_SEED = 20261104
 EXIT_FORMS = ("25", "25-NSE", "15-12B", "15-12G")
+PERIODIC_FORMS = ("10-K", "10-Q")
+LAST_REPORT_GRACE_DAYS = 60
+COMPLETION_ITEM = "2.01"
+COMPLETION_WINDOW_DAYS = 180
 EVENT_FORBIDDEN_COLUMNS = frozenset({"open", "high", "low", "close", "adjClose", "adjOpen", "return", "excess"})
 
 
@@ -145,6 +150,10 @@ def filing_url(path: str) -> str:
     return f"https://www.sec.gov/Archives/{path}"
 
 
+def filing_directory(cik: str, accession: str) -> str:
+    return f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession.replace('-', '')}"
+
+
 def document_url(cik: str, accession: str, document: str) -> str:
     return f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession.replace('-', '')}/{document}"
 
@@ -161,7 +170,7 @@ class Company:
 
 
 def _filing_rows(columns: Mapping[str, Any]) -> pd.DataFrame:
-    for name in ("accessionNumber", "filingDate", "form", "primaryDocument"):
+    for name in ("accessionNumber", "filingDate", "form", "primaryDocument", "items"):
         if name not in columns:
             raise ValueError(f"submissions response lacks filings.recent.{name}")
     return pd.DataFrame(
@@ -170,6 +179,7 @@ def _filing_rows(columns: Mapping[str, Any]) -> pd.DataFrame:
             "filed": pd.to_datetime(columns["filingDate"]),
             "form": columns["form"],
             "document": columns["primaryDocument"],
+            "items": columns["items"],
         }
     )
 
@@ -200,11 +210,42 @@ def merge_filing_pages(company: Company, pages: list[Mapping[str, Any]]) -> Comp
 
 
 def discontinued_on(filings: pd.DataFrame, after: pd.Timestamp) -> pd.Timestamp | None:
-    """First delisting or deregistration form after listing and inside the permitted price period."""
+    """Delisting form inside the permitted period, unless reports go on: then the share only moved to another exchange."""
     exits = filings[
         filings["form"].isin(EXIT_FORMS) & (filings["filed"] > after) & (filings["filed"] <= PRICE_CUTOFF)
     ]
-    return None if exits.empty else pd.Timestamp(exits["filed"].min())
+    if exits.empty:
+        return None
+    first = pd.Timestamp(exits["filed"].min())
+    later_reports = filings[
+        filings["form"].isin(PERIODIC_FORMS) & (filings["filed"] > first + pd.Timedelta(days=LAST_REPORT_GRACE_DAYS))
+    ]
+    return None if len(later_reports) else first
+
+
+def completion_reports(filings: pd.DataFrame, after: pd.Timestamp) -> pd.DataFrame:
+    """Forms 8-K soon after registration, completed dispositions first. A later report can be a different spin-off."""
+    stop = after + pd.Timedelta(days=COMPLETION_WINDOW_DAYS)
+    reports = filings[(filings["form"] == "8-K") & (filings["filed"] >= after) & (filings["filed"] <= stop)]
+    has_item = reports["items"].str.contains(COMPLETION_ITEM, regex=False)
+    return pd.concat([reports[has_item], reports[~has_item]]).reset_index(drop=True)
+
+
+def html_text(raw: str) -> str:
+    without_blocks = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", raw)
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", without_blocks)).split())
+
+
+def registration_documents(items: Sequence[Mapping[str, str]]) -> list[str]:
+    """Main form and information statement. The full submission can hold 50 MB of exhibits that say nothing here."""
+    readable = [
+        item for item in items if item["name"].lower().endswith((".htm", ".html", ".txt")) and str(item["size"]).isdigit()
+    ]
+    statements = [item["name"] for item in readable if re.search(r"ex[-_]?\s*99|exhibit[-_]?99|99[-_.]?1", item["name"].lower())]
+    other = [item for item in readable if not re.search(r"ex[-_]?\d|exhibit", item["name"].lower())]
+    if not statements:
+        return [max(readable, key=lambda item: int(item["size"]))["name"]] if readable else []
+    return [*(item["name"] for item in other), *statements]
 
 
 @dataclass(frozen=True)
@@ -215,24 +256,26 @@ class RegistrationClass:
     exchange: str | None
     ratio: str | None
     parent: str | None
+    symbols: tuple[str, ...] = ()
 
 
-_SYMBOL = re.compile(r"(?:under|with) the (?:ticker |trading )?symbol\s+[\"“']([A-Z][A-Z.]{0,5})[\"”']")
+_SYMBOL = re.compile(r"(?:under|with) the (?:ticker |trading )?(?:symbol|ticker)(?: symbol)?,?\s+[\"“']\s*([A-Z][A-Z.]{0,5}?)\s*\.?\s*[\"”']")
 _COUNT = r"(one|two|three|four|five|six|seven|eight|nine|ten|\d+)"
 _RATIO = re.compile(rf"\b{_COUNT}(?: \(\d+\))? shares? of [^.;:]{{1,120}}? for (?:each|every) {_COUNT}(?: \(\d+\))? shares?\b")
 _PARENT = re.compile(r"\b(?:holders|shareholders|stockholders) of ([A-Z][\w&.' -]{1,50}?)(?:'s|’s)? (?:common|ordinary|class)")
-_DISTRIBUTION_DAY = re.compile(
-    r"(?:distribution|spin-?off|separation)[^.]{0,200}?\bon ((?:January|February|March|April|May|June|July|August|"
-    r"September|October|November|December) \d{1,2}, \d{4})"
+_MONTH_DAY = (
+    r"((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4})"
 )
+_COMPLETED_ON = re.compile(
+    rf"\bOn {_MONTH_DAY}.{{0,300}}?(?:completed|consummated|effected).{{0,300}}?(?:separation|spin-?off|distribution)"
+)
+_EARLIEST_EVENT = re.compile(rf"(?i:date of earliest event reported)\W{{0,5}}{_MONTH_DAY}")
+_DISTRIBUTION_DAY = re.compile(rf"(?i:distribut\w*|spin-?off|separation)[^.]{{0,200}}?\b(?i:on) {_MONTH_DAY}(.{{0,80}})")
 
 
 def _listing_exchange(text: str) -> str | None:
-    positions = {
-        name: text.find(phrase)
-        for name, phrase in (("NYSE", "New York Stock Exchange"), ("NASDAQ", "Nasdaq"), ("AMEX", "NYSE American"))
-    }
-    found = {name: position for name, position in positions.items() if position >= 0}
+    patterns = (("AMEX", r"NYSE American|NYSE MKT"), ("NYSE", r"New York Stock Exchange|NYSE"), ("NASDAQ", r"(?i:nasdaq)"))
+    found = {name: hit.start() for name, pattern in patterns if (hit := re.search(pattern, text))}
     return min(found, key=lambda name: found[name]) if found else None
 
 
@@ -240,25 +283,27 @@ def classify_registration(raw: str) -> RegistrationClass:
     """Reads only the registration text. Unclear cases go to review, because a wrong guess would change the universe."""
     text = " ".join(raw.split())
     lowered = text.lower()
-    symbol = _SYMBOL.search(text)
+    symbols = tuple(dict.fromkeys(hit[1] for hit in _SYMBOL.finditer(text)))
     ratio = _RATIO.search(text)
     parent = _PARENT.search(text)
     details = (
-        symbol[1] if symbol else None,
+        symbols[0] if symbols else None,
         _listing_exchange(text),
         f"{ratio[1]} for {ratio[2]}" if ratio else None,
         parent[1].strip() if parent else None,
+        symbols,
     )
     has_spin_word = bool(re.search(r"spin-?off|separation", lowered))
     has_pro_rata = bool(re.search(r"pro rata|distribut\w+ [^.]{0,120}(?:shares|common stock)", lowered))
     has_holders = bool(re.search(r"(?:holders|shareholders|stockholders) of", lowered))
-    if re.search(r"closed-end fund|business development company", lowered):
-        return RegistrationClass("rejected_fund", "fund wording", *details)
+    is_spin_off = has_spin_word and has_pro_rata and has_holders
     if re.search(r"(?:we are|we qualify as|qualify as) a foreign private issuer", lowered):
         return RegistrationClass("rejected_foreign", "foreign private issuer", *details)
+    if re.search(r"closed-end fund|business development company", lowered) and not is_spin_off:
+        return RegistrationClass("rejected_fund", "fund wording", *details)
     if re.search(r"holding company (?:reorganization|structure)", lowered) and not has_spin_word:
         return RegistrationClass("rejected_holding_reorganization", "holding company wording", *details)
-    if has_spin_word and has_pro_rata and has_holders:
+    if is_spin_off:
         if re.search(r"initial public offering[^.]{0,200}(?:followed|prior to the distribution|before the distribution)", lowered):
             return RegistrationClass("review_ipo_then_distribution", "offering before distribution", *details)
         return RegistrationClass("spin_off", "spin wording, pro rata distribution, parent holders", *details)
@@ -267,9 +312,16 @@ def classify_registration(raw: str) -> RegistrationClass:
     return RegistrationClass("rejected_no_distribution", "no distribution to holders", *details)
 
 
-def distribution_day(raw: str) -> pd.Timestamp | None:
-    hit = _DISTRIBUTION_DAY.search(" ".join(raw.split()))
-    return pd.Timestamp(hit[1]) if hit else None
+def distribution_day(raw: str, completion_report: bool = False) -> pd.Timestamp | None:
+    text = " ".join(raw.split())
+    completed = _COMPLETED_ON.search(text)
+    if completed:
+        return pd.Timestamp(completed[1])
+    for hit in _DISTRIBUTION_DAY.finditer(text):
+        if "entered into" not in hit[2]:
+            return pd.Timestamp(hit[1])
+    earliest = _EARLIEST_EVENT.search(text) if completion_report else None
+    return pd.Timestamp(earliest[1]) if earliest else None
 
 
 @dataclass(frozen=True)
@@ -283,7 +335,7 @@ class InstrumentMatch:
 
 def resolve_instrument(listing: pd.DataFrame, symbols: tuple[str, ...], day: pd.Timestamp) -> InstrumentMatch | None:
     """A ticker counts only when its start fits the event date, because symbols are reused and history moves on renames."""
-    wanted = {symbol.upper() for symbol in symbols}
+    wanted = {name for symbol in symbols for name in (symbol.upper(), f"{symbol.upper()}Q")}
     rows = listing[listing["ticker"].str.upper().isin(wanted) & (listing["assetType"] != "Mutual Fund")]
     starts = pd.to_datetime(rows["startDate"], errors="coerce")
     fits = rows[
@@ -442,12 +494,10 @@ def event_coverage(
     if sessions is None or sessions.empty:
         return {"priced": False, "exited_priced": False, "reason": "no sessions delivered"}
     last = min(end, PRICE_CUTOFF)
-    expected = calendar[(calendar >= start) & (calendar <= last)]
+    expected = calendar[(calendar >= day) & (calendar <= last)]
     share = len(sessions.intersection(expected)) / len(expected) if len(expected) else 0.0
     priced = share >= SESSION_SHARE_REQUIRED
-    exited_priced = (
-        priced and exit_day is not None and abs((end - exit_day).days) <= EXIT_TOLERANCE_DAYS
-    )
+    exited_priced = priced and exit_day is not None and (exit_day - end).days <= EXIT_TOLERANCE_DAYS
     reason = "" if priced else f"session share {share:.3f}"
     return {"priced": priced, "exited_priced": exited_priced, "reason": reason}
 

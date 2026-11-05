@@ -19,12 +19,17 @@ from quant_research.edge.e10_sources import (
     PRICE_CUTOFF,
     UNIVERSE_END,
     UNIVERSE_START,
+    COMPLETION_ITEM,
     SecClient,
     TiingoBudget,
     TiingoClient,
     Transport,
+    BudgetExhausted,
+    SecError,
+    TiingoRateLimited,
     assess_capabilities,
     classify_registration,
+    completion_reports,
     discontinued_on,
     distribution_day,
     document_check,
@@ -32,8 +37,10 @@ from quant_research.edge.e10_sources import (
     document_url,
     evaluate_gate,
     event_coverage,
-    filing_url,
+    filing_directory,
     form_index_url,
+    html_text,
+    registration_documents,
     merge_filing_pages,
     parse_submissions,
     resolve_instrument,
@@ -58,6 +65,9 @@ SPIN_YEAR_TOLERANCE = 1
 FIRST_INDEX_YEAR = 2014
 LAST_INDEX_YEAR = 2021
 CALENDAR_TICKER = "SPY"
+REPORTS_READ = 5
+VERSIONS_READ = 4
+GATE_WAIT_SECONDS = 3700.0
 
 
 def fetch_e10_ticker_list(root: Path) -> Path:
@@ -217,11 +227,13 @@ def run_tiingo_capabilities(
 
 
 def _cached(path: Path, fetch: Callable[[], str]) -> str:
-    """Every answer is kept, so a run stopped by a limit resumes without asking twice."""
+    """Every answer is kept and written whole, so a stopped run resumes without asking twice."""
     if path.exists():
         return path.read_text()
     text = fetch()
-    path.write_text(text)
+    partial = path.with_name(f"{path.name}.partial")
+    partial.write_text(text)
+    partial.replace(path)
     return text
 
 
@@ -229,63 +241,96 @@ def _decode(body: bytes) -> str:
     return body.decode("utf-8", errors="replace")
 
 
-def _event_universe(
-    client: SecClient, cache: Path, first_year: int, last_year: int
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    indexes = []
+def _registration_rows(client: SecClient, cache: Path, first_year: int, last_year: int) -> pd.DataFrame:
+    """Keeps only the registration lines of each quarter, since a full index file is about 40 MB."""
+    frames = []
     for year in range(first_year, last_year + 1):
         for quarter in range(1, 5):
             url = form_index_url(year, quarter)
-            indexes.append(_cached(cache / f"form_{year}_{quarter}.idx", lambda: _decode(client.get(url))))
-    index = parse_form_index("\n".join(indexes))
-    registrations = index[index["form"].isin(REGISTRATION_FORMS)].sort_values("filed")
+
+            def relevant(address: str = url) -> str:
+                rows = _decode(client.get(address)).splitlines()
+                return "\n".join(row for row in rows if row.startswith(REGISTRATION_FORMS))
+
+            frames.append(_cached(cache / f"form_{year}_{quarter}.idx", relevant))
+    index = parse_form_index("\n".join(frames))
+    return index[index["form"].isin(REGISTRATION_FORMS)].sort_values("filed")
+
+
+def _decide_registration(client: SecClient, cache: Path, cik: str, group: pd.DataFrame) -> dict[str, Any]:
+    last = group.iloc[-1]
+    summary = {"cik": cik, "company": str(last["company"]), "first_filed": f"{group.iloc[0]['filed']:%Y-%m-%d}"}
+    documents: list[str] = []
+    decision = classify_registration("")
+    try:
+        for version in group.iloc[::-1].head(VERSIONS_READ).itertuples():
+            directory = filing_directory(cik, Path(str(version.path)).stem)
+            items = json.loads(client.get(f"{directory}/index.json"))["directory"]["item"]
+            documents = registration_documents(items)
+            decision = classify_registration(" ".join(html_text(_decode(client.get(f"{directory}/{name}"))) for name in documents))
+            if decision.label == "spin_off":
+                break
+    except SecError as error:
+        return {**summary, "label": "review_fetch_failed", "reason": str(error)}
+    if decision.label != "spin_off":
+        return {**summary, "label": decision.label, "reason": decision.reason, "documents": documents}
+    if decision.exchange is None:
+        return {**summary, "label": "review_no_exchange", "reason": "no listed exchange in the text"}
+    company = parse_submissions(
+        json.loads(_cached(cache / f"sub_{cik}.json", lambda: _decode(client.get(submissions_url(cik)))))
+    )
+    older = []
+    for page in company.older_pages:
+        address = f"https://data.sec.gov/submissions/{page}"
+        older.append(json.loads(_cached(cache / page, lambda: _decode(client.get(address)))))
+    company = merge_filing_pages(company, older)
+    day = None
+    for report in completion_reports(company.filings, pd.Timestamp(last["filed"])).head(REPORTS_READ).itertuples():
+        page = html_text(_decode(client.get(document_url(cik, str(report.accession), str(report.document)))))
+        found = distribution_day(page, completion_report=COMPLETION_ITEM in str(report.items))
+        if found is not None and found <= pd.Timestamp(str(report.filed)):
+            day = found
+            break
+    if day is None:
+        return {**summary, "label": "review_no_distribution_day", "reason": f"no date in the first {REPORTS_READ} 8-K forms"}
+    if not UNIVERSE_START <= day <= UNIVERSE_END:
+        return {**summary, "label": "outside_period", "reason": f"{day:%Y-%m-%d}"}
+    exit_day = discontinued_on(company.filings, day)
+    return {
+        **summary,
+        "label": "event",
+        "parent": decision.parent,
+        "ratio": decision.ratio,
+        "exchange": decision.exchange,
+        "distribution_day": f"{day:%Y-%m-%d}",
+        "sec_symbols": list(dict.fromkeys((*decision.symbols, *company.tickers))),
+        "former_names": list(company.former_names),
+        "exit_day": None if exit_day is None else f"{exit_day:%Y-%m-%d}",
+    }
+
+
+def _event_universe(
+    client: SecClient, cache: Path, first_year: int, last_year: int
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Decided from SEC papers alone, one checkpoint per company. No price can reach this function."""
+    registrations = _registration_rows(client, cache, first_year, last_year)
     events: list[dict[str, Any]] = []
     excluded: list[dict[str, Any]] = []
     for cik, group in registrations.groupby("cik"):
         cik_text = str(cik)
-        last = group.iloc[-1]
-        registration = _cached(cache / f"reg_{cik_text}.txt", lambda: _decode(client.get(filing_url(str(last["path"])))))
-        decision = classify_registration(registration)
-        summary = {"cik": cik_text, "company": str(last["company"]), "first_filed": f"{group.iloc[0]['filed']:%Y-%m-%d}"}
-        if decision.label != "spin_off":
-            excluded.append({**summary, "label": decision.label, "reason": decision.reason})
-            continue
-        if decision.exchange is None:
-            excluded.append({**summary, "label": "review_no_exchange", "reason": "no listed exchange in the text"})
-            continue
-        company = parse_submissions(
-            json.loads(_cached(cache / f"sub_{cik_text}.json", lambda: _decode(client.get(submissions_url(cik_text)))))
+        record = json.loads(
+            _cached(cache / f"decision_{cik_text}.json", lambda: json.dumps(_decide_registration(client, cache, cik_text, group)))
         )
-        older = [
-            json.loads(_cached(cache / page, lambda: _decode(client.get(f"https://data.sec.gov/submissions/{page}"))))
-            for page in company.older_pages
-        ]
-        company = merge_filing_pages(company, older)
-        reports = company.filings[(company.filings["form"] == "8-K") & (company.filings["filed"] >= group.iloc[0]["filed"])]
-        day = None
-        for report in reports.head(3).itertuples():
-            url = document_url(cik_text, str(report.accession), str(report.document))
-            day = distribution_day(_cached(cache / f"8k_{report.accession}.txt", lambda: _decode(client.get(url))))
-            if day is not None:
-                break
-        if day is None:
-            excluded.append({**summary, "label": "review_no_distribution_day", "reason": "no date in the first 8-K forms"})
-            continue
-        if not UNIVERSE_START <= day <= UNIVERSE_END:
-            excluded.append({**summary, "label": "outside_period", "reason": f"{day:%Y-%m-%d}"})
-            continue
-        events.append(
-            {
-                **summary,
-                "parent": decision.parent,
-                "ratio": decision.ratio,
-                "exchange": decision.exchange,
-                "distribution_day": day,
-                "sec_symbols": [symbol for symbol in (decision.symbol, *company.tickers) if symbol],
-                "former_names": list(company.former_names),
-                "exit_day": discontinued_on(company.filings, day),
-            }
-        )
+        if record["label"] == "event":
+            events.append(
+                {
+                    **record,
+                    "distribution_day": pd.Timestamp(record["distribution_day"]),
+                    "exit_day": None if record["exit_day"] is None else pd.Timestamp(record["exit_day"]),
+                }
+            )
+        else:
+            excluded.append(record)
     return events, excluded
 
 
@@ -376,3 +421,21 @@ def run_e10_gate(
     (folder / "cache" / "excluded.json").write_text(json.dumps(excluded, indent=1))
     (root / "reports" / "edge_e10_gate.json").write_text(json.dumps(payload, indent=1) + "\n")
     return payload
+
+
+def run_e10_gate_until_done(
+    root: Path,
+    ticker_snapshot: str,
+    environment: Mapping[str, str],
+    sec_transport: Transport = urllib_transport,
+    tiingo_transport: Transport = urllib_transport,
+    sleep: Callable[[float], None] = time.sleep,
+) -> dict[str, Any]:
+    """Waits out the hourly limit and resumes from its checkpoints. Any other failure stops the run."""
+    while True:
+        try:
+            return run_e10_gate(root, ticker_snapshot, environment, sec_transport, tiingo_transport, sleep)
+        except (BudgetExhausted, TiingoRateLimited) as limit:
+            if "monthly" in str(limit):
+                raise
+            sleep(GATE_WAIT_SECONDS)

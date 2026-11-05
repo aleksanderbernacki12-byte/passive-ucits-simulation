@@ -29,14 +29,23 @@ from quant_research.edge.e10_sources import (
     distribution_day,
     document_check,
     document_sample,
+    completion_reports,
     evaluate_gate,
     event_coverage,
+    html_text,
     merge_filing_pages,
+    registration_documents,
     parse_submissions,
     resolve_instrument,
     submissions_url,
 )
-from quant_research.research_edge_e10 import run_e10_gate, run_tiingo_capabilities
+from quant_research.research_edge_e10 import (
+    GATE_WAIT_SECONDS,
+    _decide_registration,
+    run_e10_gate,
+    run_e10_gate_until_done,
+    run_tiingo_capabilities,
+)
 from tests.fixtures_e10 import EIGHT_K_TEXT, SPIN_TEXT, FakeNet, letter_symbol, submissions
 
 AGENT = {"SEC_USER_AGENT": "Researcher researcher@example.org"}
@@ -142,6 +151,7 @@ def test_older_filing_pages_are_merged_so_early_forms_are_not_lost() -> None:
     assert company.older_pages == ("CIK0000000001-submissions-001.json",)
     page = {
         "accessionNumber": ["0-1"], "filingDate": ["2017-04-04"], "form": ["8-K"], "primaryDocument": ["old.htm"],
+        "items": ["2.01"],
     }
     merged = merge_filing_pages(company, [page])
     assert list(merged.filings["form"]) == ["8-K", "4"]
@@ -154,6 +164,16 @@ def test_discontinuation_comes_from_sec_forms_inside_the_permitted_period() -> N
     ).filings
     assert discontinued_on(filings, pd.Timestamp("2017-01-01")) == pd.Timestamp("2019-03-04")
     assert discontinued_on(filings, pd.Timestamp("2019-04-01")) is None
+
+
+def test_a_move_between_exchanges_is_not_a_disappearance() -> None:
+    filings = parse_submissions(submissions("1", [], [("25", "2019-03-04"), ("10-Q", "2019-11-05")])).filings
+    assert discontinued_on(filings, pd.Timestamp("2017-01-01")) is None
+
+
+def test_a_last_report_just_after_the_delisting_form_still_counts_as_gone() -> None:
+    filings = parse_submissions(submissions("1", [], [("25", "2019-03-04"), ("10-Q", "2019-03-20")])).filings
+    assert discontinued_on(filings, pd.Timestamp("2017-01-01")) == pd.Timestamp("2019-03-04")
 
 
 def test_discontinuation_after_the_cutoff_does_not_count() -> None:
@@ -173,7 +193,7 @@ def test_a_spin_off_is_classified_with_its_details() -> None:
 @pytest.mark.parametrize(
     ("text", "label"),
     [
-        ("A closed-end fund registers its shares. Spin-off pro rata to holders of Parent common.", "rejected_fund"),
+        ("A closed-end fund registers its shares and pays pro rata distributions.", "rejected_fund"),
         ("We are a foreign private issuer. Spin-off pro rata to holders of Parent common.", "rejected_foreign"),
         ("A holding company reorganization of the group.", "rejected_holding_reorganization"),
         ("We register our common stock to trade on the Nasdaq.", "rejected_no_distribution"),
@@ -188,9 +208,88 @@ def test_other_registrations_are_rejected_or_sent_to_review(text: str, label: st
     assert classify_registration(text).label == label
 
 
+def test_every_symbol_in_the_text_is_kept_because_the_parent_is_often_named_first() -> None:
+    text = 'Parent trades under the ticker symbol "LB." We will list under the symbol "VSCO" and the spin-off is pro rata.'
+    assert classify_registration(text).symbols == ("LB", "VSCO")
+
+
+def test_a_real_spin_off_that_mentions_funds_stays_a_spin_off() -> None:
+    text = "A closed-end fund holds our debt. The spin-off is a pro rata distribution to holders of Parent common."
+    assert classify_registration(text).label == "spin_off"
+
+
+@pytest.mark.parametrize(("text", "exchange"), [("listed on the NYSE", "NYSE"), ("listed on NASDAQ", "NASDAQ")])
+def test_exchanges_are_found_in_short_and_upper_case_forms(text: str, exchange: str) -> None:
+    assert classify_registration(text).exchange == exchange
+
+
+def test_the_earliest_event_date_counts_only_on_a_completion_report() -> None:
+    text = "Date of Report (Date of earliest event reported): April 3, 2017 Item 2.01 Completion of Disposition"
+    assert distribution_day(text) is None
+    assert distribution_day(text, completion_report=True) == pd.Timestamp("2017-04-03")
+
+
 def test_the_distribution_day_is_read_from_the_report() -> None:
     assert distribution_day(EIGHT_K_TEXT) == pd.Timestamp("2017-04-03")
     assert distribution_day("Item 8.01. Other events on April 3, 2017.") is None
+
+
+def test_the_usual_8k_wording_with_the_date_first_is_read() -> None:
+    text = "On August 2, 2021, L Brands, Inc. completed the previously announced spin-off of Victoria's Secret & Co."
+    assert distribution_day(text) == pd.Timestamp("2021-08-02")
+
+
+def test_a_completion_sentence_wins_over_an_earlier_record_date() -> None:
+    text = "The distribution was made to holders on July 22, 2021. On August 2, 2021, Parent completed the separation."
+    assert distribution_day(text) == pd.Timestamp("2021-08-02")
+
+
+def test_a_past_tense_distribution_sentence_is_read() -> None:
+    text = "In connection with the Separation, Merck distributed (the “Distribution”) on June 2, 2021, on a pro rata basis."
+    assert distribution_day(text) == pd.Timestamp("2021-06-02")
+
+
+def test_the_day_an_agreement_was_signed_is_not_the_distribution_day() -> None:
+    text = "Separation and Distribution On May 20, 2021, Newco and Parent entered into an agreement. It has no date yet."
+    assert distribution_day(text) is None
+
+
+def test_html_is_reduced_to_text_before_classification() -> None:
+    html = "<p>list under the symbol &#8220;<b>ABC</b>&#8221; on the New&nbsp;York Stock Exchange</p><style>x{}</style>"
+    text = html_text(html)
+    assert classify_registration(text).symbol == "ABC"
+    assert "<" not in text
+
+
+def test_registration_documents_are_the_main_form_and_the_information_statement() -> None:
+    items = [
+        {"name": "0001-index.html", "size": ""},
+        {"name": "0001.txt", "size": ""},
+        {"name": "logo.jpg", "size": "16349"},
+        {"name": "form10.htm", "size": "85220"},
+        {"name": "ex10-1.htm", "size": "500"},
+        {"name": "x9_ex99-1.htm", "size": "4200182"},
+    ]
+    assert registration_documents(items) == ["form10.htm", "x9_ex99-1.htm"]
+
+
+def test_a_filing_without_a_named_exhibit_falls_back_to_its_largest_text_document() -> None:
+    items = [{"name": "a.htm", "size": "10"}, {"name": "b.htm", "size": "900"}, {"name": "c.pdf", "size": "9999"}]
+    assert registration_documents(items) == ["b.htm"]
+
+
+def test_completion_reports_are_read_first() -> None:
+    company = parse_submissions(
+        submissions("1", [], [("8-K", "2017-04-01"), ("8-K", "2017-04-04"), ("8-K", "2017-04-05")], ["8.01", "2.01,9.01", "7.01"])
+    )
+    assert list(completion_reports(company.filings, pd.Timestamp("2017-01-01"))["filed"])[0] == pd.Timestamp("2017-04-04")
+
+
+def test_a_later_spin_off_by_the_same_company_is_not_its_own_date() -> None:
+    company = parse_submissions(
+        submissions("1", [], [("8-K", "2016-07-05"), ("8-K", "2020-10-09")], ["5.02", "2.01"])
+    )
+    assert list(completion_reports(company.filings, pd.Timestamp("2016-06-01"))["filed"]) == [pd.Timestamp("2016-07-05")]
 
 
 def listing() -> pd.DataFrame:
@@ -217,6 +316,19 @@ def test_an_old_company_with_the_same_ticker_does_not_match() -> None:
 def test_a_renamed_company_is_found_through_its_sec_ticker() -> None:
     match = resolve_instrument(listing(), ("OLD", "NEWQ"), pd.Timestamp("2016-10-01"))
     assert match is not None and match.ticker == "NEWQ"
+
+
+def test_a_bankrupt_share_is_found_under_its_q_suffix() -> None:
+    match = resolve_instrument(listing(), ("NEW",), pd.Timestamp("2016-10-01"))
+    assert match is not None and match.ticker == "NEWQ"
+
+
+@pytest.mark.parametrize(
+    "text",
+    ['trade under the ticker "ABC"', 'trade under the symbol, "ABC"', "under the symbol \u201cABC.\u201d"],
+)
+def test_common_ways_of_writing_a_symbol_are_read(text: str) -> None:
+    assert classify_registration(text).symbols == ("ABC",)
 
 
 def test_funds_never_match_an_event() -> None:
@@ -388,6 +500,21 @@ def test_a_delisted_share_counts_only_when_the_series_reaches_its_exit() -> None
     assert covered(exit_day=pd.Timestamp("2021-01-04"))["exited_priced"] is False
 
 
+def test_a_series_continuing_over_the_counter_after_delisting_reaches_its_exit() -> None:
+    assert covered(exit_day=pd.Timestamp("2018-06-01"))["exited_priced"] is True
+
+
+def test_when_issued_gaps_before_the_distribution_do_not_count_as_holes() -> None:
+    regular = CALENDAR[CALENDAR >= pd.Timestamp("2017-05-01")]
+    sessions = CALENDAR[:3].append(regular)
+    result = covered(sessions=sessions, day=pd.Timestamp("2017-05-01"))
+    assert result["priced"] is True
+
+
+def test_a_series_that_stops_at_the_when_issued_days_is_not_covered() -> None:
+    assert covered(sessions=CALENDAR[:3], day=pd.Timestamp("2017-05-01"))["priced"] is False
+
+
 def test_document_check_keeps_differences() -> None:
     row = {
         "sec_symbols": ["ABC"], "ticker": "XYZ", "vendor_start": pd.Timestamp("2018-01-02"),
@@ -452,6 +579,45 @@ def gate_root(tmp_path: Path, companies: int) -> Path:
 def budgetless(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("quant_research.edge.e10_sources.REQUESTS_PER_HOUR", 100_000)
     monkeypatch.setattr("quant_research.edge.e10_sources.REQUESTS_PER_DAY", 100_000)
+
+
+def test_a_budget_stop_waits_and_then_finishes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    root = gate_root(tmp_path, 160)
+    net = FakeNet(160)
+    waits: list[float] = []
+
+    def passes_time(seconds: float) -> None:
+        waits.append(seconds)
+        if seconds >= GATE_WAIT_SECONDS:
+            budgetless(monkeypatch)
+
+    result = run_e10_gate_until_done(root, "E10TI-1", {**AGENT, **TIINGO}, net, net, passes_time)
+    assert result["status"] == "passed_stop_before_returns"
+    assert GATE_WAIT_SECONDS in waits
+
+
+def test_an_exhibit_only_amendment_falls_back_to_the_version_with_the_statement(tmp_path: Path) -> None:
+    class Versions(FakeNet):
+        def __call__(self, url: str, headers: Mapping[str, str]) -> Response:
+            self.calls.append(url)
+            if url.endswith("000000000016000002/index.json"):
+                return Response(200, json.dumps({"directory": {"item": [{"name": "form10a.htm", "size": "9"}]}}).encode())
+            if url.endswith("form10a.htm"):
+                return Response(200, b"<p>Exhibits only</p>")
+            return super().__call__(url, headers)
+
+    net = Versions(1)
+    rows = pd.DataFrame(
+        {
+            "form": ["10-12B", "10-12B/A"],
+            "company": ["COMPANY", "COMPANY"],
+            "cik": ["1000000", "1000000"],
+            "filed": pd.to_datetime(["2016-11-01", "2016-12-01"]),
+            "path": ["edgar/data/1000000/0000000000-16-000001.txt", "edgar/data/1000000/0000000000-16-000002.txt"],
+        }
+    )
+    client = SecClient(AGENT, net, clock=lambda: 0.0, sleep=lambda _: None)
+    assert _decide_registration(client, tmp_path, "1000000", rows)["label"] == "event"
 
 
 def test_the_whole_gate_passes_on_fixtures_and_never_requests_a_price(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

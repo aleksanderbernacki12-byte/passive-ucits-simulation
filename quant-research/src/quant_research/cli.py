@@ -13,7 +13,7 @@ from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
 from quant_research.research_edge_e10 import (
     fetch_e10_ticker_list,
     run_e10_audit,
-    run_e10_gate,
+    run_e10_gate_until_done,
     run_independent_pilot,
     run_tiingo_capabilities,
 )
@@ -87,7 +87,7 @@ def main() -> None:
         run_e10_audit(root, arguments.snapshot)
         print(root / "reports" / "edge_e10_data_audit.json")
     elif arguments.command == "edge-e10-gate":
-        print(run_e10_gate(root, arguments.ticker_snapshot, os.environ)["status"])
+        print(run_e10_gate_until_done(root, arguments.ticker_snapshot, os.environ)["status"])
     elif arguments.command == "edge-e10-pilot":
         run_independent_pilot(root, arguments.ticker_snapshot)
         print(root / "reports" / "edge_e10_independent_pilot.json")
