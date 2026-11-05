@@ -7,8 +7,8 @@ acquired_code = "A"
 counted_roles = ["Officer", "Director"]
 minimum_price = 0.0
 excluded_footnotes = "10b5|dividend reinvest|reinvestment plan|\\bdrip\\b|employee stock purchase|\\bespp\\b|stock purchase plan|private placement|public offering|underwrit|rights offering|registered direct|initial public|securities purchase agreement|subscription agreement|401\\(k\\)|gift"
-equity_title = "common|ordinary|class [a-z] (shares|stock)|shares"
-excluded_title = "preferred|warrant|option|note|unit|debenture|right"
+equity_title = "common|ordinary|class [a-z] (?:shares|stock)|\\bshares\\b"
+excluded_title = "preferred|warrant|option|\\bnotes?\\b|\\bunits?\\b|debenture|\\brights?\\b"
 invalid_symbols = ["", "NONE", "N/A", "NA", "NULL", "-", "--", "NOT APPLICABLE", "NO SYMBOL"]
 
 [cluster]
