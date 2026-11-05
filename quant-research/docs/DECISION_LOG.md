@@ -157,3 +157,19 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Rättelse före körning | Kontrollen mot SEC tillåter nu handel före utdelning, efter att listan visade upp till 19 dagar. Ändrar inga gränser |
 | Oberoende prov | CRA-tabellen. 13 av 15 direkt, med tickers från minnet. Ingen täckningsgrad |
 | Slutprovet | Tiingo stoppas vid 2022-12-30 |
+
+## E10, händelser och nyckel, 2026-11-05
+| Beslut | Val och skäl |
+|---|---|
+| Tiingo-körningen | Stoppad vid granskning av nyckelhantering. Inga autentiserade anrop därefter |
+| Nyckel | 23 tecken i sessionens logg. Hela nyckeln inte hittad. Rensning och skydd tillagda. Byte begärt |
+| Sökmetod | Korrigerad utan utfall. Sista registreringsdatum används inte längre som beslut |
+| Andra vägar | 10-12G, S-1 och S-4 räknas inte. Protokollet definierar händelser via 10-12B |
+| 147 | Dras tillbaka som definitiv gräns |
+| E10-T1 | **Faller på händelsekravet,** 79–89, cirka 100 med marginal, mot 150. Gränsen ändras inte |
+| Övriga tre krav | Inte körda |
+| Hypotesen | **Oprövad.** Ingen avkastning |
+| Blindprov | Separat agent, 40 fall, samma resultat på 37 av 37 avgjorda. Inte fullt oberoende |
+| Styrka | 150 saknade styrkeberäkning. Författarens misstag, redovisat |
+| E13 | Förslag med eget ID. Inte fryst, inte kört |
+| Tolkningsändringar | Datum, dokument, börs och symbol. Inget utfall sett när de gjordes |

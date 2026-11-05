@@ -10,7 +10,7 @@
 | `columns=date` obekräftat | Om prisfält skickas stoppas körningen, och kontinuiteten förblir okänd | Provas i kontrollsteget. Annars krävs ditt beslut, se [nästa beslut](E10_NEXT_DECISION.md) |
 
 ## Visat
-- Tiingos lista är bristfällig på minst fyra sätt: saknad aktie, felaktig typ, återanvända tickers och dubbla rader.
+- Tiingos lista har minst tre brister: felaktig typ, återanvända tickers och dubbla rader. **Rättat:** Victoria's Secret saknas inte, symbolen är `VSXY`.
 - Försvunna rader är få före cirka 2015, och OTC-rader före 2017.
 - Handel före start finns i listans datum.
 - Kort sagt: **listan kan inte ensam visa täckning.**

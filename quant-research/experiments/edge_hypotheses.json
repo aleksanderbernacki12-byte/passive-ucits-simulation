@@ -367,8 +367,19 @@
       ],
       "falsification": "Eight requirements in docs/NEXT_EDGE_EXPERIMENT.md",
       "validation": "Frozen run on 2016-2022, not an untouched sample. Forward paper log only if all pass. 2023 onward is not downloaded",
-      "experiments": [],
-      "notes": "Protocol frozen in e495176. Adapters in 31642f9, tested only on fixtures. Coverage gate not run: SEC_USER_AGENT and TIINGO_API_TOKEN are missing. Tax-authority pilot: 13 of 15 direct on tickers from memory, Victoria's Secret absent as a share, no exits covered. No event price fetched. See docs/E10_DATA_COVERAGE_REPORT.md."
+      "experiments": [
+        {
+          "name": "edge_e10_t1_coverage_gate",
+          "preregistration_commit": "e495176",
+          "outcome": "failed_minimum_event_gate",
+          "events_lower_bound": 79,
+          "events_upper_bound": 89,
+          "events_upper_with_error_margin": 100,
+          "required": 150,
+          "note": "Stopped at the first frozen requirement. No return calculated. See docs/E10_EVENT_UNIVERSE_AUDIT.md."
+        }
+      ],
+      "notes": "E10-T1 failed its minimum-event gate under its frozen 10-12B definition. The economic spin-off hypothesis is untested. Other routes hold at least 27 more, outside the protocol. The limit of 150 had no power calculation. Proposal E13 is separate."
     },
     {
       "id": "E11",
@@ -419,6 +430,30 @@
       "validation": "Not frozen",
       "experiments": [],
       "notes": "Would not answer E4 for Sweden. Not chosen."
+    },
+    {
+      "id": "E13",
+      "name": "US spin-offs through all registration routes, proposal",
+      "status": "idea",
+      "research_source": [
+        "As E10",
+        "Reviewed event audit 2026-11-05"
+      ],
+      "mechanism": "As E10. Forced selling after distribution.",
+      "universe": "Proposed: distributions with own major listing through 10-12B, 10-12G, S-1 or S-4, 2016-2022. Not frozen",
+      "signal": "Proposed: as E10-T1. Not frozen",
+      "entry_exit": "Proposed: as E10-T1. Not frozen",
+      "horizon": "12 months",
+      "capital_requirement": "50 000-100 000 SEK, 5 positions",
+      "data_prerequisites": [
+        "Event list across routes",
+        "Tiingo series, after key rotation",
+        "Coverage gate"
+      ],
+      "falsification": "Proposed: as E10-T1, event minimum set by power before prices",
+      "validation": "Forward paper log only if all history requirements pass",
+      "experiments": [],
+      "notes": "Not run. Written after the count was known and no return seen. Detects only large effects. Does not rescue E10-T1. docs/E13_SPINOFF_PROPOSAL.md."
     }
   ]
 }

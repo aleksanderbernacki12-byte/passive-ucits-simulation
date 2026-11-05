@@ -1,44 +1,36 @@
 # E10: nästa beslut
 
-**Nästa steg är ditt: sätt två miljövariabler. Sedan kör jag kontrollsteget och spärren, och stannar där för granskning.** Jag kan inte komma längre utan dem, och jag skapar inga konton åt dig.
+**E10-T1 är avslutat på sitt krav om händelser. Frågan om avknoppningar ger överavkastning är obesvarad. Nästa steg är ditt: stanna, eller godkänna ett nytt experiment.** Inget startas automatiskt.
 
-## Så sätter du dem
-Lägg dem i din shell-profil eller i en lokal fil utanför Git. **Klistra inte in nyckeln i chatten.** Adressen väljer du själv.
+## Tre saker hålls isär
+| Fråga | Svar |
+|---|---|
+| Utfall av E10-T1 | **Faller på händelsekravet.** Slut. Gränsen sänks inte |
+| Hypotesen om amerikanska avknoppningar | **Oprövad.** Ingen avkastning är sedd |
+| Kan ett nytt experiment ge något? | **Ja för stora effekter, nej för små.** Se nedan |
 
-```bash
-export SEC_USER_AGENT="Ditt Namn din.adress@exempel.se"
-export TIINGO_API_TOKEN="din-nyckel-från-tiingo"
-```
+## Var 150 rimligt?
+**Nej, kravet hade inget stöd i en styrkeberäkning.** Det var en bedömning av mig. Jag räknade inte heller hur många händelser som fanns. Kravet hade kunnat vara både för högt och för lågt, beroende på effekten.
 
-SEC kräver en angiven kontakt, och Tiingo kräver ett eget konto vars villkor du läser: internt bruk, ingen spridning.
+Normalapproximation, t minst 2, standardavvikelse 40 % per år [A], kluster 5 med korrelation 0,05 [A].
 
-## Vad jag kör sedan
-```bash
-cd quant-research
-.venv/bin/python -m quant_research.cli edge-e10-capability E10TI-20261104T152908
-.venv/bin/python -m quant_research.cli edge-e10-gate E10TI-20261104T152908
-```
+| Händelser | Chans vid 4 %, cirka kostnadsgolvet | Vid 6 % | Vid 13,4 %, rapporterad [S] | Minsta effekt med 80 % chans |
+|---:|---:|---:|---:|---:|
+| 76 | 11 % | 21 % | 75 % | 14,3 % |
+| 100 | 14 % | 26 % | 86 % | 12,5 % |
+| 150 | **19 %** | **37 %** | 96 % | 10,2 % |
+| 300 | 34 % | 65 % | 100 % | 7,2 % |
+| 600 | 59 % | 91 % | 100 % | 5,1 % |
 
-Stoppas spärren av timgränsen är det bara att köra om. Svaren är sparade.
+**Följd:** 150 var för få för att upptäcka en effekt nära kostnaden, och fler än vad som krävs för den största rapporterade. Ett nej på 150 hade inte betytt mycket. Antagandena är mina, så talen är storleksordningar.
 
-## Vad som kan hända
-| Utfall | Innebörd | Vad som händer |
+## Alternativ
+| Val | Innebär | Min bedömning |
 |---|---|---|
-| `passed_stop_before_returns` | Alla krav klarade | **Stopp.** Du granskar underlaget innan någon avkastning beräknas |
-| `needs_review` | Kraven klarade, oklara fall kvar | Jag läser fallen och kör om. Ingen gräns ändras |
-| `data_blocked` | Något krav missat | E10 markeras blockerad. Förslag på nästa datakälla, inget köp |
-| Prisfält i datumsvar | Kontinuitet kan inte mätas utan kurser | **Stopp och fråga dig.** Jag läser inga kurser |
-| SEC svarar 403 | Identiteten godtas inte | Stopp. Ingen ny identitet provas |
+| **Godkänn E13** | Ett nytt, fryst test med alla vägar, se [förslaget](E13_SPINOFF_PROPOSAL.md) | **Rimligt om du vill testa stora effekter.** Kostar handarbete, inga pengar |
+| **Stanna på E10** | Hypotesen förblir oprövad | Rimligt om du inte tror på stora effekter |
+| **Mejla FI om E4** | Oberoende av detta | Fortsatt billigt |
+| **Passivt** | Ingen ny forskning | Fortsatt fullt rimligt |
 
-## Vad jag rekommenderar
-1. **Sätt båda.** Det kostar inget och avgör om E10 kan testas alls. Jag tror att Victoria's Secret-luckan gör det osäkert, så var beredd på `data_blocked`.
-2. **Ge inte något annat ett försprång.** Mejlet till FI om E4 är fortfarande oskickat och är lika billigt.
-
-## Vad som krävs om spärren faller
-| Väg | Kostnad | Kräver |
-|---|---|---|
-| EODHD-prov | 19,99 dollar per månad [S] | **Ditt köpbeslut** |
-| CRSP via lärosäte | Ingen för behöriga | Verklig anknytning |
-| Stanna vid E4 och passivt | Ingen | |
-
-Protokollet ändras inte i något fall. Ett byte av kurskälla kräver en ny frysning.
+## Innan något mer anropar Tiingo
+Byt nyckel, se [säkerhetshändelsen](E10_SECURITY_INCIDENT.md).
