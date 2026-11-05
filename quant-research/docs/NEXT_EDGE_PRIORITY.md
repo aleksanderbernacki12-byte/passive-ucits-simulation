@@ -1,5 +1,7 @@
 # Nästa prioritet
 
+> **2026-11-05:** procenten nedan är okalibrerade bedömningar och används inte längre som beslutsunderlag. Se [E12 eller PEAD](E12_VS_PEAD_DECISION.md).
+
 **Rekommendation: byt Tiingo-nyckeln och kör datumsteget, skicka mejlet till FI, och skriv sedan ett förregistreringsförslag för E12, amerikanska insynskluster. Inget är startat.** E12 kommer sannolikt att ge ett tydligt nej. Det är ändå mer värt än ett E13-resultat som sannolikt inte säger något. Chansen att något av alternativen ger en handlingsbar fördel är låg, så passivt förblir grundläget.
 
 **Status på siffrorna:** bara formulärantalen är mätta. Övriga indata är **mina bedömningar i intervall** och rangordningen är en strukturerad åsikt. Ingen backtest har körts. Avgörandemåttet och känslighetskörningarna lades till efter att jag sett första rangordningen, eftersom den bara belönade möjlig vinst, och antalet för E13 rättades från 56 till 51.

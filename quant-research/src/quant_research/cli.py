@@ -11,6 +11,14 @@ from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
 from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
 from quant_research.edge.e10_sources import redact_credentials
+from quant_research.research_edge_e12 import (
+    run_e12_census,
+    run_e12_counts,
+    run_e12_ingest,
+    run_e12_listing,
+    run_e12_power,
+    run_e12_reconcile,
+)
 from quant_research.research_edge_e13 import (
     run_e13_cached_series,
     run_e13_listing_gate,
@@ -90,6 +98,12 @@ def main() -> None:
     e10_events = commands.add_parser("edge-e10-events", help="count the reviewed E10 event universe, without any request")
     e10_events.add_argument("gate_folder")
     commands.add_parser("edge-e10-power", help="write the E10 design review of statistical power, without returns")
+    commands.add_parser("edge-e12-ingest", help="read SEC insider data sets 2006-2022, keeping only qualifying purchases")
+    commands.add_parser("edge-e12-counts", help="count E12 cluster signals from the ingested rows, without any return")
+    commands.add_parser("edge-e12-reconcile", help="check sampled bulk filings against the originals on EDGAR")
+    commands.add_parser("edge-e12-listing", help="check sampled E12 signals against the public ticker list, no series")
+    commands.add_parser("edge-e12-census", help="check every E12 signal against the public ticker list, no series")
+    commands.add_parser("edge-e12-power", help="write E12 power from real signal dates and assumed spreads")
     commands.add_parser("edge-e13-universe", help="validate E13 event records and write counts, without any request")
     commands.add_parser("edge-e13-sample", help="draw the frozen E13 coverage sample from SEC filings")
     commands.add_parser("edge-e13-listing", help="check the E13 sample against the public ticker list, no series")
@@ -137,6 +151,19 @@ def main() -> None:
     elif arguments.command == "edge-e10-power":
         run_e10_power_review(root)
         print(root / "reports" / "e10_power_review.json")
+    elif arguments.command == "edge-e12-ingest":
+        print(run_e12_ingest(root, dict(os.environ))["rows"])
+    elif arguments.command == "edge-e12-counts":
+        print(run_e12_counts(root)["variants"]["base"]["events"])
+    elif arguments.command == "edge-e12-reconcile":
+        print(run_e12_reconcile(root, dict(os.environ))["read"])
+    elif arguments.command == "edge-e12-listing":
+        print(run_e12_listing(root, dict(os.environ))["gate"]["passed"])
+    elif arguments.command == "edge-e12-census":
+        print(run_e12_census(root)["events"])
+    elif arguments.command == "edge-e12-power":
+        run_e12_power(root)
+        print(root / "reports" / "e12_power.json")
     elif arguments.command == "edge-e13-universe":
         print(write_universe_report(root)["primary_events"])
     elif arguments.command == "edge-e13-sample":

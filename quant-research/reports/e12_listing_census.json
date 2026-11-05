@@ -1,0 +1,151 @@
+{
+ "note": "Metadata only. A hit does not prove the row is the same company. SEC's list holds today's tickers only.",
+ "events": 25939,
+ "share_current": 0.454,
+ "table": [
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 4265,
+   "as_filed": 0.371,
+   "with_alias": 0.371,
+   "on_major_exchange": 0.284
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 2627,
+   "as_filed": 0.491,
+   "with_alias": 0.491,
+   "on_major_exchange": 0.464
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1656,
+   "as_filed": 0.717,
+   "with_alias": 0.891,
+   "on_major_exchange": 0.821
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1568,
+   "as_filed": 0.816,
+   "with_alias": 0.94,
+   "on_major_exchange": 0.926
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 2270,
+   "as_filed": 0.607,
+   "with_alias": 0.607,
+   "on_major_exchange": 0.459
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 1831,
+   "as_filed": 0.742,
+   "with_alias": 0.742,
+   "on_major_exchange": 0.693
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1486,
+   "as_filed": 0.736,
+   "with_alias": 0.916,
+   "on_major_exchange": 0.829
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1659,
+   "as_filed": 0.829,
+   "with_alias": 0.948,
+   "on_major_exchange": 0.932
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 983,
+   "as_filed": 0.734,
+   "with_alias": 0.734,
+   "on_major_exchange": 0.568
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 1077,
+   "as_filed": 0.784,
+   "with_alias": 0.784,
+   "on_major_exchange": 0.734
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1177,
+   "as_filed": 0.788,
+   "with_alias": 0.958,
+   "on_major_exchange": 0.855
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1612,
+   "as_filed": 0.845,
+   "with_alias": 0.968,
+   "on_major_exchange": 0.951
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 517,
+   "as_filed": 0.723,
+   "with_alias": 0.723,
+   "on_major_exchange": 0.513
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 598,
+   "as_filed": 0.841,
+   "with_alias": 0.841,
+   "on_major_exchange": 0.781
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1026,
+   "as_filed": 0.791,
+   "with_alias": 0.961,
+   "on_major_exchange": 0.853
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1587,
+   "as_filed": 0.88,
+   "with_alias": 0.981,
+   "on_major_exchange": 0.961
+  }
+ ]
+}

@@ -411,26 +411,41 @@
     {
       "id": "E12",
       "name": "US insider purchase clusters",
-      "status": "idea",
+      "status": "data_blocked",
       "research_source": [
         "Zhao 2026 [V, abstract]",
         "donttrade 2026, blog [V]",
         "Equibles 2026 [V]"
       ],
       "mechanism": "As E4-A. Recent US work finds little after day 1.",
-      "universe": "Not frozen",
-      "signal": "Not frozen",
-      "entry_exit": "Not frozen",
+      "universe": "SEC insider data sets 2006-2022. 4 316 usable clusters 2016-2022, 11 059 in 2006-2022, config/edge_e12_signal.toml",
+      "signal": "At least two independent officer or director open-market purchase decisions within 30 days, dated by FILING_DATE. Not frozen for a return test",
+      "entry_exit": "Proposed: next open after the filing date, 63 sessions. Not frozen",
       "horizon": "3 months",
       "capital_requirement": "About 1.9 % per trade at 50 000 SEK, assumed",
       "data_prerequisites": [
-        "SEC insider data sets",
-        "Prices with failed firms, beyond the free symbol cap"
+        "Prices linked to CIK including delisted companies",
+        "Rotated Tiingo credential",
+        "Delisting returns",
+        "Spread estimate"
       ],
       "falsification": "E4-A protocol moved to the US",
       "validation": "Not frozen",
-      "experiments": [],
-      "notes": "Would not answer E4 for Sweden. Not chosen. 2026-11-05: recommended next proposal in docs/NEXT_EDGE_PRIORITY.md, because it can also inform whether E4-A is worth its data effort. Not preregistered and not run. SEC publishes quarterly insider data sets from 2006."
+      "experiments": [
+        {
+          "name": "edge_e12_data_investigation",
+          "outcome": "data_blocked_prices",
+          "signal_freeze_commits": [
+            "83a87a2",
+            "b4c8748"
+          ],
+          "reconciled_filings": "88 of 88",
+          "listing_gate_passed": false,
+          "survivor_gap": 0.167,
+          "note": "No price or return. docs/E12_VS_PEAD_DECISION.md"
+        }
+      ],
+      "notes": "Signal side works. Blocked on prices: exited issuers 78-84 % covered in 2016-2022 against 97-98 % for current ones. Chosen over PEAD for the next allocation once prices are solved."
     },
     {
       "id": "E13",
@@ -512,7 +527,7 @@
       "universe": "US small and mid caps, not frozen",
       "horizon": "60 days",
       "falsification": "Not frozen",
-      "notes": "Best on chance of a clear answer in docs/NEXT_EDGE_PRIORITY.md, nearly always a no. The filing can come well after the earnings release, which weakens a filing-based signal. Not run."
+      "notes": "2026-11-05: compared in docs/E12_VS_PEAD_DECISION.md. Same price blocker, no ticker in the XBRL data, drift reported gone. Below E12. Not run."
     },
     {
       "capital_requirement": "50 000-100 000 SEK",

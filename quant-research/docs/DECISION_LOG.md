@@ -189,3 +189,17 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | **Beslut** | **NO-GO, LOW-PRIORITY.** Hypotesen oprövad, inte förkastad |
 | Nästa | Nyckelbyte, datumsteg, FI-mejl, sedan förslag om E12. Inget startat |
 
+## E12, datautredning, 2026-11-05
+| Beslut | Val och skäl |
+|---|---|
+| Källa | SEC:s kvartalsfiler 2006–2022, med kontakt i miljön. Inget från 2023 eller senare |
+| Signal | Fryst i `83a87a2`, före all räkning. Titelmönster rättat i `b4c8748`, fortfarande före räkning |
+| Avstämning | 88 av 88 mot EDGAR. Den första jämförelsen missade avrundning. Rättad och redovisad |
+| Tidpunkt | Nästa öppning efter `FILING_DATE`. Mottagningsdag aldrig senare i 88 av 88 |
+| Fryst täckningsprov | **Föll:** 81 %, försvunna 73 %, skillnad 17 punkter |
+| Efterhandsmätning | Försvunna 78–84 % mot kvar 97–98 %, 2016–2022. Ändrar inte provet |
+| Rutinflagga och skrivfelsgräns | Tillagda efter första räkningen, som varianter och användbart urval. Inga avkastningar sedda |
+| Nyckel | Inte bytt. Inga autentiserade anrop |
+| **Beslut** | **E12 DATA-BLOCKED på kurser, signalsidan klar. E12 före PEAD** |
+| Sannolikheter | Tidigare procent i `NEXT_EDGE_PRIORITY.md` markerade som okalibrerade |
+
