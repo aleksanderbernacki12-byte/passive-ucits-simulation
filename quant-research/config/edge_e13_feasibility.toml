@@ -1,0 +1,24 @@
+# Frozen 2026-11-05 before the vendor list is opened for E13. The author saw parts of that list during E10, which is disclosed in the report.
+[sample]
+seed = "E13-coverage-20261105"
+per_stratum = 8
+status_strata = ["listed", "acquired", "bankrupt", "delisted_other"]
+flag_strata = ["ticker_changed", "when_issued", "other_corporate_action"]
+
+[stratum_rules]
+bankrupt = "8-K item 1.03 after the first day"
+acquired = "Delisting form after the first day with 8-K item 2.01 or 5.01 within 45 days, and no bankruptcy"
+delisted_other = "Delisting form, no later periodic report past 120 days, no merger or bankruptcy"
+listed = "None of the above"
+ticker_changed = "An alias exists in the event record, or SEC's current ticker differs from the first symbol"
+when_issued = "Registration text in the E10 cache names when-issued trading"
+other_corporate_action = "8-K item 3.03 after the first day, a change to holders' rights such as a reverse split"
+
+[limits]
+overall = 0.90
+exited = 0.85
+survivor_gap = 0.10
+series_sessions_share = 0.95
+
+[series_step]
+needs = "A rotated Tiingo credential. Dates only, for the sampled events, through the existing guarded client."

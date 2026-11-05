@@ -1,0 +1,202 @@
+# E13 event records, written 2026-11-05 without any price or return. Sources: SEC papers in the E10 audit, SEC full-text
+# search, StockAnalysis annual tables, Canada Revenue Agency table, and memory where marked. A second person can check
+# each row against EDGAR. E10-T1 is untouched: this file does not feed its count.
+[definition]
+primary = "Pro-rata distribution of most or all of a subsidiary to the parent's holders, with no offer or choice for holders, no merger of the subsidiary at the distribution, first public trading of the share at the distribution, primary listing of common or REIT shares on NYSE, Nasdaq or NYSE American, first regular-way day 2016-01-01 to 2021-11-30."
+form_independent = "The disclosure form plays no part. Form only records how the event was found."
+last_day_reason = "21 sessions of wait and 252 of hold must finish before the locked test period starting 2023-01-01."
+
+[classes]
+conventional_pro_rata = "Primary. The forced-selling mechanism applies directly."
+partial_stake_first_listing = "Separate. A partial stake with first listing changes float and holder mix. Sensitivity only."
+split_off_exchange = "Separate experiment. Holders choose to exchange, so nobody is left with unwanted shares in the same way."
+reverse_morris_trust = "Separate experiment. Holders receive shares of an already priced acquirer, and no new standalone share exists."
+carve_out_then_distribution = "Separate experiment. Price discovery and analyst cover began at the offering, before the distribution."
+stake_in_listed_company = "Separate. Selling pressure on a share with existing holders and price history."
+corporate_reorganization = "Excluded. Paper rearrangement, tracking stock or redemption with no new business in holders' hands."
+non_tradable_or_otc = "Excluded. Not listed on a major exchange, or not tradable in practice."
+non_us_primary_listing = "Excluded. Another market, costs and holder base."
+partnership_or_other_instrument = "Excluded. Units, warrants or preferred shares carry other tax and cost terms."
+
+# id = CIK, or a name where no CIK was needed. symbol = at distribution. aliases = later symbols known without opening the vendor
+# list: from StockAnalysis (independent of the vendor) or SEC. day = StockAnalysis first listed date unless day_source says else.
+[[primary]]
+rows = [
+ ["1644440","GCP Applied Technologies","W R Grace","10-12B","GCP","","2016-02-04"],
+ ["1650962","Manitowoc Foodservice","Manitowoc","10-12B","MFS","WBT","2016-03-04"],
+ ["1648893","Nuvectra","Greatbatch","10-12B","NVTR","NVTRQ","2016-03-14"],
+ ["1655075","Armstrong Flooring","Armstrong World","10-12B","AFI","AFIIQ","2016-04-04"],
+ ["1656239","Pinnacle Entertainment (new)","Pinnacle","10-12B","PNK","","2016-04-28"],
+ ["1650445","Quorum Health","Community Health","10-12B","QHC","QHCCQ","2016-05-02"],
+ ["1653477","Ingevity","WestRock","10-12B","NGVT","","2016-05-16"],
+ ["1667313","Zedge","IDT","10-12G","ZDGE","","2016-06-02"],
+ ["1657853","Hertz (new)","Hertz Global","10-12B","HTZ","HTZGQ HTZZ","2016-07-01"],
+ ["1659166","Fortive","Danaher","10-12B","FTV","","2016-07-05"],
+ ["1671584","Aptevo","Emergent","10-12B","APVO","","2016-08-01"],
+ ["1673985","AdvanSix","Honeywell","10-12B","ASIX","","2016-10-03"],
+ ["1660690","Versum Materials","Air Products","10-12B","VSM","","2016-10-03"],
+ ["1669811","Donnelley Financial","RR Donnelley","10-12B","DFIN","","2016-10-03"],
+ ["1669812","LSC Communications","RR Donnelley","10-12B","LKSD","LKSDQ","2016-10-03"],
+ ["1677761","Parkway","Cousins","10-12B","PKY","","2016-10-07"],
+ ["1670541","Adient","Johnson Controls","10-12B","ADNT","","2016-10-31"],
+ ["1673358","Yum China","Yum Brands","10-12B","YUMC","","2016-11-01"],
+ ["1675149","Alcoa","Arconic old","10-12B","AA","","2016-11-01"],
+ ["1677203","Quality Care Properties","HCP","10-12B","QCP","","2016-11-01"],
+ ["1679273","Lamb Weston","Conagra","10-12B","LW","","2016-11-10"],
+ ["1679049","International Seaways","OSG","10-12B","INSW","","2016-12-01"],
+ ["1677703","Conduent","Xerox","10-12B","CNDT","","2017-01-03"],
+ ["1617406","Park Hotels","Hilton","10-12B","PK","","2017-01-04"],
+ ["1674168","Hilton Grand Vacations","Hilton","10-12B","HGV","","2017-01-04"],
+ ["1681622","Varex","Varian","10-12B","VREX","","2017-01-30"],
+ ["1681689","Bioverativ","Biogen","10-12B","BIVV","","2017-02-02"],
+ ["1683606","Cars.com","TEGNA","10-12B","CARS","","2017-06-01"],
+ ["1690334","SEACOR Marine","SEACOR","10-12B","SMHI","","2017-06-02"],
+ ["1689796","JBG Smith","Vornado","10-12B","JBGS","","2017-07-18"],
+ ["1685040","Brighthouse","MetLife","10-12B","BHF","","2017-08-07"],
+ ["1709164","Hamilton Beach Brands","NACCO","S-1","HBB","","2017-10-02"],
+ ["1710366","CONSOL Energy (new)","CNX","10-12B","CEIX","CNR","2017-11-29"],
+ ["1707092","Delphi Technologies","Aptiv","10-12B","DLPH","","2017-12-05"],
+ ["1720116","Red Violet","Cogint","10-12B","RDVT","","2018-03-27"],
+ ["1713863","Rafael Holdings","IDT","10-12G","RFL","","2018-03-27"],
+ ["1720635","nVent","Pentair","10-12B","NVT","","2018-05-01"],
+ ["1723089","Apergy","Dover","10-12B","APY","CHX","2018-05-09"],
+ ["1707178","CorePoint Lodging","La Quinta","10-12B","CPLG","","2018-05-31"],
+ ["1731388","EuroDry","Euroseas","20-F","EDRY","","2018-05-31"],
+ ["1722684","Wyndham Hotels","Wyndham Worldwide","10-12B","WH","","2018-06-01"],
+ ["1722992","Spirit MTA","Spirit Realty","10-12B","SMTA","","2018-06-01"],
+ ["1724670","Perspecta","DXC","10-12B","PRSP","","2018-06-01"],
+ ["1733186","Veoneer","Autoliv","10-12B","VNE","","2018-07-02"],
+ ["1735184","Retail Value","DDR","10-12B","RVI","RVIC","2018-07-02"],
+ ["1734342","Mercantil Bank","Mercantil Servicios","10-12B","MBNAA","AMTB","2018-08-29"],
+ ["1738827","KLX Energy","KLX","10-12B","KLXE","","2018-09-17"],
+ ["1727263","frontdoor","ServiceMaster","10-12B","FTDR","","2018-10-01"],
+ ["1735707","Garrett Motion","Honeywell","10-12B","GTX","","2018-10-01"],
+ ["1740332","Resideo","Honeywell","10-12B","REZI","","2018-10-29"],
+ ["1739445","Arcosa","Trinity","10-12B","ACA","","2018-11-01"],
+ ["1747009","Equitrans","EQT","10-12B","ETRN","","2018-11-13"],
+ ["1708599","AgeX","BioTime","10-12B","AGE","SER","2018-11-29"],
+ ["1754301","Fox Corp","21st Century Fox","10-12B","FOXA","","2019-03-21"],
+ ["1751788","Dow","DowDuPont","10-12B","DOW","","2019-04-02"],
+ ["1755237","Cyclerion","Ironwood","10-12B","CYCN","","2019-04-02"],
+ ["1760965","Kontoor","VF","10-12B","KTB","","2019-05-23"],
+ ["1755672","Corteva","DowDuPont","10-12B","CTVA","","2019-06-03"],
+ ["1745041","IAA","KAR","10-12B","IAA","","2019-06-28"],
+ ["1766400","Pennant","Ensign","10-12B","PNTG","","2019-10-01"],
+ ["1768267","Cerence","Nuance","10-12B","CRNC","","2019-10-02"],
+ ["1780097","Baudax Bio","Recro","10-12B","BXRX","BXRXQ","2019-11-22"],
+ ["1784254","MediaCo","Emmis","10-12B","MDIA","","2020-01-07"],
+ ["1790982","Arconic (new)","Howmet","10-12B","ARNC","","2020-04-01"],
+ ["1781335","Otis","United Technologies","10-12B","OTIS","","2020-04-03"],
+ ["1783180","Carrier","United Technologies","10-12B","CARR","","2020-04-03"],
+ ["1795250","MSG Entertainment","MSG Sports","10-12B","MSGE","SPHR","2020-04-20"],
+ ["1808997","American Outdoor Brands","Smith & Wesson","10-12B","AOUT","","2020-08-25"],
+ ["1796898","Maxeon","SunPower","20-F","MAXN","","2020-08-27"],
+ ["1320350","LENSAR","PDL","10-12B","LNSR","","2020-10-02"],
+ ["1786842","Vontier","Fortive","10-12B","VNT","","2020-10-09"],
+ ["1803599","Concentrix","SYNNEX","10-12B","CNXC","","2020-12-01"],
+ ["1821393","Aaron's Company","PROG","10-12B","AAN","","2020-12-01"],
+ ["1820877","Apartment Income REIT","Aimco","10-12B","AIRC","","2020-12-15"],
+ ["1824814","Cognyte","Verint","20-F","CGNT","","2021-02-02"],
+ ["1837686","Vimeo","IAC","S-4","VMEO","","2021-05-25"],
+ ["1821825","Organon","Merck","10-12B","OGN","","2021-06-03"],
+ ["1842022","DT Midstream","DTE","10-12B","DTM","","2021-07-01"],
+ ["1834488","N-able","SolarWinds","10-12B","NABL","","2021-07-20"],
+ ["1852244","GXO","XPO","10-12B","GXO","","2021-08-02"],
+ ["1856437","Victoria's Secret","L Brands","10-12B","VSCO","VSXY","2021-08-03"],
+ ["1822993","Jackson Financial","Prudential plc","10-12B","JXN","","2021-09-20"],
+ ["1856485","Sylvamo","International Paper","10-12B","SLVM","","2021-10-01"],
+ ["1866633","Consensus Cloud","Ziff Davis","10-12B","CCSI","","2021-10-08"],
+ ["1867072","Kyndryl","IBM","10-12B","KD","","2021-11-04"],
+ ["1860782","2seventy bio","bluebird","10-12B","TSVT","","2021-11-05"],
+ ["1870997","Loyalty Ventures","Alliance Data","10-12B","LYLT","LYLTQ","2021-11-08"],
+ ["1873923","Orion Office","Realty Income","10-12B","ONL","","2021-11-15"],
+ ["1869467","OceanPal","Diana Shipping","20-F","OP","SVRN","2021-11-30"],
+]
+
+# Economic traits kept inside the primary class and shown as sensitivities, never used to remove a row after the fact.
+[flags]
+retained_stake = ["1685040"]
+merger_at_or_near_distribution = ["1724670", "1754301", "1656239"]
+equal_split_or_larger_half = ["1751788","1755672","1657853","1675149","1820877","1781335","1783180"]
+reit = ["1677761","1677203","1617406","1689796","1722992","1735184","1820877","1873923"]
+microcap_likely = ["1720116","1708599","1780097","1784254","1869467","1731388","1713863","1667313","1320350"]
+
+[[other]]
+rows = [
+ ["OncoCyte","partial_stake_first_listing","BioTime distributed a partial stake with first listing","E10 audit"],
+ ["AquaBounty","partial_stake_first_listing","Intrexon distributed a partial stake, already listed abroad","E10 audit"],
+ ["Elanco","split_off_exchange","Offering in 2018, then Lilly exchange offer 2019","full-text, memory"],
+ ["Envista","split_off_exchange","Offering in 2019, then Danaher exchange offer","full-text, memory"],
+ ["Cannae","split_off_exchange","FNF redeemed its tracking stock for the new shares","full-text, memory"],
+ ["Liberty Expedia","split_off_exchange","Redemption of a tracking stock slice","full-text, memory"],
+ ["Liberty Latin America","split_off_exchange","Liberty Global redeemed its LiLAC shares","StockAnalysis, memory"],
+ ["GCI Liberty","split_off_exchange","Redemption together with a merger","full-text, memory"],
+ ["Vistana / ILG","reverse_morris_trust","Starwood unit merged into ILG at distribution","E10 audit, StockAnalysis"],
+ ["Abacus / Leidos","reverse_morris_trust","Lockheed unit merged into Leidos","full-text, memory"],
+ ["Galleria / Coty","reverse_morris_trust","P&G beauty merged into Coty by exchange offer","full-text, memory"],
+ ["GetGo / LogMeIn","reverse_morris_trust","Citrix unit merged into LogMeIn","full-text, StockAnalysis"],
+ ["Everett / DXC","reverse_morris_trust","HPE services merged with CSC","full-text, StockAnalysis"],
+ ["Seattle / Micro Focus","reverse_morris_trust","HPE software merged into Micro Focus","full-text, StockAnalysis"],
+ ["CBS Radio / Entercom","reverse_morris_trust","Exchange offer, then merger into Entercom","full-text, StockAnalysis"],
+ ["Stevens / Altra","reverse_morris_trust","Fortive unit merged into Altra","full-text, memory"],
+ ["Transportation Systems / Wabtec","reverse_morris_trust","GE unit merged into Wabtec","full-text, StockAnalysis"],
+ ["HS Spinco / Covetrus","reverse_morris_trust","Henry Schein unit merged with Vets First Choice","full-text, StockAnalysis"],
+ ["Diamond S","reverse_morris_trust","CPLP distribution with merger into DSS","E10 audit"],
+ ["Ingersoll-Rand HoldCo","reverse_morris_trust","Unit merged into Gardner Denver","full-text, StockAnalysis"],
+ ["PF2 SpinCo / Change Healthcare","reverse_morris_trust","McKesson exchange offer and merger","full-text, memory"],
+ ["ChampionX Holding","reverse_morris_trust","Ecolab unit merged into Apergy","full-text, memory"],
+ ["Upjohn / Viatris","reverse_morris_trust","Pfizer unit merged with Mylan","full-text, CRA, StockAnalysis"],
+ ["Nutrition & Biosciences / IFF","reverse_morris_trust","DuPont unit merged into IFF","full-text, memory"],
+ ["Land Newco / Regal","reverse_morris_trust","Rexnord unit merged into Regal","full-text, StockAnalysis"],
+ ["Rhino SpinCo","reverse_morris_trust","Name only from search, role not read: treated as not primary until read","full-text"],
+ ["Valvoline","carve_out_then_distribution","Offering 2016, Ashland distribution 2017","StockAnalysis, memory"],
+ ["Arlo","carve_out_then_distribution","Offering 2018, Netgear distribution","StockAnalysis, memory"],
+ ["Livent","carve_out_then_distribution","Offering 2018, FMC distribution 2019","StockAnalysis, memory"],
+ ["Newmark","carve_out_then_distribution","Offering 2017, BGC distribution 2018","StockAnalysis, memory"],
+ ["Venator","carve_out_then_distribution","Huntsman offering first, later distribution not established","E10 audit"],
+ ["Industrial Logistics","carve_out_then_distribution","Offering 2018, SIR distribution in December","StockAnalysis, memory"],
+ ["VMware","stake_in_listed_company","Dell distributed its stake in a listed company","CRA, StockAnalysis"],
+ ["Evofem","stake_in_listed_company","PDL distributed a stake in a listed company","StockAnalysis"],
+ ["AlerisLife","stake_in_listed_company","DHC distributed a stake in Five Star","StockAnalysis, memory"],
+ ["Delek","stake_in_listed_company","CVR distributed a stake","StockAnalysis"],
+ ["Baker Hughes","stake_in_listed_company","GE transaction, not a holder distribution of a new share","StockAnalysis, memory"],
+ ["Black Knight","corporate_reorganization","FNF distribution with a holding reorganization of a listed company","full-text, StockAnalysis"],
+ ["CommerceHub","corporate_reorganization","Distribution from a tracking stock group","full-text, StockAnalysis"],
+ ["IAC 2020","corporate_reorganization","Match separation in which both sides were already priced","full-text, StockAnalysis"],
+ ["Ashford 2019","corporate_reorganization","Holding reorganization","StockAnalysis, memory"],
+ ["Altaba","corporate_reorganization","Yahoo sale left an investment company","StockAnalysis"],
+ ["Lennar class B","corporate_reorganization","Stock dividend of a second class","StockAnalysis"],
+ ["DISH 2019","corporate_reorganization","EchoStar asset transfer","StockAnalysis, memory"],
+ ["BrightSpire","corporate_reorganization","Combination of assets, not a distribution of a subsidiary","StockAnalysis, memory"],
+ ["Gaia","corporate_reorganization","Registration and completion not established in the E10 audit","E10 audit"],
+ ["Riviera Resources","non_tradable_or_otc","Linn spin, OTC at distribution by memory, listing not established","full-text, memory"],
+ ["Telemynd","non_tradable_or_otc","Major exchange listing not established","E10 audit"],
+ ["CEN Biotech","non_tradable_or_otc","Major exchange listing not established","E10 audit"],
+ ["American Capital Income","non_tradable_or_otc","Completion not established","E10 audit"],
+ ["Sysorex","non_tradable_or_otc","Inpixon spin to OTC, by memory","full-text, memory"],
+ ["BBX Capital","non_tradable_or_otc","Bluegreen Vacations Holding spin to OTC, by memory","StockAnalysis, memory"],
+ ["Fortitude Gold","non_tradable_or_otc","OTC","StockAnalysis"],
+ ["Amergent Hospitality","non_tradable_or_otc","OTC, by memory","full-text, memory"],
+ ["Taronis Fuels","non_tradable_or_otc","OTC, by memory","full-text, memory"],
+ ["AccuStem","non_tradable_or_otc","OTC","StockAnalysis"],
+ ["Alcon","non_us_primary_listing","Swiss primary listing","StockAnalysis"],
+ ["Ferrari","non_us_primary_listing","Fiat distribution after offering, Milan and NYSE","StockAnalysis"],
+ ["Technip Energies","non_us_primary_listing","Paris","StockAnalysis"],
+ ["Sendas","non_us_primary_listing","Brazil","StockAnalysis"],
+ ["XP / Itau","non_us_primary_listing","Brazilian parent, stake","StockAnalysis"],
+ ["Getnet","non_us_primary_listing","Brazil","StockAnalysis"],
+ ["Brookfield Business","partnership_or_other_instrument","Partnership units","StockAnalysis"],
+ ["Brookfield Infrastructure Corp","partnership_or_other_instrument","Exchangeable class, not a new business","StockAnalysis"],
+ ["Brookfield Renewable Corp","partnership_or_other_instrument","Exchangeable class, not a new business","StockAnalysis"],
+ ["QVC preferred","partnership_or_other_instrument","Preferred dividend","StockAnalysis"],
+ ["Occidental warrants","partnership_or_other_instrument","Warrants","StockAnalysis"],
+]
+
+# StockAnalysis first listed rows that map to a primary record, by symbol in its table. Read 2026-11-05. An independent list.
+[second_list]
+source = "https://stockanalysis.com/actions/spinoffs/<year>, years 2016-2021"
+symbols = ["GCP","WBT","NVTRQ","AFIIQ","QHCCQ","NGVT","ZDGE","HRI","FTV","APVO","ASIX","VSM","DFIN","LKSDQ","PKY","ADNT","YUMC","AA","QCP","LW","INSW","CNDT","PK","HGV","VREX","BIVV","CARS","SMHI","JBGS","BHF","HBB","CNR","DLPH","RDVT","RFL","NVT","CHX","CPLG","EDRY","WH","SMTA","PRSP","VNE","RVIC","AMTB","KLXE","FTDR","GTX","REZI","ACA","ETRN","SER","FOXA","DOW","CYCN","KTB","CTVA","IAA","PNTG","CRNC","BXRXQ","MDIA","ARNC","OTIS","CARR","SPHR","AOUT","MAXN","LNSR","VNT","CNXC","AAN","AIRC","CGNT","VMEO","OGN","DTM","NABL","GXO","VSCO","JXN","SLVM","CCSI","KD","TSVT","LYLTQ","ONL","SVRN"]
+# Primary rows absent from the table: Pinnacle Entertainment (new). HRI above is the table's name for the Hertz separation.
+missing_from_second_list = ["1656239"]
+# Added only because the table named them, so they must not count as independent finds of the SEC search.
+found_only_through_second_list = ["1731388","1796898","1824814","1869467"]
