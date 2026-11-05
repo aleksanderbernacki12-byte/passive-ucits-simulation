@@ -10,10 +10,13 @@ from quant_research.data.providers import RiksbankProvider, YahooChartProvider
 from quant_research.research_edge import fetch_e1, run_e1, sample_e1_dates
 from quant_research.research_edge_e2 import fetch_e2_gate, run_e2_gate
 from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
+from quant_research.edge.e10_sources import redact_credentials
 from quant_research.research_edge_e10 import (
     fetch_e10_ticker_list,
     run_e10_audit,
+    run_e10_event_audit,
     run_e10_gate_until_done,
+    run_e10_power_review,
     run_independent_pilot,
     run_tiingo_capabilities,
 )
@@ -22,6 +25,18 @@ from quant_research.research_edge_e8 import run_e8_economics
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
 from quant_research.research_b import load_strategy_b, run_strategy_b, with_strategy_b_instruments
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
+
+
+E10_COMMANDS_WITH_CREDENTIALS = ("edge-e10-gate", "edge-e10-capability")
+
+
+def _run_e10_with_credentials(arguments: argparse.Namespace) -> None:
+    root: Path = arguments.root
+    if arguments.command == "edge-e10-gate":
+        print(run_e10_gate_until_done(root, arguments.ticker_snapshot, os.environ)["status"])
+    else:
+        folder = root / "data" / "raw" / f"E10GATE-{arguments.ticker_snapshot.split('-')[1]}"
+        print(run_tiingo_capabilities(root, folder, os.environ)["answers"])
 
 
 def main() -> None:
@@ -60,8 +75,17 @@ def main() -> None:
     e10_pilot.add_argument("ticker_snapshot")
     e10_capability = commands.add_parser("edge-e10-capability", help="check Tiingo on control instruments, no events")
     e10_capability.add_argument("ticker_snapshot")
+    e10_events = commands.add_parser("edge-e10-events", help="count the reviewed E10 event universe, without any request")
+    e10_events.add_argument("gate_folder")
+    commands.add_parser("edge-e10-power", help="write the E10 design review of statistical power, without returns")
     commands.add_parser("edge-e8-economics", help="write the E8 break-even table from published coefficients")
     arguments = parser.parse_args()
+    if arguments.command in E10_COMMANDS_WITH_CREDENTIALS:
+        try:
+            _run_e10_with_credentials(arguments)
+        except Exception as error:  # A traceback could echo a credential, so only the cleaned message is printed.
+            raise SystemExit(redact_credentials(f"{type(error).__name__}: {error}", os.environ)) from None
+        return
 
     root: Path = arguments.root
     config = load_config(root / "config")
@@ -86,14 +110,14 @@ def main() -> None:
     elif arguments.command == "edge-e10-audit":
         run_e10_audit(root, arguments.snapshot)
         print(root / "reports" / "edge_e10_data_audit.json")
-    elif arguments.command == "edge-e10-gate":
-        print(run_e10_gate_until_done(root, arguments.ticker_snapshot, os.environ)["status"])
     elif arguments.command == "edge-e10-pilot":
         run_independent_pilot(root, arguments.ticker_snapshot)
         print(root / "reports" / "edge_e10_independent_pilot.json")
-    elif arguments.command == "edge-e10-capability":
-        folder = data_root / f"E10GATE-{arguments.ticker_snapshot.split('-')[1]}"
-        print(run_tiingo_capabilities(root, folder, os.environ)["answers"])
+    elif arguments.command == "edge-e10-events":
+        print(run_e10_event_audit(root, arguments.gate_folder)["decision_on_minimum_events"])
+    elif arguments.command == "edge-e10-power":
+        run_e10_power_review(root)
+        print(root / "reports" / "e10_power_review.json")
     elif arguments.command == "edge-e8-economics":
         run_e8_economics(root)
         print(root / "reports" / "edge_e8_economics.md")

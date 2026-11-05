@@ -179,3 +179,15 @@ company = "Cerence"
 parent = "Nuance"
 day = "2019-10-01"
 ticker = "CRNC"
+
+# Design review, added 2026-11-05 after the event count was in doubt and before any return. All values are assumptions.
+# Effects: floor is the cost and hurdle at 50 000 SEK, modest is an assumption, reported is Credit Suisse via a blog.
+[power_review]
+events = [50, 76, 100, 150, 300, 600]
+event_sd = [0.30, 0.40, 0.50]
+cluster_size = 5.0
+correlation = 0.05
+[power_review.effects]
+floor = 0.04
+modest = 0.06
+reported = 0.134

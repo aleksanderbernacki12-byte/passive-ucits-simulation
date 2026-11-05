@@ -50,9 +50,14 @@ from quant_research.edge.e10_sources import (
 from quant_research.edge.spinoff import (
     LISTED_EXCHANGES,
     REGISTRATION_FORMS,
+    classify_event_universe,
+    event_standard_error,
+    events_needed,
     exits_per_year,
     parse_form_index,
+    minimum_event_decision,
     parse_ticker_list,
+    power_at,
     required_annual_excess,
     trade_cost,
     withholding_break_even,
@@ -439,3 +444,43 @@ def run_e10_gate_until_done(
             if "monthly" in str(limit):
                 raise
             sleep(GATE_WAIT_SECONDS)
+
+
+def run_e10_power_review(root: Path) -> dict[str, Any]:
+    """Design review only. Standard deviation, clustering and effect sizes are stated assumptions, not measurements."""
+    review = tomllib.loads((root / "config" / "edge_e10.toml").read_text())["power_review"]
+    rows = []
+    for sd in review["event_sd"]:
+        for events in review["events"]:
+            error = event_standard_error(events, sd, review["cluster_size"], review["correlation"])
+            rows.append(
+                {
+                    "events": events,
+                    "event_sd": sd,
+                    "standard_error": round(error, 4),
+                    "smallest_effect_for_80_percent_power": round(error * (2.0 + 0.8416), 4),
+                    "power": {
+                        name: round(power_at(effect, events, sd, review["cluster_size"], review["correlation"]), 3)
+                        for name, effect in review["effects"].items()
+                    },
+                }
+            )
+    needed = {
+        f"{name}_sd_{sd}": events_needed(effect, sd, 0.8, review["cluster_size"], review["correlation"])
+        for name, effect in review["effects"].items()
+        for sd in review["event_sd"]
+    }
+    payload = {"assumptions": review, "rows": rows, "events_for_80_percent_power": needed}
+    (root / "reports" / "e10_power_review.json").write_text(json.dumps(payload, indent=1) + "\n")
+    return payload
+
+
+def run_e10_event_audit(root: Path, gate_folder: str) -> dict[str, Any]:
+    """Counts only. Reads local SEC evidence and the written review, makes no request and holds no vendor date."""
+    evidence = json.loads((root / "data" / "raw" / gate_folder / "cache" / "audit" / "evidence.json").read_text())
+    review = tomllib.loads((root / "config" / "edge_e10_event_review.toml").read_text())
+    audit = classify_event_universe(evidence, review)
+    audit["decision_on_minimum_events"] = minimum_event_decision(audit["frozen_upper_bound"])
+    audit["blind_review"] = review.get("blind_review", {})
+    (root / "reports" / "e10_event_audit.json").write_text(json.dumps(audit, indent=1) + "\n")
+    return audit

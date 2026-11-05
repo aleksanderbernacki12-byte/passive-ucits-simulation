@@ -1,0 +1,235 @@
+{
+ "assumptions": {
+  "events": [
+   50,
+   76,
+   100,
+   150,
+   300,
+   600
+  ],
+  "event_sd": [
+   0.3,
+   0.4,
+   0.5
+  ],
+  "cluster_size": 5.0,
+  "correlation": 0.05,
+  "effects": {
+   "floor": 0.04,
+   "modest": 0.06,
+   "reported": 0.134
+  }
+ },
+ "rows": [
+  {
+   "events": 50,
+   "event_sd": 0.3,
+   "standard_error": 0.0465,
+   "smallest_effect_for_80_percent_power": 0.1321,
+   "power": {
+    "floor": 0.127,
+    "modest": 0.239,
+    "reported": 0.811
+   }
+  },
+  {
+   "events": 76,
+   "event_sd": 0.3,
+   "standard_error": 0.0377,
+   "smallest_effect_for_80_percent_power": 0.1071,
+   "power": {
+    "floor": 0.174,
+    "modest": 0.342,
+    "reported": 0.94
+   }
+  },
+  {
+   "events": 100,
+   "event_sd": 0.3,
+   "standard_error": 0.0329,
+   "smallest_effect_for_80_percent_power": 0.0934,
+   "power": {
+    "floor": 0.217,
+    "modest": 0.431,
+    "reported": 0.981
+   }
+  },
+  {
+   "events": 150,
+   "event_sd": 0.3,
+   "standard_error": 0.0268,
+   "smallest_effect_for_80_percent_power": 0.0762,
+   "power": {
+    "floor": 0.305,
+    "modest": 0.593,
+    "reported": 0.999
+   }
+  },
+  {
+   "events": 300,
+   "event_sd": 0.3,
+   "standard_error": 0.019,
+   "smallest_effect_for_80_percent_power": 0.0539,
+   "power": {
+    "floor": 0.543,
+    "modest": 0.877,
+    "reported": 1.0
+   }
+  },
+  {
+   "events": 600,
+   "event_sd": 0.3,
+   "standard_error": 0.0134,
+   "smallest_effect_for_80_percent_power": 0.0381,
+   "power": {
+    "floor": 0.837,
+    "modest": 0.993,
+    "reported": 1.0
+   }
+  },
+  {
+   "events": 50,
+   "event_sd": 0.4,
+   "standard_error": 0.062,
+   "smallest_effect_for_80_percent_power": 0.1761,
+   "power": {
+    "floor": 0.088,
+    "modest": 0.151,
+    "reported": 0.565
+   }
+  },
+  {
+   "events": 76,
+   "event_sd": 0.4,
+   "standard_error": 0.0503,
+   "smallest_effect_for_80_percent_power": 0.1428,
+   "power": {
+    "floor": 0.114,
+    "modest": 0.21,
+    "reported": 0.747
+   }
+  },
+  {
+   "events": 100,
+   "event_sd": 0.4,
+   "standard_error": 0.0438,
+   "smallest_effect_for_80_percent_power": 0.1245,
+   "power": {
+    "floor": 0.138,
+    "modest": 0.264,
+    "reported": 0.855
+   }
+  },
+  {
+   "events": 150,
+   "event_sd": 0.4,
+   "standard_error": 0.0358,
+   "smallest_effect_for_80_percent_power": 0.1017,
+   "power": {
+    "floor": 0.189,
+    "modest": 0.373,
+    "reported": 0.96
+   }
+  },
+  {
+   "events": 300,
+   "event_sd": 0.4,
+   "standard_error": 0.0253,
+   "smallest_effect_for_80_percent_power": 0.0719,
+   "power": {
+    "floor": 0.338,
+    "modest": 0.645,
+    "reported": 1.0
+   }
+  },
+  {
+   "events": 600,
+   "event_sd": 0.4,
+   "standard_error": 0.0179,
+   "smallest_effect_for_80_percent_power": 0.0508,
+   "power": {
+    "floor": 0.593,
+    "modest": 0.912,
+    "reported": 1.0
+   }
+  },
+  {
+   "events": 50,
+   "event_sd": 0.5,
+   "standard_error": 0.0775,
+   "smallest_effect_for_80_percent_power": 0.2201,
+   "power": {
+    "floor": 0.069,
+    "modest": 0.11,
+    "reported": 0.394
+   }
+  },
+  {
+   "events": 76,
+   "event_sd": 0.5,
+   "standard_error": 0.0628,
+   "smallest_effect_for_80_percent_power": 0.1785,
+   "power": {
+    "floor": 0.086,
+    "modest": 0.148,
+    "reported": 0.553
+   }
+  },
+  {
+   "events": 100,
+   "event_sd": 0.5,
+   "standard_error": 0.0548,
+   "smallest_effect_for_80_percent_power": 0.1556,
+   "power": {
+    "floor": 0.102,
+    "modest": 0.183,
+    "reported": 0.672
+   }
+  },
+  {
+   "events": 150,
+   "event_sd": 0.5,
+   "standard_error": 0.0447,
+   "smallest_effect_for_80_percent_power": 0.1271,
+   "power": {
+    "floor": 0.134,
+    "modest": 0.255,
+    "reported": 0.84
+   }
+  },
+  {
+   "events": 300,
+   "event_sd": 0.5,
+   "standard_error": 0.0316,
+   "smallest_effect_for_80_percent_power": 0.0899,
+   "power": {
+    "floor": 0.231,
+    "modest": 0.459,
+    "reported": 0.987
+   }
+  },
+  {
+   "events": 600,
+   "event_sd": 0.5,
+   "standard_error": 0.0224,
+   "smallest_effect_for_80_percent_power": 0.0635,
+   "power": {
+    "floor": 0.416,
+    "modest": 0.753,
+    "reported": 1.0
+   }
+  }
+ ],
+ "events_for_80_percent_power": {
+  "floor_sd_0.3": 546,
+  "floor_sd_0.4": 969,
+  "floor_sd_0.5": 1515,
+  "modest_sd_0.3": 243,
+  "modest_sd_0.4": 431,
+  "modest_sd_0.5": 673,
+  "reported_sd_0.3": 49,
+  "reported_sd_0.4": 87,
+  "reported_sd_0.5": 135
+ }
+}

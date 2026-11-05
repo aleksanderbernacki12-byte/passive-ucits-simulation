@@ -2,6 +2,7 @@
 
 import gzip
 import html
+import http.client
 import json
 import re
 import time
@@ -89,6 +90,20 @@ class PriceFieldsReturned(RuntimeError):
     """Raised before the body is used, so a coverage check cannot read a price by accident."""
 
 
+def redact_credentials(text: str, environment: Mapping[str, str]) -> str:
+    """Last line of defence for anything printed: known values first, then anything shaped like a token."""
+    cleaned = text
+    for name in (TIINGO_TOKEN_VARIABLE, "SEC_USER_AGENT"):
+        value = environment.get(name, "")
+        if value:
+            cleaned = cleaned.replace(value, "[hidden]")
+    contact = environment.get("SEC_USER_AGENT", "").split()
+    for part in contact:
+        if "@" in part:
+            cleaned = cleaned.replace(part, "[hidden]")
+    return re.sub(r"\b[0-9a-fA-F]{40}\b", "[hidden]", cleaned)
+
+
 def urllib_transport(url: str, headers: Mapping[str, str]) -> Response:
     request = urllib.request.Request(url, headers=dict(headers))
     try:
@@ -96,6 +111,8 @@ def urllib_transport(url: str, headers: Mapping[str, str]) -> Response:
             return Response(answer.status, answer.read(), dict(answer.headers.items()))
     except urllib.error.HTTPError as error:
         return Response(error.code, b"", dict(error.headers.items()))
+    except (OSError, http.client.HTTPException):
+        return Response(503, b"")
 
 
 class SecClient:
@@ -400,6 +417,7 @@ class TiingoClient:
         token = environment.get(TIINGO_TOKEN_VARIABLE, "")
         if not token:
             raise ValueError(f"{TIINGO_TOKEN_VARIABLE} is not set")
+        self._token = token
         self._headers = {"Authorization": f"Token {token}", "Content-Type": "application/json"}
         self._budget = budget
         self._controls = control_tickers
@@ -410,6 +428,8 @@ class TiingoClient:
         return "TiingoClient(token hidden)"
 
     def _get(self, url: str, symbol: str) -> bytes | None:
+        if self._token in url:
+            raise ValueError("the address holds the token, so nothing was sent")
         for attempt in range(TIINGO_RETRIES + 1):
             self._budget.spend(symbol)
             answer = self._transport(url, self._headers)

@@ -7,13 +7,18 @@ from quant_research.edge.insider import validate_price_delivery, validate_regist
 from quant_research.edge.spinoff import (
     HOLD_SESSIONS,
     WAIT_SESSIONS,
+    classify_event_universe,
     coverage_gate,
+    event_standard_error,
+    events_needed,
     exits_per_year,
     first_registrations,
     holding_window,
     listed_on,
+    minimum_event_decision,
     parse_form_index,
     parse_ticker_list,
+    power_at,
     required_annual_excess,
     sec_user_agent,
     trade_cost,
@@ -248,3 +253,98 @@ def test_coverage_gate_stops_before_any_return_is_read() -> None:
     assert not coverage_gate(events=100, priced=100, exited=20, exited_priced=20).passed
     assert not coverage_gate(events=200, priced=170, exited=40, exited_priced=36).passed
     assert not coverage_gate(events=200, priced=190, exited=40, exited_priced=30).passed
+
+
+def test_the_standard_error_shrinks_with_events_and_grows_with_clustering() -> None:
+    assert event_standard_error(100, 0.40) == pytest.approx(0.04)
+    assert event_standard_error(100, 0.40, cluster_size=5.0, correlation=0.25) == pytest.approx(0.04 * 2**0.5)
+
+
+def test_power_is_half_when_the_effect_sits_exactly_on_the_threshold() -> None:
+    assert power_at(0.08, 100, 0.40) == pytest.approx(0.5)
+
+
+def test_power_rises_with_effect_and_events() -> None:
+    assert power_at(0.13, 150, 0.40) > power_at(0.04, 150, 0.40)
+    assert power_at(0.04, 300, 0.40) > power_at(0.04, 150, 0.40)
+
+
+def test_events_needed_reach_the_requested_power() -> None:
+    needed = events_needed(0.04, 0.40, 0.80)
+    assert power_at(0.04, needed, 0.40) >= 0.80
+    assert power_at(0.04, needed - 1, 0.40) < 0.80
+
+
+def audit_inputs() -> tuple[dict[str, dict[str, object]], dict[str, object]]:
+    evidence: dict[str, dict[str, object]] = {
+        "1": {"company": "Two Sources", "last": "2017-01-02", "label0": "event", "list": [["AA", "NYSE", "2017-02-01"]]},
+        "2": {"company": "One Source", "last": "2017-01-02", "label0": "event", "list": []},
+        "3": {"company": "Open Case", "last": "2017-01-02", "label0": "review_x", "list": []},
+        "4": {"company": "Too Early", "last": "2015-08-01", "label0": "event", "list": []},
+        "5": {"company": "Abandoned", "last": "2017-01-02", "label0": "review_x", "list": []},
+        "6": {"company": "Not One", "last": "2017-01-02", "label0": "review_x", "list": []},
+        "7": {"company": "A PERSON", "last": "2019-01-02", "label0": "rejected_no_distribution", "person_like": True},
+        "8": {"company": "Text Says No", "last": "2019-01-02", "label0": "rejected_no_distribution"},
+        "9": {"company": "Dated Early", "last": "2014-01-02", "label0": "outside_period"},
+        "10": {"company": "Undated Early", "last": "2014-01-02", "label0": "review_x", "list": []},
+    }
+    review: dict[str, object] = {
+        "completed": ["1", "2"],
+        "unresolved": [{"cik": "3", "reason": "open"}],
+        "out_of_period": [{"cik": "4", "day": "2015-09", "reason": "early"}],
+        "not_completed_or_not_listed": [{"cik": "5", "reason": "abandoned"}],
+        "not_a_spin_off": [{"cik": "6", "reason": "listing"}],
+        "other_routes": {"S-1": ["A", "B"], "S-4": ["C"]},
+        "second_record": {},
+    }
+    return evidence, review
+
+
+def test_event_audit_places_every_company_once() -> None:
+    audit = classify_event_universe(*audit_inputs())
+    assert audit["registrants"] == 10
+    assert audit["confirmed_two_sources"] == 1
+    assert audit["confirmed_one_source"] == 1
+    assert audit["unresolved"] == 1
+    assert audit["verified_exclusions"] == {
+        "out_of_period": 1,
+        "not_completed_or_not_listed": 1,
+        "not_a_spin_off": 1,
+        "private_person_or_estate": 1,
+        "text_has_no_distribution": 1,
+        "registered_too_early": 2,
+    }
+    assert audit["early_without_a_date"] == 1
+
+
+def test_bounds_keep_other_routes_outside_the_frozen_count() -> None:
+    audit = classify_event_universe(*audit_inputs())
+    assert audit["frozen_lower_bound"] == 1
+    assert audit["frozen_upper_bound"] == 3
+    assert audit["other_route_spin_offs_found"] == 3
+    assert audit["all_route_estimate_upper"] == 6
+
+
+def test_a_named_second_record_confirms_a_renamed_company() -> None:
+    evidence, review = audit_inputs()
+    review["second_record"] = {"2": "CRA table"}
+    assert classify_event_universe(evidence, review)["confirmed_two_sources"] == 2
+
+
+def test_a_company_on_two_lists_stops_the_audit() -> None:
+    evidence, review = audit_inputs()
+    review["completed"] = ["1", "2", "3"]
+    with pytest.raises(ValueError, match="more than once"):
+        classify_event_universe(evidence, review)
+
+
+def test_an_unplaced_recent_company_stops_the_audit() -> None:
+    evidence, review = audit_inputs()
+    evidence["11"] = {"company": "Forgotten", "last": "2018-01-02", "label0": "event", "list": []}
+    with pytest.raises(ValueError, match="Forgotten"):
+        classify_event_universe(evidence, review)
+
+
+def test_the_minimum_event_decision_follows_the_frozen_limit() -> None:
+    assert minimum_event_decision(149) == "fails_minimum_events"
+    assert minimum_event_decision(150) == "enough_events"

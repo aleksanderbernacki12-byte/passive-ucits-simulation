@@ -1,0 +1,81 @@
+# Manual review of every 10-12B registrant with a final registration from July 2015, written 2026-11-05 from SEC papers,
+# listing dates and memory, without any price or return. Earlier registrants are handled by date in the audit code.
+# completed = spin-off under the frozen text test, first regular way in the period, major exchange.
+completed = [
+ "1644440","1650962","1648893","1655075","1650445","1656239","1653477","1659166","1657853","1671584","1673985",
+ "1660690","1669811","1669812","1677761","1670541","1673358","1675149","1677203","1679273","1677703","1679049",
+ "1617406","1674168","1681689","1681622","1690334","1683606","1689796","1685040","1710366","1707092","1720116",
+ "1720635","1723089","1722684","1724670","1722992","1707178","1733186","1735184","1734342","1738827","1727263",
+ "1735707","1739445","1740332","1708599","1747009","1754301","1751788","1755237","1760965","1755672","1745041",
+ "1766400","1768267","1780097","1784254","1790982","1781335","1783180","1795250","1808997","1320350","1786842",
+ "1803599","1821393","1820877","1821825","1842022","1834488","1856437","1852244","1822993","1856485","1866633",
+ "1873923","1860782","1867072","1870997",
+]
+# Real distribution but open against the frozen wording: partial stakes, merger at the same time, or papers that disagree.
+unresolved = [
+ { cik = "1642380", reason = "OncoCyte: partial stake distributed by BioTime, listed January 2016" },
+ { cik = "1603978", reason = "AquaBounty: partial stake distributed by Intrexon, already listed abroad" },
+ { cik = "1761940", reason = "Diamond S: distribution and merger together, Marshall Islands registrant" },
+ { cik = "1633430", reason = "Gaia: registration and completion not established" },
+ { cik = "1771077", reason = "Telemynd: distribution, listing on a major exchange not established" },
+ { cik = "1653821", reason = "CEN Biotech: distribution, listing on a major exchange not established" },
+ { cik = "1634519", reason = "American Capital Income: spin wording, completion not established" },
+ { cik = "1688405", reason = "Venator: offering first, later distribution not established" },
+]
+out_of_period = [
+ { cik = "1633978", day = "2015-08", reason = "Lumentum" }, { cik = "1639947", day = "2015-08", reason = "Care Capital" },
+ { cik = "1626115", day = "2015-10", reason = "PJT" }, { cik = "1641991", day = "2015-09", reason = "SPX Flow" },
+ { cik = "1617227", day = "2015-09", reason = "J. Alexander's" }, { cik = "1624794", day = "2015-09", reason = "CSW" },
+ { cik = "1636519", day = "2015-09", reason = "MSG" }, { cik = "1645590", day = "2015-11", reason = "HPE" },
+ { cik = "1635881", day = "2015-11", reason = "Exterran" }, { cik = "1650132", day = "2015-11", reason = "Four Corners" },
+ { cik = "1642122", day = "2015-11", reason = "Associated Capital" }, { cik = "1646383", day = "2015-11", reason = "CSRA" },
+ { cik = "1604738", day = "2014-11", reason = "Ashford" }, { cik = "1880863", day = "2021-12", reason = "Meredith" },
+ { cik = "1878897", day = "2021-12", reason = "Douglas Elliman" }, { cik = "1892492", day = "2022-06", reason = "Cryptyde" },
+ { cik = "1868275", day = "2022-02", reason = "Constellation" }, { cik = "1872789", day = "2022-04", reason = "Embecta" },
+]
+not_completed_or_not_listed = [
+ { cik = "1646775", reason = "Aabaco: Yahoo plan abandoned" }, { cik = "1659910", reason = "Save-A-Lot: sold instead" },
+ { cik = "1678043", reason = "C2 Aviation: sold instead" }, { cik = "1631129", reason = "ASB Hawaii: plan abandoned" },
+ { cik = "1671534", reason = "Vertiv: sold instead" }, { cik = "1757158", reason = "Life Fitness: sold instead" },
+ { cik = "1766927", reason = "Mallinckrodt Inc: plan abandoned" }, { cik = "1800044", reason = "White Cap: sold instead" },
+ { cik = "1809766", reason = "Nielsen SpinCo: plan abandoned" }, { cik = "1644949", reason = "Vistana: merged at distribution, no own listing" },
+ { cik = "1661458", reason = "Highlands REIT: distributed but not listed" },
+]
+not_a_spin_off = [
+ { cik = "1661920", reason = "Lonestar: redomiciled" }, { cik = "1418100", reason = "Avaya: left bankruptcy" },
+ { cik = "1024725", reason = "Tenneco: share classes after an acquisition" }, { cik = "1438731", reason = "ALJ: moved its listing" },
+ { cik = "1359841", reason = "Hanesbrands: moved its listing" }, { cik = "104918", reason = "Avista: holding structure dropped" },
+ { cik = "1767258", reason = "XPEL: first US listing" }, { cik = "1603923", reason = "Weatherford: relisted after bankruptcy" },
+ { cik = "1746109", reason = "Bank First: first exchange listing" }, { cik = "711772", reason = "Cambridge Bancorp: first exchange listing" },
+ { cik = "1726126", reason = "Epsilon: first US listing" }, { cik = "1811074", reason = "Texas Pacific: reorganisation" },
+ { cik = "1729149", reason = "Viemed: first US listing" }, { cik = "1340476", reason = "DIRTT: first US listing" },
+ { cik = "1752036", reason = "California BanCorp: first exchange listing" }, { cik = "1876945", reason = "TPCO: first US registration" },
+ { cik = "1737193", reason = "Baja: small shell" }, { cik = "1891791", reason = "Trans Global: small shell" },
+ { cik = "1070050", reason = "AppTech: first exchange listing" }, { cik = "1145604", reason = "Centennial Growth: small shell" },
+ { cik = "1211805", reason = "My Size: first US listing" }, { cik = "1357878", reason = "Eternelle: small shell" },
+ { cik = "1680966", reason = "Agora Holdings: small shell" }, { cik = "1709179", reason = "Greater States: small shell" },
+]
+# Spin-offs in the same period and on major exchanges that used another route, noted from full-text search and memory.
+# They are outside the frozen event definition and do not count towards E10-T1.
+[other_routes]
+"10-12G" = ["Zedge", "Rafael Holdings", "Upjohn", "Everett SpinCo", "Seattle SpinCo", "Rhino SpinCo", "Ingersoll-Rand HoldCo"]
+"S-1" = ["Valvoline", "Livent", "Elanco", "Arlo", "Hamilton Beach Brands", "Riviera Resources", "Newmark"]
+"S-4" = ["CommerceHub", "Liberty Expedia", "Black Knight", "Cannae", "GCI Liberty", "Liberty Latin America", "Covetrus", "Envista", "IAC", "Vimeo", "ChampionX", "Nutrition & Biosciences", "PF2 SpinCo"]
+
+# Renamed companies, and the tax authority table of 2016-2021 approvals, as a second record beside SEC papers.
+[second_record]
+"1644440" = "Ticker list GCP, from 2016-01"
+"1650962" = "Ticker list WBT, from 2016-02. CRA 2016"
+"1655075" = "Ticker list AFIIQ, from 2016-03"
+"1723089" = "Ticker list CHX, from 2018-04. CRA 2018"
+"1747009" = "Ticker list ETRN, from 2018-10"
+"1657853" = "CRA 2016"
+"1650445" = "CRA 2016"
+"1659166" = "CRA 2016"
+
+# A separate agent classed a seeded sample from extracted SEC text, without these labels. Seed 20261105. Same model family.
+[blind_review]
+sample = 40
+completed_agreed = "20 of 20"
+excluded_agreed = "17 of 17"
+open_cases = "3: reviewer said qualifies on Venator and AquaBounty, unclear on one"

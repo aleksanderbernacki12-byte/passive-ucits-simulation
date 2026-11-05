@@ -1,9 +1,11 @@
 """E10 adapters: event list from EDGAR, listing dates from Tiingo, cost arithmetic. No function here reads a return."""
 
 import io
+import math
 import re
 from collections.abc import Mapping
 from dataclasses import dataclass
+from typing import Any
 
 import pandas as pd
 
@@ -18,6 +20,8 @@ SLIPPAGE = 0.0005
 MINIMUM_EVENTS = 150
 MINIMUM_PRICED_SHARE = 0.90
 MINIMUM_EXITED_PRICED_SHARE = 0.85
+FROZEN_T_THRESHOLD = 2.0
+EARLY_REGISTRATION_BEFORE = "2015-07"
 _INDEX_ROW = re.compile(r"^(\S.*?)\s{2,}(.+?)\s+(\d+)\s+(\d{4}-\d{2}-\d{2})\s+(edgar/\S+)\s*$")
 
 
@@ -105,3 +109,80 @@ def coverage_gate(events: int, priced: int, exited: int, exited_priced: int) -> 
         events >= MINIMUM_EVENTS and priced_share >= MINIMUM_PRICED_SHARE and exited_share >= MINIMUM_EXITED_PRICED_SHARE
     )
     return CoverageGate(events, priced_share, exited_share, passed)
+
+
+def event_standard_error(events: int, event_sd: float, cluster_size: float = 1.0, correlation: float = 0.0) -> float:
+    """Spin-offs in the same period share shocks, which counts as fewer events than the list suggests."""
+    design_effect = 1.0 + (cluster_size - 1.0) * correlation
+    return event_sd * math.sqrt(design_effect / events)
+
+
+def power_at(
+    effect: float, events: int, event_sd: float, cluster_size: float = 1.0, correlation: float = 0.0
+) -> float:
+    """Chance of clearing the frozen t limit if the true yearly excess equals `effect`, by normal approximation."""
+    distance = effect / event_standard_error(events, event_sd, cluster_size, correlation) - FROZEN_T_THRESHOLD
+    return 0.5 * (1.0 + math.erf(distance / math.sqrt(2.0)))
+
+
+def events_needed(effect: float, event_sd: float, power: float, cluster_size: float = 1.0, correlation: float = 0.0) -> int:
+    events = 1
+    while power_at(effect, events, event_sd, cluster_size, correlation) < power:
+        events += 1
+    return events
+
+
+def minimum_event_decision(upper_bound: int) -> str:
+    return "enough_events" if upper_bound >= MINIMUM_EVENTS else "fails_minimum_events"
+
+
+def classify_event_universe(evidence: Mapping[str, Mapping[str, Any]], review: Mapping[str, Any]) -> dict[str, Any]:
+    """Counts from SEC evidence and a written review, one place per company. Other routes never enter the frozen count."""
+    reviewed: dict[str, list[str]] = {
+        "completed": list(review["completed"]),
+        **{
+            name: [row["cik"] for row in review[name]]
+            for name in ("unresolved", "out_of_period", "not_completed_or_not_listed", "not_a_spin_off")
+        },
+    }
+    placed = [cik for ciks in reviewed.values() for cik in ciks]
+    repeated = sorted({cik for cik in placed if placed.count(cik) > 1})
+    if repeated:
+        raise ValueError(f"reviewed more than once: {repeated}")
+    second = review.get("second_record", {})
+    two_sources = [cik for cik in reviewed["completed"] if evidence[cik].get("list") or cik in second]
+    exclusions = {
+        "out_of_period": len(reviewed["out_of_period"]),
+        "not_completed_or_not_listed": len(reviewed["not_completed_or_not_listed"]),
+        "not_a_spin_off": len(reviewed["not_a_spin_off"]),
+        "private_person_or_estate": 0,
+        "text_has_no_distribution": 0,
+        "registered_too_early": 0,
+    }
+    early_without_date = 0
+    for cik, row in evidence.items():
+        if cik in placed:
+            continue
+        if row.get("person_like"):
+            exclusions["private_person_or_estate"] += 1
+        elif str(row.get("last", "")) < EARLY_REGISTRATION_BEFORE:
+            exclusions["registered_too_early"] += 1
+            early_without_date += row["label0"] != "outside_period" and not row.get("list")
+        elif str(row["label0"]).startswith("rejected_"):
+            exclusions["text_has_no_distribution"] += 1
+        else:
+            raise ValueError(f"not placed in the review: {row['company']}")
+    other_routes = sum(len(names) for names in review["other_routes"].values())
+    upper = len(reviewed["completed"]) + len(reviewed["unresolved"])
+    return {
+        "registrants": len(evidence),
+        "confirmed_two_sources": len(two_sources),
+        "confirmed_one_source": len(reviewed["completed"]) - len(two_sources),
+        "unresolved": len(reviewed["unresolved"]),
+        "verified_exclusions": exclusions,
+        "early_without_a_date": int(early_without_date),
+        "frozen_lower_bound": len(two_sources),
+        "frozen_upper_bound": upper,
+        "other_route_spin_offs_found": other_routes,
+        "all_route_estimate_upper": upper + other_routes,
+    }

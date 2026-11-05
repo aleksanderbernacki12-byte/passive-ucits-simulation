@@ -1,0 +1,26 @@
+{
+ "registrants": 238,
+ "confirmed_two_sources": 79,
+ "confirmed_one_source": 2,
+ "unresolved": 8,
+ "verified_exclusions": {
+  "out_of_period": 18,
+  "not_completed_or_not_listed": 11,
+  "not_a_spin_off": 24,
+  "private_person_or_estate": 20,
+  "text_has_no_distribution": 17,
+  "registered_too_early": 59
+ },
+ "early_without_a_date": 16,
+ "frozen_lower_bound": 79,
+ "frozen_upper_bound": 89,
+ "other_route_spin_offs_found": 27,
+ "all_route_estimate_upper": 116,
+ "decision_on_minimum_events": "fails_minimum_events",
+ "blind_review": {
+  "sample": 40,
+  "completed_agreed": "20 of 20",
+  "excluded_agreed": "17 of 17",
+  "open_cases": "3: reviewer said qualifies on Venator and AquaBounty, unclear on one"
+ }
+}

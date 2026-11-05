@@ -1,7 +1,9 @@
 """E10 access rules. The important ones refuse: no credential, no identity swap, no price before the gate has passed."""
 
 import gzip
+import http.client
 import json
+import urllib.error
 from collections.abc import Mapping
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -36,8 +38,10 @@ from quant_research.edge.e10_sources import (
     merge_filing_pages,
     registration_documents,
     parse_submissions,
+    redact_credentials,
     resolve_instrument,
     submissions_url,
+    urllib_transport,
 )
 from quant_research.research_edge_e10 import (
     GATE_WAIT_SECONDS,
@@ -678,3 +682,45 @@ def test_the_gate_stops_without_credentials(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="TIINGO_API_TOKEN"):
         run_e10_gate(tmp_path, "E10TI-1", AGENT, net, net)
     assert net.calls == []
+
+
+def test_redaction_removes_credentials_from_any_text() -> None:
+    message = f"failed with {TOKEN} for researcher@example.org at {'a' * 40}"
+    cleaned = redact_credentials(message, {**AGENT, **TIINGO})
+    assert TOKEN not in cleaned
+    assert "researcher@example.org" not in cleaned
+    assert "a" * 40 not in cleaned
+    assert cleaned.count("[hidden]") == 3
+
+
+def test_redaction_ignores_empty_variables() -> None:
+    assert redact_credentials("plain", {"TIINGO_API_TOKEN": "", "SEC_USER_AGENT": ""}) == "plain"
+
+
+def test_a_token_in_an_address_is_refused_before_the_request(tmp_path: Path) -> None:
+    transport = Script()
+    client = tiingo_client(tmp_path, transport)
+    with pytest.raises(ValueError, match="address holds the token") as error:
+        client.metadata(TOKEN)
+    assert TOKEN not in str(error.value)
+    assert transport.calls == []
+
+
+def test_sec_errors_never_hold_the_declared_contact() -> None:
+    with pytest.raises(SecAccessDenied) as error:
+        sec_client(Script(Response(403, b""))).get("https://www.sec.gov/x")
+    assert "researcher@example.org" not in str(error.value)
+
+
+@pytest.mark.parametrize(
+    "failure",
+    [TimeoutError("read timed out"), urllib.error.URLError("no route"), ConnectionResetError("reset"), http.client.IncompleteRead(b"")],
+)
+def test_a_network_failure_reads_as_a_temporary_service_failure(
+    monkeypatch: pytest.MonkeyPatch, failure: Exception
+) -> None:
+    def fails(*_: object, **__: object) -> None:
+        raise failure
+
+    monkeypatch.setattr("urllib.request.urlopen", fails)
+    assert urllib_transport("https://www.sec.gov/x", {}).status == 503

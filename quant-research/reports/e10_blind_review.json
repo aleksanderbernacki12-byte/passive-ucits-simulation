@@ -1,0 +1,246 @@
+{
+ "seed": 20261105,
+ "note": "Reviewer saw extracted SEC text only, no labels. Not independent of the extraction.",
+ "rows": [
+  {
+   "cik": "1802896",
+   "company": "Blackout Entertainment Group Inc.",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1603923",
+   "company": "Weatherford International plc",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1648893",
+   "company": "QIG GROUP, LLC",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1860782",
+   "company": "2seventy bio, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1722992",
+   "company": "Spirit MTA REIT",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1763119",
+   "company": "LAST CHANCE MANAGEMENT LLC",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1673358",
+   "company": "Yum China Holdings, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1726126",
+   "company": "Epsilon Energy Ltd.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1746109",
+   "company": "Bank First National Corp",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1679049",
+   "company": "International Seaways, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1680966",
+   "company": "Agora Holdings, Inc.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1211805",
+   "company": "My Size, Inc.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1724670",
+   "company": "Perspecta Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1752036",
+   "company": "California BanCorp",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1677703",
+   "company": "CONDUENT Inc",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1707092",
+   "company": "Delphi Technologies PLC",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1767258",
+   "company": "XPEL, Inc.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1433660",
+   "company": "John Bean Technologies CORP",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1653477",
+   "company": "Ingevity Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1098343",
+   "company": "TURNER VALLEY OIL & GAS INC",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1754301",
+   "company": "Fox Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1688405",
+   "company": "Venator Materials Corp",
+   "my_label": "unresolved",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1359841",
+   "company": "Hanesbrands Inc.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1780097",
+   "company": "Baudax Bio, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1842022",
+   "company": "DT Midstream, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1866633",
+   "company": "Consensus Cloud Solutions, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1734342",
+   "company": "Mercantil Bank Holding Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1774814",
+   "company": "Bee Real estate Trust LLC",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1891791",
+   "company": "TRANS GLOBAL GROUP, INC.",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1646775",
+   "company": "Aabaco Holdings, Inc.",
+   "my_label": "not_completed_or_not_listed",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1603978",
+   "company": "AquaBounty Technologies, Inc.",
+   "my_label": "unresolved",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1669811",
+   "company": "Donnelley Financial Solutions, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "104918",
+   "company": "AVISTA CORP",
+   "my_label": "not_a_spin_off",
+   "blind_verdict": "does_not_qualify"
+  },
+  {
+   "cik": "1675149",
+   "company": "Alcoa Upstream Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1710366",
+   "company": "CONSOL Mining Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1755672",
+   "company": "Corteva, Inc.",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1723089",
+   "company": "Apergy Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1856485",
+   "company": "Sylvamo Corp",
+   "my_label": "completed",
+   "blind_verdict": "qualifies"
+  },
+  {
+   "cik": "1771077",
+   "company": "Telemynd, Inc.",
+   "my_label": "unresolved",
+   "blind_verdict": "unclear"
+  },
+  {
+   "cik": "1531266",
+   "company": "Elio Motors, Inc.",
+   "my_label": "rejected_by_text",
+   "blind_verdict": "does_not_qualify"
+  }
+ ]
+}
