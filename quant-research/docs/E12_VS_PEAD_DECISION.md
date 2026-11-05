@@ -47,10 +47,11 @@ Historiska kurser kopplade till CIK, med försvunna bolag och utan symbolbyten s
 ## Utkast till förregistrering, inte fryst
 | Punkt | Förslag |
 |---|---|
+| Hypotes | Drift efter första reaktionen, inte reaktionen själv. Se [den missade första dagen](E12_DATA_PURCHASE_REVIEW.md#3-den-missade-första-dagen) |
 | Signaltid | `FILING_DATE` för handlingen som ger minst två beslut inom 30 dagar |
 | Tidigaste order | Öppning första börsdagen efter signaldagen |
 | Unika händelser | Ett beslut per gemensam handling eller identisk affär. 91 dagars spärr per bolag |
-| Urval | Användbara enligt handlingarna |
+| Urval | Användbara enligt handlingarna. Portfölj för 50 000 och 100 000 kr i [granskningen av dataköp](E12_DATA_PURCHASE_REVIEW.md) |
 | Innehav | 63 börsdagar, eller till sista handelsdag. Avnoteringsavkastning måste finnas eller modelleras konservativt |
 | Kostnad | Courtage, växling, spread från högsta och lägsta kurs, slippage, kapitalkrav |
 | Jämförelser | Storleksmatchade, enskilda köp och samma bolag på slumpade dagar |

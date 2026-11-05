@@ -214,6 +214,7 @@ def test_slots_turn_away_signals_in_a_crowded_month() -> None:
     assert result["taken"] == 6
     assert result["share_taken"] == pytest.approx(6 / 31)
     assert 0.0 < result["share_of_days_empty"] < 1.0
+    assert 0.0 < result["average_share_invested"] < 1.0
 
 
 def test_bonferroni_raises_the_limit() -> None:

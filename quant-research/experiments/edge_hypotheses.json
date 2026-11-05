@@ -445,7 +445,7 @@
           "note": "No price or return. docs/E12_VS_PEAD_DECISION.md"
         }
       ],
-      "notes": "Signal side works. Blocked on prices: exited issuers 78-84 % covered in 2016-2022 against 97-98 % for current ones. Chosen over PEAD for the next allocation once prices are solved."
+      "notes": "Signal side works. Blocked on prices: exited issuers 78-84 % covered in 2016-2022 against 97-98 % for current ones. Chosen over PEAD for the next allocation once prices are solved. 2026-11-05 purchase review: no purchase yet. Free Sharadar TICKERS through the user's own key decides a frozen CIK gate (config/edge_e12_vendor_gate.toml) first. docs/E12_DATA_PURCHASE_REVIEW.md."
     },
     {
       "id": "E13",

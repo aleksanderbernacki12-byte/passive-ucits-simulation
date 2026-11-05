@@ -34,7 +34,7 @@ def slots_taken(days: Sequence[pd.Timestamp], slots: int, hold_days: int) -> dic
     """First come, first kept, from real signal dates. Shows what a small account can hold, without any outcome."""
     ordered = sorted(pd.Timestamp(day) for day in days)
     if not ordered:
-        return {"taken": 0.0, "share_taken": 0.0, "share_of_days_full": 0.0, "share_of_days_empty": 0.0}
+        return {"taken": 0.0, "share_taken": 0.0, "share_of_days_full": 0.0, "share_of_days_empty": 0.0, "average_share_invested": 0.0}
     releases: list[pd.Timestamp] = []
     taken = []
     hold = pd.Timedelta(days=hold_days)
@@ -53,6 +53,7 @@ def slots_taken(days: Sequence[pd.Timestamp], slots: int, hold_days: int) -> dic
         "share_taken": len(taken) / len(ordered),
         "share_of_days_full": float((held >= slots).mean()),
         "share_of_days_empty": float((held == 0).mean()),
+        "average_share_invested": float(np.minimum(held, slots).mean() / slots),
     }
 
 

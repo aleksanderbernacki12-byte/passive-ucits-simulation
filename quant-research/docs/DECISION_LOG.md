@@ -203,3 +203,15 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | **Beslut** | **E12 DATA-BLOCKED på kurser, signalsidan klar. E12 före PEAD** |
 | Sannolikheter | Tidigare procent i `NEXT_EDGE_PRIORITY.md` markerade som okalibrerade |
 
+## E12, kostnad och dataköp, 2026-11-05
+| Beslut | Val och skäl |
+|---|---|
+| Status | DATA-BLOCKED. Förregistrering bara utkast |
+| Årskostnad | 4,8–8,4 % är fyra rundor à 1,2–2,1 %, med Nordnet- och Avanza-antaganden. Datakostnad redovisas separat |
+| Portfölj | 8 platser vid 50 000 kr, 10 vid 100 000 kr. Först in, hashordning samma dag, 63 dagar, kontanter med ränta 0 |
+| Första dagen | Hypotesen gäller drift efter reaktionen. Litteraturens tal gäller inte vår ingång |
+| Sharadar | Publicerad testnyckel: bara metadata. `ACTIONS` nekades och prövades inte igen. Inga kurser |
+| EODHD | Bara dokumentation. Demonyckeln nekade |
+| Ny spärr | CIK-baserad, fryst i egen fil före kontroll. Gamla symbolspärren oförändrad |
+| **Beslut** | **Inget köp nu.** Först gratis CIK-kontroll med användarens nyckel |
+
