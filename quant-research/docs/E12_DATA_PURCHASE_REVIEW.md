@@ -169,7 +169,7 @@ Det här är en diagnos gjord **efter** utfallet.
 | Orsak | Bolag | Antal |
 |---|---|---:|
 | Samma bolag med ny CIK efter fusion eller flytt av säte | WRK, CASI. CUK är Carnival plc, som Sharadar knyter till Carnival Corp | 3 |
-| Fonder och BDC i fondtabellen `SFP`, som spärren inte läser | KYN, GMZ, MCX | 3 |
+| Fonder och BDC i fondtabellen `SFP`, som spärren inte läser | KYN, GMZ, MCX. **Rättat 2026-11-10: MCX var McorpCX, ett OTC-bolag, inte en fond.** Se [identitetsgranskningen](E12_G2_IDENTITY_AUDIT.md) | 3 |
 | Kurser börjar för sent | FMBH, från 2014 | 1 |
 | Saknas helt, mest OTC och mycket små bolag | CVBT, PBCE.OB, JUVF två gånger, BORT, GTMM.OB, LCDX, TRNF | 8 |
 

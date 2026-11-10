@@ -212,3 +212,11 @@ def test_evaluate_g2_passes_when_everything_is_covered() -> None:
     rows = [_event("2006-2010", flag, "covered") for flag in (True, False) for _ in range(60)]
     result = evaluate_g2(rows, {"2006-2010/True": 1000, "2006-2010/False": 1000}, LIMITS)
     assert result["passed"]
+
+
+def test_exact_ticker_beats_a_related_ticker_of_another_security() -> None:
+    sister = _row(ticker="CCL", permaticker="7", name="CARNIVAL CORP", relatedtickers="CUK", lastpricedate="2026-11-09", secfilings="CIK=0000815097")
+    own = _row(ticker="CUK", permaticker="8", name="CARNIVAL PLC", lastpricedate="2007-08-01", isdelisted="N", secfilings="CIK=0000815097")
+    result = identify_security(_frame(sister, own), "1125259", "CUK", ("Carnival plc",), pd.Timestamp("2007-07-26"), 0.5, 91)
+    assert result["permaticker"] == "8"
+    assert result["verdict"] == "prices_end_without_delisting"

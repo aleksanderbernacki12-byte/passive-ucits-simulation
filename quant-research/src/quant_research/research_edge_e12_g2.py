@@ -318,10 +318,11 @@ def run_e12_g2_coverage(root: Path, environment: dict[str, str]) -> dict[str, An
         rows.append(
             event
             | {key: facts[key] for key in ("fund", "business_development_company", "sic", "public_float")}
-            | {"float_group": facts.get("float_group", "unknown"), "final_venue": venue, "venue_basis": reason}
+            | {"float_group": facts.get("float_group", "unknown"), "final_venue": venue, "venue_basis": reason, "rule_venue": facts["venue"]}
             | found
         )
     gate = evaluate_g2(rows, sample["population_cells"], rules["limits"])
+    rule_only = evaluate_g2([row | {"final_venue": row["rule_venue"]} for row in rows], sample["population_cells"], rules["limits"])
     usable = [row for row in rows if row["frame"] == "usable" and not row["fund"]]
     by = {
         "otc": _share([row for row in usable if row["final_venue"] == "otc"]),
@@ -335,6 +336,7 @@ def run_e12_g2_coverage(root: Path, environment: dict[str, str]) -> dict[str, An
     payload = {
         "source": "Sharadar TICKERS metadata, SEP and SFP. Metadata does not prove a complete or correctly adjusted series.",
         "gate": gate,
+        "gate_frozen_rule_without_hand_calls": rule_only,
         "groups": by,
         "by_period": {
             period: {

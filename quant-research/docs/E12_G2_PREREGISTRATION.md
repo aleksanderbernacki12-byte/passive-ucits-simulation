@@ -1,5 +1,7 @@
 # E12-G2: förregistrering
 
+> **Efter genomförandet, 2026-11-10:** tre avvikelser redovisas i [täckningsrapporten](E12_G2_COVERAGE_REPORT.md#avvikelser-från-förregistreringen). Beslutet blev NO-GO, se [beslutet](E12_G2_RESEARCH_DECISION.md). Texten nedan står kvar som den frystes.
+
 **Frågan:** går det att återskapa ett historiskt köpbart amerikanskt aktieuniversum utan väsentlig överlevnadsbias? Det är inte ett försök att rädda E12. Den frysta CIK-spärren föll och står kvar oförändrad.
 
 Fryst i [edge_e12_g2.toml](../config/edge_e12_g2.toml) och i koden [e12_g2.py](../src/quant_research/edge/e12_g2.py) och [research_edge_e12_g2.py](../src/quant_research/research_edge_e12_g2.py). Allt committades innan urvalet drogs. Inga kurser och inga avkastningar ingår.

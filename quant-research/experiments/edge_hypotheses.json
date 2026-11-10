@@ -411,7 +411,7 @@
     {
       "id": "E12",
       "name": "US insider purchase clusters",
-      "status": "data_blocked",
+      "status": "low_priority",
       "research_source": [
         "Zhao 2026 [V, abstract]",
         "donttrade 2026, blog [V]",
@@ -424,10 +424,10 @@
       "horizon": "3 months",
       "capital_requirement": "About 1.9 % per trade at 50 000 SEK, assumed",
       "data_prerequisites": [
-        "Prices linked to CIK including delisted companies",
-        "Rotated Tiingo credential",
-        "Delisting returns",
-        "Spread estimate"
+        "Price series checked against metadata, including spliced series and delisting returns",
+        "Daily market value for size-matched comparisons",
+        "A tracking-error estimate made without insider data before any new power claim",
+        "Rotated Tiingo credential"
       ],
       "falsification": "E4-A protocol moved to the US",
       "validation": "Not frozen",
@@ -452,9 +452,23 @@
           "exited": 0.771,
           "survivor_gap": 0.146,
           "note": "2026-11-10. Sharadar TICKERS metadata through the user's own key. No prices, no returns. Post-hoc: identity fixes alone still fail; passing also needs fund prices or dropping funds. reports/e12_cik_gate.json"
+        },
+        {
+          "name": "edge_e12_g2_coverage",
+          "outcome": "coverage_passed_no_go_on_power",
+          "config": "config/edge_e12_g2.toml",
+          "freeze_commit": "8a448d6",
+          "sample_commit": "1d0a8a3",
+          "discontinued": 0.961,
+          "listed": 0.986,
+          "survivor_gap": 0.026,
+          "survivor_gap_upper": 0.061,
+          "otc_share_of_operating": 0.021,
+          "minimum_yearly_alpha_2006_2022": 0.083,
+          "note": "2026-11-10. 480 fresh events plus 80 below the price floor, SEC-based venue, security-level Sharadar identity. Coverage passes with and without hand calls; power fails the frozen 5 % limit, so NO-GO. docs/E12_G2_RESEARCH_DECISION.md"
         }
       ],
-      "notes": "Signal side works. Blocked on prices: exited issuers 78-84 % covered in 2016-2022 against 97-98 % for current ones. Chosen over PEAD for the next allocation once prices are solved. 2026-11-05 purchase review: no purchase yet. Free Sharadar TICKERS through the user's own key decides a frozen CIK gate (config/edge_e12_vendor_gate.toml) first. docs/E12_DATA_PURCHASE_REVIEW.md. 2026-11-10: frozen CIK gate failed (84 %, exited 77 %, gap 15 points). Stays DATA-BLOCKED; no purchase on this gate."
+      "notes": "Signal side works. Blocked on prices: exited issuers 78-84 % covered in 2016-2022 against 97-98 % for current ones. Chosen over PEAD for the next allocation once prices are solved. 2026-11-05 purchase review: no purchase yet. Free Sharadar TICKERS through the user's own key decides a frozen CIK gate (config/edge_e12_vendor_gate.toml) first. docs/E12_DATA_PURCHASE_REVIEW.md. 2026-11-10: frozen CIK gate failed (84 %, exited 77 %, gap 15 points). Stays DATA-BLOCKED; no purchase on this gate. 2026-11-10 E12-G2: exchange-listed operating companies covered without material survivor gap (discontinued 96.1 %, gap 2.6 points), but the minimum detectable alpha of 8.3 % a year sits above the 4.8-8.4 % cost band, so a null would not reject a profitable edge. Status low_priority, no purchase. The earlier note calling MCX a fund was wrong: the event was McorpCX, an OTC company."
     },
     {
       "id": "E13",

@@ -1,0 +1,2508 @@
+{
+ "note": "Diagnosis of the failed frozen CIK gate. Not a new gate result.",
+ "frozen_verdicts": {
+  "covered": 81,
+  "issuer_not_in_vendor": 14,
+  "prices_start_after_signal": 1
+ },
+ "g2_verdicts": {
+  "covered": 84,
+  "not_in_vendor": 11,
+  "prices_start_after_signal": 1
+ },
+ "venues": {
+  "exchange": 75,
+  "otc": 15,
+  "review": 6
+ },
+ "rows": [
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "AGYS",
+   "signal_day": "2013-11-27",
+   "verdict": "covered",
+   "cik": "78749",
+   "name": "AGILYSYS INC",
+   "price": 11.91,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199422",
+    "ticker": "AGYS"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2013-07-29",
+    "accession": "0000078749-13-000031"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "CVBT",
+   "signal_day": "2006-09-07",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1303497",
+   "name": "CardioVascular BioTherapeutics, Inc.",
+   "price": 3.1,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "text_otc_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2006-03-31",
+    "accession": "0001193125-06-070630"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "CUK",
+   "signal_day": "2007-07-26",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1125259",
+   "name": "CARNIVAL PLC",
+   "price": 46.34,
+   "g2": {
+    "verdict": "covered",
+    "route": "other_cik_symbol_name",
+    "permaticker": "119327",
+    "ticker": "CUK"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2007-02-12",
+    "accession": "0001169232-07-000592"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CBAN",
+   "signal_day": "2017-12-01",
+   "verdict": "covered",
+   "cik": "711669",
+   "name": "COLONY BANKCORP INC",
+   "price": 13.75,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198897",
+    "ticker": "CBAN"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-03-10",
+    "accession": "0001437749-17-004232"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "PPTA",
+   "signal_day": "2022-03-16",
+   "verdict": "covered",
+   "cik": "1526243",
+   "name": "PERPETUA RESOURCES CORP.",
+   "price": 4.48,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "110371",
+    "ticker": "PPTA"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "FMBH",
+   "signal_day": "2011-02-22",
+   "verdict": "prices_start_after_signal",
+   "cik": "700565",
+   "name": "FIRST MID ILLINOIS BANCSHARES INC",
+   "price": 17.8,
+   "g2": {
+    "verdict": "prices_start_after_signal",
+    "route": "cik_symbol",
+    "permaticker": "198969",
+    "ticker": "FMBH"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2010-03-03",
+    "accession": "0000700565-10-000004"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "WAL",
+   "signal_day": "2022-02-02",
+   "verdict": "covered",
+   "cik": "1212545",
+   "name": "WESTERN ALLIANCE BANCORPORATION",
+   "price": 99.68,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195459",
+    "ticker": "WAL"
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "delisting_form_after_report",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-02-25",
+    "accession": "0001212545-21-000085"
+   },
+   "float_group": "700m_or_more",
+   "snippets": [
+    "004 (Address of principal executive offices) (Zip Code) ( 602 ) 389-3500 (Registrant\u2019s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 Par Value WAL New York Stock Exchange 6.25% S",
+    "tered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 Par Value WAL New York Stock Exchange 6.25% Subordinated Debentures due 2056 WALA New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if ",
+    "ing Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 Par Value WAL New York Stock Exchange 6.25% Subordinated Debentures due 2056 WALA New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 4",
+    "et value of the registrant\u2019s voting stock held by non-affiliates was approximately $ 3.54 billion based on the June 30, 2020 closing price of said stock on the New York Stock Exchange ($37.87 per share). As of February 19, 2021, Western Alliance Bancorporation had 101,097,102 shares of common stock outstanding. Portions of the registrant\u2019s d",
+    "ndards Codification EVE Economic Value of Equity NPV Net Present Value ASU Accounting Standards Update Exchange Act Securities Exchange Act of 1934, as Amended NYSE New York Stock Exchange Basel Committee Basel Committee on Banking Supervision FASB Financial Accounting Standards Board OCC Office of the Comptroller of the C",
+    "s Codification EVE Economic Value of Equity NPV Net Present Value ASU Accounting Standards Update Exchange Act Securities Exchange Act of 1934, as Amended NYSE New York Stock Exchange Basel Committee Basel Committee on Banking Supervision FASB Financial Accounting Standards Board OCC Office of the Comptroller of the Currency Basel III Bankin"
+   ]
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "AUSA",
+   "signal_day": "2008-05-14",
+   "verdict": "covered",
+   "cik": "1017440",
+   "name": "Access Plans USA, Inc.",
+   "price": 0.8,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "122972",
+    "ticker": "AUSA"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-04-02",
+    "accession": "0000950134-08-005893"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "TBPH",
+   "signal_day": "2015-08-17",
+   "verdict": "covered",
+   "cik": "1583107",
+   "name": "Theravance Biopharma, Inc.",
+   "price": 12.16,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "191361",
+    "ticker": "TBPH"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-03-13",
+    "accession": "0001047469-15-002175"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "HIIQ",
+   "signal_day": "2016-08-12",
+   "verdict": "covered",
+   "cik": "1561387",
+   "name": "Health Insurance Innovations, Inc.",
+   "price": 4.52,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "191695",
+    "ticker": "BFYT"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2016-03-08",
+    "accession": "0001564590-16-014141"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "SGFY",
+   "signal_day": "2022-05-09",
+   "verdict": "covered",
+   "cik": "1828182",
+   "name": "Signify Health, Inc.",
+   "price": 11.75,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "633462",
+    "ticker": "SGFY"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2022-03-03",
+    "accession": "0001828182-22-000018"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "FRME",
+   "signal_day": "2018-06-04",
+   "verdict": "covered",
+   "cik": "712534",
+   "name": "FIRST MERCHANTS CORP",
+   "price": 45.79,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198894",
+    "ticker": "FRME"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-01",
+    "accession": "0000712534-18-000065"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "TBK",
+   "signal_day": "2020-03-06",
+   "verdict": "covered",
+   "cik": "1539638",
+   "name": "Triumph Bancorp, Inc.",
+   "price": 33.42,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "187460",
+    "ticker": "TFIN"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2020-02-11",
+    "accession": "0001564590-20-004218"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "JUVF",
+   "signal_day": "2022-02-07",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "714712",
+   "name": "JUNIATA VALLEY FINANCIAL CORP",
+   "price": 16.25,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-16",
+    "accession": "0001558370-21-003030"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "VYFC",
+   "signal_day": "2008-05-13",
+   "verdict": "covered",
+   "cik": "921590",
+   "name": "VALLEY FINANCIAL CORP /VA/",
+   "price": 9.39,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197446",
+    "ticker": "VYFC"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-03-20",
+    "accession": "0001193125-08-061486"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CAKE",
+   "signal_day": "2019-08-14",
+   "verdict": "covered",
+   "cik": "887596",
+   "name": "CHEESECAKE FACTORY INC",
+   "price": 39.04,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197780",
+    "ticker": "CAKE"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2019-03-04",
+    "accession": "0001104659-19-012501"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "LYTS",
+   "signal_day": "2018-08-20",
+   "verdict": "covered",
+   "cik": "763532",
+   "name": "LSI INDUSTRIES INC",
+   "price": 5.3,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198623",
+    "ticker": "LYTS"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-09-08",
+    "accession": "0001437749-17-015804"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "PACR",
+   "signal_day": "2006-08-24",
+   "verdict": "covered",
+   "cik": "1091735",
+   "name": "PACER INTERNATIONAL INC",
+   "price": 27.0,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196282",
+    "ticker": "PACR"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "text_exchange_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2006-03-02",
+    "accession": "0001193125-06-043001"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "PBCE.OB",
+   "signal_day": "2009-03-06",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "885542",
+   "name": "PEOPLES BANCORPORATION INC /SC/",
+   "price": 2.05,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-03-31",
+    "accession": "0000948520-08-000028"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "WINA",
+   "signal_day": "2010-12-30",
+   "verdict": "covered",
+   "cik": "908315",
+   "name": "WINMARK CORP",
+   "price": 32.43,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197603",
+    "ticker": "WINA"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2010-03-11",
+    "accession": "0001104659-10-013647"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "EDAC",
+   "signal_day": "2006-05-18",
+   "verdict": "covered",
+   "cik": "772572",
+   "name": "EDAC TECHNOLOGIES CORP",
+   "price": 3.75,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198572",
+    "ticker": "EDAC"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "text_otc_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2006-03-22",
+    "accession": "0000950137-06-003548"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "CLNE",
+   "signal_day": "2020-03-17",
+   "verdict": "covered",
+   "cik": "1368265",
+   "name": "Clean Energy Fuels Corp.",
+   "price": 1.3,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "194410",
+    "ticker": "CLNE"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2020-03-10",
+    "accession": "0001558370-20-002326"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "GARS",
+   "signal_day": "2013-12-02",
+   "verdict": "covered",
+   "cik": "1509892",
+   "name": "Garrison Capital Inc.",
+   "price": 14.2,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "192550",
+    "ticker": "GARS"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "CHYR",
+   "signal_day": "2014-05-21",
+   "verdict": "covered",
+   "cik": "20232",
+   "name": "ChyronHego Corp",
+   "price": 2.13,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199848",
+    "ticker": "CHYR"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2014-03-14",
+    "accession": "0000020232-14-000009"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "CSV",
+   "signal_day": "2009-01-13",
+   "verdict": "covered",
+   "cik": "1016281",
+   "name": "CARRIAGE SERVICES INC",
+   "price": 2.07,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197053",
+    "ticker": "CSV"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-03-14",
+    "accession": "0000950129-08-001708"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "BOTJ",
+   "signal_day": "2017-04-25",
+   "verdict": "covered",
+   "cik": "1275101",
+   "name": "BANK OF THE JAMES FINANCIAL GROUP INC",
+   "price": 16.0,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195263",
+    "ticker": "BOTJ"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-03-21",
+    "accession": "0001193125-17-090599"
+   },
+   "float_group": "unknown",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "AEHR",
+   "signal_day": "2008-10-31",
+   "verdict": "covered",
+   "cik": "1040470",
+   "name": "AEHR TEST SYSTEMS",
+   "price": 2.6,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196830",
+    "ticker": "AEHR"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "text_exchange_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-08-29",
+    "accession": "0001040470-08-000086"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "SLNH",
+   "signal_day": "2022-08-22",
+   "verdict": "covered",
+   "cik": "64463",
+   "name": "Soluna Holdings, Inc",
+   "price": 3.25,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199549",
+    "ticker": "SLNH"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2022-03-31",
+    "accession": "0001753926-22-000384"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CMFN",
+   "signal_day": "2014-05-20",
+   "verdict": "covered",
+   "cik": "1578348",
+   "name": "CM Finance Inc",
+   "price": 13.32,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "187878",
+    "ticker": "ICMB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "JUVF",
+   "signal_day": "2020-02-11",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "714712",
+   "name": "JUNIATA VALLEY FINANCIAL CORP",
+   "price": 19.45,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2019-04-02",
+    "accession": "0001144204-19-017688"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "SBSI",
+   "signal_day": "2014-11-04",
+   "verdict": "covered",
+   "cik": "705432",
+   "name": "SOUTHSIDE BANCSHARES INC",
+   "price": 33.24,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198932",
+    "ticker": "SBSI"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2014-03-14",
+    "accession": "0000705432-14-000041"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "BORT",
+   "signal_day": "2010-11-12",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1172229",
+   "name": "BOTETOURT BANKSHARES INC",
+   "price": 12.0,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2010-03-25",
+    "accession": "0001193125-10-066591"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "GTMM.OB",
+   "signal_day": "2016-04-22",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1334126",
+   "name": "Guitammer Co",
+   "price": 0.04,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-03-13",
+    "accession": "0001477932-15-001706"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "WRK",
+   "signal_day": "2016-02-09",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1636023",
+   "name": "WestRock Co",
+   "price": 32.19,
+   "g2": {
+    "verdict": "covered",
+    "route": "other_cik_symbol_name",
+    "permaticker": "165517",
+    "ticker": "WRK"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-11-27",
+    "accession": "0001636023-15-000208"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "BZC",
+   "signal_day": "2009-12-14",
+   "verdict": "covered",
+   "cik": "99359",
+   "name": "BREEZE-EASTERN CORP",
+   "price": 5.94,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199276",
+    "ticker": "BZC"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2009-05-29",
+    "accession": "0000950123-09-009718"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "ALLO",
+   "signal_day": "2022-01-14",
+   "verdict": "covered",
+   "cik": "1737287",
+   "name": "Allogene Therapeutics, Inc.",
+   "price": 12.6,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "114233",
+    "ticker": "ALLO"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-02-25",
+    "accession": "0001737287-21-000009"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "HPOL",
+   "signal_day": "2010-08-30",
+   "verdict": "covered",
+   "cik": "1094238",
+   "name": "HARRIS INTERACTIVE INC",
+   "price": 0.83,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196248",
+    "ticker": "HPOL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2009-08-31",
+    "accession": "0000950123-09-039753"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "CION",
+   "signal_day": "2022-08-19",
+   "verdict": "covered",
+   "cik": "1534254",
+   "name": "CION Investment Corp",
+   "price": 10.5,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "108214",
+    "ticker": "CION"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2022-03-10",
+    "accession": "0001534254-22-000004"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "RVSB",
+   "signal_day": "2015-03-09",
+   "verdict": "covered",
+   "cik": "1041368",
+   "name": "RIVERVIEW BANCORP INC",
+   "price": 4.65,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196814",
+    "ticker": "RVSB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2014-06-13",
+    "accession": "0000939057-14-000293"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "HSTM",
+   "signal_day": "2007-11-15",
+   "verdict": "covered",
+   "cik": "1095565",
+   "name": "HEALTHSTREAM INC",
+   "price": 3.23,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196229",
+    "ticker": "HSTM"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2007-03-30",
+    "accession": "0000950144-07-002920"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "ELY",
+   "signal_day": "2006-07-28",
+   "verdict": "covered",
+   "cik": "837465",
+   "name": "CALLAWAY GOLF CO /CA",
+   "price": 12.36,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198177",
+    "ticker": "CALY"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2006-02-27",
+    "accession": "0001193125-06-039141"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "SLD",
+   "signal_day": "2016-11-29",
+   "verdict": "covered",
+   "cik": "1527590",
+   "name": "Sutherland Asset Management Corp",
+   "price": 12.9,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "192243",
+    "ticker": "RC"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2016-04-29",
+    "accession": "0001144204-16-097645"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "KYN",
+   "signal_day": "2007-07-05",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1293613",
+   "name": "Kayne Anderson MLP Investment CO",
+   "price": 34.4,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": true,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "PMC",
+   "signal_day": "2012-06-15",
+   "verdict": "covered",
+   "cik": "1388195",
+   "name": "PharMerica CORP",
+   "price": 9.6,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "194150",
+    "ticker": "PMC"
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "delisting_form_after_report",
+   "report": {
+    "form": "10-K",
+    "filed": "2012-02-09",
+    "accession": "0001193125-12-049228"
+   },
+   "float_group": "unknown",
+   "snippets": [
+    "40299 (Address of Principal Executive Offices) (Zip Code) (502) 627-7000 (Registrant\u2019s Telephone Number, Including Area Code) Securities registered pursuant to Section 12(b) of the Act: Title of each class Name of exchange on which registered Common stock $0.01 par value New York Stock Exchange Securities registered pursuant to Sec",
+    "ng Area Code) Securities registered pursuant to Section 12(b) of the Act: Title of each class Name of exchange on which registered Common stock $0.01 par value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: N/A (Title of class) Indicate by check mark if the registrant is a well-known seasoned issuer, as d",
+    "SEC-0330. Information that we file with the SEC is also available at the SEC\u2019s web site at www.sec.gov. Our SEC filings are available to the public through the New York Stock Exchange (\u201cNYSE\u201d), 20 Broad Street, New York, New York, 10005. Our Common Stock is listed on the NYSE and trades under the symbol \u201cPMC\u201d. The certifications of our Chief",
+    " we file with the SEC is also available at the SEC\u2019s web site at www.sec.gov. Our SEC filings are available to the public through the New York Stock Exchange (\u201cNYSE\u201d), 20 Broad Street, New York, New York, 10005. Our Common Stock is listed on the NYSE and trades under the symbol \u201cPMC\u201d. The certifications of our Chief Execut",
+    "filings are available to the public through the New York Stock Exchange (\u201cNYSE\u201d), 20 Broad Street, New York, New York, 10005. Our Common Stock is listed on the NYSE and trades under the symbol \u201cPMC\u201d. The certifications of our Chief Executive Officer and Chief Financial Officer required under Section 302 of the Sarbanes-Oxl",
+    "r Matters and Issuer Purchases of Equity Securities Market Information Our only class of common equity is our $0.01 par value common stock, which trades on the NYSE under the symbol \u201cPMC.\u201d Trading in our common stock commenced on the NYSE on August 1, 2007. Prior to that time, there was no public trading market for our com"
+   ]
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BODY",
+   "signal_day": "2011-04-05",
+   "verdict": "covered",
+   "cik": "1379246",
+   "name": "BODY CENTRAL CORP",
+   "price": 23.47,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "194264",
+    "ticker": "BODY1"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2011-03-31",
+    "accession": "0001047469-11-003011"
+   },
+   "float_group": "unknown",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "ZAGG",
+   "signal_day": "2009-08-19",
+   "verdict": "covered",
+   "cik": "1296205",
+   "name": "Zagg INC",
+   "price": 5.1,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195079",
+    "ticker": "ZAGG"
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "text_both",
+   "report": {
+    "form": "10-K",
+    "filed": "2009-03-30",
+    "accession": "0001144204-09-016754"
+   },
+   "float_group": "under_75m",
+   "snippets": [
+    "EGISTRANT\u2019S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Market Information Our common stock is currently quoted on the OTC Bulletin Board (\u201cOTCBB\u201d), which is sponsored by FINRA. The OTCBB is a network of security dealers who buy and sell stock. The dealers are connected by a computer network that",
+    "UITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Market Information Our common stock is currently quoted on the OTC Bulletin Board (\u201cOTCBB\u201d), which is sponsored by FINRA. The OTCBB is a network of security dealers who buy and sell stock. The dealers are connected by a computer network that provide",
+    "ER PURCHASES OF EQUITY SECURITIES Market Information Our common stock is currently quoted on the OTC Bulletin Board (\u201cOTCBB\u201d), which is sponsored by FINRA. The OTCBB is a network of security dealers who buy and sell stock. The dealers are connected by a computer network that provides information on current \"bids\" and \"asks\"",
+    "dealers are connected by a computer network that provides information on current \"bids\" and \"asks\", as well as volume information. Our shares are quoted on the OTCBB under the symbol \u201cZAGG.\u201d The following table sets forth the range of high and low bid quotations for our common stock for each of the periods indicated as repo",
+    "ymbol \u201cZAGG.\u201d The following table sets forth the range of high and low bid quotations for our common stock for each of the periods indicated as reported by the OTCBB. These quotations reflect inter-dealer prices, without retail mark-up, mark-down or commission and may not necessarily represent actual transactions. 2008 Quar",
+    " generally equity securities with a market price of less than $5.00, other than securities registered on certain national securities exchanges or quoted on the NASDAQ system, provided that current price and volume information with respect to transactions in such securities is provided by the exchange or system. The penny sto"
+   ]
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "HAS",
+   "signal_day": "2008-08-26",
+   "verdict": "covered",
+   "cik": "46080",
+   "name": "HASBRO INC",
+   "price": 36.0,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199660",
+    "ticker": "HAS"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-02-27",
+    "accession": "0000950135-08-001244"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "WTNY",
+   "signal_day": "2007-07-31",
+   "verdict": "covered",
+   "cik": "106926",
+   "name": "WHITNEY HOLDING CORP",
+   "price": 25.36,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "188199",
+    "ticker": "WTNY"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2007-03-01",
+    "accession": "0000106926-07-000025"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "PCSA",
+   "signal_day": "2021-06-22",
+   "verdict": "covered",
+   "cik": "1533743",
+   "name": "Processa Pharmaceuticals, Inc.",
+   "price": 7.03,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "110242",
+    "ticker": "PCSA"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2021-04-07",
+    "accession": "0001493152-21-008210"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "ID",
+   "signal_day": "2021-12-08",
+   "verdict": "covered",
+   "cik": "1698113",
+   "name": "PARTS iD, Inc.",
+   "price": 2.12,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "121724",
+    "ticker": "IDICQ"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-09",
+    "accession": "0001213900-21-014339"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CTBI",
+   "signal_day": "2011-09-14",
+   "verdict": "covered",
+   "cik": "350852",
+   "name": "COMMUNITY TRUST BANCORP INC /KY/",
+   "price": 24.52,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199042",
+    "ticker": "CTBI"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "text_exchange_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2011-03-15",
+    "accession": "0000350852-11-000040"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "HGBL",
+   "signal_day": "2021-11-29",
+   "verdict": "covered",
+   "cik": "849145",
+   "name": "Heritage Global Inc.",
+   "price": 1.59,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "109540",
+    "ticker": "HGBL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-08",
+    "accession": "0001564590-21-011476"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "SUBK",
+   "signal_day": "2015-11-30",
+   "verdict": "covered",
+   "cik": "754673",
+   "name": "SUFFOLK BANCORP",
+   "price": 28.66,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198639",
+    "ticker": "SCNB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-02-27",
+    "accession": "0001140361-15-009348"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "GMZ",
+   "signal_day": "2013-11-27",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1579762",
+   "name": "Goldman Sachs MLP Income Opportunities Fund",
+   "price": 20.0,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": true,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "AEGR",
+   "signal_day": "2012-03-26",
+   "verdict": "covered",
+   "cik": "1338042",
+   "name": "Aegerion Pharmaceuticals, Inc.",
+   "price": 14.15,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "194710",
+    "ticker": "AEGR"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "text_exchange_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2012-03-15",
+    "accession": "0001193125-12-117291"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "NEWT",
+   "signal_day": "2014-11-19",
+   "verdict": "covered",
+   "cik": "1587987",
+   "name": "Newtek Business Services Corp.",
+   "price": 13.31,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "187553",
+    "ticker": "NEWT"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "MPB",
+   "signal_day": "2019-08-15",
+   "verdict": "covered",
+   "cik": "879635",
+   "name": "MID PENN BANCORP INC",
+   "price": 23.42,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197890",
+    "ticker": "MPB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2019-03-19",
+    "accession": "0001564590-19-008349"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "GTES",
+   "signal_day": "2018-05-08",
+   "verdict": "covered",
+   "cik": "1718512",
+   "name": "Gates Industrial Corp plc",
+   "price": 15.03,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "120798",
+    "ticker": "GTES"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-15",
+    "accession": "0001193125-18-082737"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CIVB",
+   "signal_day": "2018-12-17",
+   "verdict": "covered",
+   "cik": "944745",
+   "name": "CIVISTA BANCSHARES, INC.",
+   "price": 17.67,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197260",
+    "ticker": "CIVB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-08",
+    "accession": "0001564590-18-004931"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CNOB",
+   "signal_day": "2015-09-15",
+   "verdict": "covered",
+   "cik": "712771",
+   "name": "ConnectOne Bancorp, Inc.",
+   "price": 18.97,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198891",
+    "ticker": "CNOB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-03-13",
+    "accession": "0000930413-15-001218"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BLTI",
+   "signal_day": "2011-05-13",
+   "verdict": "covered",
+   "cik": "811240",
+   "name": "BIOLASE TECHNOLOGY INC",
+   "price": 4.4,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198364",
+    "ticker": "BIOL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2011-03-23",
+    "accession": "0000950123-11-028240"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CNSL",
+   "signal_day": "2021-05-26",
+   "verdict": "covered",
+   "cik": "1304421",
+   "name": "Consolidated Communications Holdings, Inc.",
+   "price": 9.0,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195008",
+    "ticker": "CNSL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-02-26",
+    "accession": "0001558370-21-001947"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "BNED",
+   "signal_day": "2015-12-17",
+   "verdict": "covered",
+   "cik": "1634117",
+   "name": "Barnes & Noble Education, Inc.",
+   "price": 9.02,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "165475",
+    "ticker": "BNED"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "AAP",
+   "signal_day": "2017-05-30",
+   "verdict": "covered",
+   "cik": "1158449",
+   "name": "ADVANCE AUTO PARTS INC",
+   "price": 135.34,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195735",
+    "ticker": "AAP"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-02-28",
+    "accession": "0001158449-17-000034"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "ASO",
+   "signal_day": "2022-01-14",
+   "verdict": "covered",
+   "cik": "1817358",
+   "name": "Academy Sports & Outdoors, Inc.",
+   "price": 38.91,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "632075",
+    "ticker": "ASO"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-04-07",
+    "accession": "0001817358-21-000059"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BASI",
+   "signal_day": "2012-08-20",
+   "verdict": "covered",
+   "cik": "720154",
+   "name": "BIOANALYTICAL SYSTEMS INC",
+   "price": 1.26,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198829",
+    "ticker": "NOTVQ"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2012-05-02",
+    "accession": "0001144204-12-025561"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "LCDX",
+   "signal_day": "2012-12-05",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "752902",
+   "name": "LUCID INC",
+   "price": 1.35,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "cover_12b_none",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2012-04-30",
+    "accession": "0001104659-12-030599"
+   },
+   "float_group": "unknown",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "FBNC",
+   "signal_day": "2018-09-20",
+   "verdict": "covered",
+   "cik": "811589",
+   "name": "FIRST BANCORP /NC/",
+   "price": 39.79,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198362",
+    "ticker": "FBNC"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-01",
+    "accession": "0001174947-18-000278"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "EXAM",
+   "signal_day": "2013-06-04",
+   "verdict": "covered",
+   "cik": "1498021",
+   "name": "ExamWorks Group, Inc.",
+   "price": 18.92,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "192770",
+    "ticker": "EXAM"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2013-03-01",
+    "accession": "0001437749-13-002225"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "AGRX",
+   "signal_day": "2017-08-28",
+   "verdict": "covered",
+   "cik": "1261249",
+   "name": "AGILE THERAPEUTICS INC",
+   "price": 3.35,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "187810",
+    "ticker": "AGRX"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-03-15",
+    "accession": "0001047469-17-001623"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CDEV",
+   "signal_day": "2019-11-13",
+   "verdict": "covered",
+   "cik": "1658566",
+   "name": "Centennial Resource Development, Inc.",
+   "price": 3.45,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "124302",
+    "ticker": "PR"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2019-02-25",
+    "accession": "0001658566-19-000028"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "PENN",
+   "signal_day": "2018-08-17",
+   "verdict": "covered",
+   "cik": "921738",
+   "name": "PENN NATIONAL GAMING INC",
+   "price": 30.85,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197445",
+    "ticker": "PENN"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-01",
+    "accession": "0001558370-18-001376"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "AHH",
+   "signal_day": "2014-03-11",
+   "verdict": "covered",
+   "cik": "1569187",
+   "name": "Armada Hoffler Properties, Inc.",
+   "price": 10.15,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "191568",
+    "ticker": "AHRT"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "listing_form_no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "ORI",
+   "signal_day": "2008-07-31",
+   "verdict": "covered",
+   "cik": "74260",
+   "name": "OLD REPUBLIC INTERNATIONAL CORP",
+   "price": 10.15,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199460",
+    "ticker": "ORI"
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "text_none",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2008-04-16",
+    "accession": "0000074260-08-000043"
+   },
+   "float_group": "unknown",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "FCEL",
+   "signal_day": "2013-04-18",
+   "verdict": "covered",
+   "cik": "886128",
+   "name": "FUELCELL ENERGY INC",
+   "price": 0.92,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197802",
+    "ticker": "FCEL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2013-01-14",
+    "accession": "0000886128-13-000002"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "HASI",
+   "signal_day": "2014-08-21",
+   "verdict": "covered",
+   "cik": "1561894",
+   "name": "Hannon Armstrong Sustainable Infrastructure Capital, Inc.",
+   "price": 14.47,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "191675",
+    "ticker": "HASI"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2014-03-18",
+    "accession": "0001193125-14-102996"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "SHW",
+   "signal_day": "2006-02-24",
+   "verdict": "covered",
+   "cik": "89800",
+   "name": "SHERWIN WILLIAMS CO",
+   "price": 42.55,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "199357",
+    "ticker": "SHW"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2005-03-10",
+    "accession": "0000950152-05-001943"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "NSIT",
+   "signal_day": "2008-11-13",
+   "verdict": "covered",
+   "cik": "932696",
+   "name": "INSIGHT ENTERPRISES INC",
+   "price": 5.26,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197332",
+    "ticker": "NSIT"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-02-27",
+    "accession": "0001362310-08-001149"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "PAG",
+   "signal_day": "2008-08-05",
+   "verdict": "covered",
+   "cik": "1019849",
+   "name": "PENSKE AUTOMOTIVE GROUP, INC.",
+   "price": 13.4,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197016",
+    "ticker": "PAG"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2008-02-26",
+    "accession": "0000950137-08-002702"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "FTEK",
+   "signal_day": "2010-05-13",
+   "verdict": "covered",
+   "cik": "846913",
+   "name": "FUEL TECH, INC.",
+   "price": 5.65,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "198126",
+    "ticker": "FTEK"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2010-03-04",
+    "accession": "0000950123-10-021077"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "PMBC",
+   "signal_day": "2018-10-25",
+   "verdict": "covered",
+   "cik": "1109546",
+   "name": "PACIFIC MERCANTILE BANCORP",
+   "price": 8.0,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196064",
+    "ticker": "PMBC"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2018-03-02",
+    "accession": "0001109546-18-000006"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "CASI",
+   "signal_day": "2018-03-23",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "895051",
+   "name": "CASI Pharmaceuticals, Inc.",
+   "price": 3.19,
+   "g2": {
+    "verdict": "covered",
+    "route": "other_cik_symbol_name",
+    "permaticker": "197697",
+    "ticker": "CASI"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-03-31",
+    "accession": "0001144204-17-017953"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "TA",
+   "signal_day": "2020-03-05",
+   "verdict": "covered",
+   "cik": "1378453",
+   "name": "TravelCenters of America Inc. /MD/",
+   "price": 12.9,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "194279",
+    "ticker": "TA"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2020-02-25",
+    "accession": "0001378453-20-000009"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "CHK",
+   "signal_day": "2017-03-09",
+   "verdict": "covered",
+   "cik": "895126",
+   "name": "CHESAPEAKE ENERGY CORP",
+   "price": 5.24,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197696",
+    "ticker": "CHKAQ"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2017-03-03",
+    "accession": "0000895126-17-000068"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "JXSB",
+   "signal_day": "2016-07-13",
+   "verdict": "covered",
+   "cik": "1484949",
+   "name": "Jacksonville Bancorp, Inc.",
+   "price": 27.92,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "193016",
+    "ticker": "JXSB"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2016-03-10",
+    "accession": "0001571049-16-012881"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "LJPC",
+   "signal_day": "2021-05-26",
+   "verdict": "covered",
+   "cik": "920465",
+   "name": "LA JOLLA PHARMACEUTICAL CO",
+   "price": 3.6,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197463",
+    "ticker": "LJPC"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2021-04-30",
+    "accession": "0001564590-21-022601"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "STL",
+   "signal_day": "2016-08-12",
+   "verdict": "covered",
+   "cik": "1070154",
+   "name": "STERLING BANCORP",
+   "price": 16.93,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196500",
+    "ticker": "STL"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2016-02-29",
+    "accession": "0001070154-16-000038"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "BKGM",
+   "signal_day": "2019-08-14",
+   "verdict": "covered",
+   "cik": "1527383",
+   "name": "BankGuam Holding Co",
+   "price": 10.5,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "192248",
+    "ticker": "BKGM"
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "text_otc_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2019-03-15",
+    "accession": "0001564590-19-007926"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "MCX",
+   "signal_day": "2016-02-17",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1535079",
+   "name": "McorpCX, Inc.",
+   "price": 7500.0,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "otc",
+   "venue_reason": "text_otc_only",
+   "report": {
+    "form": "10-K",
+    "filed": "2015-03-31",
+    "accession": "0001002014-15-000128"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CWBC",
+   "signal_day": "2021-06-04",
+   "verdict": "covered",
+   "cik": "1051343",
+   "name": "COMMUNITY WEST BANCSHARES /",
+   "price": 12.92,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "196697",
+    "ticker": "CWBC1"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-15",
+    "accession": "0001140361-21-008391"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "REGI",
+   "signal_day": "2021-08-20",
+   "verdict": "covered",
+   "cik": "1463258",
+   "name": "Renewable Energy Group, Inc.",
+   "price": 47.5,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "193240",
+    "ticker": "REGI"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-01",
+    "accession": "0001628280-21-003654"
+   },
+   "float_group": "700m_or_more",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "QUMU",
+   "signal_day": "2020-11-03",
+   "verdict": "covered",
+   "cik": "892482",
+   "name": "Qumu Corp",
+   "price": 4.72,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "197724",
+    "ticker": "QUMU"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2020-03-06",
+    "accession": "0000892482-20-000007"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CUTR",
+   "signal_day": "2021-08-17",
+   "verdict": "covered",
+   "cik": "1162461",
+   "name": "CUTERA INC",
+   "price": 45.94,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "195699",
+    "ticker": "CUTRQ"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2021-03-23",
+    "accession": "0001437749-21-006866"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "TRNF",
+   "signal_day": "2020-04-01",
+   "verdict": "issuer_not_in_vendor",
+   "cik": "1778805",
+   "name": "Taronis Fuels, Inc.",
+   "price": 0.09,
+   "g2": {
+    "verdict": "not_in_vendor",
+    "route": null,
+    "permaticker": null,
+    "ticker": null
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "no_report",
+   "report": null,
+   "float_group": null,
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "FPAY",
+   "signal_day": "2020-03-12",
+   "verdict": "covered",
+   "cik": "1397047",
+   "name": "FlexShopper, Inc.",
+   "price": 1.52,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "124542",
+    "ticker": "FPAYQ"
+   },
+   "fund": false,
+   "venue": "exchange",
+   "venue_reason": "cover_12b",
+   "report": {
+    "form": "10-K",
+    "filed": "2020-03-03",
+    "accession": "0001213900-20-005205"
+   },
+   "float_group": "under_75m",
+   "snippets": []
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "MSPR",
+   "signal_day": "2022-09-15",
+   "verdict": "covered",
+   "cik": "1802450",
+   "name": "MSP Recovery, Inc.",
+   "price": 1.39,
+   "g2": {
+    "verdict": "covered",
+    "route": "cik_symbol",
+    "permaticker": "631824",
+    "ticker": "MSPR"
+   },
+   "fund": false,
+   "venue": "review",
+   "venue_reason": "delisting_form_after_report",
+   "report": {
+    "form": "10-K/A",
+    "filed": "2022-04-07",
+    "accession": "0001140361-22-013437"
+   },
+   "float_group": "75m_to_700m",
+   "snippets": [
+    "een updated to detail further disclosure of the effects and actions taken by management and the Board of Directors. 12-31 2021 FY 0001802450 P10D 0.50 0.50 P5D NASDAQ NASDAQ NASDAQ 688 0001802450 2021-01-01 2021-12-31 0001802450 icapu:PublicWarrantsMember 2021-01-01 2021-12-31 0001802450 us-gaap:CommonClassAMember 2021-01-01",
+    "ated to detail further disclosure of the effects and actions taken by management and the Board of Directors. 12-31 2021 FY 0001802450 P10D 0.50 0.50 P5D NASDAQ NASDAQ NASDAQ 688 0001802450 2021-01-01 2021-12-31 0001802450 icapu:PublicWarrantsMember 2021-01-01 2021-12-31 0001802450 us-gaap:CommonClassAMember 2021-01-01 2021-1",
+    " detail further disclosure of the effects and actions taken by management and the Board of Directors. 12-31 2021 FY 0001802450 P10D 0.50 0.50 P5D NASDAQ NASDAQ NASDAQ 688 0001802450 2021-01-01 2021-12-31 0001802450 icapu:PublicWarrantsMember 2021-01-01 2021-12-31 0001802450 us-gaap:CommonClassAMember 2021-01-01 2021-12-31 00",
+    "3137 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 305 ) 573-3900 Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one share of Class A Common Stock and one",
+    "ymbol(s) Name of each exchange on which registered Units, each consisting of one share of Class A Common Stock and one-half of one Redeemable Warrant LCAPU The Nasdaq Capital Market LLC Class A Common Stock, par value $0.0001 per share LCAP The Nasdaq Capital Market LLC Redeemable Warrants, each whole warrant exercisable for",
+    "e of Class A Common Stock and one-half of one Redeemable Warrant LCAPU The Nasdaq Capital Market LLC Class A Common Stock, par value $0.0001 per share LCAP The Nasdaq Capital Market LLC Redeemable Warrants, each whole warrant exercisable for one share of Class A Common Stock at an exercise price of $11.50 LCAPW The Nasdaq Ca"
+   ]
+  }
+ ]
+}

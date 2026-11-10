@@ -154,6 +154,9 @@ def identify_security(
         route = "other_cik_symbol_name"
         if not chosen:
             return {"verdict": "not_in_vendor", "route": None, "permaticker": None, "ticker": None}
+    exact = [row for row in chosen if _symbol(str(row.get("ticker", ""))) == wanted]
+    if exact:
+        chosen = exact  # A related ticker can name a sister class or a paired security, so it never outranks the symbol itself
     return {
         "verdict": _span_verdict(chosen, day, hold_days),
         "route": route,

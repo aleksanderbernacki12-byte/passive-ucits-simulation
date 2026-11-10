@@ -224,3 +224,14 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Diagnos efter utfallet | 3 byten av CIK, 3 fonder i `SFP`, 1 kort historik, 8 saknas helt, mest OTC |
 | Känslighet | Rättad identitet räcker inte. Godkänt kräver även fonder, och båda val är gjorda i efterhand. Inget godkännande |
 | **Beslut** | **DATA-BLOCKED kvar. Inget köp.** Möjlig ny spärr med regler frysta före ett nytt urval |
+
+## E12-G2, oberoende täckningsprov, 2026-11-10
+| Beslut | Val och skäl |
+|---|---|
+| Rättelse | MCX i den första spärren var McorpCX, ett OTC-bolag, inte en fond. Förra diagnosen byggde på symbolen |
+| Frysning | Universum, urval, identitetsregler och gränser i `8a448d6` före dragningen. Urvalet i `1d0a8a3`. Klassning och handbeslut i `f31250a`, före Sharadar |
+| Universum | Rörelsebolag noterade på nationell börs vid signalen, bedömt från SEC-dokument. OTC mätt och redovisat. Fonder uteslutna av skäl som rör hypotesen |
+| Avvikelser | `10KSB`-stavningen. Handläsning av alla OTC-klassningar, eftersom regeln om tom 12(b)-rad kallade 15 av 32 börsbolag OTC. En exakt ticker före en relaterad, efter kopplingen, vilket gjorde regeln strängare. Alla redovisade |
+| Täckning | **Klarar spärren:** försvunna 96,1 % (nedre 92,7), skillnad 2,6 punkter (övre 6,1), OTC 2,1 %. Även den frysta regeln utan handbeslut klarar spärren |
+| Genomförbarhet | **Faller:** minsta upptäckbara alfa 8,3 % per år mot gränsen 5 %, vid 3 % månadsstandardavvikelse och tre test. Kostnad 4,8–8,4 % |
+| **Beslut** | **NO-GO enligt förregistreringen. E12 `low_priority`. Inget köp.** Ny styrkebedömning endast om spårningsfelet mäts utan insynsdata och förregistreras först |

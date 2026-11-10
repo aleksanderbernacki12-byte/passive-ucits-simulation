@@ -1,0 +1,28 @@
+{
+ "eligible_share_of_usable": 0.94,
+ "windows": {
+  "2006-2022": {
+   "usable_events": 11059,
+   "eligible_estimate": 10398,
+   "effective_at_0_02_correlation_usable": 2209.6,
+   "effective_at_0_02_correlation_scaled": 2077.6,
+   "months": 201,
+   "minimum_yearly_alpha": 0.083
+  },
+  "2016-2022": {
+   "usable_events": 4316,
+   "eligible_estimate": 4058,
+   "effective_at_0_02_correlation_usable": 890.4,
+   "effective_at_0_02_correlation_scaled": 837.2,
+   "months": 81,
+   "minimum_yearly_alpha": 0.1308
+  }
+ },
+ "float_groups_primary": {
+  "700m_or_more": 175,
+  "75m_to_700m": 147,
+  "under_75m": 79,
+  "unknown": 50
+ },
+ "informative_minimum_alpha": 0.05
+}

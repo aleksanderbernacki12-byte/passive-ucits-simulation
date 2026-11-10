@@ -1,0 +1,23 @@
+{
+ "bankrupt": {
+  "events": 32,
+  "covered": 31,
+  "low": 0.843
+ },
+ "delisted_other": {
+  "events": 26,
+  "covered": 25,
+  "low": 0.811
+ },
+ "acquired": {
+  "events": 141,
+  "covered": 136,
+  "low": 0.92
+ },
+ "listed": {
+  "events": 30,
+  "covered": 28,
+  "low": 0.787
+ },
+ "note": "Discontinued primary events by SEC exit class (E13 rule). Computed after the vendor join; descriptive only."
+}
