@@ -18,7 +18,7 @@ business_development_companies = "eligible, reported as a group"
 [venue]
 # Primary universe: common stock listed on a US national exchange at the signal date.
 # OTC securities stay in the sample, are measured, and the share of signals they hold is reported.
-annual_forms = ["10-K", "10-K405", "10-KSB", "10-KT", "10-K/A", "10-KSB/A"]
+annual_forms = ["10-K", "10-K405", "10-KSB", "10-KT", "10-K/A", "10-KSB/A", "10KSB", "10KSB/A", "10KSB40"]  # EDGAR spells the small-business form 10KSB; added 2026-11-10 before any vendor join
 report_window_days = 550
 listing_forms = ["8-A12B", "8-A12B/A"]
 delisting_forms = ["25", "25-NSE", "15-12B"]

@@ -1,0 +1,317 @@
+# E12-G2 hand calls. Written 2026-11-10 from SEC documents and filing dates only, before any vendor join.
+# Covers every 'review' event, every 'otc' event and one 'text_exchange_only' event whose only exchange word was a biography.
+
+[events."1422105|2010-11-09"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2010-05-11 and NYSE IPO prospectus before the signal; the March 2010 10-K predates the listing"
+
+[events."785161|2008-11-12"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "Cover lists common stock under 12(b); OTC words describe the 2003-2006 history"
+
+[events."1284077|2007-03-06"]
+venue = "exchange"
+rule_said = "review/text_none"
+reason = "10-K 2005: common stock on the NASDAQ National Market since October 2004; no delisting form"
+
+[events."1464790|2021-11-18"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "Cover lists common on Nasdaq Global Market; later 25-NSE forms concern notes and preferred"
+
+[events."1135185|2008-10-17"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "10-K: NASDAQ National Market since May 2006"
+
+[events."1413329|2008-04-01"]
+venue = "exchange"
+rule_said = "review/no_report"
+reason = "Form 10-12B registers the common stock on the NYSE; spin-off completed before the signal"
+
+[events."1320092|2006-03-01"]
+venue = "exchange"
+rule_said = "review/no_report"
+reason = "8-A12G at the 2005 Nasdaq IPO and a 25-NSE in December 2006, after the signal, with no 12(b) registration between"
+
+[events."1030469|2022-02-25"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "Cover lists common on the NYSE; 25-NSE forms concern preferred series"
+
+[events."1567900|2021-11-19"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2021-11-09 and offering prospectus 2021-11-12, before the signal"
+
+[events."944765|2006-09-11"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "Cover and text: NASDAQ Global Market; risk factors discuss keeping that listing"
+
+[events."1422183|2014-06-17"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2014-04-11; the 10-K says NYSE trading was to begin in April 2014"
+
+[events."1331520|2006-10-26"]
+venue = "exchange"
+rule_said = "review/no_report"
+reason = "IPO prospectus 2006-06-26: approved for listing on the Nasdaq National Market"
+
+[events."927628|2007-11-13"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "Cover lists common on the NYSE; the 25-NSE concerns other securities"
+
+[events."1377013|2007-11-28"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "8-A12B 2007-02-28; text says Class A to trade on the NYSE from March 2007"
+
+[events."1488813|2013-11-20"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2013-05-15, after the OTC-era 10-K/A and before the signal"
+
+[events."1307954|2008-03-18"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "Cover lists common on the NYSE; the 25-NSE concerns other securities"
+
+[events."1282648|2012-08-06"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "8-A12B 2012-03-21 with Form 25 two days later: moved from Nasdaq to the NYSE"
+
+[events."732717|2019-02-07"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "Schedule A lists common shares on the NYSE; 25-NSE forms concern notes"
+
+[events."1803737|2022-08-08"]
+venue = "exchange"
+rule_said = "review/no_report"
+reason = "Form 10-12B registers the common stock on the NYSE; spin-off before the signal"
+
+[events."1800682|2021-11-30"]
+venue = "exchange"
+rule_said = "review/delisting_form_after_report"
+reason = "SPAC listed on the NYSE, merger completed before the signal; 25-NSE concerns units and warrants"
+
+[events."719731|2008-07-01"]
+venue = "otc"
+rule_said = "review/text_both"
+reason = "10KSB: quoted on the OTCBB and Pink Sheets"
+
+[events."1275229|2007-09-14"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "10KSB: trading on the American Stock Exchange since August 2006"
+
+[events."1008579|2016-05-23"]
+venue = "otc"
+rule_said = "otc/text_otc_only"
+reason = "10-K: OTCBB and Pink Sheets"
+
+[events."1263762|2007-12-10"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "No 12(b) registration on record, yet a 25-NSE in 2021: listed throughout under the pre-2006 Nasdaq status"
+
+[events."1001171|2007-08-30"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10KSB: quoted on the NASDAQ Capital Market"
+
+[events."792966|2012-12-10"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: not listed on any exchange, quoted over the counter"
+
+[events."1095600|2008-05-29"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: quoted on The NASDAQ Stock Market since 1999"
+
+[events."1085913|2015-06-22"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: not listed on any exchange; OTCQX"
+
+[events."739421|2009-09-11"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: not listed on any exchange; OTCBB"
+
+[events."20286|2009-03-05"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: common shares trade on the Nasdaq Global Select Market"
+
+[events."27904|2007-05-03"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K/A: new common stock to trade regular-way on the NYSE on emergence; the signal follows that first day"
+
+[events."719402|2007-02-08"]
+venue = "otc"
+rule_said = "otc/text_otc_only"
+reason = "10-K: OTC Bulletin Board"
+
+[events."1084765|2007-12-21"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: Nasdaq Global Select Market since 2000"
+
+[events."1059131|2011-09-13"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "No 12(b) registration on record, yet a Form 25 in 2014: Nasdaq-listed at the signal"
+
+[events."752714|2008-02-29"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: NASDAQ Global Select Market"
+
+[events."1114927|2013-02-19"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K/A: price as reported on the OTC Markets"
+
+[events."1091862|2011-11-22"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: new common stock regular-way on the NYSE from 2010-11-11"
+
+[events."1056696|2007-08-10"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: Nasdaq National Market"
+
+[events."1108134|2007-08-03"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: NASDAQ Global Select Market"
+
+[events."38984|2016-08-25"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: trading on Nasdaq since 2015-04-21"
+
+[events."1502377|2016-05-18"]
+venue = "otc"
+rule_said = "otc/text_otc_only"
+reason = "10-K: OTCBB named under 12(b), which is not an exchange"
+
+[events."1467652|2016-05-19"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "Cover: NASDAQ Global Market; the 12(b) and 12(g) headings are printed out of order"
+
+[events."1163199|2016-06-07"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: not listed on any exchange; OTCQB"
+
+[events."1667489|2020-12-17"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K/A: OTCQB"
+
+[events."823130|2007-06-15"]
+venue = "exchange"
+rule_said = "exchange/text_exchange_only"
+reason = "No 12(b) registration on record, a 25-NSE in 2009: Nasdaq-listed at the signal. The NYSE word in the text was a biography"
+
+[events."1001316|2012-09-17"]
+venue = "otc"
+rule_said = "review/text_both"
+reason = "10-K and 10-Q: OTC Bulletin Board"
+
+[events."1177845|2012-11-20"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2012-10-10 and IPO prospectus before the signal"
+
+[events."1167887|2009-01-20"]
+venue = "otc"
+rule_said = "review/text_both"
+reason = "10KSB/A: OTC Bulletin Board"
+
+[events."1350620|2006-12-12"]
+venue = "exchange"
+rule_said = "review/no_report"
+reason = "8-A12G at the May 2006 Nasdaq IPO, a 25-NSE in 2008, nothing between"
+
+[events."25743|2013-08-28"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2013-04-22, before the signal"
+
+[events."8328|2016-07-08"]
+venue = "otc"
+rule_said = "review/text_both"
+reason = "10-K: OTCQB and OTCBB"
+
+[events."1422142|2018-11-30"]
+venue = "exchange"
+rule_said = "review/text_both"
+reason = "8-A12B 2018-06-25; the 10-Q names the Nasdaq Capital Market"
+
+[events."1006028|2008-07-03"]
+venue = "exchange"
+rule_said = "review/listing_form_after_report"
+reason = "8-A12B 2008-03-31; 10-Q: listed on the NASDAQ Capital Market since April 2008"
+
+[events."75439|2018-10-23"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTCQB"
+
+[events."813298|2021-04-16"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: voluntarily moved from Nasdaq to OTCQX in December 2020"
+
+[events."1563665|2018-06-14"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-Q: delisted from Nasdaq in October 2017, OTCQB since December 2017"
+
+[events."1533030|2021-11-18"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTCQB"
+
+[events."1418506|2012-03-07"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTC Bulletin Board"
+
+[events."822370|2011-10-11"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTC Bulletin Board"
+
+[events."1162896|2015-08-12"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTCBB and OTCQB"
+
+[events."73290|2018-01-25"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "Cover lists common on the NASDAQ Capital Market; the 12(b) heading falls after the class"
+
+[events."1424640|2011-07-28"]
+venue = "otc"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: OTC Bulletin Board"
+
+[events."1388133|2008-11-25"]
+venue = "exchange"
+rule_said = "otc/cover_12b_none"
+reason = "10-K: NASDAQ Global Market since July 2007"

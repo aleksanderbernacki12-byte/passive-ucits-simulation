@@ -353,25 +353,32 @@ def run_e12_g2_coverage(root: Path, environment: dict[str, str]) -> dict[str, An
 
 def run_e12_g2_first_gate_diagnostic(root: Path, environment: dict[str, str]) -> dict[str, Any]:
     """The 96 events of the failed gate under the G2 identity rules. Diagnosis only: the frozen result stays as it is."""
-    identity = _rules(root)["identity"]
+    rules = _rules(root)
+    identity = rules["identity"]
     events = _events(root)
     lookup = {(row.symbol, f"{row.signal_day:%Y-%m-%d}"): row for row in _records(events)}
     tickers = fetch_sharadar_tickers(root, environment)
     tickers = tickers[tickers["table"].isin(identity["price_tables"])]
+    client = SecClient(environment)
     rows = []
     for row in json.loads((root / "reports" / "e12_cik_gate.json").read_text())["rows"]:
         event = lookup[(row["symbol"], row["signal_day"])]
-        payload, filings = _company(root, event.issuer_cik, None)
-        names = [event.issuer_name, str(payload.get("name", "")), *(str(item["name"]) for item in payload.get("formerNames", []))]
+        sample_row = {"id": f"{event.issuer_cik}|{row['signal_day']}", "cik": event.issuer_cik, "signal_day": row["signal_day"]}
+        facts = classify_event(root, sample_row, rules, client)
+        names = [event.issuer_name, *facts["names"]]
         found = identify_security(
             tickers, event.issuer_cik, event.symbol, names, event.signal_day, identity["name_similarity"], identity["hold_calendar_days"]
         )
-        fund = is_registered_fund(list(filings["form"]), _rules(root)["instrument"]["fund_forms"])
-        rows.append({key: row[key] for key in ("period", "status", "symbol", "signal_day", "verdict")} | {"g2": found, "fund": fund, "price": float(event.last_price)})
+        rows.append(
+            {key: row[key] for key in ("period", "status", "symbol", "signal_day", "verdict")}
+            | {"cik": event.issuer_cik, "name": event.issuer_name, "price": float(event.last_price), "g2": found}
+            | {key: facts.get(key) for key in ("fund", "venue", "venue_reason", "report", "float_group", "snippets")}
+        )
     payload = {
         "note": "Diagnosis of the failed frozen CIK gate. Not a new gate result.",
         "frozen_verdicts": dict(Counter(row["verdict"] for row in rows)),
         "g2_verdicts": dict(Counter(row["g2"]["verdict"] for row in rows)),
+        "venues": dict(Counter(str(row["venue"]) for row in rows)),
         "rows": rows,
     }
     (root / "reports" / "e12_g2_first_gate_diagnostic.json").write_text(json.dumps(payload, indent=1) + "\n")
