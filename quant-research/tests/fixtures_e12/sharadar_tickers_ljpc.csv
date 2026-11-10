@@ -1,0 +1,4 @@
+table,permaticker,ticker,name,exchange,isdelisted,category,firstpricedate,lastpricedate,secfilings
+stocks,197463,LJPC,LA JOLLA PHARMACEUTICAL CO,NASDAQ,Y,Domestic Common Stock,2012-03-01,2022-08-19,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920465
+fundamentals,197463,LJPC,LA JOLLA PHARMACEUTICAL CO,NASDAQ,Y,Domestic Common Stock,2012-03-01,2022-08-19,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920465
+insiders,197463,LJPC,LA JOLLA PHARMACEUTICAL CO,NASDAQ,Y,Domestic Common Stock,2012-03-01,2022-08-19,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920465

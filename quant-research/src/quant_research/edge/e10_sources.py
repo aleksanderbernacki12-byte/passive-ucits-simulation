@@ -93,7 +93,7 @@ class PriceFieldsReturned(RuntimeError):
 def redact_credentials(text: str, environment: Mapping[str, str]) -> str:
     """Last line of defence for anything printed: known values first, then anything shaped like a token."""
     cleaned = text
-    for name in (TIINGO_TOKEN_VARIABLE, "SEC_USER_AGENT"):
+    for name in (TIINGO_TOKEN_VARIABLE, "SEC_USER_AGENT", "NASDAQ_DATA_LINK_API_KEY"):
         value = environment.get(name, "")
         if value:
             cleaned = cleaned.replace(value, "[hidden]")

@@ -10,7 +10,8 @@ from typing import Any
 
 import pandas as pd
 
-from quant_research.edge.e10_sources import SecClient, parse_submissions, submissions_url
+from quant_research.edge.e10_sources import SecClient, parse_submissions, submissions_url, urllib_transport
+from quant_research.edge.e12_vendor import securities_by_cik, vendor_verdict
 from quant_research.edge.e12_power import bonferroni_t, calendar_minimum_effect, effective_events_fast, slots_taken
 from quant_research.edge.e13 import assign_status, evaluate_listing_gate, falsifiable_effect, net_power
 from quant_research.edge.insider_us import (
@@ -441,4 +442,95 @@ def run_e12_power(root: Path) -> dict[str, Any]:
         "calendar": calendar,
     }
     (root / "reports" / "e12_power.json").write_text(json.dumps(payload, indent=1) + "\n")
+    return payload
+
+
+NASDAQ_KEY_VARIABLE = "NASDAQ_DATA_LINK_API_KEY"
+TICKERS_URL = "https://data.nasdaq.com/api/v3/datatables/SHARADAR/TICKERS.json"
+
+
+def fetch_sharadar_tickers(root: Path, environment: dict[str, str]) -> pd.DataFrame:
+    """Whole metadata table, sent with the key in a header so it never sits in an address or a log line."""
+    key = environment.get(NASDAQ_KEY_VARIABLE, "")
+    if not key:
+        raise PermissionError(f"{NASDAQ_KEY_VARIABLE} is not set, so no request was made")
+    cache = root / FOLDER / "vendor_full" / "sharadar_tickers.csv"
+    if cache.exists():
+        return pd.read_csv(cache, dtype=str, keep_default_na=False)
+    headers = {"X-Api-Token": key, "Accept": "application/json", "User-Agent": "quant-research"}
+    frames, cursor = [], None
+    for _ in range(100):
+        query = "qopts.per_page=10000" + ("" if cursor is None else f"&qopts.cursor_id={cursor}")
+        answer = urllib_transport(f"{TICKERS_URL}?{query}", headers)
+        if answer.status != 200:
+            raise RuntimeError(f"Nasdaq Data Link answered {answer.status} for the TICKERS table")
+        payload = json.loads(answer.body)
+        table = payload["datatable"]
+        columns = [column["name"] for column in table["columns"]]
+        frames.append(pd.DataFrame(table["data"], columns=columns).astype(str))
+        cursor = payload.get("meta", {}).get("next_cursor_id")
+        if not cursor:
+            break
+    combined = pd.concat(frames, ignore_index=True)
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    combined.to_csv(cache, index=False)
+    return combined
+
+
+def run_e12_cik_gate(root: Path, environment: dict[str, str]) -> dict[str, Any]:
+    """The frozen CIK gate on the same 96 events as the frozen listing gate, then every event as a census."""
+    limits = tomllib.loads((root / "config" / "edge_e12_vendor_gate.toml").read_text())["limits"]
+    tickers = fetch_sharadar_tickers(root, environment)
+    by_cik = securities_by_cik(tickers)
+    with gzip.open(root / FOLDER / "events.csv.gz", "rt") as source:
+        events = pd.read_csv(source, dtype={"issuer_cik": str, "symbol": str}, parse_dates=["signal_day"], keep_default_na=False)
+    lookup = {(row.symbol, f"{row.signal_day:%Y-%m-%d}"): row.issuer_cik for row in _records(events)}
+    frozen = json.loads((root / "reports" / "e12_listing_gate.json").read_text())
+    rows = []
+    for row in frozen["rows"]:
+        cik = lookup[(row["symbol"], row["signal_day"])]
+        securities = by_cik.get(cik.lstrip("0"), [])
+        verdict = vendor_verdict(securities, pd.Timestamp(row["signal_day"]))
+        rows.append(
+            {key: row[key] for key in ("period", "status", "symbol", "signal_day")}
+            | {"tiingo_verdict": row["verdict"], "verdict": verdict, "share_classes": len(securities)}
+        )
+    gate = evaluate_listing_gate(rows, limits["overall"], limits["exited"], limits["survivor_gap"])
+    by_period = {
+        period: evaluate_listing_gate([row for row in rows if row["period"] == period], limits["overall"], limits["exited"], limits["survivor_gap"])
+        for period in sorted({row["period"] for row in rows})
+    }
+    current = json.loads((root / FOLDER / "company_tickers.json").read_text())
+    today = {str(row["cik_str"]) for row in current.values()}
+    census = []
+    for event in _records(events):
+        census.append(
+            {
+                "year": event.signal_day.year,
+                "current": event.issuer_cik in today,
+                "usable": bool(5.0 <= event.last_price <= 5000.0 and event.dollars >= 50_000.0),
+                "covered": vendor_verdict(by_cik.get(event.issuer_cik, []), event.signal_day) == "covered",
+            }
+        )
+    frame = pd.DataFrame(census)
+    frame["period"] = pd.cut(frame["year"], [2005, 2010, 2015, 2019, 2022], labels=["2006-2010", "2011-2015", "2016-2019", "2020-2022"]).astype(str)
+    table = [
+        {"period": period, "issuer_in_sec_current_list": bool(flag), "usable": bool(usable), "events": len(group), "covered": round(float(group["covered"].mean()), 3)}
+        for (period, flag, usable), group in frame.groupby(["period", "current", "usable"])
+    ]
+    price_rows = tickers[tickers["table"].isin(("SEP", "stocks"))]
+    payload = {
+        "source": "Sharadar TICKERS through Nasdaq Data Link, metadata only. No prices, no returns.",
+        "tickers_rows": len(tickers),
+        "price_table_securities": len(price_rows),
+        "price_securities_with_cik": int(sum(len(values) for values in by_cik.values())),
+        "frozen_gate": gate,
+        "frozen_gate_by_period": by_period,
+        "verdicts": dict(Counter(row["verdict"] for row in rows)),
+        "tiingo_missing_now_covered": sum(1 for row in rows if row["tiingo_verdict"] == "missing" and row["verdict"] == "covered"),
+        "tiingo_covered_now_missing": sum(1 for row in rows if row["tiingo_verdict"] == "covered" and row["verdict"] != "covered"),
+        "census": table,
+        "rows": rows,
+    }
+    (root / "reports" / "e12_cik_gate.json").write_text(json.dumps(payload, indent=1) + "\n")
     return payload

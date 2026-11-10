@@ -13,6 +13,7 @@ from quant_research.research_edge_e2_t1 import fetch_e2_t1, run_e2_t1
 from quant_research.edge.e10_sources import redact_credentials
 from quant_research.research_edge_e12 import (
     run_e12_census,
+    run_e12_cik_gate,
     run_e12_counts,
     run_e12_ingest,
     run_e12_listing,
@@ -44,12 +45,14 @@ from quant_research.research_b import load_strategy_b, run_strategy_b, with_stra
 from quant_research.research import fetch_snapshot, load_config, quality_report, run_baseline_research, run_cost_load
 
 
-E10_COMMANDS_WITH_CREDENTIALS = ("edge-e10-gate", "edge-e10-capability", "edge-e13-series")
+E10_COMMANDS_WITH_CREDENTIALS = ("edge-e10-gate", "edge-e10-capability", "edge-e13-series", "edge-e12-cik-gate")
 
 
 def _run_e10_with_credentials(arguments: argparse.Namespace) -> None:
     root: Path = arguments.root
-    if arguments.command == "edge-e13-series":
+    if arguments.command == "edge-e12-cik-gate":
+        print(run_e12_cik_gate(root, dict(os.environ))["frozen_gate"]["passed"])
+    elif arguments.command == "edge-e13-series":
         retired = Path.home() / ".config" / "quant-research" / "retired_tiingo.sha256"
         print(run_e13_series(root, dict(os.environ), retired)["gate"]["passed"])
     elif arguments.command == "edge-e10-gate":
@@ -103,6 +106,7 @@ def main() -> None:
     commands.add_parser("edge-e12-reconcile", help="check sampled bulk filings against the originals on EDGAR")
     commands.add_parser("edge-e12-listing", help="check sampled E12 signals against the public ticker list, no series")
     commands.add_parser("edge-e12-census", help="check every E12 signal against the public ticker list, no series")
+    commands.add_parser("edge-e12-cik-gate", help="run the frozen E12 CIK gate on Sharadar metadata, no prices")
     commands.add_parser("edge-e12-power", help="write E12 power from real signal dates and assumed spreads")
     commands.add_parser("edge-e13-universe", help="validate E13 event records and write counts, without any request")
     commands.add_parser("edge-e13-sample", help="draw the frozen E13 coverage sample from SEC filings")

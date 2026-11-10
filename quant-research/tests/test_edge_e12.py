@@ -263,3 +263,55 @@ def test_real_original_amendment_matches_its_bulk_row_after_rounding() -> None:
     assert price == 17.179
     assert prices_agree(17.18, price)
     assert timing_class(filing.accepted) == "during_session"
+
+
+from quant_research.edge.e12_vendor import cik_from_link, securities_by_cik, vendor_verdict  # noqa: E402
+
+
+def _security(first: str, last: str, delisted: str = "N") -> dict[str, object]:
+    return {"firstpricedate": first, "lastpricedate": last, "isdelisted": delisted}
+
+
+def test_cik_is_read_from_the_vendor_sec_link() -> None:
+    assert cik_from_link("https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920465") == "920465"
+    assert cik_from_link("") is None
+
+
+def test_real_vendor_metadata_row_joins_by_cik_and_keeps_only_price_tables() -> None:
+    real = pd.read_csv(FIXTURES / "sharadar_tickers_ljpc.csv", dtype=str, keep_default_na=False)
+    joined = securities_by_cik(real)
+    assert list(joined) == ["920465"]
+    assert len(joined["920465"]) == 1
+
+
+def test_delisted_issuer_inside_the_hold_counts_as_covered() -> None:
+    day = pd.Timestamp("2022-06-01")
+    assert vendor_verdict([_security("2012-03-01", "2022-08-19", "Y")], day) == "covered"
+
+
+def test_live_series_must_outlast_the_hold() -> None:
+    day = pd.Timestamp("2022-06-01")
+    assert vendor_verdict([_security("2012-03-01", "2026-11-04")], day) == "covered"
+    assert vendor_verdict([_security("2012-03-01", "2022-07-01")], day) == "prices_end_before_hold_without_delisting"
+
+
+def test_series_starting_after_the_signal_is_not_covered() -> None:
+    assert vendor_verdict([_security("2023-01-01", "2026-11-04")], pd.Timestamp("2022-06-01")) == "prices_start_after_signal"
+
+
+def test_missing_issuer_is_reported_as_such() -> None:
+    assert vendor_verdict([], pd.Timestamp("2022-06-01")) == "issuer_not_in_vendor"
+
+
+def test_cik_gate_makes_no_request_without_a_key(tmp_path: Path) -> None:
+    from quant_research.research_edge_e12 import fetch_sharadar_tickers
+
+    with pytest.raises(PermissionError, match="not set"):
+        fetch_sharadar_tickers(tmp_path, {})
+    assert not (tmp_path / "data").exists()
+
+
+def test_nasdaq_key_is_redacted_from_messages() -> None:
+    from quant_research.edge.e10_sources import redact_credentials
+
+    assert "abcdefgh123" not in redact_credentials("failed abcdefgh123", {"NASDAQ_DATA_LINK_API_KEY": "abcdefgh123"})
