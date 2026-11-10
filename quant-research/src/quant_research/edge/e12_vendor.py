@@ -23,7 +23,7 @@ def securities_by_cik(tickers: pd.DataFrame) -> dict[str, list[dict[str, Any]]]:
     for row in rows.to_dict("records"):
         cik = cik_from_link(str(row.get("secfilings", "")))
         if cik is not None:
-            grouped.setdefault(cik, []).append(row)
+            grouped.setdefault(cik, []).append({str(key): value for key, value in row.items()})
     return grouped
 
 
