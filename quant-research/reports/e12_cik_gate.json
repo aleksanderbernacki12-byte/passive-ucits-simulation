@@ -1,0 +1,1040 @@
+{
+ "source": "Sharadar TICKERS through Nasdaq Data Link, metadata only. No prices, no returns.",
+ "tickers_rows": 74554,
+ "price_table_securities": 21033,
+ "price_securities_with_cik": 20930,
+ "frozen_gate": {
+  "events": 96,
+  "overall": 0.84375,
+  "listed": 0.9166666666666666,
+  "exited": 0.7708333333333334,
+  "exited_events": 48,
+  "survivor_gap": 0.14583333333333326,
+  "passed": false
+ },
+ "frozen_gate_by_period": {
+  "2006-2010": {
+   "events": 24,
+   "overall": 0.7916666666666666,
+   "listed": 0.9166666666666666,
+   "exited": 0.6666666666666666,
+   "exited_events": 12,
+   "survivor_gap": 0.25,
+   "passed": false
+  },
+  "2011-2015": {
+   "events": 24,
+   "overall": 0.875,
+   "listed": 0.9166666666666666,
+   "exited": 0.8333333333333334,
+   "exited_events": 12,
+   "survivor_gap": 0.08333333333333326,
+   "passed": false
+  },
+  "2016-2019": {
+   "events": 24,
+   "overall": 0.8333333333333334,
+   "listed": 1.0,
+   "exited": 0.6666666666666666,
+   "exited_events": 12,
+   "survivor_gap": 0.33333333333333337,
+   "passed": false
+  },
+  "2020-2022": {
+   "events": 24,
+   "overall": 0.875,
+   "listed": 0.8333333333333334,
+   "exited": 0.9166666666666666,
+   "exited_events": 12,
+   "survivor_gap": -0.08333333333333326,
+   "passed": false
+  }
+ },
+ "verdicts": {
+  "covered": 81,
+  "issuer_not_in_vendor": 14,
+  "prices_start_after_signal": 1
+ },
+ "tiingo_missing_now_covered": 14,
+ "tiingo_covered_now_missing": 11,
+ "census": [
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 4265,
+   "covered": 0.735
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 2627,
+   "covered": 0.881
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1656,
+   "covered": 0.833
+  },
+  {
+   "period": "2006-2010",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1568,
+   "covered": 0.92
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 2270,
+   "covered": 0.776
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 1831,
+   "covered": 0.907
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1486,
+   "covered": 0.823
+  },
+  {
+   "period": "2011-2015",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1659,
+   "covered": 0.929
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 983,
+   "covered": 0.847
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 1077,
+   "covered": 0.923
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1177,
+   "covered": 0.841
+  },
+  {
+   "period": "2016-2019",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1612,
+   "covered": 0.96
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": false,
+   "usable": false,
+   "events": 517,
+   "covered": 0.865
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": false,
+   "usable": true,
+   "events": 598,
+   "covered": 0.938
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": true,
+   "usable": false,
+   "events": 1026,
+   "covered": 0.87
+  },
+  {
+   "period": "2020-2022",
+   "issuer_in_sec_current_list": true,
+   "usable": true,
+   "events": 1587,
+   "covered": 0.962
+  }
+ ],
+ "rows": [
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "AGYS",
+   "signal_day": "2013-11-27",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "CVBT",
+   "signal_day": "2006-09-07",
+   "tiingo_verdict": "missing",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "CUK",
+   "signal_day": "2007-07-26",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CBAN",
+   "signal_day": "2017-12-01",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "PPTA",
+   "signal_day": "2022-03-16",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "FMBH",
+   "signal_day": "2011-02-22",
+   "tiingo_verdict": "covered",
+   "verdict": "prices_start_after_signal",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "WAL",
+   "signal_day": "2022-02-02",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "AUSA",
+   "signal_day": "2008-05-14",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "TBPH",
+   "signal_day": "2015-08-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "HIIQ",
+   "signal_day": "2016-08-12",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "SGFY",
+   "signal_day": "2022-05-09",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "FRME",
+   "signal_day": "2018-06-04",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "TBK",
+   "signal_day": "2020-03-06",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "JUVF",
+   "signal_day": "2022-02-07",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "VYFC",
+   "signal_day": "2008-05-13",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CAKE",
+   "signal_day": "2019-08-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "LYTS",
+   "signal_day": "2018-08-20",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "PACR",
+   "signal_day": "2006-08-24",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "PBCE.OB",
+   "signal_day": "2009-03-06",
+   "tiingo_verdict": "missing",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "WINA",
+   "signal_day": "2010-12-30",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "EDAC",
+   "signal_day": "2006-05-18",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "CLNE",
+   "signal_day": "2020-03-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "GARS",
+   "signal_day": "2013-12-02",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "CHYR",
+   "signal_day": "2014-05-21",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "CSV",
+   "signal_day": "2009-01-13",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "BOTJ",
+   "signal_day": "2017-04-25",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "AEHR",
+   "signal_day": "2008-10-31",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "SLNH",
+   "signal_day": "2022-08-22",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CMFN",
+   "signal_day": "2014-05-20",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "JUVF",
+   "signal_day": "2020-02-11",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "SBSI",
+   "signal_day": "2014-11-04",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "BORT",
+   "signal_day": "2010-11-12",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "GTMM.OB",
+   "signal_day": "2016-04-22",
+   "tiingo_verdict": "missing",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "WRK",
+   "signal_day": "2016-02-09",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "BZC",
+   "signal_day": "2009-12-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "ALLO",
+   "signal_day": "2022-01-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "HPOL",
+   "signal_day": "2010-08-30",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "CION",
+   "signal_day": "2022-08-19",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "RVSB",
+   "signal_day": "2015-03-09",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "HSTM",
+   "signal_day": "2007-11-15",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "ELY",
+   "signal_day": "2006-07-28",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "SLD",
+   "signal_day": "2016-11-29",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "KYN",
+   "signal_day": "2007-07-05",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "PMC",
+   "signal_day": "2012-06-15",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BODY",
+   "signal_day": "2011-04-05",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "ZAGG",
+   "signal_day": "2009-08-19",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "HAS",
+   "signal_day": "2008-08-26",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "exited",
+   "symbol": "WTNY",
+   "signal_day": "2007-07-31",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "PCSA",
+   "signal_day": "2021-06-22",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "ID",
+   "signal_day": "2021-12-08",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CTBI",
+   "signal_day": "2011-09-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "HGBL",
+   "signal_day": "2021-11-29",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "SUBK",
+   "signal_day": "2015-11-30",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "GMZ",
+   "signal_day": "2013-11-27",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "AEGR",
+   "signal_day": "2012-03-26",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "NEWT",
+   "signal_day": "2014-11-19",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "MPB",
+   "signal_day": "2019-08-15",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "GTES",
+   "signal_day": "2018-05-08",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CIVB",
+   "signal_day": "2018-12-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "CNOB",
+   "signal_day": "2015-09-15",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BLTI",
+   "signal_day": "2011-05-13",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CNSL",
+   "signal_day": "2021-05-26",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "BNED",
+   "signal_day": "2015-12-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "AAP",
+   "signal_day": "2017-05-30",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "listed",
+   "symbol": "ASO",
+   "signal_day": "2022-01-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "BASI",
+   "signal_day": "2012-08-20",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "LCDX",
+   "signal_day": "2012-12-05",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "FBNC",
+   "signal_day": "2018-09-20",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "exited",
+   "symbol": "EXAM",
+   "signal_day": "2013-06-04",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "AGRX",
+   "signal_day": "2017-08-28",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "CDEV",
+   "signal_day": "2019-11-13",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "listed",
+   "symbol": "PENN",
+   "signal_day": "2018-08-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "AHH",
+   "signal_day": "2014-03-11",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "ORI",
+   "signal_day": "2008-07-31",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "FCEL",
+   "signal_day": "2013-04-18",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2011-2015",
+   "status": "listed",
+   "symbol": "HASI",
+   "signal_day": "2014-08-21",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "SHW",
+   "signal_day": "2006-02-24",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "NSIT",
+   "signal_day": "2008-11-13",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "PAG",
+   "signal_day": "2008-08-05",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2006-2010",
+   "status": "listed",
+   "symbol": "FTEK",
+   "signal_day": "2010-05-13",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "PMBC",
+   "signal_day": "2018-10-25",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "CASI",
+   "signal_day": "2018-03-23",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "TA",
+   "signal_day": "2020-03-05",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "CHK",
+   "signal_day": "2017-03-09",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "JXSB",
+   "signal_day": "2016-07-13",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "LJPC",
+   "signal_day": "2021-05-26",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "STL",
+   "signal_day": "2016-08-12",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "BKGM",
+   "signal_day": "2019-08-14",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2016-2019",
+   "status": "exited",
+   "symbol": "MCX",
+   "signal_day": "2016-02-17",
+   "tiingo_verdict": "covered",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CWBC",
+   "signal_day": "2021-06-04",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "REGI",
+   "signal_day": "2021-08-20",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "QUMU",
+   "signal_day": "2020-11-03",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "CUTR",
+   "signal_day": "2021-08-17",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "TRNF",
+   "signal_day": "2020-04-01",
+   "tiingo_verdict": "missing",
+   "verdict": "issuer_not_in_vendor",
+   "share_classes": 0
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "FPAY",
+   "signal_day": "2020-03-12",
+   "tiingo_verdict": "missing",
+   "verdict": "covered",
+   "share_classes": 1
+  },
+  {
+   "period": "2020-2022",
+   "status": "exited",
+   "symbol": "MSPR",
+   "signal_day": "2022-09-15",
+   "tiingo_verdict": "covered",
+   "verdict": "covered",
+   "share_classes": 2
+  }
+ ]
+}

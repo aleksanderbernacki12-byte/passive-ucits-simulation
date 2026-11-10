@@ -1,5 +1,7 @@
 # E12: kostnad, portfölj och dataköp
 
+> **2026-11-10: den frysta CIK-spärren föll.** Inget köp på den spärren. Se [utfallet](#cik-spärren-2026-11-10). Texten nedan står kvar som den skrevs.
+
 **Köp inget nu. Det avgörande steget är gratis: med ditt eget gratiskonto hos Nasdaq Data Link går Sharadars metadata att koppla via CIK, och då syns om de försvunna bolagen finns. Först om den frysta CIK-spärren klarar sig är ett köp på 39–69 dollar för en månad motiverat.** E12 är fortfarande DATA-BLOCKED, och förregistreringen är ett utkast. Inga kurser eller avkastningar är lästa.
 
 Märkning: **[V]** läst i källan i dag, **[S]** andrahand, **[M]** minne, **[A]** antagande.
@@ -149,7 +151,50 @@ Av de 18 som saknades hos Tiingo hittades AUSA, EDAC, HPOL, WTNY och LJPC med r�
 - **Emot:** närmaste studie finner ingen alfa efter dag 1. Våra kostnader är 4,8–8,4 % per år med Nordnet eller Avanza. **Ett ja är alltså osannolikt utifrån det vi läst,** men det är en bedömning och ingen sannolikhet.
 - **Viktigast att reda ut innan pengar läggs:** courtaget för amerikanska aktier hos din mäklare. Det kan ändra kostnadsspärren mer än data.
 
+## CIK-spärren, 2026-11-10
+**Föll på alla tre gränser.** Sharadars `TICKERS` hämtades med din nyckel, 74 554 rader och bara metadata. Inga kurser och inga avkastningar. Nyckeln skickades bara i ett anropshuvud och finns inte i någon fil i projektet.
+
+| Mått | Utfall | Gräns |
+|---|---:|---:|
+| Alla, 96 händelser | 84,4 % | 90 % |
+| Kvar på börsen, 48 | 91,7 % | |
+| Försvunna, 48 | **77,1 %** | 85 % |
+| Skillnad | **14,6 punkter** | högst 10 |
+
+Per period föll alla fyra. Sämst var 2006–2010 och 2016–2019, med 67 % för försvunna bolag. Bara 2020–2022 klarade gränsen för försvunna. CIK-kopplingen ger 14 bolag som Tiingo saknade, men missar 11 som Tiingo hade. Symbolprovet räknade alltså delvis fel bolag.
+
+### Varför de 15 missarna saknas
+Det här är en diagnos gjord **efter** utfallet.
+
+| Orsak | Bolag | Antal |
+|---|---|---:|
+| Samma bolag med ny CIK efter fusion eller flytt av säte | WRK, CASI. CUK är Carnival plc, som Sharadar knyter till Carnival Corp | 3 |
+| Fonder och BDC i fondtabellen `SFP`, som spärren inte läser | KYN, GMZ, MCX | 3 |
+| Kurser börjar för sent | FMBH, från 2014 | 1 |
+| Saknas helt, mest OTC och mycket små bolag | CVBT, PBCE.OB, JUVF två gånger, BORT, GTMM.OB, LCDX, TRNF | 8 |
+
+### Känslighet, inte utfall
+| Ändring i efterhand | Alla | Försvunna | Skillnad | Klarar |
+|---|---:|---:|---:|---|
+| Ingen, fryst | 84,4 % | 77,1 % | 14,6 | Nej |
+| Rätta identiteten | 87,5 % | 81,3 % | 12,5 | Nej |
+| Identitet plus fondtabellen | 90,6 % | 87,5 % | 6,2 | Ja |
+| Identitet, fonder struken ur provet | 90,3 % | 86,7 % | 7,1 | Ja |
+
+**Att ändringar i efterhand får spärren att klara sig är inte ett godkännande.** Det krävs två val, och båda gjordes efter att jag sett vilka bolag som saknades. Kärnan står kvar: åtta saknade bolag, nästan alla små OTC-bolag. Det är just där en insynseffekt bör vara störst.
+
+I hela mängden täcks användbara händelser från bolag som inte längre finns i SEC:s aktuella lista till 88–94 %, mot 92–96 % för de som finns kvar. Även den mätningen saknar rättad identitet.
+
+### Beslut
+**E12 förblir DATA-BLOCKED. Köp inget på den här spärren.** En ny spärr kan prövas utan kostnad, eftersom metadata redan ligger lokalt:
+- **Regler frysta före dragning:** identitet via namn och symbolhistorik när CIK byts, fonder och BDC uteslutna ur urvalet, och OTC-bolag behandlade på samma sätt i spärr och test.
+- **Nytt urval:** nytt frö, dragen ur användbara händelser. De 96 kända händelserna får inte återanvändas.
+- Den frysta CIK-spärren och symbolspärren ändras inte.
+
+Om den nya spärren klarar sig är frågan om köp öppen igen. Courtaget för amerikanska aktier hos din mäklare avgör fortfarande mer än valet av data.
+
 ## Spårbarhet
+- [CIK-spärrens utfall](../reports/e12_cik_gate.json), körning `edge-e12-cik-gate`. Rå metadata ligger utanför Git.
 - [Sharadars metadataprov](../reports/e12_sharadar_sample_probe.json), skript [e12_vendor_probe.py](../audit/e12_vendor_probe.py). Råsvaren ligger utanför Git.
 - [Fryst CIK-spärr](../config/edge_e12_vendor_gate.toml). Den frysta symbolspärren är oförändrad.
 - Källor: [Sharadar priser](https://sharadar.com/subscribe), [Sharadar tickers](https://sharadar.com/docs/tickers), [Sharadar actions](https://sharadar.com/docs/actions), [Sharadar prisdata](https://sharadar.com/prices), [EODHD avnoterade](https://eodhd.com/financial-apis/delisted-stock-companies-data), [EODHD priser](https://eodhd.com/pricing), [Zhao 2026](https://arxiv.org/abs/2602.06198), [Kang m.fl. via IBKR](https://www.interactivebrokers.com/campus/traders-insight/securities/stocks/what-corporate-insider-buying-can-tell-investors-evidence-from-academic-research/), [Alldredge och Blank](https://ideas.repec.org/a/bla/jfnres/v42y2019i2p331-360.html).

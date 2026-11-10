@@ -215,3 +215,12 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Ny spärr | CIK-baserad, fryst i egen fil före kontroll. Gamla symbolspärren oförändrad |
 | **Beslut** | **Inget köp nu.** Först gratis CIK-kontroll med användarens nyckel |
 
+
+## E12, fryst CIK-spärr, 2026-11-10
+| Beslut | Val och skäl |
+|---|---|
+| Data | Sharadar `TICKERS` med användarens nyckel, bara metadata. Nyckeln bara i anropshuvud, inte i någon fil |
+| Utfall | **Föll:** 84,4 % mot 90, försvunna 77,1 % mot 85, skillnad 14,6 punkter mot 10 |
+| Diagnos efter utfallet | 3 byten av CIK, 3 fonder i `SFP`, 1 kort historik, 8 saknas helt, mest OTC |
+| Känslighet | Rättad identitet räcker inte. Godkänt kräver även fonder, och båda val är gjorda i efterhand. Inget godkännande |
+| **Beslut** | **DATA-BLOCKED kvar. Inget köp.** Möjlig ny spärr med regler frysta före ett nytt urval |
