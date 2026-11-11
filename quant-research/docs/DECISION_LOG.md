@@ -235,3 +235,13 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Täckning | **Klarar spärren:** försvunna 96,1 % (nedre 92,7), skillnad 2,6 punkter (övre 6,1), OTC 2,1 %. Även den frysta regeln utan handbeslut klarar spärren |
 | Genomförbarhet | **Faller:** minsta upptäckbara alfa 8,3 % per år mot gränsen 5 %, vid 3 % månadsstandardavvikelse och tre test. Kostnad 4,8–8,4 % |
 | **Beslut** | **NO-GO enligt förregistreringen. E12 `low_priority`. Inget köp.** Ny styrkebedömning endast om spårningsfelet mäts utan insynsdata och förregistreras först |
+
+## E12, slutgranskning av kostnad och styrka, 2026-11-11
+| Beslut | Val och skäl |
+|---|---|
+| Frysning | Antaganden och regel för E12-G3 i `80a95d8`, före alla siffror. Inga avkastningar lästa. G2:s gränser oförändrade |
+| Kostnad | 32 eller 40 hela affärer per år, omsättning 4 gånger per år. IBKR 3,1–3,9 % centralt (1,9–5,6 %), Nordnet och Avanza 6,3 %. Officiellt 0,5–1,5 % mot 3,9 %. Spreadar, 2,3 %, är antagna och störst. IBKR-ISK finns sedan 2025. Om dollar kan hållas i kontot är inte verifierat |
+| Styrka | G2:s 3 % per månad var odefinierad. Strukturell modell med verkliga antal ger 3,8–6,4 % (centralt) och 2,9–7,9 % (hela rutnätet). Simuleringen bekräftar formeln, med 79–81 % styrka. Bara 2016–2022 ger 6,0–10,0 % |
+| Rättelse i koden | IBKR:s tak på 1 % binder före minimiavgiften. Fångat av test före körning |
+| E12-G3 | Spannet korsar 5 %, men den avgörande parametern kräver köpta aktiekurser. Studien är utformad men inte körd |
+| **Beslut** | **E12 REMAINS LOW-PRIORITY.** Nästa riktning: E17-D1 med gratis SEC-data |

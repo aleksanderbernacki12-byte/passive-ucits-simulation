@@ -45,6 +45,7 @@ from quant_research.research_edge_e12_g2 import (
     run_e12_g2_feasibility,
     run_e12_g2_first_gate_diagnostic,
 )
+from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
@@ -125,6 +126,8 @@ def main() -> None:
     commands.add_parser("edge-e12-g2-coverage", help="join E12-G2 to Sharadar metadata at security level, no prices")
     commands.add_parser("edge-e12-g2-diagnostic", help="the first gate's 96 events under the G2 identity rules, diagnosis only")
     commands.add_parser("edge-e12-g2-feasibility", help="E12-G2 counts and power from signal dates, no returns")
+    commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
+    commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
     commands.add_parser("edge-e12-power", help="write E12 power from real signal dates and assumed spreads")
     commands.add_parser("edge-e13-universe", help="validate E13 event records and write counts, without any request")
     commands.add_parser("edge-e13-sample", help="draw the frozen E13 coverage sample from SEC filings")
@@ -187,6 +190,10 @@ def main() -> None:
         print(run_e12_g2_classify(root, dict(os.environ))["venues"])
     elif arguments.command == "edge-e12-g2-feasibility":
         print(run_e12_g2_feasibility(root)["windows"])
+    elif arguments.command == "edge-e12-cost-review":
+        print(run_e12_cost_review(root)["records"])
+    elif arguments.command == "edge-e12-power-audit":
+        print(run_e12_power_audit(root)["g3_step_one"])
     elif arguments.command == "edge-e12-census":
         print(run_e12_census(root)["events"])
     elif arguments.command == "edge-e12-power":
