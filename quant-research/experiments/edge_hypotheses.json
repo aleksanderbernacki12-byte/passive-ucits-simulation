@@ -597,11 +597,38 @@
     {
       "capital_requirement": "50 000-100 000 SEK",
       "data_prerequisites": [
-        "Rotated Tiingo credential",
-        "Point-in-time universe with delisted companies"
+        "Hand verification of non-completed outcomes and a tightened definition (E17-D2), before any purchase",
+        "Prices after announcement and after termination (Sharadar SEP), only after D2",
+        "Spread substitute from daily high and low, checked against quotes on a sample",
+        "Confirmation that IBKR's Swedish ISK accepts tender instructions"
       ],
-      "experiments": [],
-      "status": "idea",
+      "experiments": [
+        {
+          "name": "edge_e17_d1",
+          "outcome": "not_ready_gate_2_failed",
+          "config": "config/edge_e17_d1.toml",
+          "freeze_commit": "98cff59",
+          "primary_deals": 982,
+          "completed": 924,
+          "broken": 21,
+          "topped": 21,
+          "superseded": 5,
+          "pending": 11,
+          "broken_share_of_resolved": 0.022,
+          "median_days_to_completion": 75,
+          "median_open_deals": 30,
+          "gates": {
+            "power": "pass 0.0175",
+            "completeness": "fail 0.017 vs 0.0094",
+            "data": "pass, fragile",
+            "timestamps": "pass at limit 3/30",
+            "capital": "pass",
+            "downside": "pass 0.0056"
+          },
+          "note": "2026-11-11. SEC filings only, no prices. Hand sample: 2/30 should be excluded, 1/30 outcome wrong. Outcome rule finds 18 of 21 hand-labelled breaks with no false breaks. Next: E17-D2 at no cost. docs/E17_NEXT_DECISION.md"
+        }
+      ],
+      "status": "evidence_gathering",
       "signal": "Not frozen",
       "entry_exit": "Not frozen",
       "validation": "Not frozen",
@@ -611,10 +638,10 @@
         "Verdad via Alpha Architect [S]"
       ],
       "mechanism": "Deal-break risk premium and limited arbitrage capital in small deals.",
-      "universe": "Cash DEFM14A deals. 221 DEFM14A rows in 2019, deal type not yet filtered",
+      "universe": "982 US cash acquisitions of exchange-listed targets worth 25 million to 1 billion dollars, announced 2007-2021, from SEC filings. config/edge_e17_d1.toml",
       "horizon": "To close",
       "falsification": "Not frozen",
-      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md"
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase."
     }
   ]
 }

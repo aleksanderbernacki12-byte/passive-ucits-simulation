@@ -46,6 +46,7 @@ from quant_research.research_edge_e12_g2 import (
     run_e12_g2_first_gate_diagnostic,
 )
 from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
+from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
 from quant_research.research_portfolio import load_robustness, run_portfolio_review
@@ -126,6 +127,12 @@ def main() -> None:
     commands.add_parser("edge-e12-g2-coverage", help="join E12-G2 to Sharadar metadata at security level, no prices")
     commands.add_parser("edge-e12-g2-diagnostic", help="the first gate's 96 events under the G2 identity rules, diagnosis only")
     commands.add_parser("edge-e12-g2-feasibility", help="E12-G2 counts and power from signal dates, no returns")
+    commands.add_parser("edge-e17-events", help="build E17-D1 deal events from SEC filings, no prices")
+    commands.add_parser("edge-e17-reclassify", help="recompute every E17 outcome from cached SEC records")
+    commands.add_parser("edge-e17-recall-audit", help="measure what E17 discovery misses among terminated merger agreements")
+    commands.add_parser("edge-e17-analysis", help="E17-D1 counts, time to completion and frozen gates, no prices")
+    commands.add_parser("edge-e17-data-gate", help="E17 gate 3 from cached Sharadar metadata, dates only")
+    commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
     commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
     commands.add_parser("edge-e12-power", help="write E12 power from real signal dates and assumed spreads")
@@ -190,6 +197,18 @@ def main() -> None:
         print(run_e12_g2_classify(root, dict(os.environ))["venues"])
     elif arguments.command == "edge-e12-g2-feasibility":
         print(run_e12_g2_feasibility(root)["windows"])
+    elif arguments.command == "edge-e17-events":
+        print(run_e17_events(root, dict(os.environ)))
+    elif arguments.command == "edge-e17-reclassify":
+        print(run_e17_reclassify(root, dict(os.environ)))
+    elif arguments.command == "edge-e17-recall-audit":
+        print(run_e17_recall_audit(root, dict(os.environ))["recall"])
+    elif arguments.command == "edge-e17-analysis":
+        print(run_e17_analysis(root)["gates"])
+    elif arguments.command == "edge-e17-data-gate":
+        print(run_e17_data_gate(root)["passed"])
+    elif arguments.command == "edge-e17-execution":
+        print(run_e17_execution(root)["portfolios"])
     elif arguments.command == "edge-e12-cost-review":
         print(run_e12_cost_review(root)["records"])
     elif arguments.command == "edge-e12-power-audit":

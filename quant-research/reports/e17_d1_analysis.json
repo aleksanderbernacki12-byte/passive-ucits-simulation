@@ -1,0 +1,430 @@
+{
+ "universe": {
+  "primary/eligible": 982,
+  "excluded/no_announcement_found": 2008,
+  "large/above_primary_maximum": 548,
+  "excluded/listing_unconfirmed": 188,
+  "excluded/fund": 192,
+  "excluded/size_unknown": 83,
+  "out_of_period/announcement_outside_period": 125,
+  "excluded/stock_or_mixed": 519,
+  "excluded/below_minimum": 146,
+  "excluded/unsolicited": 60,
+  "excluded/distressed": 25,
+  "excluded/contingent_value_right": 46
+ },
+ "episodes": 4922,
+ "primary": {
+  "deals": 982,
+  "outcomes": {
+   "completed": 924,
+   "broken": 21,
+   "pending": 11,
+   "superseded": 5,
+   "topped": 21
+  },
+  "break_share_of_resolved": {
+   "share": 0.021739130434782608,
+   "low": 0.014261951881905889,
+   "high": 0.0330051482301124
+  },
+  "cumulative_incidence": {
+   "completed": {
+    "90": 0.5906,
+    "180": 0.8605,
+    "365": 0.9236,
+    "730": 0.9349
+   },
+   "broken": {
+    "90": 0.002,
+    "180": 0.0081,
+    "365": 0.0204,
+    "730": 0.0214
+   },
+   "topped": {
+    "90": 0.0173,
+    "180": 0.0204,
+    "365": 0.0214,
+    "730": 0.0214
+   }
+  },
+  "completion_days": {
+   "0.1": 39.5,
+   "0.25": 48.7,
+   "0.5": 74.6,
+   "0.75": 112.4,
+   "0.9": 165.6
+  },
+  "completion_mean_days": 97.9,
+  "tender_share": 0.409
+ },
+ "large": {
+  "deals": 548,
+  "outcomes": {
+   "completed": 526,
+   "broken": 10,
+   "topped": 6,
+   "pending": 3,
+   "superseded": 3
+  },
+  "break_share_of_resolved": {
+   "share": 0.01845018450184502,
+   "low": 0.010051952831782198,
+   "high": 0.03362665282964046
+  },
+  "cumulative_incidence": {
+   "completed": {
+    "90": 0.427,
+    "180": 0.7682,
+    "365": 0.9325,
+    "730": 0.958
+   },
+   "broken": {
+    "90": 0.0018,
+    "180": 0.0036,
+    "365": 0.0128,
+    "730": 0.0185
+   },
+   "topped": {
+    "90": 0.0091,
+    "180": 0.0109,
+    "365": 0.0109,
+    "730": 0.0109
+   }
+  },
+  "completion_days": {
+   "0.1": 41.7,
+   "0.25": 63.2,
+   "0.5": 99.3,
+   "0.75": 155.2,
+   "0.9": 258.9
+  },
+  "completion_mean_days": 129.1,
+  "tender_share": 0.316
+ },
+ "primary_per_year": {
+  "2007": 128,
+  "2008": 81,
+  "2009": 52,
+  "2010": 101,
+  "2011": 80,
+  "2012": 77,
+  "2013": 74,
+  "2014": 43,
+  "2015": 57,
+  "2016": 60,
+  "2017": 65,
+  "2018": 48,
+  "2019": 43,
+  "2020": 31,
+  "2021": 42
+ },
+ "primary_outcomes_per_year": {
+  "2007": {
+   "completed": 120,
+   "broken": 4,
+   "pending": 1,
+   "superseded": 1,
+   "topped": 2
+  },
+  "2008": {
+   "completed": 73,
+   "pending": 2,
+   "broken": 4,
+   "topped": 2
+  },
+  "2009": {
+   "completed": 49,
+   "pending": 1,
+   "topped": 2
+  },
+  "2010": {
+   "completed": 93,
+   "topped": 4,
+   "pending": 2,
+   "broken": 1,
+   "superseded": 1
+  },
+  "2011": {
+   "completed": 76,
+   "topped": 1,
+   "pending": 2,
+   "broken": 1
+  },
+  "2012": {
+   "completed": 74,
+   "topped": 2,
+   "superseded": 1
+  },
+  "2013": {
+   "completed": 70,
+   "topped": 2,
+   "broken": 1,
+   "pending": 1
+  },
+  "2014": {
+   "completed": 42,
+   "superseded": 1
+  },
+  "2015": {
+   "completed": 55,
+   "topped": 2
+  },
+  "2016": {
+   "superseded": 1,
+   "completed": 57,
+   "topped": 1,
+   "broken": 1
+  },
+  "2017": {
+   "completed": 59,
+   "broken": 3,
+   "topped": 2,
+   "pending": 1
+  },
+  "2018": {
+   "completed": 46,
+   "pending": 1,
+   "broken": 1
+  },
+  "2019": {
+   "completed": 41,
+   "broken": 2
+  },
+  "2020": {
+   "completed": 28,
+   "topped": 1,
+   "broken": 2
+  },
+  "2021": {
+   "completed": 41,
+   "broken": 1
+  }
+ },
+ "broken_by_industry": {
+  "48": 1,
+  "13": 1,
+  "20": 1,
+  "78": 3,
+  "65": 1,
+  "58": 1,
+  "73": 3,
+  "34": 1,
+  "80": 1,
+  "53": 1,
+  "36": 2,
+  "38": 1,
+  "67": 2,
+  "56": 1,
+  "59": 1
+ },
+ "primary_by_industry_top": {
+  "73": 197,
+  "36": 96,
+  "38": 88,
+  "28": 78,
+  "35": 35,
+  "80": 33,
+  "48": 32,
+  "67": 32,
+  "63": 31,
+  "58": 27,
+  "60": 25,
+  "59": 23
+ },
+ "survival_any_resolution": {
+  "90": 0.39,
+  "180": 0.111,
+  "365": 0.0346,
+  "730": 0.0223
+ },
+ "open_primary": {
+  "median": 30.0,
+  "min": 14,
+  "max": 54,
+  "by_year_mean": {
+   "2007": 38.2,
+   "2008": 35.8,
+   "2009": 23.8,
+   "2010": 43.8,
+   "2011": 33.3,
+   "2012": 31.7,
+   "2013": 35.0,
+   "2014": 27.0,
+   "2015": 32.7,
+   "2016": 31.5,
+   "2017": 31.8,
+   "2018": 27.4,
+   "2019": 27.5,
+   "2020": 23.8,
+   "2021": 28.2
+  }
+ },
+ "monthly_break_hazard": 0.00353,
+ "breaks_per_year": {
+  "2007": 0,
+  "2008": 6,
+  "2009": 2,
+  "2010": 1,
+  "2011": 1,
+  "2012": 0,
+  "2013": 1,
+  "2014": 0,
+  "2015": 0,
+  "2016": 0,
+  "2017": 1,
+  "2018": 4,
+  "2019": 0,
+  "2020": 3,
+  "2021": 1
+ },
+ "delay_days_vs_expected": {
+  "count": 151,
+  "median": -56.0,
+  "share_late": 0.07947019867549669,
+  "share_over_90_days_late": 0.039735099337748346
+ },
+ "price_revisions_completed": {
+  "with_final_price": 257,
+  "counts": {
+   "unchanged": 249,
+   "raised": 6,
+   "lowered": 2
+  }
+ },
+ "financing_condition_share": 0.009,
+ "regulator_mentions": {
+  "fcc": 13,
+  "hsr": 458,
+  "foreign_antitrust": 54,
+  "bank": 33,
+  "insurance": 17,
+  "cfius": 21,
+  "energy": 4
+ },
+ "going_private_share": 0.033,
+ "dateline_lag_business_days": {
+  "count": 969,
+  "negative": 10,
+  "over_4": 62,
+  "median": 1.0
+ },
+ "hand_sample_ids": [
+  "1096958|2009-10-20",
+  "1546381|2018-08-28",
+  "1069353|2011-03-03",
+  "1051286|2008-08-08",
+  "1393744|2013-02-08",
+  "895812|2007-08-27",
+  "1084750|2011-03-01",
+  "1253955|2010-12-30",
+  "317771|2013-10-21",
+  "1364099|2019-11-14",
+  "109156|2014-04-04",
+  "1454389|2017-02-28",
+  "1049210|2013-09-20",
+  "1103234|2008-05-02",
+  "1224370|2013-11-05",
+  "1097136|2010-05-24",
+  "1042134|2010-03-15",
+  "915862|2015-01-13",
+  "929299|2007-09-07",
+  "1098659|2010-12-03",
+  "881905|2007-09-11",
+  "99359|2015-11-19",
+  "1292470|2010-10-07",
+  "916238|2007-03-15",
+  "847383|2012-10-15",
+  "783005|2010-05-26",
+  "1084876|2010-10-21",
+  "1412067|2018-01-31",
+  "351017|2013-03-15",
+  "1000227|2007-02-20"
+ ],
+ "gates": {
+  "G1_G7_power": {
+   "grid": [
+    {
+     "loss": 0.15,
+     "noise": 0.01,
+     "shared": 0.00505,
+     "mde": 0.0143
+    },
+    {
+     "loss": 0.15,
+     "noise": 0.02,
+     "shared": 0.00505,
+     "mde": 0.0164
+    },
+    {
+     "loss": 0.15,
+     "noise": 0.03,
+     "shared": 0.00505,
+     "mde": 0.0194
+    },
+    {
+     "loss": 0.25,
+     "noise": 0.01,
+     "shared": 0.00515,
+     "mde": 0.0155
+    },
+    {
+     "loss": 0.25,
+     "noise": 0.02,
+     "shared": 0.00515,
+     "mde": 0.0175
+    },
+    {
+     "loss": 0.25,
+     "noise": 0.03,
+     "shared": 0.00515,
+     "mde": 0.0203
+    },
+    {
+     "loss": 0.4,
+     "noise": 0.01,
+     "shared": 0.00537,
+     "mde": 0.0182
+    },
+    {
+     "loss": 0.4,
+     "noise": 0.02,
+     "shared": 0.00537,
+     "mde": 0.0199
+    },
+    {
+     "loss": 0.4,
+     "noise": 0.03,
+     "shared": 0.00537,
+     "mde": 0.0224
+    }
+   ],
+   "central_mde": 0.0175,
+   "limit": 0.03,
+   "passed": true,
+   "fragile_corners": []
+  },
+  "G2_completeness": {
+   "break_ci_half_width": 0.0094,
+   "unresolved_share_before_2021": 0.017,
+   "passed_unresolved": false
+  },
+  "G5_capital": {
+   "median_open": 30.0,
+   "positions": [
+    8,
+    10
+   ],
+   "passed_50k": true,
+   "passed_100k": true
+  },
+  "G6_downside": {
+   "broken": 21,
+   "deal_years": 471.5,
+   "annual_break_rate": 0.0445,
+   "half_width_at_L_0_25": 0.0056,
+   "limit": 0.03,
+   "passed": true
+  }
+ }
+}

@@ -1,0 +1,670 @@
+{
+ "source": "Sharadar TICKERS metadata, SEP rows, cached from E12. Dates only; no price read.",
+ "overall": {
+  "events": 982,
+  "covered": 893,
+  "share": 0.9093686354378818,
+  "low": 0.8897815814233938,
+  "high": 0.9257652569327881
+ },
+ "completed": {
+  "events": 924,
+  "covered": 852,
+  "share": 0.922077922077922,
+  "low": 0.9029942802630313,
+  "high": 0.937666453206992
+ },
+ "broken": {
+  "events": 21,
+  "covered": 19,
+  "share": 0.9047619047619048,
+  "low": 0.7108541613925933,
+  "high": 0.9734817912030528
+ },
+ "topped": {
+  "events": 21,
+  "covered": 20,
+  "share": 0.9523809523809523,
+  "low": 0.7733018341376452,
+  "high": 0.9915442305280766
+ },
+ "pending": {
+  "events": 16,
+  "covered": 2,
+  "share": 0.125,
+  "low": 0.034976749337057134,
+  "high": 0.3602333143674828
+ },
+ "gap_completed_minus_broken": 0.017316017316017285,
+ "routes": {
+  "cik_single_class": 710,
+  "cik_symbol": 200,
+  "nan": 72
+ },
+ "passed": true,
+ "missing": [
+  {
+   "event_id": "1024441|2007-09-18",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1058623|2007-09-10",
+   "cause": "broken",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1100389|2007-07-03",
+   "cause": "pending",
+   "route": "cik_symbol",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1282858|2007-08-07",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1364714|2007-10-24",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "6720|2007-04-26",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "813347|2007-06-29",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "830141|2007-07-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1054836|2008-03-12",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1125001|2008-05-14",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1143363|2008-09-19",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "727008|2008-01-14",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1077552|2009-10-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1105519|2009-05-13",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1378451|2009-01-30",
+   "cause": "pending",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1393726|2009-12-11",
+   "cause": "completed",
+   "route": "cik_single_class",
+   "verdict": "prices_start_after_signal",
+   "covered": false
+  },
+  {
+   "event_id": "319450|2009-12-29",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1041858|2010-03-29",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1066138|2010-02-16",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1098659|2010-12-03",
+   "cause": "completed",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1105360|2010-09-01",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1379895|2010-09-03",
+   "cause": "topped",
+   "route": "cik_single_class",
+   "verdict": "prices_start_after_signal",
+   "covered": false
+  },
+  {
+   "event_id": "735993|2010-11-24",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "850660|2010-10-18",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "856250|2010-03-15",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "prices_end_without_delisting",
+   "covered": false
+  },
+  {
+   "event_id": "865754|2010-03-10",
+   "cause": "pending",
+   "route": "cik_symbol",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "879437|2010-03-30",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "929351|2010-03-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1072341|2011-01-10",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1392363|2011-10-31",
+   "cause": "pending",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1469606|2011-11-23",
+   "cause": "pending",
+   "route": "cik_symbol",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1471038|2011-03-03",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "737561|2011-04-14",
+   "cause": "completed",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "883981|2011-12-16",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1029299|2012-08-31",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "107681|2012-01-17",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1104252|2012-04-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1332896|2012-01-25",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "277924|2012-07-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "77449|2012-03-07",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "831327|2012-05-01",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "904978|2012-07-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "800457|2013-04-03",
+   "cause": "pending",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "929994|2013-03-11",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "97196|2013-09-18",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1401688|2014-07-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "354655|2014-09-24",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "95052|2014-09-08",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1071255|2015-04-10",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1513971|2015-02-13",
+   "cause": "completed",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1585583|2015-04-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "949156|2015-03-13",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "96831|2015-08-06",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "99359|2015-11-19",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1001258|2016-04-01",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1001606|2016-01-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1070698|2016-09-12",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1082526|2016-06-13",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1499268|2016-10-14",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "817979|2016-09-30",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1180079|2017-11-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1422142|2017-03-17",
+   "cause": "pending",
+   "route": "cik_single_class",
+   "verdict": "prices_start_after_signal",
+   "covered": false
+  },
+  {
+   "event_id": "1454389|2017-02-28",
+   "cause": "completed",
+   "route": "cik_symbol",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "1462633|2017-05-01",
+   "cause": "completed",
+   "route": "cik_single_class",
+   "verdict": "covered",
+   "covered": false
+  },
+  {
+   "event_id": "817135|2017-05-22",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1060009|2018-02-05",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1495479|2018-04-05",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1558235|2018-11-14",
+   "cause": "pending",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1665658|2018-04-02",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "920424|2018-11-30",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1326428|2019-10-25",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1370702|2019-05-03",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1421182|2019-12-11",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "357097|2019-10-11",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1309442|2020-02-20",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1746037|2020-06-10",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1104855|2021-08-10",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_identity",
+   "covered": false
+  },
+  {
+   "event_id": "1760689|2021-02-16",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1799850|2021-06-04",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1816816|2021-07-07",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "1820302|2021-09-17",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1824403|2021-05-14",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "919956|2021-10-06",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "9346|2021-03-15",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1421182|2022-01-21",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1585583|2022-01-04",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1828817|2022-02-14",
+   "cause": "broken",
+   "route": NaN,
+   "verdict": "unresolved_class",
+   "covered": false
+  },
+  {
+   "event_id": "1836190|2022-03-15",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  },
+  {
+   "event_id": "353569|2022-04-11",
+   "cause": "completed",
+   "route": NaN,
+   "verdict": "not_in_vendor",
+   "covered": false
+  }
+ ]
+}

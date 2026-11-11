@@ -245,3 +245,14 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Rättelse i koden | IBKR:s tak på 1 % binder före minimiavgiften. Fångat av test före körning |
 | E12-G3 | Spannet korsar 5 %, men den avgörande parametern kräver köpta aktiekurser. Studien är utformad men inte körd |
 | **Beslut** | **E12 REMAINS LOW-PRIORITY.** Nästa riktning: E17-D1 med gratis SEC-data |
+
+## E17-D1, små kontantuppköp i USA, 2026-11-11
+| Beslut | Val och skäl |
+|---|---|
+| Frysning | Period, universum, utfallsregler och sex spärrformler i `98cff59`, innan något utfall lästes |
+| Data | SEC:s kvartalsindex 2007–2022, 4 922 episoder, 34 327 handlingar. Inga kurser. Två korta metadataanrop mot Sharadar `ACTIONS`, som bara gav ett urval |
+| Avvikelser | Utfall läses högst tre år efter upptäckt, för byggtiden. Utfallsregeln skrevs om tre gånger efter att den lästs mot 51 handbedömda fall. Fyra handbeslut rättades när regeln och jag var oense. Alla redovisade |
+| Utfall | 982 affärer, 924 fullbordade, 21 brutna, 21 överbjudna, 5 ersatta och 11 oavgjorda. Median 75 dagar. Brott samlade 2008, 2018 och 2020 |
+| Spärrar | Styrka, kapital, nedsida och data klarade. Tidsstämplar klarade på gränsen. **Spärr 2 föll:** 1,7 % oavgjorda mot 0,94 % |
+| Handprov | 2 av 30 felaktigt med, 1 av 30 fel utfall, 30 av 30 priser rätt, 0 läckor |
+| **Beslut** | **Inte redo för lönsamhetstest. E17 `evidence_gathering`.** Nästa insats E17-D2: handgranskning och skärpt definition, låst före körning, utan kostnad. Gränserna sänks inte |

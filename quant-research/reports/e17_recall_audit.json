@@ -1,0 +1,24 @@
+{
+ "years": [
+  2008,
+  2014,
+  2016
+ ],
+ "hits": 118,
+ "cash_deal_terminations": 7,
+ "found_in_discovery": 6,
+ "recall": 0.8571428571428571,
+ "failed_pages": [],
+ "item_102_hits": 118,
+ "missed": [
+  {
+   "year": 2016,
+   "accession": "0001571049-16-010841",
+   "cik": "872448",
+   "name": "ATMEL CORP  (CIK 0000872448)",
+   "filed": "2016-01-20",
+   "cash_deal_termination": true,
+   "found": false
+  }
+ ]
+}

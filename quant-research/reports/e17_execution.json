@@ -1,0 +1,50 @@
+{
+ "mean_holding_days": 100.0,
+ "broken_share": 0.0217,
+ "portfolios": {
+  "50000": {
+   "positions": 8,
+   "position_sek": 6250.0,
+   "months_with_fewer_open_deals_than_positions": 0.0,
+   "capital_utilisation": 1.0,
+   "deals_entered_per_year": 29.2,
+   "single_break_loss_share_of_equity_at_L_0_25": 0.0312,
+   "costs": {
+    "low": {
+     "per_deal": 0.00377,
+     "per_year_share_of_equity": 0.01378
+    },
+    "central": {
+     "per_deal": 0.00582,
+     "per_year_share_of_equity": 0.02124
+    },
+    "high": {
+     "per_deal": 0.01093,
+     "per_year_share_of_equity": 0.03989
+    }
+   }
+  },
+  "100000": {
+   "positions": 10,
+   "position_sek": 10000.0,
+   "months_with_fewer_open_deals_than_positions": 0.0,
+   "capital_utilisation": 1.0,
+   "deals_entered_per_year": 36.5,
+   "single_break_loss_share_of_equity_at_L_0_25": 0.025,
+   "costs": {
+    "low": {
+     "per_deal": 0.00316,
+     "per_year_share_of_equity": 0.01154
+    },
+    "central": {
+     "per_deal": 0.0052,
+     "per_year_share_of_equity": 0.019
+    },
+    "high": {
+     "per_deal": 0.01031,
+     "per_year_share_of_equity": 0.03765
+    }
+   }
+  }
+ }
+}

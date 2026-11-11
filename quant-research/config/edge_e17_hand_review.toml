@@ -1,0 +1,22 @@
+# E17-D1 hand review of the seeded sample (seed e17-d1-hand-20261111, 30 primary deals), 2026-11-11.
+# Read from the cached announcement and outcome documents. Lag is NYSE sessions from the first public release to the decision time.
+
+[summary]
+sample = 30
+price_correct = 30
+decision_before_release = 0
+lag_over_four_sessions = 3
+eligibility_wrong = 2
+eligibility_doubtful = 1
+outcome_wrong = 1
+outcome_date_wrong = 1
+
+[findings]
+"1096958|2009-10-20" = "OpenTV: Kudelski tender for shares it did not own, offer dated 2009-10-05; decision 11 sessions late; controlling-holder bid with no agreement at first, doubtful under the definition"
+"1069353|2011-03-03" = "Conexant: SMSC price 'half in stock and half in cash'; should be excluded as mixed; outcome topped by Golden Gate is right"
+"895812|2007-08-27" = "Gateway: completion dated to an Item 2.01 asset sale on 2007-10-05, about ten days before the Acer merger closed"
+"109156|2014-04-04" = "Zale: Signet deal announced 2014-02-19; decision from a 2014-02-27 earnings release, 6 sessions late"
+"915862|2015-01-13" = "The Pantry: Couche-Tard deal announced December 2014; decision from the January 2015 preliminary proxy, about 15 sessions late"
+"847383|2012-10-15" = "New Frontier Media: 2.02 dollars 'plus a contingent cash payment right'; should be excluded like a CVR"
+"783005|2010-05-26" = "Emmis: JS Acquisition tender terminated 2010-09-29, so broken; classified completed from a 2011 Item 2.01 radio asset sale"
+"others" = "23 deals: price, cash-only terms, listing, decision within four sessions and outcome all agree with the documents"
