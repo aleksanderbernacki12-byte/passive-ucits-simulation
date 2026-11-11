@@ -1,0 +1,63 @@
+# E12 final economic and power review. Frozen 2026-11-11 before any power figure in this review is computed.
+# Signal dates and insider prices only. No E12 return is read. E12-G2 thresholds are not changed.
+
+[portfolio]
+equity_sek = [50000, 100000]
+slots = [8, 10]                 # 6 250 and 10 000 SEK per position
+hold_calendar_days = 91         # the 63-session hold used throughout E12
+usd_sek = [9.0, 10.0, 11.0]     # assumption; no live rate is used
+signals = "usable non-routine E12 events 2006-01-01 to 2022-09-15, first come, as in E12"
+
+[official]
+# [V] or [S] as written in docs/E12_EXECUTION_COST_REVIEW.md
+ibkr_fixed_per_share = 0.005
+ibkr_fixed_minimum = 1.0
+ibkr_fixed_maximum_share_of_value = 0.01
+ibkr_tiered_per_share = 0.0035
+ibkr_tiered_minimum = 0.35
+ibkr_tiered_pass_through_per_share = 0.0032   # [A] exchange plus clearing on a marketable order
+ibkr_fx_rate = 0.00002
+ibkr_fx_minimum_usd = 2.0
+ibkr_auto_fx_markup = 0.0003
+sec_fee_per_dollar_sold = 0.0000206
+finra_taf_per_share_sold = 0.000195
+finra_taf_cap = 9.79
+nordnet_rate = 0.0025
+nordnet_minimum_sek = 9.0
+avanza_rate = 0.0025
+avanza_minimum_usd = 1.0
+retail_fx_per_leg = 0.0025
+
+[execution]
+# Assumed half-spreads by float group from the E12-G2 sample, then slippage. Partial fills are an extra cost in the smallest group.
+half_spread = { "700m_or_more" = 0.0005, "75m_to_700m" = 0.002, "under_75m" = 0.006, "unknown" = 0.003 }
+group_weights = { "700m_or_more" = 175, "75m_to_700m" = 147, "under_75m" = 79, "unknown" = 50 }
+slippage = 0.0005
+partial_fill_extra_smallest = 0.001
+low_multiplier = 0.5
+high_multiplier = 2.0
+
+[power]
+first_month = "2006-01"
+months_alpha = "equal-weighted calendar portfolio of every eligible signal held 91 days, minus its benchmark"
+idiosyncratic_monthly_sd = [0.10, 0.13, 0.16]
+residual_pair_correlation = [0.005, 0.01, 0.02]
+residual_autocorrelation = [0.0, 0.1]
+eligible_share = 0.94
+simulations = 2000
+seed = 20261111
+newey_west_lags = 3
+frozen_tests = 3
+power = 0.80
+
+[g3_rule]
+# Decided before the grid is computed.
+frozen_limit = 0.05
+stop_if = "the smallest MDE over the central grid (idiosyncratic 0.13, every correlation and autocorrelation) is above 0.05"
+unnecessary_if = "the largest MDE over the full grid is at or below 0.05"
+justified_only_if = [
+  "the central range crosses 0.05",
+  "the parameter that moves it across can be estimated from free data without E12 membership",
+  "a pass would leave a profitability test needing at most about 100 dollars of data and 100 hours",
+  "E12 still beats the best alternative on cost and decisiveness in docs/NEXT_RESEARCH_PRIORITY.md",
+]
