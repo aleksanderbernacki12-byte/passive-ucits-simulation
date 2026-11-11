@@ -1,0 +1,69 @@
+# E17-D1, frozen 2026-11-11 before any deal outcome is read. SEC filings only. No price, no return.
+
+[period]
+first_announcement = "2007-01-01"   # includes the 2008-2009 stress, when deal failures are expected to cluster
+last_announcement = "2021-12-31"
+outcome_censor = "2022-12-31"       # nothing dated 2023 or later is read; the final test period stays untouched
+index_quarters = "2007Q1 to 2022Q4"
+
+[discovery]
+# Forms filed by the target. A deal that never reaches one of them is missed; the recall audit measures that.
+target_forms = ["PREM14A", "DEFM14A", "PREM14C", "DEFM14C", "SC 14D9", "SC14D9C"]
+announcement_lookback_days = 180
+announcement_forms = ["8-K", "DEFA14A", "SC14D9C", "425"]
+announcement_items = ["1.01", "7.01", "8.01"]
+
+[eligibility]
+# Every test reads only documents accepted at or before the decision time, plus periodic reports filed before it.
+definitive_agreement = "text names a merger agreement, or a tender offer made under one; proposals and letters of intent are out"
+cash_only = "a single cash amount per share; any stock, exchange ratio, election or contingent value right is out"
+listing = "an NYSE, NYSE American or Nasdaq symbol tag or listing sentence in the announcement or the last periodic report"
+size_measure = "cash price times shares outstanding on the cover of the last 10-K or 10-Q before the decision time"
+primary_minimum_usd = 25_000_000
+primary_maximum_usd = 1_000_000_000   # deals above stay as a comparison stratum, never in the primary gates
+exclude_distressed = "Chapter 11, section 363 or bankruptcy court sale in the announcement"
+exclude_unsolicited = "a tender offer or proposal without a signed agreement"
+exclude_funds = "registered investment companies"
+financing = "recorded, not excluded"
+going_private = "recorded, not excluded"
+
+[timing]
+decision = "acceptance time of the first qualifying SEC filing; entry at the next NYSE open after it"
+timezone = "America/New_York"
+
+[outcomes]
+# Researcher view only. The decision view never holds these.
+completed = "target 8-K item 2.01, 3.01 or 5.01, or Form 25, 25-NSE, 15-12B, 15-12G after the decision time, with no earlier termination"
+terminated = "target 8-K item 1.02, or a tender amendment reporting termination or withdrawal, before any completion"
+topped = "termination followed within 30 days by a new agreement with another buyer, or termination text naming a superior proposal"
+broken = "terminated and not topped"
+pending = "neither by the censor date; censored in every duration estimate"
+final_consideration = "cash per share in the completion 8-K"
+
+[recall_audit]
+# EDGAR full-text search for merger-agreement terminations, used only to measure what discovery misses.
+query = "\"termination of the merger agreement\""
+forms = ["8-K"]
+years_sampled = 3
+seed = "e17-d1-20261111"
+
+[gates]
+# Formulas fixed here. Measured inputs come from D1; assumed inputs are marked and swept.
+worthwhile_net_per_year = 0.03   # project precedent, config/edge_e13_priority.toml
+t_limit = 2.0                     # project precedent, edge/e12_power.py
+power_z = 0.8416
+G1_G7_power = "MDE = (t + z) * sd_m / sqrt(months) * 12 <= worthwhile, sd_m^2 = shared^2 + deal^2 * mean(1/N_t), N_t measured open primary deals"
+deal_sd = "deal^2 = h(1-h) * L^2 + noise^2, h measured monthly break hazard"
+loss_given_break_assumed = [0.15, 0.25, 0.40]   # [A], never treated as measured
+noise_assumed = [0.01, 0.02, 0.03]              # [A] monthly price noise of a pending deal
+shared = "L * sqrt(max(0, var(b_t/N_t) - mean(h(1-h)/N_t))) plus market noise [A] 0.005, from measured monthly break counts"
+pass_rule = "central assumptions (L 0.25, noise 0.02) pass; any failing pessimistic corner is reported as fragility"
+G2_completeness = "unresolved share <= half-width of the 95 % Wilson interval of the break rate, and missed-failure bias from the recall audit <= the same half-width"
+G3_data = "security-level Sharadar metadata covers price dates from decision day to outcome plus 21 days: overall >= 0.90 and broken-deal coverage >= 0.90 with gap <= 0.05 (E12-G2 precedent)"
+G4_timestamps = "hand sample of 30: no decision time before the press release (zero tolerance), and at most 10 % later than four business days after it (8-K deadline)"
+G5_capital = "median open primary deals per month >= positions (8 at 50 000 SEK, 10 at 100 000 SEK)"
+G6_downside = "95 % half-width of annual expected break loss p*L, with measured p and n broken and assumed L sd 0.15, <= worthwhile"
+
+[validation]
+hand_sample = 30
+hand_seed = "e17-d1-hand-20261111"
