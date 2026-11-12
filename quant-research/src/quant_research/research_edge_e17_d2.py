@@ -329,7 +329,7 @@ def build_universe_b(primary: Sequence[Mapping[str, Any]], exclusions: Mapping[s
         rows.append(
             {
                 "event_id": event_id, "target_name": event.get("target_name"), "d1_outcome": event.get("outcome"), "in_b": rule is None and hand is None,
-                "rule_exclusion": rule, "hand_exclusion": hand, "category": category, "substatus": case.get("substatus", ""),
+                "rule_exclusion": rule, "hand_exclusion": hand, "category": category, "as_if_category": str(case.get("as_if_category") or d1_category(event)), "substatus": case.get("substatus", ""),
                 "outcome_time": str(case.get("outcome_time") or event.get("outcome_time") or ""), "adjudicated": bool(case),
                 "confidence": case.get("confidence", ""), "decision_time": str(decision), "entry_open": str(next_open(decision)),
                 "decision_moved": bool(earlier), "price": event.get("price"), "tender": event.get("tender"), "target_cik": event.get("target_cik"), "symbol": event.get("symbol"),
@@ -387,7 +387,8 @@ def run_e17_d2_universe(root: Path) -> dict[str, Any]:
     timing = {row["event_id"]: row for row in _read(root, "timing.jsonl")}
     rows = build_universe_b(primary, exclusions, cases, timing)
     b_rows = [row for row in rows if row["in_b"]]
-    with_hand_back = [row for row in rows if row["rule_exclusion"] is None]
+    # K5 reference: hand-only removals put back with the outcome their offer had, or the D1 label where no offer existed
+    with_hand_back = [row if row["in_b"] else row | {"category": row["as_if_category"]} for row in rows if row["rule_exclusion"] is None]
     k1, k5_reference = completeness(b_rows), completeness(with_hand_back)
     months = pd.period_range("2007-01", "2021-12", freq="M")
     starts = [_ny(row["decision_time"]).tz_localize(None) for row in b_rows]

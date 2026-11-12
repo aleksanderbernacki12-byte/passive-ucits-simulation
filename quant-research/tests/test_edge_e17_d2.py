@@ -224,3 +224,10 @@ def test_universe_b_decision_fields_do_not_depend_on_any_outcome() -> None:
     changed = [event | {"outcome": "broken", "outcome_time": "2015-02-01 10:00:00-05:00", "final_price": 1.0} for event in base]
     keys = ("event_id", "decision_time", "entry_open", "price", "tender", "in_b", "rule_exclusion")
     assert [[row[key] for key in keys] for row in build_universe_b(base, {}, {}, {})] == [[row[key] for key in keys] for row in build_universe_b(changed, {}, {}, {})]
+
+
+def test_hand_removed_deals_return_with_their_offer_outcome_for_the_selection_check() -> None:
+    cases: dict[str, dict[str, Any]] = {"0|2015-01-01": {"eligible": False, "eligibility_reason": "not_listed", "category": "unknown", "as_if_category": "terminated"}}
+    rows = build_universe_b(events()[:3], {}, cases, {})
+    assert not rows[0]["in_b"] and rows[0]["as_if_category"] == "terminated"
+    assert rows[1]["as_if_category"] == "completed_as_agreed"
