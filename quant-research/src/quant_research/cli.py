@@ -46,6 +46,7 @@ from quant_research.research_edge_e12_g2 import (
     run_e12_g2_first_gate_diagnostic,
 )
 from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
+from quant_research.research_edge_e17_d2 import run_e17_d2_bundles, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
@@ -132,6 +133,12 @@ def main() -> None:
     commands.add_parser("edge-e17-recall-audit", help="measure what E17 discovery misses among terminated merger agreements")
     commands.add_parser("edge-e17-analysis", help="E17-D1 counts, time to completion and frozen gates, no prices")
     commands.add_parser("edge-e17-data-gate", help="E17 gate 3 from cached Sharadar metadata, dates only")
+    commands.add_parser("edge-e17-d2-rules", help="E17-D2 frozen eligibility rules on all D1 primary deals, cached text only")
+    commands.add_parser("edge-e17-d2-screen", help="E17-D2 mechanical screen of D1 completions")
+    commands.add_parser("edge-e17-d2-timing", help="E17-D2 first-announcement rule, fetches earlier target filings from SEC")
+    bundles = commands.add_parser("edge-e17-d2-bundles", help="E17-D2 blind-review bundles without labels")
+    bundles.add_argument("out")
+    commands.add_parser("edge-e17-d2-universe", help="E17-D2 corrected universe B, change log and criteria, no prices")
     commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
     commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
@@ -207,6 +214,16 @@ def main() -> None:
         print(run_e17_analysis(root)["gates"])
     elif arguments.command == "edge-e17-data-gate":
         print(run_e17_data_gate(root)["passed"])
+    elif arguments.command == "edge-e17-d2-rules":
+        print(run_e17_d2_rules(root))
+    elif arguments.command == "edge-e17-d2-screen":
+        print(run_e17_d2_screen(root))
+    elif arguments.command == "edge-e17-d2-timing":
+        print(run_e17_d2_timing(root, dict(os.environ)))
+    elif arguments.command == "edge-e17-d2-bundles":
+        print(run_e17_d2_bundles(root, dict(os.environ), Path(arguments.out)))
+    elif arguments.command == "edge-e17-d2-universe":
+        print(run_e17_d2_universe(root)["K1_completeness"])
     elif arguments.command == "edge-e17-execution":
         print(run_e17_execution(root)["portfolios"])
     elif arguments.command == "edge-e12-cost-review":
