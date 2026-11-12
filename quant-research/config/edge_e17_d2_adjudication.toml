@@ -1,0 +1,1735 @@
+# E17-D2 hand adjudication, 2026-11-12. Scope frozen in docs/E17_D2_PREREGISTRATION.md: all 58 D1 deals not called completed,
+# and all 108 D1 completions flagged by the mechanical screen. Each entry names the SEC filing(s) with New York acceptance time
+# and quotes the passage relied on. eligible = false removes the deal from universe B and gives the reason.
+# Read by one reviewer who knows many of these deals from general knowledge, so the calls are not blind to outcomes.
+
+[cases."216324|2007-07-25"]
+name = "IMAGE ENTERTAINMENT INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-02-06"
+note = "BTP Acquisition deal; company terminated the amended merger agreement"
+filings = ["0001362310-08-000506 accepted 2008-02-06 17:29", "0001362310-08-000399 accepted 2008-01-31 17:11"]
+passage = " On February 5, 2008, the Company terminated the Amended Merger Agreement."
+confidence = "high"
+
+[cases."1268984|2007-07-24"]
+name = "REDDY ICE HOLDINGS INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-02-01"
+note = "GSO deal ended by settlement agreement"
+filings = ["0001104659-08-006289 accepted 2008-02-01 06:01"]
+passage = " 1 to the Agreement and Plan of Merger, dated as of August 30, 2007 (as amended, the \u201cMerger Agreement\u201d) have terminated the Merger Agreement."
+confidence = "high"
+
+[cases."1058623|2007-09-10"]
+name = "CUMULUS MEDIA INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-05-12"
+note = "Merrill Lynch Global Private Equity and Dickey family deal terminated"
+filings = ["0000950144-08-003957 accepted 2008-05-12 08:52"]
+passage = " As a result of the termination of the merger agreement, and in accordance with its terms, the investor group has agreed to promptly pay the Company a termination fee of $15 million, and the terms of the previously announced amendment to the Company\u2019s existing credit agreement will not take effect."
+confidence = "high"
+
+[cases."1132645|2007-12-31"]
+name = "TRANSMERIDIAN EXPLORATION INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-04-02"
+note = "Trans Meridian International tender and merger terminated"
+filings = ["0001193125-08-073114 accepted 2008-04-02 12:16"]
+passage = " Termination of a Material Definitive Agreement On March 31, 2008, Transmeridian Exploration Incorporated (the \u201c Company \u201d) terminated the Agreement and Plan of Merger, by and among Trans Meridian International, Inc."
+confidence = "high"
+
+[cases."909793|2008-01-14"]
+name = "NETMANAGE INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-03-03"
+note = "Rocket Software failed to obtain financing; Micro Focus agreed about two months later, outside 30 days"
+filings = ["0001193125-08-044450 accepted 2008-03-03 08:03"]
+passage = " No termination fees or penalties are payable by Rocket or NetManage as a result of the termination of the Merger Agreement."
+confidence = "high"
+
+[cases."107454|2008-07-22"]
+name = "WILSHIRE ENTERPRISES INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2008-12-04"
+note = "NWJ deal ended by termination agreement"
+filings = ["0001144204-08-067812 accepted 2008-12-04 09:07"]
+passage = " (the \u201cMerger Sub\u201d and, together with Parent and Company, the \u201cParties\u201d) terminating the Agreement and Plan of Merger, dated as of June 13, 2008, among the Parties (the \u201cMerger Agreement\u201d)."
+confidence = "high"
+
+[cases."908652|2008-07-17"]
+name = "LANDRYS RESTAURANTS INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2009-01-12"
+note = "Fertitta 2008 deal terminated"
+filings = ["0001299933-09-000150 accepted 2009-01-12 10:22", "0001299933-09-000104 accepted 2009-01-08 10:34"]
+passage = " The agreement evidencing the termination of the Merger Agreement is filed as an exhibit hereto and is incorporated herein by reference."
+confidence = "high"
+
+[cases."216324|2008-12-24"]
+name = "IMAGE ENTERTAINMENT INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2009-04-23"
+note = "Nyx Acquisitions deal terminated"
+filings = ["0001362310-09-005500 accepted 2009-04-17 16:15", "0001362310-09-005739 accepted 2009-04-23 16:15"]
+passage = " Under the Amendment, the Company may now terminate the Merger Agreement if (i) Nyx has not released $1."
+confidence = "high"
+
+[cases."3952|2010-02-23"]
+name = "ALLIED DEFENSE GROUP INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2010-06-24"
+note = "Chemring merger abandoned; converted to an asset sale and liquidation"
+filings = ["0000950123-10-060752 accepted 2010-06-24 17:25"]
+passage = " Simultaneously with the execution of the Purchase Agreement, the Company and Chemring have terminated the Merger Agreement."
+confidence = "high"
+
+[cases."943324|2011-07-21"]
+name = "Conmed Healthcare Management, Inc."
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2011-11-16"
+note = "Ayelet deal terminated"
+filings = ["0001144204-11-065262 accepted 2011-11-16 07:31", "0001144204-11-064797 accepted 2011-11-15 07:02"]
+passage = " As a result of the termination of the Merger Agreement, and in accordance with its terms, Ayelet has agreed to promptly pay the Company a termination fee of approximately $2."
+confidence = "high"
+
+[cases."30302|2013-08-15"]
+name = "ALCO STORES INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2013-10-30"
+note = "stockholders voted the Argonne merger down"
+filings = ["0001104659-13-079296 accepted 2013-10-30 17:00", "0001104659-13-077561 accepted 2013-10-24 13:35"]
+passage = " As a result of the failure to receive such stockholder approval, on October 30, 2013, the Company delivered to Parent and Merger Sub a written notice (the \u201cTermination Notice\u201d) terminating the Merger Agreement in accordance with Section 7."
+confidence = "high"
+
+[cases."855658|2016-11-30"]
+name = "LATTICE SEMICONDUCTOR CORP"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2017-09-13"
+note = "Canyon Bridge deal blocked on national-security grounds"
+filings = ["0001193125-17-284134 accepted 2017-09-13 20:01"]
+passage = " As a result of the issuance of the Order, clearance by CFIUS has not been obtained, the Merger cannot be consummated, and the Company has terminated the Merger Agreement in accordance with its terms."
+confidence = "high"
+
+[cases."1273931|2017-03-02"]
+name = "MONEYGRAM INTERNATIONAL INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2018-01-02"
+note = "Ant Financial deal ended after CFIUS; price had been raised to 18.00 in April 2017"
+filings = ["0001193125-18-000668 accepted 2018-01-02 16:42"]
+passage = " After further discussion between the parties, they determined to cease efforts to seek CFIUS approval and entered into a Termination Agreement, dated January 2, 2018 (the \u201cTermination Agreement\u201d), pursuant to which they mutually terminated the Merger Agreement, with Alipay paying the Company a termination fee of $30 million."
+confidence = "high"
+
+[cases."357020|2017-08-07"]
+name = "Xcerra Corp"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2018-02-22"
+note = "Unic Capital deal terminated after CFIUS"
+filings = ["0001193125-18-054209 accepted 2018-02-22 16:52"]
+passage = " received from CFIUS that approval of the Merger is highly unlikely and further discussions between the Company and Parent, the parties determined to cease efforts to seek CFIUS clearance and entered into a Termination Agreement, dated February 22, 2018 (the \u201cTermination Agreement\u201d), pursuant to which they mutually terminated the Merger Agreement and agreed to release each other and certain related parties from certa"
+confidence = "high"
+
+[cases."92679|2017-08-04"]
+name = "SPARTON CORP"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2018-03-05"
+note = "Ultra Electronics deal terminated"
+filings = ["0001193125-18-069593 accepted 2018-03-05 07:33"]
+passage = " On March 4, 2018, Sparton Corporation, an Ohio corporation (\u201cSparton\u201d), entered into a Merger Termination Agreement (the \u201cAgreement\u201d) with Ultra Electronics Holdings plc, a company organized under the Laws of England and Wales (\u201cUltra\u201d), and Ultra Electronics Aneira Inc."
+confidence = "high"
+
+[cases."933036|2018-07-16"]
+name = "UPBOUND GROUP, INC."
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2018-12-20"
+note = "Vintage Capital deal terminated by the company"
+filings = ["0001193125-18-354508 accepted 2018-12-20 15:53", "0000933036-18-000033 accepted 2018-12-18 16:26"]
+passage = " (\u201cRent-A-Center\u201d or the \u201cCompany\u201d) terminated the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated June 17, 2018, by and among the Company and certain affiliates of Vintage Capital Management, LLC (collectively, \u201cVintage Capital\u201d)."
+confidence = "high"
+
+[cases."1173204|2019-04-03"]
+name = "Cineverse Corp."
+d1_outcome = "broken"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer; the 1.50 is a share-price floor in its own earnout"
+filings = ["0001144204-19-015115 accepted 2019-03-20 16:05"]
+passage = "ing the first three years following the closing of the Acquisition (the \u201cEarnout\u201d). Up to half of the Earnout may be paid in shares of Common Stock (valued at a floor of $1.50 per share), provided that if any year the Earnout target is exceeded by 30%, the Earnout for that year must all be paid in cash. The Agreement contains certain conditions to closing, including that (x) the Company com"
+confidence = "high"
+
+[cases."929545|2019-08-09"]
+name = "CONDOR HOSPITALITY TRUST, INC."
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2020-09-18"
+note = "NexPoint deal terminated"
+filings = ["0000929545-20-000037 accepted 2020-09-18 18:19"]
+passage = " As previously announced, the closing of the acquisition did not occur on March 23, 2020, and had not occurred as of the time of the termination of the Merger Agreement by the Company."
+confidence = "high"
+
+[cases."884940|2020-03-02"]
+name = "STEIN MART INC"
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2020-04-16"
+note = "Kingswood deal terminated"
+filings = ["0000884940-20-000014 accepted 2020-04-16 16:18"]
+passage = " On April 16, 2020, the Company, Parent, Merger Sub and Stein Family Holdco LLC, an entity controlled by Jay Stein, entered into a mutual agreement to terminate the Merger Agreement (such agreement, the \u201cTermination Agreement\u201d)."
+confidence = "high"
+
+[cases."1132105|2021-02-02"]
+name = "SPORTSMAN'S WAREHOUSE HOLDINGS, INC."
+d1_outcome = "broken"
+category = "terminated"
+outcome_time = "2021-12-02"
+note = "Great Outdoors Group deal terminated after FTC feedback"
+filings = ["0001193125-21-346674 accepted 2021-12-02 16:18"]
+passage = " On December 2, 2021, the Company, Great Outdoors Group and Merger Subsidiary entered into a Termination Agreement (the \u201cTermination Agreement\u201d) under which the parties agreed to terminate the Merger Agreement effective immediately."
+confidence = "high"
+
+[cases."1828817|2022-02-14"]
+name = "Highland Transcend Partners I Corp."
+d1_outcome = "broken"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC business combination, not a cash acquisition of the filer"
+filings = ["0001140361-21-030750 accepted 2021-09-09 09:27"]
+passage = "ors (the \u201cPIPE Investors\u201d) pursuant to which HTP has agreed to issue and sell to the PIPE Investors, in the aggregate, $70,000,000 of Surviving Pubco Class A Shares at a purchase price of $10.00 per share (the \u201cPIPE Shares\u201d). The closing of the PIPE Investment will occur immediately prior to t"
+confidence = "high"
+
+[cases."2601|2007-03-30"]
+name = "AEROFLEX INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2007-05-25"
+note = "terminated for the Veritas-led deal at 14.50, which closed 2007-08-15"
+filings = ["0001341004-07-001697 accepted 2007-05-25 17:39", "0001341004-07-001655 accepted 2007-05-21 17:09"]
+passage = "that Parent is obligated to complete the Merger but does not obtain the required debt financing to complete the transaction by October 2, 2007, the outside date provided in the Merger Agreement, the Merger Agreement provides for Parent to pay to the Company a termination fee of $22."
+confidence = "high"
+
+[cases."934795|2007-06-15"]
+name = "EVERLAST WORLDWIDE INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2007-06-29"
+note = "terminated for Brands Holdings at 33.00, which closed 2007-09-20"
+filings = ["0000921895-07-001447 accepted 2007-06-29 17:16", "0000921895-07-001452 accepted 2007-06-29 19:10"]
+passage = " Concurrent with the execution of the Merger Agreement, the Company terminated the Prior Merger Agreement (as defined below)."
+confidence = "high"
+
+[cases."1108906|2008-07-17"]
+name = "GREENFIELD ONLINE INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2008-08-29"
+note = "terminated for Microsoft at 17.50, which closed 2008-10-15"
+filings = ["0000950123-08-010379 accepted 2008-08-29 06:06", "0000950123-08-010115 accepted 2008-08-26 08:51"]
+passage = " In addition, the Company announced that on August 25, 2008, the Board of Directors of the Company gave written notice to Quadrangle that the Company intended to terminate the Prior Merger Agreement in three calendar days to enter into a definitive agreement with respect to the superior proposal received from Microsoft."
+confidence = "high"
+
+[cases."1121439|2008-10-31"]
+name = "EMAGEON INC"
+d1_outcome = "topped"
+category = "terminated"
+outcome_time = "2009-02-13"
+note = "Health Systems Solutions failed to close; AMICAS agreed 2009-02-23 at 1.82, below 2.85, so not a topping bid"
+filings = ["0000950144-09-001271 accepted 2009-02-13 17:24"]
+passage = " (\u201cEmageon\u201d) terminated that certain Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of October 13, 2008 and amended as of December 29, 2008, by and among Health Systems Solutions, Inc."
+confidence = "high"
+
+[cases."1269132|2009-05-04"]
+name = "SUMTOTAL SYSTEMS INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2009-05-27"
+note = "terminated for Vista at 4.85, which closed 2009-07-21"
+filings = ["0001193125-09-119340 accepted 2009-05-27 16:18"]
+passage = " The Merger Agreement contains certain termination rights for both the Company and Newco."
+confidence = "high"
+
+[cases."855906|2009-12-29"]
+name = "SILICON STORAGE TECHNOLOGY INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2010-02-03"
+note = "terminated for Microchip, which closed 2010-04-08"
+filings = ["0001193125-10-020935 accepted 2010-02-03 17:20"]
+passage = " The Merger Agreement contains certain termination rights for SST and further provides that upon termination of the Merger Agreement under specified circumstances SST may be required to pay Parent a termination fee."
+confidence = "high"
+
+[cases."919628|2010-03-19"]
+name = "CKE RESTAURANTS INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2010-04-27"
+note = "terminated for Apollo at 12.55, which closed 2010-07-12"
+filings = ["0001299933-10-001658 accepted 2010-04-27 17:25"]
+passage = " The Merger Agreement contains certain termination rights for the Company and Parent."
+confidence = "high"
+
+[cases."1379895|2010-09-03"]
+name = "DYNEGY INC."
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2010-11-23"
+note = "Blackstone deal voted down; Icahn agreement within 30 days at 5.50; that tender then failed in February 2011"
+filings = ["0001193125-10-267946 accepted 2010-11-23 21:18", "0001379895-10-000122 accepted 2010-11-17 17:14"]
+passage = " Therefore, the Merger Agreement was terminated after the Special Meeting in accordance with Section 8."
+confidence = "medium"
+
+[cases."1084876|2010-10-21"]
+name = "RAE SYSTEMS INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2011-01-19"
+note = "terminated for Vector Capital, which closed 2011-06-16"
+filings = ["0000950123-11-003739 accepted 2011-01-19 16:08"]
+passage = " The Merger Agreement contains certain termination rights for the Company, Purchaser and Merger Sub."
+confidence = "high"
+
+[cases."1015483|2010-10-29"]
+name = "DYNAMEX INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2010-12-15"
+note = "terminated for TransForce at 25.00, which closed 2011-02-22"
+filings = ["0000909518-10-000714 accepted 2010-12-15 10:05"]
+passage = " The Merger Agreement contains certain termination rights for the Company and Parent, including the right of the Company under certain circumstances to terminate the Merger Agreement to accept a Superior Proposal."
+confidence = "high"
+
+[cases."1069353|2011-03-03"]
+name = "CONEXANT SYSTEMS INC"
+d1_outcome = "topped"
+eligible = false
+eligibility_reason = "mixed_consideration"
+category = "unknown"
+note = "SMSC paid half in stock and half in cash"
+filings = ["0000950123-11-001795 accepted 2011-01-10 16:15"]
+passage = "e Conexant January 2011 We Signed a Definitive Agreement to Sell Our Company to Standard Microsystems Corporation (SMSC) Transaction Overview SMSC will pay approximately $2.25 per share, half in stock and half in cash, to purchase all of our outstanding shares The transaction is valued at approximately $28"
+confidence = "high"
+
+[cases."1269871|2012-09-11"]
+name = "PHYSICIANS FORMULA HOLDINGS, INC."
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2012-09-27"
+note = "terminated for Markwins at 4.90, which closed 2012-12-12"
+filings = ["0001104659-12-065675 accepted 2012-09-27 06:17"]
+passage = " We terminated the merger agreement with affiliates of Swander Pace in accordance with its terms."
+confidence = "high"
+
+[cases."1022368|2012-11-05"]
+name = "SCHIFF NUTRITION INTERNATIONAL, INC."
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2012-11-21"
+note = "Bayer deal terminated for Reckitt Benckiser at 42.00, which closed 2012-12-17"
+filings = ["0001193125-12-478945 accepted 2012-11-21 16:32", "0001193125-12-476592 accepted 2012-11-20 09:10"]
+passage = "ination of Agreement and Plan of Merger with Bayer HealthCare On November 21, 2012, the Agreement and Plan of Merger, dated October 29, 2012 (the \u201c Bayer Merger Agreement \u201d), by and among the Company, Bayer HealthCare LLC (\u201cBayer\u201d) and Willow Road Company was terminated by the Company pursuant to Section 7."
+confidence = "high"
+
+[cases."911583|2013-07-01"]
+name = "STEINWAY MUSICAL INSTRUMENTS INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2013-08-14"
+note = "Kohlberg deal terminated for Paulson at 40.00, which closed 2013-09-19"
+filings = ["0001104659-13-064026 accepted 2013-08-14 17:52"]
+passage = " The Merger Agreement contains certain termination rights for the Company and Parent."
+confidence = "high"
+
+[cases."1375200|2013-12-16"]
+name = "NUPATHE INC."
+d1_outcome = "topped"
+eligible = false
+eligibility_reason = "contingent_payment"
+category = "unknown"
+note = "2.85 plus contingent cash payments"
+filings = ["0001104659-13-090238 accepted 2013-12-16 07:01"]
+passage = "thereof, Merger Sub has agreed to commence a tender offer (the \u201cOffer\u201d) to acquire all of the shares of the Company\u2019s common stock (the \u201cShares\u201d) for a purchase price of $2.85 per Share, net to the holder thereof in cash, without interest, plus the contractual right to receive up to an additional $3.15 per Sh"
+confidence = "high"
+
+[cases."1096199|2015-05-27"]
+name = "Geeknet, Inc"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2015-06-02"
+note = "Hot Topic deal terminated for GameStop at 20.00, which closed 2015-07-17"
+filings = ["0001104659-15-042929 accepted 2015-06-02 17:30", "0001096199-15-000045 accepted 2015-05-27 16:27"]
+passage = ", represents a majority of the shares of Company Stock then outstanding, (iii) that the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, and the rules and regulations thereunder, shall have expired or otherwise been terminated and (iv) that no governmental authority shall have enacted any law or order which makes the Offer or the Merger illegal or otherwise prohibits the cons"
+confidence = "high"
+
+[cases."940332|2015-11-12"]
+name = "ANADIGICS INC"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2016-01-19"
+note = "GaAs Labs deal terminated for II-VI, which closed 2016-03-15"
+filings = ["0001437749-16-023751 accepted 2016-01-19 07:31", "0001437749-16-024010 accepted 2016-01-25 08:00"]
+passage = " If the Company does terminate the II-VI Merger Agreement under such circumstances, the Company must pay Parent, concurrently with such termination, a termination fee of $1,200,000 and must also repay to Parent the $1,200,000 termination fee paid by Parent on behalf of the Company in connection with the termination by the Company of the GaAs Labs Merger Agreement described below."
+confidence = "high"
+
+[cases."1423542|2016-06-24"]
+name = "SKULLCANDY, INC."
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2016-08-24"
+note = "Incipio deal terminated for Mill Road at 6.35, which closed 2016-10-03"
+filings = ["0001193125-16-689331 accepted 2016-08-24 08:14", "0001193125-16-684720 accepted 2016-08-18 08:17"]
+passage = ", a Delaware corporation and direct wholly owned subsidiary of Incipio (\u201cIncipio Merger Sub\u201d), and the termination by the Company, on August 23, 2016, of the Incipio Merger Agreement in accordance with its terms."
+confidence = "high"
+
+[cases."1406587|2017-05-19"]
+name = "Forestar Group Inc."
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2017-06-29"
+note = "Starwood deal terminated for D.R. Horton, a cash-or-stock election for 75 percent that closed 2017-10-05"
+filings = ["0001104659-17-042361 accepted 2017-06-29 09:07", "0001104659-17-041145 accepted 2017-06-23 09:13"]
+passage = " The Merger Agreement contains specified termination rights for the Company and D."
+confidence = "high"
+
+[cases."1617667|2017-07-25"]
+name = "Neff Corp"
+d1_outcome = "topped"
+category = "topped"
+outcome_time = "2017-08-17"
+note = "H&E deal terminated for United Rentals at 25.00, which closed 2017-10-02"
+filings = ["0001104659-17-052473 accepted 2017-08-17 16:41", "0001104659-17-051488 accepted 2017-08-14 08:07"]
+passage = "02 below, Neff terminated the H&E Merger Agreement immediately prior to entry into the Merger Agreement."
+confidence = "high"
+
+[cases."1353970|2020-06-22"]
+name = "China XD Plastics Co Ltd"
+d1_outcome = "topped"
+category = "terminated"
+outcome_time = "2021-05-13"
+note = "Faith Dawn going-private deal terminated; there was no other bidder"
+filings = ["0001493152-21-011291 accepted 2021-05-13 16:10"]
+passage = " On May 8, 2021, the Company issued a notice of termination to Parent (the \u201cNotice of Termination\u201d) notifying Parent that the Company terminated the merger agreement pursuant to Section 9."
+confidence = "high"
+
+[cases."1080014|2007-08-01"]
+name = "Innoviva, Inc."
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "issuer put right for up to 50 percent of the shares"
+filings = ["0001104659-07-057685 accepted 2007-08-01 06:15"]
+passage = "ase up to fifty percent (50%) of the Common Shares (the \u201c Put Right \u201d) held by you subject to the terms and conditions of the Restated Certificate. The purchase price is $19.375 in cash per Common Share (the \u201c Purchase Price \u201d). If you elect to require Theravance to purchase your Commo"
+confidence = "high"
+
+[cases."1054836|2008-03-12"]
+name = "FUNDTECH LTD"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for up to 2,338,686 shares"
+filings = ["0000922423-08-000314 accepted 2008-03-12 17:19"]
+passage = " organized and existing under the laws of the State of Israel (the \u201cPurchaser\u201d), offering to purchase up to 2,338,686 of the outstanding Ordinary Shares at a price of US $12.50 per share, net to the seller (subject to withholding taxes, as applicable), in cash, upon the terms and subject to the conditions set forth in the Offer to Purchase, dated M"
+confidence = "high"
+
+[cases."1378451|2009-01-30"]
+name = "Alyst Acquisition Corp."
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC business combination"
+filings = ["0001144204-08-048253 accepted 2008-08-18 16:36"]
+passage = "divided by (y) the total number of preferred shares of China Networks issued and outstanding immediately prior to the Business Combination, plus (B) the right to receive $7.143 per share in cash, plus (C) the additional consideration described with respect to the preferred shares in "
+confidence = "high"
+
+[cases."1105519|2009-05-13"]
+name = "RADVISION LTD"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for 5 percent of the shares"
+filings = ["0001178913-09-001107 accepted 2009-05-13 09:26"]
+passage = "ohar Zisapel (the \u201cPurchaser\u201d) to purchase from the Company\u2019s shareholders 971,394 Ordinary Shares, which represents 5% of the outstanding Ordinary Shares, at a price of $6.30 per share, net to the seller in cash, less applicable withholding taxes, and without interest (the \u201cOffer Price\u201d), upon the te"
+confidence = "high"
+
+[cases."856250|2010-03-15"]
+name = "CRAFTMADE INTERNATIONAL INC"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "Litex tender without an agreement with the company"
+filings = ["0000950123-10-024734 accepted 2010-03-15 16:48"]
+passage = "ted liability company and wholly owned subsidiary of Litex Industries, Limited, a Texas limited partnership (\u201c Litex \u201d), to purchase all outstanding Shares at a price of $5.25 per share, net to the seller in cash, 1 Table of Contents without interest and subject to any required withholding taxes. The "
+confidence = "medium"
+
+[cases."1301787|2010-07-22"]
+name = "BlueLinx Holdings Inc."
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "Cerberus notice of a tender for the minority, no agreement; the offer later lapsed"
+filings = ["0000950123-10-067223 accepted 2010-07-22 14:32"]
+passage = "from our largest shareholder, Cerberus, ABP Investor LLC (\u201cCerberus\u201d or CAI\u201d) that it intends to make a tender offer for the shares of BlueLinx stock it does not own for $3.40 in cash per share. As Cerberus will be releasing a press release this morning, I wanted to communicate to y"
+confidence = "high"
+
+[cases."1392363|2011-10-31"]
+name = "China Advanced Construction Materials Group, Inc"
+d1_outcome = "pending"
+category = "terminated"
+outcome_time = "2012-07-11"
+note = "Novel Gain going-private merger agreement terminated"
+filings = ["0001204459-12-001573 accepted 2012-07-11 17:14"]
+passage = " of the Board of Directors, determined to terminate the merger agreement based on the determination by all parties that the conditions to consummate the Merger cannot be satisfied, and the Company and the other parties to the Merger Agreement entered into the Termination of Agreement and Merger Agreement to terminate the Merger Agreement pursuant to Section 8."
+confidence = "high"
+
+[cases."1469606|2011-11-23"]
+name = "Andatee China Marine Fuel Services Corp"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "notice of intention to tender, subject to financing and due diligence"
+filings = ["0001144204-11-066839 accepted 2011-11-23 16:48"]
+passage = " received notice from An Fengbin of his intention to launch a tender offer to acquire all of the outstanding shares of Andatee that he does not already own at a price of $4.21 per share in cash, subject to financing, due diligence and other conditions. The Board of Directors has est"
+confidence = "high"
+
+[cases."800457|2013-04-03"]
+name = "DONEGAL GROUP INC"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for 962,636 Class B shares"
+filings = ["0001193125-13-140464 accepted 2013-04-03 16:34"]
+passage = " of the Offer that Shepard commenced on March 20, 2013. Tender Offer This Schedule 14D-9 relates to the Offer by Shepard to purchase 962,636 Class B Shares at a price of $30.00 per share, net to the seller in cash, without interest and less any required withholding taxes. Shepard has made the Offer on "
+confidence = "high"
+
+[cases."1422142|2017-03-17"]
+name = "Whitehawk Therapeutics, Inc."
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 5.00 is the price of a private placement by the filer"
+filings = ["0001193125-17-085855 accepted 2017-03-16 21:59"]
+passage = "to as the Conversion. Following the Conversion, on March 15, 2017, we closed a private placement offering, or the Offering, of 8,049,555 shares of our Common Stock, at a purchase price of $5.00 per share. Additional information concerning the Offering is presented below under Item 2.01, \u201cMerg"
+confidence = "high"
+
+[cases."1558235|2018-11-14"]
+name = "CORPORATE PROPERTY ASSOCIATES 18 GLOBAL INC"
+d1_outcome = "pending"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "mini-tender for up to 1.6 million shares of an unlisted REIT"
+filings = ["0001558235-18-000040 accepted 2018-11-14 17:13"]
+passage = "f Class C common stock, par value $0.001 per share (the \u201cClass C Common Stock\u201d), of Corporate Property Associates 18 \u2013 Global Incorporated (the \u201cCompany\u201d), at a price of $6.20 per share in cash, upon the terms and subject to the conditions set forth in the Offer to Purchase (as may "
+confidence = "high"
+
+[cases."1100389|2007-07-03"]
+name = "PALM INC"
+d1_outcome = "superseded"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "recapitalization with a 9.00 cash distribution; holders keep their shares"
+filings = ["0001193125-07-128989 accepted 2007-06-04 17:19"]
+passage = "SE Palm Announces Strategic Recapitalization with Elevation Partners; World-class Additions to the Board and Executive Leadership Shareholders to Receive Distribution of $9 per Share in Cash SUNNYVALE, Calif., June 4, 2007 \u2013 Palm, Inc., (Nasdaq: PALM) today announced a strategic "
+confidence = "high"
+
+[cases."865754|2010-03-10"]
+name = "SAUER DANFOSS INC"
+d1_outcome = "superseded"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "Danfoss announced a tender for the minority without an agreement; the offer later lapsed"
+filings = ["0001104659-10-013200 accepted 2010-03-09 21:44"]
+passage = "i Sard Verbinnen & Co 312-895-4739 Special Committee of the Board of Sauer-Danfoss Inc. Confirms Intention of Danfoss A/S to Commence Tender Offer on March 10, 2010, for $13.25 Per Share in Cash AMES, Iowa, March 9, 2010 \u2014 The Special Committee of the board of directors of Sauer-Danf"
+confidence = "high"
+
+[cases."77449|2012-03-07"]
+name = "PEP BOYS MANNY MOE & JACK"
+d1_outcome = "superseded"
+category = "terminated"
+outcome_time = "2012-05-29"
+note = "Gores deal ended by settlement agreement"
+filings = ["0001104659-12-040477 accepted 2012-05-29 19:19"]
+passage = " The Settlement Agreement provides for, among other things: (i) the termination of the Merger Agreement and the related financing commitments from Gores Capital Partners II, L."
+confidence = "high"
+
+[cases."95052|2014-09-08"]
+name = "ELIZABETH ARDEN INC"
+d1_outcome = "superseded"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for about 20 percent of the shares"
+filings = ["0001193125-14-335459 accepted 2014-09-08 16:03"]
+passage = ", constituting approximately 20% of the outstanding shares of Elizabeth Arden Common Stock as of the date and time of the expiration of the offer, at a purchase price of $17.00 per share, net to the seller in cash, without interest and less applicable withholding taxes (the \u201c Offer Price \u201d), on the ter"
+confidence = "high"
+
+[cases."1001258|2016-04-01"]
+name = "ASTA FUNDING INC"
+d1_outcome = "superseded"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "issuer self-tender and a partial third-party tender; the price read is a buyback average"
+filings = ["0001193125-16-526253 accepted 2016-03-31 20:26"]
+passage = " as amended. During the 60 days prior to the date hereof, the Company purchased 102,200 shares of the Company\u2019s common stock pursuant to such plan at an average weighted purchase price of $7.84 per share. On March 10, 2016, Harvey Leibowitz, a director of the Company, sold 2,000 shares of the"
+confidence = "high"
+
+[cases."1011064|2012-09-28"]
+name = "SUNRISE SENIOR LIVING INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2013-01-09"
+note = "D1 dated completion to an unrelated item 2.01 on 2012-10-03"
+filings = ["0001104659-13-001273 accepted 2013-01-08 16:32 8-K", "0001104659-13-001509 accepted 2013-01-09 17:14", "0000876661-13-000016 accepted 2013-01-09 16:54 25-NSE"]
+passage = " The merger, which remains subject to customary closing conditions, is expected to close on January 9, 2013."
+confidence = "high"
+
+[cases."103096|2017-04-25"]
+name = "TRC COMPANIES INC /DE/"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2017-06-21"
+note = "D1 dated completion to an unrelated item 2.01 on 2017-04-03"
+filings = ["0001104659-17-040619 accepted 2017-06-21 14:29", "0000876661-17-000319 accepted 2017-06-22 13:06 25-NSE"]
+passage = ", a Delaware corporation and a wholly owned subsidiary of Parent (\u201c Merger Sub \u201d), Parent completed its acquisition of the Company through the merger of Merger Sub with and into the Company (the \u201c Merger \u201d), with the Company surviving the Merger as a wholly owned subsidiary of Parent."
+confidence = "high"
+
+[cases."1050122|2007-06-26"]
+name = "1 800 CONTACTS INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-09-06"
+note = "D1 dated completion to 2007-06-20"
+filings = ["0001104659-07-067296 accepted 2007-09-06 12:42 SC 13E3/A", "0001354457-07-000269 accepted 2007-09-06 16:02 25-NSE"]
+passage = " On September 6, 2007, 1-800 CONTACTS filed a Certificate of Merger with the Secretary of State of the State of Delaware, pursuant to which Acquisition was merged with and into 1-800 CONTACTS, with 1-800 CONTACTS continuing as the surviving corporation (the \u201cMerger\u201d)."
+confidence = "medium"
+
+[cases."1057709|2007-01-26"]
+name = "CARREKER CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-04-02"
+note = "D1 dated completion to 2007-01-24"
+filings = ["0000950134-07-006662 accepted 2007-03-27 10:51 DEFA14A", "0000950134-07-007214 accepted 2007-04-02 11:35 15-12G"]
+passage = " Subject to such stockholder approval and the satisfaction or waiver of all other conditions to the closing of the merger transaction, it is anticipated that the closing will occur and the merger will become effective on Monday, April 2 nd ."
+confidence = "medium"
+
+[cases."1066138|2010-02-16"]
+name = "LODGIAN INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-04-20"
+note = "D1 dated completion to 2010-02-16"
+filings = ["0000950123-10-038287 accepted 2010-04-26 17:20", "0001143313-10-000070 accepted 2010-04-20 12:53 25-NSE"]
+passage = " In connection with the Merger, all the directors of Lodgian prior to the Merger voluntarily resigned from Lodgian\u2019s board of directors effective as of the effective time of the Merger on April 19, 2010."
+confidence = "high"
+
+[cases."1094561|2007-05-14"]
+name = "QUOVADX INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-07-18"
+note = "D1 dated completion to the decision day"
+filings = ["0001193125-07-154228 accepted 2007-07-12 17:28 8-K", "0001193125-07-157404 accepted 2007-07-18 18:55 15-12G"]
+passage = " (\u201cMerger Subsidiary\u201d), a wholly owned subsidiary of Quartzite Holdings, pursuant to which Merger Subsidiary will be merged with and into the Company on terms and subject to the conditions in the Merger Agreement (the \u201cMerger\u201d)."
+confidence = "medium"
+
+[cases."1106851|2015-05-29"]
+name = "OMNIVISION TECHNOLOGIES INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2016-01-28"
+note = "D1 dated completion to a 2015-11-24 item 2.01"
+filings = ["0001104659-16-091900 accepted 2016-01-28 09:12", "0001354457-16-000279 accepted 2016-01-28 08:54 25-NSE"]
+passage = " At the effective time of the Merger (the \u201cEffective Time\u201d), each share of common stock, par value $0."
+confidence = "high"
+
+[cases."1354513|2015-10-22"]
+name = "CTC Media, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "price_not_fixed"
+category = "unknown"
+note = "merger consideration announced as a range of 1.77 to 2.19, set later at 2.05"
+filings = ["0001047469-15-007975 accepted 2015-10-21 18:03"]
+passage = "holders who have properly exercised appraisal rights) will be converted into the right to receive the merger consideration, which we anticipate will be between $1.77 and $2.19 per share in cash based on the information currently available to us regarding the anticipated operating pe"
+confidence = "high"
+
+[cases."277058|2018-12-03"]
+name = "NEVADA GOLD & CASINOS INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2019-06-14"
+note = "D1 dated completion to 2019-01-07"
+filings = ["0001144204-19-031004 accepted 2019-06-14 16:25", "0001143313-19-000046 accepted 2019-06-17 10:58 25-NSE"]
+passage = " As of the Effective Time, in accordance with the terms of the Merger Agreement, the directors of Merger Sub, immediately prior to the Effective Time became the directors of the surviving corporation until their respective successors are duly elected and qualified or until their earlier death, resignation, or removal."
+confidence = "high"
+
+[cases."790715|2018-02-23"]
+name = "SIGMA DESIGNS INC"
+d1_outcome = "completed"
+category = "terminated"
+outcome_time = "2018-01-23"
+note = "merger conditions not met; replaced by an asset sale to the same buyer and a plan of liquidation"
+filings = ["0001437749-18-000982 accepted 2018-01-23 16:28 DEFA14A", "0001437749-18-000981 accepted 2018-01-23 16:30"]
+passage = " Sigma announced that due to the initial closing conditions set forth in the Agreement not being satisfied, the parties will move forward with the sale of Sigma\u2019s Z-Wave business to Silicon Labs for $240 million in an asset transaction, pursuant to the terms of the Agreement and contingent upon approval by Sigma\u2019s shareholders."
+confidence = "medium"
+contradictions = "holders later received liquidating distributions; their total is not read here"
+
+[cases."817979|2016-09-30"]
+name = "ACCURIDE CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2016-11-18"
+note = "D1 dated completion to the decision day"
+filings = ["0001567619-16-003222 accepted 2016-11-18 09:01 8-K", "0001567619-16-003222 accepted 2016-11-18 09:01", "0000876661-16-001409 accepted 2016-11-18 11:08 25-NSE"]
+passage = ", a Delaware corporation and a wholly owned subsidiary of Parent (\u201c Merger Sub \u201d) , Merger Sub merged with and into the Company (the \u201c Merger \u201d), with the Company surviving the Merger as a wholly owned subsidiary of Parent."
+confidence = "high"
+
+[cases."918958|2007-06-15"]
+name = "CRESCENT REAL ESTATE EQUITIES CO"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-08-03"
+note = "D1 dated completion to 2007-05-31"
+filings = ["0000950134-07-016804 accepted 2007-08-03 17:26 8-K item 5.01", "0000950134-07-016796 accepted 2007-08-03 17:06 15-12B"]
+passage = "8-K item 5.01, Changes in Control of Registrant, and Form 15 on the date the proxy material gave for the merger with the Morgan Stanley Real Estate affiliate."
+confidence = "high"
+
+[cases."1013606|2010-11-09"]
+name = "ENDOLOGIX INC /DE/"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001193125-10-238166 accepted 2010-10-27 17:26"]
+passage = "t to which Essex Woodlands has agreed to purchase from the Company in a private placement transaction an aggregate of 3,170,577 shares of the Company\u2019s common stock at a purchase price of $4.731 per share (the \u201cPrivate Placement Transaction\u201d). Following, and contingent upon, the closing of the"
+confidence = "high"
+
+[cases."1069258|2011-06-21"]
+name = "KRATOS DEFENSE & SECURITY SOLUTIONS, INC."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001047469-11-000539 accepted 2011-02-07 17:28"]
+passage = "ender offer (the \"Offer\") to purchase all of Herley's issued and outstanding shares of common stock, par value $0.10 per share (the \"Herley Common Stock\"), at a price of $19.00 per share in cash, without any interest thereon (the \"Offer Price\"). Merger Sub is obligated to commence th"
+confidence = "high"
+
+[cases."1071255|2015-04-10"]
+name = "NEW ROYAL HOLDCO I INC."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "stock merger; the 8.25 is a rejected proposal in the proxy background"
+filings = ["0001437749-15-007209 accepted 2015-04-10 17:22"]
+passage = "es Board of Directors received a one page, unsolicited, non-binding letter from Company F (a financial party) proposing the acquisition of all shares of Lakes for a cash purchase price of $8.25 per share subject to due diligence and financing availability. Following discussions with represent"
+confidence = "high"
+
+[cases."1227025|2021-12-01"]
+name = "NEOPHOTONICS CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2022-08-03"
+note = "D1 dated completion to 2022-02-24"
+filings = ["0001193125-22-210667 accepted 2022-08-03 08:59", "0000876661-22-000607 accepted 2022-08-03 13:09 25-NSE"]
+passage = " As described in the Introductory Note, on the Closing Date, the Merger was completed."
+confidence = "high"
+
+[cases."1230355|2013-03-08"]
+name = "BAXANO SURGICAL, INC."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001144204-13-013031 accepted 2013-03-05 17:29"]
+passage = "t to which the Company will sell to the Investors, and the Investors will purchase from the Company, an aggregate of 7,543,938 shares of the Company\u2019s common stock, at a purchase price of $2.28 per share, resulting in gross proceeds to the Company of $17.2 million (the \u201cPrivate Placement Tran"
+confidence = "high"
+
+[cases."1273813|2008-12-24"]
+name = "ASSURED GUARANTY LTD"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001047469-08-013382 accepted 2008-12-23 21:56"]
+passage = "account any additional Assured common shares issued or issuable as a result of the anti-dilution provision). Under the stock purchase agreement, Assured may elect to pay $8.10 per share in cash in lieu of up to 22,283,951 Assured common shares that it would otherwise deliver as part"
+confidence = "high"
+
+[cases."1405287|2008-02-12"]
+name = "Stream Global Services, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001193125-08-017011 accepted 2008-01-31 17:05"]
+passage = " maximum of 2,148,148 units of GBPO (the \u201cMerger Units\u201d), each consisting of a share of GBPO\u2019s common stock and a warrant to purchase a share of GBPO\u2019s common stock at a purchase price of $6.00 per share, based upon the average closing price of a GBPO unit on the American Stock Exchange for t"
+confidence = "high"
+
+[cases."1492426|2015-09-11"]
+name = "Horizon Therapeutics Public Ltd Co"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001193125-15-110283 accepted 2015-03-30 06:22"]
+passage = "irect wholly-owned subsidiary of the Company (\u201cPurchaser\u201d) will commence a tender offer to purchase all of the issued and outstanding shares of Target\u2019s common stock for $46.00 per share in cash. If successful, the tender offer will be followed by a merger of Purchaser with and into "
+confidence = "high"
+
+[cases."1626853|2020-08-14"]
+name = "Majesco"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 5.00 was paid by the filer for another company's preferred stock"
+filings = ["0001213900-20-008377 accepted 2020-04-01 17:00"]
+passage = "rger Consideration\u201d) as consideration for the Merger. The source of funds was available cash on hand. Specifically, holders of InsPro\u2019s Series C Preferred Stock received $5.00 per share in cash and holders of InsPro\u2019s Series B Preferred Stock received $0.9747 per share in cash. As a"
+confidence = "high"
+
+[cases."354260|2013-09-18"]
+name = "SOFTECH INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 30.00 is a 1996 distribution in the proxy background"
+filings = ["0001078782-13-001865 accepted 2013-09-18 13:59"]
+passage = "d sold off or closed down all its other business activities other than this CAD division. The proceeds from those business divestitures were distributed to shareholders ($30 per share in cash in December 1996 and, in May 1997, $20.60 per share in stock of another public company th"
+confidence = "high"
+
+[cases."78749|2011-06-16"]
+name = "AGILYSYS INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "sale of a business unit; the 9.00 is an indication of interest in the proxy background"
+filings = ["0001193125-11-166771 accepted 2011-06-16 17:21"]
+passage = "icly available information, Company A submitted an unsolicited, non-binding indication of interest to acquire 100% of the capital stock of Agilysys for between $8.25 and $9.00 per share in cash. Also on September 7, 2010, the Board of Directors established a Special Committee of Dir"
+confidence = "high"
+
+[cases."880460|2008-03-12"]
+name = "Perfumania Holdings, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 23.94 is a warrant exercise price in a stock merger"
+filings = ["0001193125-08-053744 accepted 2008-03-12 10:09"]
+passage = " to the Model Reorg shareholders as part of the Merger Consideration. Each Warrant will entitle the holder to purchase shares of our common stock at an exercise price of $23.94 per share, payable in cash. The number of shares issuable upon exercise of the Warrants and the exercise price may b"
+confidence = "high"
+
+[cases."894738|2007-06-15"]
+name = "EASYLINK SERVICES INTERNATIONAL CORP"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001104659-07-037635 accepted 2007-05-09 17:07"]
+passage = "y of ICC. The transaction has been approved by both the ICC Board of Directors and the EasyLink Board of Directors. Under the terms of the Merger Agreement, ICC will pay $5.80 per share in cash in exchange for each share of Class A common stock of EasyLink, for an estimated aggregat"
+confidence = "high"
+
+[cases."95521|2013-01-10"]
+name = "SUPERVALU INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "tender for up to 30 percent"
+filings = ["0001104659-13-001869 accepted 2013-01-10 17:04"]
+passage = "a Cerberus-led investor consortium (\u201cSymphony Investors\u201d) will conduct a tender offer for up to 30 percent of SUPERVALU\u2019s outstanding common stock at a purchase price of $4.00 per share in cash (the \u201cTender Offer\u201d). The Tender Offer represents a 50 percent premium to SUPERVALU\u2019s thi"
+confidence = "high"
+
+[cases."1340127|2015-01-09"]
+name = "Carbonite Inc"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "j2 tender that the board rejected; no agreement"
+filings = ["0001193125-15-006693 accepted 2015-01-09 17:24"]
+passage = "c., a Delaware corporation (\u201c j2 \u201d and, together with its subsidiaries, including the Offeror, the \u201c j2 Group \u201d), to purchase all of the outstanding Shares at a price of $15.00 per Share in cash, without interest and less any required withholding taxes, upon the terms and subject to "
+confidence = "high"
+
+[cases."1499961|2013-09-27"]
+name = "BOLLINGER INNOVATIONS, INC."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 6.00 is a subscription price in the proxy"
+filings = ["0001144204-13-052692 accepted 2013-09-27 12:05"]
+passage = " pursuant to a Subscription Agreement entered into on February 23, 2012 (prior to the date when Mr. Rakishev became a director of both Net Element and the Company) for a purchase price of $6.00 per share. The market price of such shares on the date of purchase was $10.00 per share. The forego"
+confidence = "high"
+
+[cases."350917|2009-05-15"]
+name = "EMULEX CORP /DE/"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "Broadcom hostile tender; no agreement; withdrawn"
+filings = ["0000950134-09-009500 accepted 2009-05-05 17:50"]
+passage = "d Gibson, Dunn & Crutcher LLP, will review the tender offer commenced today by Broadcom Corporation (Nasdaq: BRCM) to acquire all of the outstanding shares of Emulex for $9.25 per share in cash. The Broadcom tender offer requires no action by Emulex stockholders at this time. The Co"
+confidence = "high"
+
+[cases."896264|2008-05-20"]
+name = "USANA HEALTH SCIENCES INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "Gull Holdings insider tender; no agreement with the company"
+filings = ["0001157523-08-004427 accepted 2008-05-20 09:18"]
+passage = "ings, Ltd. and others to acquire all of the outstanding shares of USANA common stock not already owned by Gull Holdings and the other tender offer participants at a cash purchase price of $26.00 per share. Gull Holdings and others indicated their intent to make such an offer on a Schedule TO f"
+confidence = "high"
+
+[cases."929351|2010-03-12"]
+name = "STARZ ENTERTAINMENT CORP /CN/"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "Icahn offer for up to 13,164,420 shares"
+filings = ["0000950123-10-023900 accepted 2010-03-12 08:59"]
+passage = "he \u201c Offer \u201d) up to 13,164,420 of the issued and outstanding common shares (the \u201c Shares \u201d) of Lions Gate Entertainment Corp. (\u201c Lions Gate \u201d or the \u201c Company \u201d) for U.S.$6.00 per Share in cash (the \u201c Offer Consideration \u201d), upon the terms and subject to the conditions set forth in "
+confidence = "high"
+
+[cases."97196|2013-09-18"]
+name = "AMIC Holdings, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for up to 762,640 shares"
+filings = ["0000097196-13-000031 accepted 2013-09-18 11:29"]
+passage = "ion \u201d ) on September 4, 2013 and amended on September 13, 2013, pursuant to which Purchaser offers to purchase up to 762,640 shares of Common Stock of AMIC at a price of $10.00 per share of Common Stock, net to the seller in cash, without interest, less any applicable withholding taxes, upon the terms and subject to t"
+confidence = "high"
+
+[cases."69488|2007-06-05"]
+name = "MYERS INDUSTRIES INC"
+d1_outcome = "completed"
+category = "terminated"
+outcome_time = "2008-04-04"
+note = "GS Capital Partners merger agreement terminated 2008-04-03; D1 called it completed in 2009"
+filings = ["0000950152-08-002579 accepted 2008-04-04 13:37"]
+passage = " Termination of a Material Definitive Agreement On April 3, 2008, the Company, Myers Holdings Corporation (f/k/a MYEH Corporation) (\u201cParent\u201d) and Myers Acquisition Corporation (f/k/a MYEH Acquisition Corporation) (\u201cMergerCo\u201d) entered into a letter agreement terminating the merger transaction (the \u201cLetter Agreement\u201d) pursuant to Section 8."
+confidence = "high"
+
+[cases."887150|2009-02-24"]
+name = "HAMPSHIRE GROUP LTD"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_listed"
+category = "unknown"
+note = "quoted on the Pink Sheets; the NAF tender also failed"
+filings = ["0001362310-09-002683 accepted 2009-02-24 16:36"]
+passage = ", LLC. Under the agreement, the transaction will consist of a tender offer by NAF Acquisition Corp. for all outstanding shares of the common stock of Hampshire at a cash purchase price of $5.55 per share, which represents a 200% premium of the closing price on February 23, 2009. Following the"
+confidence = "high"
+
+[cases."1274792|2017-01-24"]
+name = "MERRIMACK PHARMACEUTICALS INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "asset sale; the 5.00 is a possible dividend"
+filings = ["0001193125-17-016852 accepted 2017-01-24 17:15"]
+passage = " into the second half of 2019. Creating Significant Value for Stockholders We believe your investment in Merrimack could potentially provide you with up to approximately $5.00 per share in cash dividends following the successful closing of the transaction with Ipsen and if Ipsen ach"
+confidence = "high"
+
+[cases."1704760|2022-02-04"]
+name = "American Virtual Cloud Technologies, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "registered direct offering by the filer"
+filings = ["0001213900-21-056337 accepted 2021-11-03 09:15"]
+passage = "\u201d) announced today that it has signed a definitive agreement for a registered direct offering with an institutional investor of 2,500,000 shares of its common stock at a purchase price of $2.00 per share and a Series B Warrant to purchase an additional 2,500,000 shares, for total gross procee"
+confidence = "high"
+
+[cases."1023844|2016-04-28"]
+name = "NATIONAL HOLDINGS CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2016-09-15"
+note = "tender for all shares under a merger agreement closed; no second-step merger and the shares stayed listed"
+filings = ["0001193125-16-706996 accepted 2016-09-12 08:41 SC TO-T/A", "0001437749-16-038737 accepted 2016-09-15 13:27"]
+passage = " All conditions to the Offer having been satisfied, Acquisition Sub has accepted for payment all Shares that were validly tendered and not withdrawn pursuant to the Offer."
+confidence = "medium"
+
+[cases."1024725|2018-06-26"]
+name = "TENNECO INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the filer is the buyer"
+filings = ["0001193125-18-157524 accepted 2018-05-09 16:10"]
+passage = "ns of the Merger Agreement, all of the issued and outstanding shares of Federal-Mogul Holdings Corporation\u2019s common stock not already owned by IEP and its affiliates for $10.00 per share in cash. On January 23, 2017, the Merger was consummated and Federal-Mogul Holdings Corporation b"
+confidence = "high"
+
+[cases."1063561|2010-09-30"]
+name = "PROSPECT MEDICAL HOLDINGS INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-12-15"
+note = "continued to file because of registered debt"
+filings = ["0001104659-10-062923 accepted 2010-12-15 21:27", "0001354457-10-000325 accepted 2010-12-15 18:10 25-NSE"]
+passage = " All outstanding warrants to purchase Prospect Medical common stock also were canceled in the merger, and the holders thereof will receive a cash payment in an amount equal to the number of shares subject to such warrants immediately prior to the effective time of the merger multiplied by an amount equal to $8."
+confidence = "high"
+
+[cases."1089473|2010-05-28"]
+name = "INVENTIV HEALTH INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-08-04"
+note = "continued to file because of registered debt"
+filings = ["0001193125-10-179289 accepted 2010-08-05 15:58", "0001354457-10-000212 accepted 2010-08-04 13:01 25-NSE"]
+passage = " In connection with the Closing, the Company notified the NASDAQ Stock Market (\u201c NASDAQ \u201d) on August 4, 2010 that the Merger was consummated, pursuant to which inVentiv\u2019s stockholders (other than stockholders who rolled over shares) became entitled to receive $26."
+confidence = "high"
+
+[cases."1091312|2007-05-30"]
+name = "SYMBION INC/TN"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-08-23"
+note = "continued to file because of registered debt"
+filings = ["0000950144-07-008123 accepted 2007-08-23 13:53 8-K", "0001354457-07-000250 accepted 2007-08-23 16:01 25-NSE"]
+passage = ", a wholly-owned subsidiary of Parent (\u201cMerger Sub\u201d), Merger Sub merged with and into Symbion (the \u201cMerger\u201d), and Symbion became a subsidiary of Parent."
+confidence = "high"
+
+[cases."1110507|2007-04-09"]
+name = "ESCHELON TELECOM INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-08-31"
+note = "D1 dated completion to the decision day"
+filings = ["0001104659-07-066543 accepted 2007-08-31 16:05 8-K", "0001354457-07-000259 accepted 2007-08-31 16:09 25-NSE"]
+passage = ", a Delaware corporation and a wholly-owned subsidiary of Parent (\"Merger Sub\"), and Eschelon, Merger Sub merged with and into Eschelon (the \u201cMerger\u201d), and Eschelon became a subsidiary of Integra."
+confidence = "medium"
+
+[cases."1292900|2012-06-20"]
+name = "INTERLINE BRANDS, INC./DE"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2012-09-07"
+note = "continued to file because of registered debt"
+filings = ["0001104659-12-062273 accepted 2012-09-07 16:13", "0000876661-12-000589 accepted 2012-09-10 16:09 25-NSE"]
+passage = " Also i n accordance with the terms of the Merger Agreement, at the effective time of the Merger the directors of the Merger Sub, which included Ann Berry, Christopher Crampton, Bradley Gross, Philip Grovit, Sanjeev Mehra, Claus J."
+confidence = "high"
+
+[cases."1313024|2012-02-13"]
+name = "Venoco, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2012-10-05"
+note = "continued to file because of registered debt"
+filings = ["0001104659-12-067894 accepted 2012-10-05 17:18", "0000876661-12-000622 accepted 2012-10-05 16:01 25-NSE"]
+passage = "03 MATERIAL MODIFICATION TO RIGHTS OF SECURITY HOLDERS Upon completion of the Merger, each share of Common Stock issued and outstanding immediately prior to the effective time of the Merger (other than shares owned by the Company, Parent, Merger Sub and Mr."
+confidence = "high"
+
+[cases."1379785|2018-04-18"]
+name = "Barings BDC, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "asset sale and externalization; holders keep their shares"
+filings = ["0001193125-18-106888 accepted 2018-04-04 08:46"]
+passage = " per share, or 1.08x net asset value, based on 12/31/17 financials Net of estimated transaction expenses, other one-time charges and repayment of outstanding debt, total cash consideration of $13.80 per share, or 1.03x net asset value, based on 12/31/17 financials Barings\u2019 Equity Commitment $100 m"
+confidence = "high"
+
+[cases."1393726|2009-12-11"]
+name = "TIPTREE INC."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 5.00 is one part of a rejected proposal in the proxy background"
+filings = ["0000950123-09-070030 accepted 2009-12-11 09:20"]
+passage = "proposal to the company\u2019s board. The proposal indicated a stated value of approximately $9.50 per Care share and consisted of the following components: (a) approximately $5.00 per share in cash from the sale of the company\u2019s existing mortgage investments through the exercise of its "
+confidence = "high"
+
+[cases."1393744|2013-02-08"]
+name = "EnergySolutions, Inc."
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2013-05-28"
+final_price = 4.15
+note = "price raised from 3.75 to 4.15 before closing"
+filings = ["0001104659-13-045651 accepted 2013-05-30 13:18", "0000876661-13-000364 accepted 2013-05-28 13:14 25-NSE"]
+passage = " At the effective time of the Merger (the \u201cEffective Time\u201d), each issued and outstanding share of common stock of the Company (the \u201cCompany Common Stock\u201d), par value $0."
+confidence = "medium"
+
+[cases."1421182|2019-12-11"]
+name = "Billerud Americas Corp"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "the 20.35 is a preliminary proposal in the proxy background"
+filings = ["0001047469-19-006785 accepted 2019-12-10 18:45"]
+passage = "ach agreement on the terms of a confidentiality agreement. On July 31, 2019, Party E submitted a preliminary proposal to purchase 100% of Verso's outstanding stock for a purchase price of $20.35 per share, subject to completion of due diligence. On August 1, 2019, representatives of Party A se"
+confidence = "high"
+
+[cases."1485933|2014-03-10"]
+name = "Trunkbow International Holdings Ltd"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2014-04-14"
+note = "one later periodic report"
+filings = ["0001144204-14-022539 accepted 2014-04-14 17:28", "0001354457-14-000058 accepted 2014-04-14 16:10 25-NSE"]
+passage = " At the effective time of the Merger (the \u201cEffective Time\u201d), each share of Company common stock issued and outstanding immediately prior to the Effective Time was converted into the right to receive US$1."
+confidence = "high"
+
+[cases."1512077|2012-11-14"]
+name = "Global Eagle Entertainment Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001144204-12-061901 accepted 2012-11-14 06:19"]
+passage = "ess Combination, PAR has agreed to purchase from the Company at the closing a number of shares of the Company\u2019s common stock equal to the number of shares redeemed, at a purchase price of $10.00 per share, up to a maximum of 4,750,000 shares (the \u201cPAR Backstop Agreement\u201d). If the Company\u2019s pub"
+confidence = "high"
+
+[cases."1585583|2015-04-02"]
+name = "Del Taco Restaurants, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC; the 10.00 is its own share sale price"
+filings = ["0001144204-15-015507 accepted 2015-03-12 07:34"]
+passage = " shares of the Company\u2019s common stock to one investor and an aggregate of 1,000,000 shares of the Company\u2019s common stock to the other two investors, with both sales at a purchase price of $10.00 per share. The Common Stock Purchase Agreements will terminate automatically upon any termination o"
+confidence = "high"
+
+[cases."1668428|2017-06-30"]
+name = "FGL Holdings"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "the filer is the acquiring SPAC"
+filings = ["0001571049-17-005547 accepted 2017-05-31 17:24"]
+passage = "rger Agreement) or with respect to which appraisal rights under the DGCL are properly exercised and not withdrawn) will be cancelled and converted automatically into the right to receive $31.10 in cash, without interest (the \u201cMerger Consideration\u201d). The Merger Agreement permits FGL to pay o"
+confidence = "high"
+
+[cases."1760689|2021-02-16"]
+name = "Microvast Holdings, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001213900-21-007125 accepted 2021-02-05 16:54"]
+passage = "scription Agreements\u201d), pursuant to which such investors subscribed for an aggregate value of $482,500,000.00, representing 48,250,000 shares of Parent Common Stock at a purchase price of $10.00 per share in a private placement (the \u201cPIPE Financing\u201d) to be consummated immediately prior to the "
+confidence = "high"
+
+[cases."1799850|2021-06-04"]
+name = "Renovacor, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001213900-21-017132 accepted 2021-03-23 08:10"]
+passage = "ibe for and purchase, and CHAQ agreed to issue and sell to such investors, immediately following the Closing, an aggregate of 3,000,000 shares of CHAQ Common Stock for a purchase price of $10.00 per share, for aggregate gross proceeds of $30,000,000 (the \u201c PIPE Financing \u201d). A portion of the s"
+confidence = "high"
+
+[cases."1820302|2021-09-17"]
+name = "Bakkt, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001193125-21-276178 accepted 2021-09-17 16:32"]
+passage = " VIH entered into Subscription Agreements with certain PIPE Investors whereby such investors have agreed to subscribe for shares of Bakkt Pubco Class A Common Stock at a purchase price of $10.00 per share. The PIPE Investors participating in the PIPE Investment, have agreed to purchase an aggr"
+confidence = "high"
+
+[cases."1824403|2021-05-14"]
+name = "Reservoir Media, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001104659-21-050412 accepted 2021-04-14 21:32"]
+passage = "r \u201d) to purchase shares of ROCC Common Stock which will be issued in connection with the Closing (the \u201c PIPE Shares \u201d), for an aggregate cash amount of $150,000,000 at a purchase price of $10.00 per share, in a private placement (the \u201c PIPE \u201d). Certain offering related expenses are payable by "
+confidence = "high"
+
+[cases."23019|2007-01-05"]
+name = "COMPUTER HORIZONS CORP"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "asset sale and liquidation; the 3.70 is a proposal in the proxy background"
+filings = ["0001047469-07-000069 accepted 2007-01-05 17:09"]
+passage = "he range of approximately $5.25 for each share of Company common stock outstanding, payable in the form of cash and the Other Party's common stock with between $3.10 and $3.70 per share payable in cash and the balance payable in the Other Party's common stock. The cash payable in the transa"
+confidence = "high"
+
+[cases."5133|2013-04-17"]
+name = "AMERICAN GREETINGS CORP"
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2013-08-12"
+final_price = 19.0
+note = "price raised from 18.20 to 19.00 before closing"
+filings = ["0001193125-13-332641 accepted 2013-08-13 15:28", "0000876661-13-000657 accepted 2013-08-12 11:54 25-NSE", "0001193125-13-314740 accepted 2013-08-01 13:58 DEFA14A"]
+passage = " Completion of Acquisition or Disposition of Assets On the Closing Date, the Company completed the Merger."
+confidence = "medium"
+
+[cases."776325|2010-09-07"]
+name = "RES CARE INC /KY/"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-12-22"
+note = "continued to file because of registered debt"
+filings = ["0001104659-10-064063 accepted 2010-12-22 17:25 8-K", "0001354457-10-000338 accepted 2010-12-22 14:38 25-NSE"]
+passage = " (\u201cOnex\u201d), an affiliate of Onex Corporation, completed the acquisition of all of the publicly held shares of ResCare through a second-step share exchange transaction that became effective on December 22, 2010."
+confidence = "high"
+
+[cases."790528|2007-08-28"]
+name = "RYERSON INC."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-10-19"
+note = "continued to file because of registered debt"
+filings = ["0001193125-07-222658 accepted 2007-10-22 11:35", "0000876661-07-000834 accepted 2007-10-19 12:33 25-NSE"]
+passage = " (\u201cRyerson\u201d) (the \u201cMerger\u201d), was consummated in accordance with the Agreement and Plan of Merger, dated July 24, 2007, by and among Ryerson, Parent and Sub (the \u201cMerger Agreement\u201d)."
+confidence = "high"
+
+[cases."799165|2021-11-01"]
+name = "DAWSON GEOPHYSICAL CO"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2022-01-18"
+note = "tender closed with a change of control; the second-step merger was not approved and the shares stayed listed"
+filings = ["0001193125-22-005637 accepted 2022-01-10 16:06 SC TO-T/A", "0001104659-22-004648 accepted 2022-01-18 06:50"]
+passage = "\u201d (f) The second sentence under the heading \u201cStockholder Approval\u201d of Section 12 Purpose of the Offer; Plans for Target: Stockholder Approval; Appraisal Rights is hereby amended and restated in its entirety to read as follows: \u201cIf the Offer is consummated and Merger Sub holds Shares that represent at least 80% of the Shares then outstanding, we will have sufficient voting interest to approve the Merger at such meetin"
+confidence = "medium"
+
+[cases."813920|2014-01-16"]
+name = "CEC ENTERTAINMENT INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2014-02-14"
+note = "continued to file because of registered debt"
+filings = ["0001193125-14-055131 accepted 2014-02-14 17:04", "0001193125-14-055164 accepted 2014-02-14 17:10", "0000876661-14-000069 accepted 2014-02-18 13:00 25-NSE"]
+passage = " The Merger became effective on February 14, 2014 (the \u201cEffective Time\u201d)."
+confidence = "high"
+
+[cases."850660|2010-10-18"]
+name = "Victor Technologies Group, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-12-03"
+note = "continued to file because of registered debt"
+filings = ["0000950123-10-108881 accepted 2010-11-26 06:01 8-K", "0000950123-10-110771 accepted 2010-12-03 14:23", "0001354457-10-000314 accepted 2010-12-03 09:02 25-NSE"]
+passage = " The plaintiffs sought injunctive relief preventing the defendants from consummating the transactions contemplated by the Merger Agreement, or in the event the defendants consummated the transactions contemplated by the Merger Agreement, rescission of such transactions, and attorneys\u2019 fees and expenses."
+confidence = "high"
+
+[cases."882289|2008-07-24"]
+name = "APRIA HEALTHCARE GROUP INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2008-10-28"
+note = "continued to file because of registered debt"
+filings = ["0000892569-08-001411 accepted 2008-10-28 17:20", "0000950134-08-018581 accepted 2008-10-28 14:04 15-12B"]
+passage = " On October 28, 2008, pursuant to the terms of the Merger Agreement, Buyer consummated the acquisition of the Company through the merger of Merger Sub with and into the Company."
+confidence = "high"
+
+[cases."908652|2009-12-01"]
+name = "LANDRYS RESTAURANTS INC"
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2010-10-06"
+final_price = 24.5
+note = "price raised from 14.75 to 24.50 before closing"
+filings = ["0000921895-10-001472 accepted 2010-10-07 16:59 SC 13E3/A", "0000921895-10-001463 accepted 2010-10-06 13:17 15-12B", "0000921895-10-001472 accepted 2010-10-07 16:59 SC 13E3/A"]
+passage = " The merger of Merger Sub with and into Landry\u2019s (the \u201cMerger\u201d ) became effective on October 6, 2010 (the \u201cEffective Time\u201d )."
+confidence = "medium"
+
+[cases."724941|2008-04-24"]
+name = "MERISEL INC /DE/"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_listed"
+category = "unknown"
+note = "quoted on the pink sheets since 2004; the ACAS merger was also terminated in 2008"
+filings = ["0000724941-08-000012 accepted 2008-04-01 16:07"]
+passage = "n stock of Merisel, other than the shares owned by any stockholders who properly exercise dissenters\u2019 rights under Delaware law, will be cancelled and converted into the right to receive $5.75 in cash, without interest. The Merger Agreement and the transactions contemplated thereby will be"
+confidence = "high"
+
+[cases."783005|2010-05-26"]
+name = "EMMIS CORP"
+d1_outcome = "completed"
+category = "terminated"
+outcome_time = "2010-09-29"
+note = "JS Acquisition tender and merger agreement terminated; D1 called it completed in 2011"
+filings = ["0000950142-10-001475 accepted 2010-09-29 17:02"]
+passage = "01(b)(i) of the Merger Agreement, the Merger Agreement may be terminated and the Offer and/or the Merger may be abandoned at any time by JS Parent prior to the effective time of the Merger if the date on which the Class A Shares are first accepted for payment shall not have occurred on or before September 24, 2010."
+confidence = "high"
+
+[cases."1294538|2012-03-13"]
+name = "Great Wolf Resorts, Inc."
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2012-05-04"
+final_price = 7.85
+note = "Apollo raised the price from 5.00 to 7.85 during a bidding contest"
+filings = ["0000950142-12-001091 accepted 2012-05-04 17:24", "0001354457-12-000103 accepted 2012-05-04 16:23 25-NSE"]
+passage = " The Merger became effective (the \u201cEffective Time\u201d) on May 4, 2012 at 3:00p."
+confidence = "medium"
+
+[cases."90896|2018-02-27"]
+name = "Champion Homes, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "share exchange; the 12.22 is a closing price in the proxy background"
+filings = ["0001193125-18-061163 accepted 2018-02-27 17:20"]
+passage = "yline, which proposal provided for consideration to Skyline shareholders of $13.50 per share, which represented a 10.5% premium to the prior day\u2019s closing share price of $12.22 per share, to be paid one-half in cash and one-half in publicly traded stock of Company X. Also on that day, Skyline submitted a"
+confidence = "high"
+
+[cases."1005699|2017-12-13"]
+name = "MAGICJACK VOCALTEC LTD"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2018-11-14"
+note = "open for more than a year"
+filings = ["0001178913-18-002963 accepted 2018-11-15 17:39", "0001354457-18-000464 accepted 2018-11-14 08:20 25-NSE"]
+passage = " Pursuant to the terms of the Merger Agreement, at the effective time of the Merger (the \u201c Effective Time \u201d), each ordinary share of the Company (\u201c Company Stock \u201d) issued and outstanding immediately prior to the Effective Time (other than shares owned by B."
+confidence = "high"
+
+[cases."1061393|2012-04-02"]
+name = "CH ENERGY GROUP INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2013-06-27"
+note = "open for more than a year"
+filings = ["0001193125-13-274933 accepted 2013-06-27 16:54", "0000876661-13-000460 accepted 2013-07-01 12:31 25-NSE"]
+passage = " The Merger became effective upon the filing of a certificate of merger with the Secretary of State of New York on the Merger Date (the \u201cEffective Time\u201d)."
+confidence = "high"
+
+[cases."788885|2011-04-04"]
+name = "PENNICHUCK CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2012-01-25"
+note = "open for more than a year"
+filings = ["0001193125-12-023138 accepted 2012-01-25 14:10", "0001354457-12-000019 accepted 2012-01-25 09:19 25-NSE"]
+passage = " In connection with the consummation of the Merger, the Company notified The NASDAQ Stock Market LLC (\u201cNASDAQ\u201d) that, as of the Effective Time, all of the Company\u2019s outstanding shares of common stock were generally converted into the right to receive $29."
+confidence = "high"
+
+[cases."869561|2007-08-16"]
+name = "RURAL CELLULAR CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2008-08-07"
+note = "open for more than a year"
+filings = ["0000869561-08-000017 accepted 2008-08-07 11:06", "0001354457-08-000209 accepted 2008-08-06 17:45 25-NSE"]
+passage = " As a result of the Merger, (i) each share of the Company\u2019s Class A and Class B common stock issued and outstanding immediately prior to the effective time of the Merger (other than shares held by Verizon Wireless or any of its subsidiaries) was cancelled and converted into the right to receive an amount in cash equal to $45."
+confidence = "high"
+
+[cases."9779|2007-12-05"]
+name = "FAIRCHILD CORP"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "partial_or_issuer_offer"
+category = "unknown"
+note = "offer for up to 6.7 million shares"
+filings = ["0000950162-07-000737 accepted 2007-12-04 19:50"]
+passage = "he \u201cSchedule TO\u201d). According to the Schedule TO, Phoenix is offering to purchase up to 6.7 million Shares which are not currently owned by Phoenix at a purchase price of $2.50 per Share (the \u201cOffer Price\u201d), net to the Seller in cash, without interest thereon, upon the terms and subject to the conditions set forth in the "
+confidence = "high"
+
+[cases."1301106|2014-02-19"]
+name = "National Interstate CORP"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "controlling holder tender without an agreement"
+filings = ["0001193125-14-058933 accepted 2014-02-19 17:04"]
+passage = "1.7%, of the outstanding shares of Common Stock. The Purchaser is offering to purchase all outstanding shares of Common Stock that the Purchaser does not already own for $30.00 per share (the \u201cAmended Offer Price\u201d), net to the seller in cash, without interest, subject to applicable withholding taxes. The offer is disclosed in a c"
+confidence = "high"
+
+[cases."1364714|2007-10-24"]
+name = "Oceanaut, Inc."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0000950136-07-007197 accepted 2007-10-24 17:27"]
+passage = "f October 12, 2007 (\u2018\u2018 vessel acquisition proposal \u2019\u2019 or \u2018\u2018 Proposal 1 \u2019\u2019); \u2022 The investment proposal \u2013 to approve the issuance of 10,312,500 shares of common stock at a purchase price of $8.00 per share in a private placement financing for the purpose of raising gross proceeds of $82,500,000"
+confidence = "high"
+
+[cases."1017813|2008-09-05"]
+name = "CAREGUIDE INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "not_target_cash_acquisition"
+category = "unknown"
+note = "reverse split going-private; the 1.00 is a note conversion price"
+filings = ["0001017813-08-000037 accepted 2008-09-05 16:49"]
+passage = "tstanding principal and accrued interest under the Convertible Notes will convert into shares of Common Stock at a conversion price equal to the greater of such value or $1.00 per share, and in such case each holder of a Convertible Note may elect to receive all or a portion of the amounts due under the note in cash in lieu of shares of Common Stock. As a result of the Reverse/Forward Stock Split, includ"
+confidence = "high"
+
+[cases."1018833|2010-01-04"]
+name = "QUADRAMED CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-03-18"
+note = "the item 1.02 filings concern other contracts"
+filings = ["0001193125-10-061982 accepted 2010-03-19 17:27", "0001354457-10-000067 accepted 2010-03-18 16:49 25-NSE"]
+passage = " James, voluntarily resigned as of the Effective Time, and the directors of Merger Sub immediately prior to the Effective Time, Ezra Perlman and Chris Adams became the directors of the Company following the closing."
+confidence = "high"
+
+[cases."1028584|2010-01-08"]
+name = "AMICAS, Inc."
+d1_outcome = "completed"
+category = "topped"
+outcome_time = "2010-03-09"
+note = "Thoma Bravo deal terminated 2010-03-05 for Merge Healthcare, which closed 2010-04-28; D1 called it completed"
+filings = ["0000950123-10-022390 accepted 2010-03-09 11:50"]
+passage = " As discussed below, the Board of Directors of AMICAS unanimously voted to terminate AMICAS\u2019 previously announced merger agreement with an affiliate of Thoma Bravo, LLC and to enter into the Acquisition Agreement."
+confidence = "high"
+
+[cases."1042351|2008-03-21"]
+name = "INDUSTRIAL DISTRIBUTION GROUP INC"
+d1_outcome = "completed"
+category = "topped"
+outcome_time = "2008-05-01"
+note = "Platinum deal terminated 2008-04-25 for the Eiger deal, which closed 2008-08-06; D1 called it completed"
+filings = ["0000950144-08-003480 accepted 2008-05-01 17:32", "0000950144-08-003203 accepted 2008-04-25 20:58"]
+passage = " The Eiger Merger Agreement may be terminated by the Company or Eiger in certain circumstances detailed in the Eiger Merger Agreement."
+confidence = "high"
+
+[cases."1065034|2011-12-21"]
+name = "MAGMA DESIGN AUTOMATION INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2012-02-22"
+note = "the item 1.02 concerns notes"
+filings = ["0001193125-12-073041 accepted 2012-02-22 17:24", "0001354457-12-000048 accepted 2012-02-22 15:09 25-NSE"]
+passage = " Pursuant to the terms of the Merger Agreement, on February 22, 2012, each member of Magma\u2019s board of directors and each officer of Magma ceased to be a director or officer of Magma, and the directors and officers of Merger Sub immediately prior to the effective time of the Merger became the directors and officers of the Surviving Corporation."
+confidence = "high"
+
+[cases."1070698|2016-09-12"]
+name = "HORIZON PHARMACEUTICAL LLC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2016-10-25"
+note = "the item 1.02 concerns notes"
+filings = ["0001193125-16-746531 accepted 2016-10-25 16:01", "0001354457-16-000527 accepted 2016-10-25 09:22 25-NSE"]
+passage = ", ceased serving as directors of Raptor, and the directors of Merger Sub as of the Effective Time, consisting of Timothy P."
+confidence = "high"
+
+[cases."1080131|2010-09-30"]
+name = "INTERNET BRANDS, INC."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-12-17"
+note = "the item 1.02 concerns other contracts"
+filings = ["0001104659-10-063235 accepted 2010-12-17 12:33 8-K", "0001104659-10-063235 accepted 2010-12-17 12:33", "0001354457-10-000327 accepted 2010-12-17 16:28 25-NSE"]
+passage = " On December 17, 2010, the Company and Parent filed a Certificate of Merger with the Secretary of State of the State of Delaware, pursuant to which Merger Sub merged with and into the Company, with the Company continuing as the surviving corporation (the \u201cMerger\u201d)."
+confidence = "high"
+
+[cases."1089511|2021-01-25"]
+name = "ALASKA COMMUNICATIONS SYSTEMS GROUP INC"
+d1_outcome = "completed"
+category = "topped"
+outcome_time = "2021-01-04"
+note = "Macquarie and GCM deal terminated 2020-12-31 for ATN at 3.40, which closed 2021-07-22; D1 called it completed"
+filings = ["0001437749-21-000013 accepted 2021-01-04 07:55"]
+passage = " Parent and Merger Sub have agreed to a standstill pursuant to the Merger Agreement, with respect to Alaska Communications and its subsidiaries, from December 31, 2020 until the earlier of (i) the Effective Time and (ii) the first anniversary of the termination of the Merger Agreement."
+confidence = "high"
+
+[cases."1091756|2009-07-13"]
+name = "IBASIS INC"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "no_signed_agreement"
+category = "unknown"
+note = "letter of intent to tender from the majority holder; no agreement at announcement"
+filings = ["0001104659-09-042965 accepted 2009-07-13 16:22"]
+passage = "ctors has received a letter from Royal KPN N.V. indicating its intention to commence a tender offer to increase KPN\u2019s equity ownership to up to 100% at an offer price of $1.55 per share in cash. iBasis anticipates that its Board of Directors will form a special committee of independ"
+confidence = "high"
+
+[cases."1111721|2007-05-29"]
+name = "STRATOS INTERNATIONAL INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-07-12"
+note = "the item 1.02 concerns another contract"
+filings = ["0000950137-07-010024 accepted 2007-07-16 12:22 8-K items 2.01, 3.01, 5.01", "0001354457-07-000204 accepted 2007-07-12 17:10 25-NSE"]
+passage = "8-K items 2.01 Completion of Acquisition, 3.01 Notice of Delisting and 5.01 Changes in Control of Registrant."
+confidence = "high"
+
+[cases."1163848|2007-01-22"]
+name = "INTRALASE CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-04-02"
+note = "the item 1.02 concerns a licence"
+filings = ["0001354457-07-000094 accepted 2007-04-02 16:39 25-NSE"]
+passage = "Form 25-NSE only; the target filed no closing 8-K of its own in the cached record."
+confidence = "medium"
+contradictions = "completion rests on the exchange delisting form, not on a company statement"
+
+[cases."1262175|2008-07-03"]
+name = "TERCICA INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2008-10-16"
+note = "the item 1.02 concerns a supply contract"
+filings = ["0001193125-08-214386 accepted 2008-10-22 15:43", "0001354457-08-000291 accepted 2008-10-16 16:21 25-NSE"]
+passage = "y, Beaufour Ipsen Pharma, a soci\u00e9t\u00e9 par actions simplifi\u00e9e organized under the laws of France (the \u201cPurchaser\u201d), and Tribeca Acquisition Corporation, a Delaware corporation and wholly-owned subsidiary of the Purchaser (\u201cMerger Sub\u201d), following which the merger contemplated by the Merger Agreement was consummated and Merger Sub merged with and into the Company (the \u201cMerger\u201d)."
+confidence = "high"
+
+[cases."1271831|2007-03-27"]
+name = "FIELDSTONE INVESTMENT CORP"
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2007-07-17"
+final_price = 4.0
+note = "price lowered from 5.53 to 4.00 in March 2007"
+filings = ["0001299933-07-001676 accepted 2007-03-16 21:22 DEFA14A", "0001354457-07-000210 accepted 2007-07-17 16:05 25-NSE"]
+passage = "the Company had amended its previously announced merger agreement with Credit-Based Asset Servicing and Securitization LLC to reduce the per share purchase price for the Company's outstanding common stock pursuant to the merger to $4.00 per share."
+confidence = "medium"
+contradictions = "closing rests on Form 25-NSE and Form 15, not on a company statement"
+
+[cases."1289169|2007-05-24"]
+name = "Eagle Hospitality Properties Trust, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-08-16"
+note = "the item 1.02 concerns hotel management contracts"
+filings = ["0001193125-07-187435 accepted 2007-08-22 16:38 8-K", "0001193125-07-187435 accepted 2007-08-22 16:38", "0000876661-07-000701 accepted 2007-08-16 15:50 25-NSE"]
+passage = " In connection with the Merger, the common stock and the Company Preferred Stock ceased trading on the New York Stock Exchange after the closing of the market on August 15, 2007."
+confidence = "high"
+
+[cases."1289592|2014-02-13"]
+name = "Tower Group International, Ltd."
+d1_outcome = "completed"
+category = "completed_revised"
+outcome_time = "2014-09-15"
+final_price = 2.5
+note = "price lowered from 3.00 to 2.50 in May 2014"
+filings = ["0001193125-14-189208 accepted 2014-05-08 11:02 8-K item 1.01", "0001354457-14-000143 accepted 2014-09-15 09:16 25-NSE"]
+passage = "The Amendment, among other things, (1) reduces the per share consideration to be received by holders of Tower's common shares in the Merger from $3.00 per share to $2.50 per share"
+confidence = "medium"
+
+[cases."1373980|2012-12-14"]
+name = "Heelys, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2013-01-24"
+note = "the item 1.02 ended an earlier agreement with another party"
+filings = ["0001140361-13-003181 accepted 2013-01-25 17:07", "0001354457-13-000015 accepted 2013-01-24 16:01 25-NSE"]
+passage = " Pursuant to the terms of the Merger Agreement, the Merger became effective on January 24, 2013, upon the filing of the Certificate of Merger with the Secretary of State of the State of Delaware, at which time Merger Sub merged with and into Heelys."
+confidence = "high"
+
+[cases."1401923|2013-01-23"]
+name = "MAP Pharmaceuticals, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2013-03-01"
+note = "the item 1.02 concerns another contract"
+filings = ["0001193125-13-088005 accepted 2013-03-01 17:22", "0001354457-13-000043 accepted 2013-03-01 16:00 25-NSE"]
+passage = " Following the Purchaser\u2019s acceptance for payment of all validly tendered and not withdrawn Shares on March 1, 2013, pursuant to the terms of the Merger Agreement, the Purchaser completed the Merger in accordance with the provisions of Delaware law that authorize the completion of the Merger without a vote or meeting of the stockholders of MAP."
+confidence = "high"
+
+[cases."1475274|2017-04-10"]
+name = "RetailMeNot, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2017-05-23"
+note = "the item 1.02 concerns a credit agreement"
+filings = ["0001567619-17-001110 accepted 2017-05-23 08:50", "0001354457-17-000106 accepted 2017-05-23 08:55 25-NSE"]
+passage = " Accordingly, on May 23, 2017, following the consummation of the Offer, Parent and Purchaser consummated the Merger pursuant to Section 251(h) of the DGCL, with the Company continuing as the surviving corporation in the Merger and becoming a wholly owned subsidiary of Parent."
+confidence = "high"
+
+[cases."1555039|2020-03-11"]
+name = "Front Yard Residential Corp"
+d1_outcome = "completed"
+category = "terminated"
+outcome_time = "2020-05-04"
+note = "Amherst deal ended by a termination and settlement agreement; a different buyer agreed five months later; D1 called it completed"
+filings = ["0001193125-20-132611 accepted 2020-05-04 17:57"]
+passage = " As described below, on May 4, 2020, Front Yard Residential Corporation (\u201cFront Yard\u201d or the \u201cCompany\u201d) entered into a Termination and Settlement Agreement with certain affiliates of Amherst Residential, LLC (\u201cAmherst\u201d) to terminate that certain Agreement and Plan of Merger, dated as of February 17, 2020 (the \u201cMerger Agreement\u201d), by and among the Company, BAF Holdings, LLC (\u201cParent\u201d) and BAF Sub, LLC, a wholly-owned "
+confidence = "high"
+
+[cases."1610793|2017-08-29"]
+name = "State National Companies, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2017-11-17"
+note = "the item 1.02 concerns a tax agreement"
+filings = ["0001341004-17-000716 accepted 2017-11-17 10:11", "0001354457-17-000233 accepted 2017-11-17 10:59 25-NSE"]
+passage = "02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers In accordance with the terms of the Merger Agreement, at the Effective Time, each of the five directors of State National (Terry Ledbetter, Gene Becker, Marsha Cameron, David King and Fred Reichelt) ceased to be the directors of State National."
+confidence = "high"
+
+[cases."1698209|2018-12-17"]
+name = "Vantage Energy Acquisition Corp."
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001193125-18-320125 accepted 2018-11-07 07:19"]
+passage = ".336x CHK shares per WRD share and $3.00 cash consideration per WRD share resulting in an offer price of $22.85 as of October 29, 2018. RSPP returns calculated using CXO offer price of $50.24 per share as announced on March 28, 2018. RICE returns calculated using EQT offer price of $27.05 p"
+confidence = "high"
+
+[cases."1836190|2022-03-15"]
+name = "Queen's Gambit Growth Capital"
+d1_outcome = "completed"
+eligible = false
+eligibility_reason = "spac"
+category = "unknown"
+note = "SPAC"
+filings = ["0001193125-21-330334 accepted 2021-11-15 19:50"]
+passage = "ch the PIPE Investors agreed to purchase, and Holdings agreed to sell to the PIPE Investors, an aggregate of up to 10 million newly issued Holdings Common Shares A for a purchase price of $10.00 per share (the \u201c Acquired Shares \u201d) in a private placement (the \u201c Private Placement \u201d) for an aggre"
+confidence = "high"
+
+[cases."357097|2019-10-11"]
+name = "Fibrocell Science, Inc."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2019-12-13"
+note = "the item 1.02 concerns a lender consent"
+filings = ["0001104659-19-072387 accepted 2019-12-13 09:00", "0001354457-19-000650 accepted 2019-12-13 09:41 25-NSE"]
+passage = " At the Effective Time, all of the Company\u2019s directors voluntarily resigned from the Company\u2019s Board of Directors and the directors of Merger Sub immediately prior to the Effective Time became the directors of the Company."
+confidence = "high"
+
+[cases."732412|2013-07-08"]
+name = "MULTIBAND CORP"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2013-08-30"
+note = "the item 1.02 concerns another acquisition"
+filings = ["0001144204-13-048696 accepted 2013-08-30 11:53", "0001354457-13-000179 accepted 2013-08-30 13:03 25-NSE"]
+passage = " Pursuant to the Merger Agreement, at the Effective Time: \u00b7 each issued and outstanding share of common stock, no par value per share (the \u201cCommon Stock\u201d), of Multiband was converted into the right to receive $3."
+confidence = "high"
+
+[cases."745394|2007-03-08"]
+name = "LESCO INC/OH"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-05-07"
+note = "the item 1.02 concerns a compensation plan"
+filings = ["0000950152-07-004044 accepted 2007-05-08 09:29", "0001354457-07-000132 accepted 2007-05-07 16:02 25-NSE"]
+passage = "DEPARTURE OF DIRECTORS OR CERTAIN OFFICERS; ELECTION OF DIRECTORS; APPOINTMENT OF CERTAIN OFFICERS; COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS In connection with the completion of the transactions contemplated by the Merger Agreement, the directors and officers of Merger Sub immediately prior to the effective time of the merger became the directors and officers of the Company."
+confidence = "high"
+
+[cases."77449|2015-10-26"]
+name = "PEP BOYS MANNY MOE & JACK"
+d1_outcome = "completed"
+category = "topped"
+outcome_time = "2015-12-30"
+note = "Bridgestone deal terminated for Icahn at 18.50, which closed 2016-02-04; D1 called it completed"
+filings = ["0001104659-15-087358 accepted 2015-12-30 16:34", "0001104659-15-086797 accepted 2015-12-28 06:03"]
+passage = " The Merger Agreement contains certain termination rights of Parent and the Company and provides that, upon the termination of the Merger Agreement in certain circumstances, the Company would be required to pay Parent a termination fee equal to $39."
+confidence = "high"
+
+[cases."798736|2008-01-29"]
+name = "MANATRON INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2008-04-01"
+note = "the item 1.02 is part of the closing"
+filings = ["0001354457-08-000062 accepted 2008-04-01 16:53 25-NSE"]
+passage = "8-K items 1.01, 1.02, 3.03 and 5.03 and a press release under item 8.01 on the closing day, with Form 25-NSE the same day."
+confidence = "medium"
+
+[cases."824068|2010-05-25"]
+name = "ATS MEDICAL INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2010-08-12"
+note = "the item 1.02 concerns other contracts"
+filings = ["0000950123-10-076521 accepted 2010-08-12 12:19", "0001354457-10-000217 accepted 2010-08-12 16:22 25-NSE"]
+passage = " The Merger Agreement was approved by ATS Medical\u2019s shareholders at the special meeting of ATS Medical\u2019s shareholders held on August 5, 2010, and the Merger was consummated on August 12, 2010."
+confidence = "high"
+
+[cases."858452|2012-03-07"]
+name = "TRANSCEND SERVICES INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2012-04-26"
+note = "the item 1.02 concerns another contract"
+filings = ["0001193125-12-186446 accepted 2012-04-26 17:11", "0001354457-12-000098 accepted 2012-04-26 16:13 25-NSE"]
+passage = " On April 26, 2012 and in connection with the transactions contemplated by the Merger Agreement, at the Effective Time, each of Larry G."
+confidence = "high"
+
+[cases."865917|2012-11-13"]
+name = "VERSANT CORP"
+d1_outcome = "completed"
+category = "topped"
+outcome_time = "2012-11-21"
+note = "UNICOM deal terminated for Actian at 13.00, which closed 2012-12-21; D1 called it completed"
+filings = ["0000865917-12-000056 accepted 2012-11-21 12:49"]
+passage = ", a California corporation and a wholly owned subsidiary of UNICOM and accordingly terminated the Unicom Merger Agreement pursuant to its terms."
+confidence = "high"
+
+[cases."882154|2016-03-14"]
+name = "POWERSECURE INTERNATIONAL, INC."
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2016-05-09"
+note = "the item 1.02 concerns a subsidiary contract"
+filings = ["0001193125-16-583606 accepted 2016-05-09 14:49", "0000876661-16-000960 accepted 2016-05-09 13:55 25-NSE"]
+passage = " At the effective time of the Merger (the \u201cEffective Time\u201d), each share of the Company\u2019s common stock, par value $0."
+confidence = "high"
+
+[cases."895812|2007-08-27"]
+name = "GATEWAY INC"
+d1_outcome = "completed"
+category = "completed_as_agreed"
+outcome_time = "2007-10-16"
+note = "D1 dated completion to an asset sale on 2007-10-05"
+filings = ["0000950149-07-000240 accepted 2007-10-16 17:27 8-K", "0000950149-07-000240 accepted 2007-10-16 17:27", "0000950149-07-000241 accepted 2007-10-16 17:29 15-12B"]
+passage = "02, Acquisition Sub exercised the Top-Up Option and acquired an additional 201,632,261 Shares and shortly thereafter, Acquisition Sub merged with and into Gateway in a \u201cshort form\u201d merger under Section 253 of the Delaware General Corporation Law (the \u201cMerger\u201d), with Gateway surviving the Merger."
+confidence = "high"

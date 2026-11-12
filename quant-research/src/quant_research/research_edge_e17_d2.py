@@ -30,6 +30,7 @@ from quant_research.research_edge_e17 import FOLDER, NY, OUTCOME_HORIZON_DAYS, P
 CONFIG = "config/edge_e17_d2.toml"
 ADJUDICATION = "config/edge_e17_d2_adjudication.toml"
 RESOLUTION = "config/edge_e17_d2_blind_resolution.toml"
+RULE_CALLS = "config/edge_e17_d2_rule_calls.toml"
 D2_FOLDER = FOLDER / "d2"
 ANNUAL = ("10-K", "10-KSB", "10KSB", "10-K405", "10-KT")
 EXIT_FORMS = ("25", "25-NSE", "15-12B", "15-12G", "15-15D")
@@ -84,6 +85,23 @@ def d2_exclusion(announcement: str, sic: str, annual_report: str, window: int = 
     if _UNLISTED.search(annual_report[:200_000]) and not _LISTING.search(announcement):
         return "not_listed"
     return None
+
+
+def no_signed_agreement(announcement: str) -> bool:
+    """Frozen eligibility text: a tender offer counts only under a signed agreement. Flags announcements that show none."""
+    return not announcement_terms(announcement).agreement
+
+
+def confirmed_exclusions(flags: Mapping[str, Mapping[str, Any]], calls: Mapping[str, str]) -> dict[str, str | None]:
+    """A deal leaves universe B by rule only when the code flagged it and the hand call on the announcement passage confirmed it."""
+    out: dict[str, str | None] = {}
+    for event_id, flag in flags.items():
+        flagged = flag.get("exclusion") is not None or bool(flag.get("no_agreement"))
+        out[event_id] = calls.get(event_id) if flagged else None
+    unflagged = [event_id for event_id in calls if not (flags.get(event_id, {}).get("exclusion") is not None or flags.get(event_id, {}).get("no_agreement"))]
+    if unflagged:
+        raise ValueError(f"rule calls on deals the code never flagged: {unflagged}")
+    return out
 
 
 def completion_screen(filings: pd.DataFrame, decision: pd.Timestamp, outcome_time: pd.Timestamp, outcome_accession: str) -> tuple[str, ...]:
@@ -195,9 +213,9 @@ def run_e17_d2_rules(root: Path) -> dict[str, Any]:
                 report = fetcher.text(cik, last["accession"], last["document"])
             except FileNotFoundError:
                 report = ""
-        rows.append({"event_id": event["event_id"], "exclusion": d2_exclusion(announcement, str(payload.get("sic") or ""), report)})
+        rows.append({"event_id": event["event_id"], "exclusion": d2_exclusion(announcement, str(payload.get("sic") or ""), report), "no_agreement": no_signed_agreement(announcement)})
     _write(root, "rules.jsonl", rows)
-    return dict(Counter(str(row["exclusion"]) for row in rows))
+    return dict(Counter(str(row["exclusion"]) for row in rows)) | {"no_agreement": sum(1 for row in rows if row["no_agreement"])}
 
 
 def run_e17_d2_screen(root: Path) -> dict[str, Any]:
@@ -361,7 +379,9 @@ def run_e17_d2_universe(root: Path) -> dict[str, Any]:
     """Universe B, the change log and criteria K1, K5, K6 and K7 from the frozen rules, the adjudication file and the timing rule."""
     censor = pd.Timestamp(_config(root)["source"]["outcome_censor"], tz=NY)
     primary = _primary(root)
-    exclusions = {row["event_id"]: row["exclusion"] for row in _read(root, "rules.jsonl")}
+    calls_path = root / RULE_CALLS
+    calls = tomllib.loads(calls_path.read_text()).get("confirmed", {}) if calls_path.exists() else {}
+    exclusions = confirmed_exclusions({row["event_id"]: row for row in _read(root, "rules.jsonl")}, calls)
     path = root / ADJUDICATION
     cases = tomllib.loads(path.read_text()).get("cases", {}) if path.exists() else {}
     timing = {row["event_id"]: row for row in _read(root, "timing.jsonl")}

@@ -11,9 +11,11 @@ from quant_research.research_edge_e17_d2 import (
     build_universe_b,
     completeness,
     completion_screen,
+    confirmed_exclusions,
     d1_category,
     d2_exclusion,
     first_announcement,
+    no_signed_agreement,
 )
 
 NY = "America/New_York"
@@ -77,6 +79,20 @@ def test_d1_category_maps_only_completions_and_never_guesses_the_rest() -> None:
     assert d1_category({"outcome": "topped", "price": 10.0}) == "topped"
     assert d1_category({"outcome": "pending", "price": 10.0}) == "unknown"
     assert d1_category({"outcome": "superseded", "price": 10.0}) == "unknown"
+
+
+def test_a_tender_without_a_signed_agreement_is_flagged() -> None:
+    assert no_signed_agreement("Parent announced its intention to commence a tender offer at $3.40 in cash per share.")
+    assert not no_signed_agreement(DEAL)
+
+
+def test_only_flagged_deals_can_be_removed_and_only_when_the_call_confirms() -> None:
+    import pytest
+
+    flags: dict[str, dict[str, Any]] = {"a": {"exclusion": "not_listed", "no_agreement": False}, "b": {"exclusion": None, "no_agreement": True}, "c": {"exclusion": None, "no_agreement": False}}
+    assert confirmed_exclusions(flags, {"b": "no_signed_agreement"}) == {"a": None, "b": "no_signed_agreement", "c": None}
+    with pytest.raises(ValueError):
+        confirmed_exclusions(flags, {"c": "spac"})
 
 
 # Completion screen

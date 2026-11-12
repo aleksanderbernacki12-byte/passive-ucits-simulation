@@ -1,0 +1,56 @@
+# E17-D2 rule calls, 2026-11-12. The frozen rules ran by code on all 982 D1 primary deals and flagged 122; a further check for
+# announcements with no signed agreement flagged 38. Every flag was then read against the announcement-time passage only, with no
+# outcome consulted, and is confirmed here or rejected. Only confirmed flags remove a deal. See the deviation notes in
+# docs/E17_D2_UNIVERSE_CHANGES.md: the not-listed and recapitalization patterns matched mostly boilerplate.
+
+[confirmed]
+"1672985|2017-06-15" = "spac"
+"1698209|2018-12-17" = "spac"
+"1746037|2020-06-10" = "spac"
+"1816816|2021-07-07" = "spac"
+"1828817|2022-02-14" = "spac"
+"1836190|2022-03-15" = "spac"
+"1585583|2015-04-02" = "spac"
+"1100389|2007-07-03" = "partial_or_issuer_offer"
+"9779|2007-12-05" = "partial_or_issuer_offer"
+"95521|2013-01-10" = "partial_or_issuer_offer"
+"97196|2013-09-18" = "partial_or_issuer_offer"
+"1001258|2016-04-01" = "partial_or_issuer_offer"
+"1440292|2016-10-24" = "partial_or_issuer_offer"
+"1379785|2018-04-18" = "partial_or_issuer_offer"
+"1558235|2018-11-14" = "partial_or_issuer_offer"
+"1067419|2012-11-14" = "partial_or_issuer_offer"
+"1080014|2007-08-01" = "partial_or_issuer_offer"
+"1054836|2008-03-12" = "partial_or_issuer_offer"
+"1105519|2009-05-13" = "partial_or_issuer_offer"
+"800457|2013-04-03" = "partial_or_issuer_offer"
+"95052|2014-09-08" = "partial_or_issuer_offer"
+"1069353|2011-03-03" = "mixed_consideration"
+"90896|2018-02-27" = "mixed_consideration"
+"1398161|2009-01-13" = "contingent_payment"
+"1076167|2011-10-24" = "contingent_payment"
+"700721|2011-11-02" = "contingent_payment"
+"716646|2011-02-22" = "contingent_payment"
+"847383|2012-10-15" = "contingent_payment"
+"1375200|2013-12-16" = "contingent_payment"
+"1296205|2021-01-07" = "contingent_payment"
+"1173204|2019-04-03" = "contingent_payment"
+"887150|2009-02-24" = "not_listed"
+"1499268|2016-10-14" = "not_listed"
+"896264|2008-05-20" = "no_signed_agreement"
+"350917|2009-05-15" = "no_signed_agreement"
+"1091756|2009-07-13" = "no_signed_agreement"
+"865754|2010-03-10" = "no_signed_agreement"
+"1099958|2010-07-09" = "no_signed_agreement"
+"1301787|2010-07-22" = "no_signed_agreement"
+"1469606|2011-11-23" = "no_signed_agreement"
+"1301106|2014-02-19" = "no_signed_agreement"
+"1299033|2016-12-20" = "no_signed_agreement"
+"1004673|2017-05-19" = "no_signed_agreement"
+
+[flagged]
+raw_rule_hits = 122
+raw_not_listed = 80
+not_listed_present_tense = 19
+no_signed_agreement_flags = 38
+confirmed = 43
