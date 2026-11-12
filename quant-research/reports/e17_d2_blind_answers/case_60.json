@@ -1,0 +1,21 @@
+{
+  "case": 60,
+  "deal_found": true,
+  "buyer": "Health Systems Solutions, Inc. (via HSS Acquisition Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 2.85,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2008-10-13",
+  "first_public_source": "0000950144-08-007613_g16102e8vk.htm.txt: 'On October 13, 2008, the Company issued a joint press release with Health Systems announcing that they had entered into the Merger Agreement' ... 'converted into the right to receive $2.85 in cash'; DEFA14A 0000950144-08-007604 customer letter Oct 14: 'Last night we announced the signing of a definitive agreement'",
+  "first_public_time_note": "after the close (DEFM14A: 'On October 13, 2008, the last full trading day prior to the public announcement of the merger'; customer letter says 'last night')",
+  "first_sec_filing_with_price": {"accession": "0000950144-08-007614", "accepted": "2008-10-14 17:22:42-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2009-02-12",
+  "outcome_source": "0000950144-09-001271_g17660e8vk.htm.txt: 'On February 12, 2009, Emageon Inc. terminated that certain Agreement and Plan of Merger ... as a result of the failure by HSS to receive all necessary financing on or before the designated closing date of February 11, 2009' (Emageon received the $9 million escrow)",
+  "amendments": ["2008-12-17: stockholders adopted the HSS merger agreement", "2008-12-29: Amendment No. 1 extended closing to 2009-02-11, HSS waived most closing conditions and escrow raised to $9 million (no price change)"],
+  "confidence": "medium",
+  "notes": "HSS deal failed for lack of buyer financing, not because of a higher bid. However, 11 days later (2009-02-23) Emageon agreed to a LOWER cash tender offer by AMICAS, Inc. at $1.82 per share, which was completed (merger consummated 2009-04-02 per 0000950144-09-002881). Because a replacement deal came within a month but at a lower price and was not the cause of termination, neither 'topped' nor a clean 'terminated' fits exactly; chosen 'terminated'. Earlier 2008 DEFA14As relate to a proxy contest settled in June 2008, not an offer."
+}

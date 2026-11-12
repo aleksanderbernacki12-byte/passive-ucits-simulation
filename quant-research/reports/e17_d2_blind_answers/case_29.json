@@ -1,0 +1,21 @@
+{
+  "case": 29,
+  "deal_found": true,
+  "buyer": "Randstad Holding nv (via Randstad North America, L.P. and Cosmo Delaware Acquisition Corp.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 14.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2011-07-20",
+  "first_public_source": "0001104659-11-040017_a11-20481_1ex99d01.htm.txt: 'SFN GROUP TO BE ACQUIRED BY RANDSTAD - FORT LAUDERDALE, Fla., July 20, 2011 - SFN Group, Inc. (NYSE: SFN) ... entered into a definitive agreement to be acquired by Randstad Holding nv ... for $14.00 per common share through a cash tender offer'",
+  "first_public_time_note": "after the close (board approved in the afternoon of 2011-07-20 per SC 14D9; Randstad SC TO-C accepted 20:19 ET)",
+  "first_sec_filing_with_price": {"accession": "0001104659-11-040017", "form": "8-K", "accepted": "2011-07-21 06:07:04-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 14.00,
+  "outcome_date": "2011-09-02",
+  "outcome_source": "0001104659-11-050369 (8-K): offer expired 2011-08-29 and completion announced 2011-08-30; 'On September 2, 2011, pursuant to the Agreement and Plan of Merger ... ' merger of Purchaser into the Company completed",
+  "amendments": "None to price.",
+  "confidence": "high",
+  "notes": "The earlier SC TO-C (0001104659-11-039997, 2011-07-20 20:19) announces the planned tender but its saved text does not state the price, so the first filing with the price is the 8-K of 2011-07-21. Tender completed (accepted) 2011-08-29/30; merger effective 2011-09-02."
+}

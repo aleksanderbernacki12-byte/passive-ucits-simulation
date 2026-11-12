@@ -1,0 +1,21 @@
+{
+  "case": 33,
+  "deal_found": true,
+  "buyer": "Thoma Bravo, LLC affiliate (Hawaii Parent Corp. / Hawaii Merger Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 20.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2013-06-24",
+  "first_public_source": "0001104659-13-051067_a13-15484_1ex99d1.htm.txt: 'Keynote Signs Definitive Agreement to be Acquired by Thoma Bravo - Stockholders to receive $20.00 per share in cash ... June 24, 2013'",
+  "first_public_time_note": "before the market opens (DEFM14A: 'The transaction was announced on the morning of Monday, June 24, 2013'; agreement executed evening of Sunday June 23)",
+  "first_sec_filing_with_price": {"accession": "0001104659-13-051068", "form": "DEFA14A", "accepted": "2013-06-24 16:38:55-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 20.00,
+  "outcome_date": "2013-08-22",
+  "outcome_source": "0001104659-13-065800 (8-K Item 2.01): 'On August 22, 2013, the Company and Parent filed a certificate of merger ... and completed the merger ... converted into the right to receive $20.00 in cash'",
+  "amendments": "None found.",
+  "confidence": "high",
+  "notes": "Exact morning time of release not given; DEFA14A assumed to mirror 8-K text containing the price. April 2013 8-K concerned a stock repurchase program (unrelated). Form 25 2013-08-22, 15-12G 2013-09-03."
+}

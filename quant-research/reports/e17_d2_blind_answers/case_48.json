@@ -1,0 +1,21 @@
+{
+  "case": 48,
+  "deal_found": true,
+  "buyer": "Employers Mutual Casualty Company (EMCC, ~55% holder) via Oak Merger Sub, Inc.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 30.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2018-11-16",
+  "first_public_source": "0001047469-19-004645_a2239424zdefm14a.htm.txt: 'On November 16, 2018, EMCC filed a Schedule 13D and issued a press release announcing that it had submitted the going-private proposal to the Company's Board'; 'EMCC's original proposed price of $30.00 per share'",
+  "first_public_time_note": "before the market opens (inferred: DEFM14A calls November 15, 2018 'the last trading day prior to the public announcement of EMCC's original proposal')",
+  "first_sec_filing_with_price": {"accession": "0001104659-19-028039", "accepted": "2019-05-09 08:36:04-04:00"},
+  "outcome": "completed_revised",
+  "final_price": 36.00,
+  "outcome_date": "2019-09-19",
+  "outcome_source": "0001104659-19-050728_a19-18665_18k.htm.txt: 'completion on September 19, 2019 ... of the previously announced merger ... converted into the right to receive $36.00 in cash'",
+  "amendments": ["2019-05-09: definitive merger agreement signed/announced at $36.00 per share in cash (up from $30.00 non-binding proposal of 2018-11-15/16)"],
+  "confidence": "medium",
+  "notes": "Controlling-holder going-private. First public event (Nov 16, 2018 proposal at $30.00, non-binding, no agreement) predates the filing list; the filings in the list before May 2019 (e.g., Jan 9, 2019 8-K) mention the proposal but not its price, so the earliest listed filing with a price is the May 9, 2019 DEFA14A/8-K (which states $36.00, the agreed price). If first announcement is taken as the signed agreement, price is $36.00, date 2019-05-09 (press release before open; 8-K accepted 08:37) and outcome completed_as_agreed."
+}

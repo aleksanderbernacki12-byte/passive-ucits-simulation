@@ -1,0 +1,21 @@
+{
+  "case": 52,
+  "deal_found": true,
+  "buyer": "The Hidary Group (Hidary Group Acquisitions, LLC / Hidary Group Acquisitions, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 26.50,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-06-01",
+  "first_public_source": "0000921895-07-001217_ex991to8k03733_0601007.htm.txt: 'June 1, 2007 - Everlast Worldwide Inc. (Nasdaq: EVST) announced today that it had signed a definitive agreement to be acquired by The Hidary Group, for $26.50 per share in cash'",
+  "first_public_time_note": "unknown (June 1, 2007, a Friday; DEFM14A says agreement executed and release issued following a board meeting that day; 8-K accepted 15:50)",
+  "first_sec_filing_with_price": {"accession": "0000921895-07-001217", "accepted": "2007-06-01 15:50:57-04:00"},
+  "outcome": "topped",
+  "final_price": null,
+  "outcome_date": "2007-06-28",
+  "outcome_source": "0000921895-07-001430_ex991to8k03733_06282007.htm.txt: 'signed a definitive agreement to be acquired by Brands Holdings Limited, for $30.00 per share in cash'; DEFM14A: 'ON JUNE 28, 2007, WE PAID HIDARY GROUP ACQUISITIONS, LLC A TERMINATION FEE OF $3,000,000 ... TERMINATED THE P[RIOR MERGER AGREEMENT]'",
+  "amendments": ["Hidary proposed raising its price from $26.50 to $30.55 per share before termination (per DEFM14A)", "2007-06-28: Hidary agreement terminated; Brands Holdings Limited (Sports Direct International subsidiary) agreement at $30.00 per share cash", "2007-06-29: Brands Holdings agreement amended to $33.00 per share cash", "2007-08-03: settlement agreement among Hidary, Everlast and Brands resolving Hidary's claim that its agreement remained in effect", "2007-09-19: shareholders approved Brands Holdings merger"],
+  "confidence": "medium",
+  "notes": "Topping buyer: Brands Holdings Limited (Sports Direct), $30.00 then $33.00 per share. Whether the Brands deal closed is not directly documented: no completion 8-K is saved; shareholder approval on 2007-09-19 is followed by Form 15 (2007-09-20) and Form 25 (2007-09-20), which strongly suggests closing around 2007-09-19/20 but is not an explicit completion statement."
+}

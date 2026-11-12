@@ -256,3 +256,14 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Spärrar | Styrka, kapital, nedsida och data klarade. Tidsstämplar klarade på gränsen. **Spärr 2 föll:** 1,7 % oavgjorda mot 0,94 % |
 | Handprov | 2 av 30 felaktigt med, 1 av 30 fel utfall, 30 av 30 priser rätt, 0 läckor |
 | **Beslut** | **Inte redo för lönsamhetstest. E17 `evidence_gathering`.** Nästa insats E17-D2: handgranskning och skärpt definition, låst före körning, utan kostnad. Gränserna sänks inte |
+
+## E17-D2, rättat universum och blind granskning, 2026-11-12
+| Beslut | Val och skäl |
+|---|---|
+| Frysning | Regler, utfallskategorier, blindprov och K1–K7 i `cd6b4de`, innan någon ny klassning. Jämförelsekoden fryst i `ffb8760`, innan något granskarsvar fanns |
+| Universum B | 905 affärer: 77 borttagna, 24 omklassade, 143 med tidigare beslutstid. 27 brutna (3,0 %), 0 oavgjorda |
+| Blind granskning | 60 affärer, tre AI-agenter ur samma modellfamilj, en per fall. Inte människor och inte fullt oberoende. Svaren hashade före jämförelsen |
+| Utslag | 11 oenigheter avgjorda mot handlingarna i `config/edge_e17_d2_blind_resolution.toml`. B hade fel i 3: Hutchinson (villkorad betalning, ska ut), Pioneer (en dag sen) och China XD (beslut på ett icke-bindande förslag) |
+| **Avvikelse** | Den frysta koden tidsmäter K4 bara när granskaren också tar med affären, och mätte därför 45 av provets 52 B-affärer. Förregistreringen gäller alla 52. De sju räknades för hand, och handräkningen går före kodens `passed: true`. Koden ändrades inte efter att svaren lästs |
+| Kriterier | K1, K2, K3, K5, K6 och K7 klarade. **K4 föll:** med läsningen "undertecknat avtal" ligger China XD före avtalet, och med läsningen "kontantbud räcker" är 5 av 52 (9,6 %) mer än fyra handelsdagar sena |
+| **Beslut** | **FURTHER DATA VALIDATION REQUIRED.** E17 `evidence_gathering`. Inget köp, inga kurser. Förslag till nästa steg: E17-D3, förregistrerad, för förslag före avtal, villkorad betalning, anbudsflagga, pris vid beslut och ett nytt blint tidsprov. Gränserna sänks inte |

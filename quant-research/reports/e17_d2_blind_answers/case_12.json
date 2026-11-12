@@ -1,0 +1,21 @@
+{
+  "case": 12,
+  "deal_found": true,
+  "buyer": "Sumitovant Biopharma Ltd. (72% holder; subsidiary of Sumitomo Dainippon Pharma) via Titan Ltd.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 16.25,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2020-11-12",
+  "first_public_source": "0001193125-20-291944_d40620dex992.htm.txt: 'November 12, 2020/Business Wire – Urovant Sciences (Nasdaq: UROV) announced today that it has entered into a definitive agreement in which Sumitovant Biopharma will acquire Urovant Sciences for $16.25 per share'",
+  "first_public_time_note": "after the close (premium quoted vs 2020-11-12 closing price; DEFA14A/8-K accepted 20:40-20:42 ET)",
+  "first_sec_filing_with_price": {"accession": "0001193125-20-291945", "acceptance_time": "2020-11-12 20:40:04-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 16.25,
+  "outcome_date": "2021-03-29",
+  "outcome_source": "0001193125-21-097522 (8-K): 'On March 29, 2021, Urovant Sciences Ltd. ... completed the previously announced merger' ... 'the right to receive $16.25 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Controlling-holder (72%) going-private (SC 13E3). DEFA14A 0001193125-20-291945 accepted 2 minutes before the 8-K and states the $16.25 price. A SC 13D/A by the buyer was filed 17:11 ET the same day (text not saved) and may be the actual earliest filing with the price."
+}

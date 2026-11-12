@@ -1,0 +1,21 @@
+{
+  "case": 20,
+  "deal_found": true,
+  "buyer": "Leyard Optoelectronic Co., Ltd. via Leyard American Corporation / Leopard Acquisition Corporation",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 6.58,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2015-08-12",
+  "first_public_source": "0001193125-15-340930 DEFM14A: 'After the close of market on August 12, 2015, Planar and Leyard executed the merger agreement and issued a joint press release'; 8-K 0001193125-15-290121: 'right to receive $6.58 in cash'",
+  "first_public_time_note": "after the close (2015-08-12)",
+  "first_sec_filing_with_price": {"accession": "0001193125-15-289958", "acceptance_time": "2015-08-13 15:48:31-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 6.58,
+  "outcome_date": "2015-11-27",
+  "outcome_source": "0001193125-15-392977 (8-K): 'Effective November 27, 2015 (the \"Effective Time\"), pursuant to the Agreement and Plan of Merger' each share 'converted into the right to receive $6.58 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Earliest filing with price in the list is a DEFA14A (employee/FAQ material: 'HOW MUCH : $6.58 per share') accepted 15:48 ET on 2015-08-13; the 8-K with the agreement followed at 16:45 ET. The 2015-08-06 8-K Item 1.01 is a loan amendment, unrelated."
+}

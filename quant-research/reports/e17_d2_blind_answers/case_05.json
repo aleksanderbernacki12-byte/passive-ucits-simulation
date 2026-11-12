@@ -1,0 +1,23 @@
+{
+  "case": 5,
+  "deal_found": true,
+  "buyer": "Chemring Group PLC (via Melanie Merger Sub Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 7.25,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE American/AMEX",
+  "first_public_date": "2010-01-19",
+  "first_public_source": "0000950123-10-003123_c94759e8vk.htm.txt: Merger Agreement dated January 18, 2010; each share 'will be converted into the right to receive $7.25 in cash'; Exhibit 99.1 'Press Release issued by the Company on January 19, 2010'",
+  "first_public_time_note": "before the market opens (8-K and DEFA14A accepted 06:17-06:19 ET on 2010-01-19; agreement signed Monday 2010-01-18)",
+  "first_sec_filing_with_price": {"accession": "0000950123-10-003123", "acceptance_time": "2010-01-19 06:19:42-05:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2010-06-24",
+  "outcome_source": "0000950123-10-060752 (8-K Item 1.02): 'Simultaneously with the execution of the Purchase Agreement, the Company and Chemring have terminated the Merger Agreement.'",
+  "amendments": [
+    {"date": "2010-06-24", "change": "Merger agreement terminated and replaced by a Stock and Asset Purchase Agreement under which Chemring buys substantially all assets for ~$59.6 million (asset sale, followed by company wind-down)"}
+  ],
+  "confidence": "high",
+  "notes": "Stockholder meeting results 8-Ks (2010-05-07, 2010-06-17) suggest the merger vote was adjourned/did not pass before the restructuring; not examined in detail. Same buyer replaced the share merger with an asset purchase; not a topping bid. Asset sale closed per 8-K 2010-09-02 (Item 2.01), not part of the share-cash deal."
+}

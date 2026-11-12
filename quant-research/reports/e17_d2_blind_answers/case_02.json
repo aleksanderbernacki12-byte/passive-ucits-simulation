@@ -1,0 +1,21 @@
+{
+  "case": 2,
+  "deal_found": true,
+  "buyer": "Maxim Integrated Products, Inc. (via Victory Merger Sub, Inc.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 23.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2013-08-15",
+  "first_public_source": "0001193125-13-336578_d585230dsc14d9c.htm.txt: 'August 15, 2013, Volterra ... and Maxim ... issued a joint press release announcing the execution' of the Merger Agreement; tender offer 'for $23.00 per share in cash, without interest'",
+  "first_public_time_note": "unknown; joint press release dated 2013-08-15, SC14D9C accepted 16:22 ET (after the close)",
+  "first_sec_filing_with_price": {"accession": "0001193125-13-336578", "acceptance_time": "2013-08-15 16:22:54-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 23.00,
+  "outcome_date": "2013-10-01",
+  "outcome_source": "0001193125-13-391546 (8-K Item 2.01): 'On October 1, 2013, following the expiration of the Offer and the purchase of the Shares ... Purchaser merged with and into Volterra'",
+  "amendments": [{"date": "2013-09", "change": "Offer extended; expired 9:00 a.m. NYC time 2013-10-01 (no price change)"}],
+  "confidence": "high",
+  "notes": ""
+}

@@ -1,0 +1,21 @@
+{
+  "case": 17,
+  "deal_found": true,
+  "buyer": "Unicom Systems, Inc. (UNICOM group; via Unicom Sub Two, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 1.45,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2012-06-19",
+  "first_public_source": "0001104659-12-044592_a12-15023_1ex99d1.htm.txt: 'June 19, 2012 — NEI (Nasdaq: NEI) ... will acquire NEI for $1.45 per common share in cash ... premium of approximately 85.5% to NEI's closing price of $0.78 on June 18, 2012'",
+  "first_public_time_note": "before the market opens (likely): press release dated 2012-06-19 with premium vs 2012-06-18 close, and DEFM14A says closing bid was >= $1.00 from June 19 onward; 8-K/DEFA14A accepted 19:31-19:33 ET on 2012-06-19",
+  "first_sec_filing_with_price": {"accession": "0001104659-12-044593", "acceptance_time": "2012-06-19 19:31:59-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 1.45,
+  "outcome_date": "2012-09-18",
+  "outcome_source": "0001104659-12-064267 (8-K Item 2.01): 'On September 18, 2012, pursuant to the terms of the Merger Agreement, Merger Sub was merged with and into NEI' ... 'converted into the right to receive $1.45 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "DEFA14A 0001104659-12-044593 accepted 2 minutes before the 8-K; same document name (a12-15023_18k), assumed same text with price."
+}

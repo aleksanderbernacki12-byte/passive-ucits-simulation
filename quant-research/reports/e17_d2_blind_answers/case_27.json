@@ -1,0 +1,21 @@
+{
+  "case": 27,
+  "deal_found": true,
+  "buyer": "NICE Ltd. (NICE Systems)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 14.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2016-05-18",
+  "first_public_source": "0001193125-16-594683_d171221dex991.htm.txt: 'INCONTACT TO BE ACQUIRED BY NICE SYSTEMS FOR $14.00 PER SHARE IN CASH ... May 18, 2016 - inContact, Inc. (NASDAQ: SAAS) ... today announced that it has entered into a definitive agreement'",
+  "first_public_time_note": "unknown, probably before the market opens (agreement executed 2016-05-17; release cites May 17 close as last trading day prior to announcement; 8-K accepted 17:31 ET on 2016-05-18)",
+  "first_sec_filing_with_price": {"accession": "0001193125-16-594685", "form": "DEFA14A", "accepted": "2016-05-18 17:29:10-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 14.00,
+  "outcome_date": "2016-11-14",
+  "outcome_source": "0000950103-16-017847 (8-K Item 2.01): 'On November 14, 2016, the Company completed its previously announced Merger' at $14.00 per share",
+  "amendments": "None to price. After signing, an unidentified 'Company D' sent a 2016-05-25 letter expressing interest at a price 'materially in excess of' $14.00 (no specific price); it did not produce a competing deal.",
+  "confidence": "high",
+  "notes": "DEFA14A of 2016-04-27 relates to the annual meeting, not the deal. Form 25 2016-11-14, 15-12B 2016-11-25."
+}

@@ -1,0 +1,21 @@
+{
+  "case": 45,
+  "deal_found": true,
+  "buyer": "Oplink Communications, Inc. (via Oplink Acquisition Corporation)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 1.50,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-04-23",
+  "first_public_source": "0000950150-07-000036_a33278ddefm14a.htm.txt: 'Oplink announced the stock purchase agreement with Furukawa and the offer to the special committee on April 23, 2007.' OCP's own release 2007-04-25 (0001116679-07-001308_ex99-1.htm.txt): 'proposed to purchase OCP's remaining outstanding capital stock not owned by Furukawa by means of a merger ... at a cash purchase price of $1.50 per share'",
+  "first_public_time_note": "before the market opens (inferred: DEFM14A calls April 20, 2007 (Friday) 'the last day of trading prior to the announcement of Oplink's agreement with Furukawa'); exact time not stated",
+  "first_sec_filing_with_price": {"accession": "0001116679-07-001308", "accepted": "2007-04-27 14:31:18-04:00"},
+  "outcome": "completed_revised",
+  "final_price": 1.65,
+  "outcome_date": "2007-10-31",
+  "outcome_source": "0000950134-07-022522_f33311a5sc13e3za.htm.txt: 'On October 31, 2007, OCP filed a Certificate of Merger ... each share of the Common Stock ... was automatically converted into the right to receive $1.65 in cash'",
+  "amendments": ["2007-05-03: special committee adopted a rights plan", "2007-06-06: Oplink closed purchase of Furukawa's 58.1% stake at $1.50 (85% cash/15% Oplink stock) and announced agreement in principle at $1.65 cash for the remaining 41.9%", "2007-06-19/20: definitive merger agreement signed and announced at $1.65 per share in cash"],
+  "confidence": "medium",
+  "notes": "Initial $1.50 was an unsolicited proposal by Oplink to the special committee, made alongside its stock purchase agreement with 58% holder Furukawa (no agreement with OCP at first announcement). Furukawa's block was paid 85% cash/15% stock, but minority holders were offered all cash. Oplink's own April 23 release is not in the files; date comes from the DEFM14A. Classified as merger since it ended in a signed merger agreement; could also be viewed as an unagreed controlling-buyer offer."
+}

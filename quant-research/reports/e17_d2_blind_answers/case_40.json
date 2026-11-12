@@ -1,0 +1,25 @@
+{
+  "case": 40,
+  "deal_found": false,
+  "buyer": "None. Highland Transcend Partners I Corp. was a blank-check company (SPAC) that agreed to combine with Pharmapacks / 'Packable' via Picasso merger subsidiaries (company as acquirer)",
+  "deal_type": "spac_combination",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2021-09-09",
+  "first_public_source": "0001140361-21-030750 (8-K Item 1.01): 'On September 8, 2021, Highland Transcend Partners I Corp. ... entered into an Agreement and Plan of Merger ... with Picasso Merger Sub I, Inc. ...'",
+  "first_public_time_note": "before the market opens (8-K accepted 09:27 ET 2021-09-09); refers to the SPAC combination announcement, not a cash deal",
+  "first_sec_filing_with_price": {
+    "accession": null,
+    "form": null,
+    "accepted": null
+  },
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2022-03-25",
+  "outcome_source": "0001104659-22-038085 (8-K Item 1.02): termination of the Agreement and Plan of Merger dated September 8, 2021 (as amended Oct 21, 2021 and Jan 21, 2022); SPAC later liquidated (0000950103-22-019972: will redeem Class A shares effective December 8, 2022 for trust cash because it will not consummate an initial business combination)",
+  "amendments": "SPAC merger agreement amended 2021-10-21 and 2022-01-21; terminated 2022-03-25. Liquidation/redemption of public shares from trust effective 2022-12-08.",
+  "confidence": "medium",
+  "notes": "No third party offered or agreed to pay cash for the company's common shares. DEFM14A concerns the SPAC's own business combination with Packable (Pharmapacks), per ex99-1 press release. The only cash to shareholders is the SPAC's own trust-account redemption on liquidation, not an acquisition. Outcome fields describe the SPAC combination for context only."
+}

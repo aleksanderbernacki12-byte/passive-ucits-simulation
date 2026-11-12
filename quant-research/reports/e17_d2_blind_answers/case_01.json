@@ -1,0 +1,26 @@
+{
+  "case": 1,
+  "deal_found": true,
+  "buyer": "Tilman J. Fertitta (Chairman/CEO, ~39% holder) via Fertitta Holdings, Inc. / Fertitta Acquisition Co.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 23.50,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2008-01-28",
+  "first_public_source": "0001299933-08-000439_htm_25171.htm.txt: 'On January 27, 2008, the Board ... received a letter from Tilman J. Fertitta ... proposing to acquire all of the Company's outstanding common stock for $23.50 per share in cash' (Exhibit 99.1 press release dated January 28, 2008)",
+  "first_public_time_note": "unknown; press release dated Monday 2008-01-28, 8-K accepted 11:35 ET (during trading); proposal letter received Sunday 2008-01-27",
+  "first_sec_filing_with_price": {"accession": "0001299933-08-000439", "acceptance_time": "2008-01-28 11:35:37-05:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2009-01-11",
+  "outcome_source": "0001299933-09-000150 (8-K Item 1.02): 'On January 11, 2009, the proposed merger between Landry's Restaurants, Inc. ... and Fertitta ... was terminated. Under the terms of the merger, Fertitta was to pay $13.50'",
+  "amendments": [
+    {"date": "2008-04-04", "change": "Fertitta lowered non-binding proposal to $21.00 per share in cash (0001299933-08-001824)"},
+    {"date": "2008-06-16", "change": "Definitive Agreement and Plan of Merger signed at $21.00 cash per share (0001299933-08-003025)"},
+    {"date": "2008-10-18", "change": "First Amendment reduced price to $13.50 cash per share, new go-shop (0001299933-08-004870)"},
+    {"date": "2009-01-11", "change": "Merger agreement terminated"}
+  ],
+  "confidence": "medium",
+  "notes": "Deal first surfaced as an unsigned proposal ($23.50) by the CEO/~39% holder; the signed agreement came 2008-06-16 at $21.00. If the reference treats the signed agreement as the first announcement, use 2008-06-16 / $21.00 / accession 0001299933-08-003025 (accepted 2008-06-16 19:28 ET, after close). After termination, Fertitta signed a NEW merger agreement on 2009-11-03 at $14.75 (raised to $24.00 on 2010-05-23 and $24.50 on 2010-06-20); stockholders approved 2010-10-04 and Form 25-NSE/15-12B were filed 2010-10-06/07, but no saved document states the closing. That later deal came ~10 months after termination, so it is not treated as a revision of the first deal."
+}

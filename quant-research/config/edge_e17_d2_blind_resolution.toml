@@ -1,0 +1,55 @@
+# E17-D2 blind review: each disagreement settled against the cached SEC documents (data/raw/E17SEC/docs and the case folders).
+# Written 2026-11-12 after the answers were hashed into reports/e17_d2_blind_answers/. No rule or limit was changed.
+# "d2" = universe B stood, "reviewer" = B was wrong and the reviewer right, "both_wrong" = neither was right.
+# Reasons and quotes are in docs/E17_D2_INDEPENDENT_REVIEW.md.
+
+# Case 1, Landry's. Reviewer: first public was Fertitta's unsigned $23.50 proposal (2008-01-28). The signed $21.00 agreement
+# (2008-06-16) is the D2 event; a controlling holder's going-private deal is in under a signed agreement (prereg 1).
+[cases."908652|2008-07-17"]
+eligibility = "d2"
+
+# Case 3, China XD. Reviewer: non-binding $1.10 proposal first. A signed $1.20 agreement followed (2020-06-15), so the deal is in.
+# B's decision time sits on the proposal (0001079973-20-000354), not on the agreement (0001079973-20-000497). The frozen code does
+# not compare first_filing when the reviewer calls a deal ineligible, so this timing error is counted by hand in the review report.
+[cases."1353970|2020-06-22"]
+eligibility = "d2"
+first_filing = "both_wrong"
+
+# Case 5, Allied Defense. B's DEFA14A (06:17:48) precedes the reviewer's 8-K (06:19:42) and states the price.
+[cases."3952|2010-02-23"]
+first_filing = "d2"
+
+# Case 15, Cbeyond. $9.97-$10.00 depending only on shares outstanding under a fixed aggregate price. Not stock, not contingent on
+# a later business outcome, not partial: no frozen exclusion applies.
+[cases."1205727|2014-05-16"]
+eligibility = "d2"
+
+# Case 19, China Advanced Construction. Unsigned $2.65 proposal first, signed agreement 2011-10-24 at the same price: in.
+[cases."1392363|2011-10-31"]
+eligibility = "d2"
+
+# Case 21, Hutchinson. $3.62 plus up to $0.38 depending on net cash at closing: a contingent payment (prereg 1, "Villkorad betalning").
+# The frozen word list missed it. B should have excluded the deal.
+[cases."772897|2015-11-23"]
+eligibility = "reviewer"
+
+# Case 39, Pioneer. DEFA14A 0000950129-07-002659 (2007-05-21 16:41) already states "$35.00 in cash"; B's filing is a day later.
+[cases."830141|2007-07-02"]
+first_filing = "reviewer"
+
+# Case 42, Harbin Electric. Non-binding $24.00 proposal 2010-10-11, signed agreement 2011-06-20: in.
+[cases."1266719|2011-07-13"]
+eligibility = "d2"
+
+# Case 45, Optical Communication Products. Oplink's $1.50 proposal, agreement in principle at $1.65, signed merger 2007-06-20: in.
+[cases."1122668|2007-08-27"]
+eligibility = "d2"
+
+# Case 48, EMC Insurance. EMCC's $30.00 proposal 2018-11-16, signed agreement at $36.00 on 2019-05-09: in.
+[cases."356130|2019-06-24"]
+eligibility = "d2"
+
+# Case 56, Bojangles'. The reviewer's DEFA14A (08:06:11) saved text does not state the price; the press release with $16.10 is in
+# B's 8-K (08:08:06). Both before the open on the same day, same entry.
+[cases."1630132|2018-11-30"]
+first_filing = "d2"

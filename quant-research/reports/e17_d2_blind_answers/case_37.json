@@ -1,0 +1,21 @@
+{
+  "case": 37,
+  "deal_found": true,
+  "buyer": "Zink Acquisition Holdings Inc. (affiliate of New Star Metals Inc. / Insight Equity Holdings LLC)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 12.75,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2014-01-09",
+  "first_public_source": "0001193125-14-006030_d656143dex992.htm.txt: 'Material Sciences Corporation to be Acquired by an Affiliate of New Star Metals for $12.75 Per Share - ELK GROVE VILLAGE, Ill. - January 9, 2014'",
+  "first_public_time_note": "before the market opens (DEFA14A/8-K accepted 08:01 ET Thursday 2014-01-09)",
+  "first_sec_filing_with_price": {"accession": "0001193125-14-006031", "form": "DEFA14A", "accepted": "2014-01-09 08:01:36-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 12.75,
+  "outcome_date": "2014-03-20",
+  "outcome_source": "0001193125-14-108121 (8-K Item 2.01): 'The Merger Agreement was adopted by the Company's stockholders at the special meeting ... held on March 20, 2014, and the Merger also closed on March 20, 2014' ... 'converted into the right to receive $12.75 in cash'",
+  "amendments": "None. Go-shop period expired 2014-02-12 without a superior proposal reported; HSR early termination 2014-02-10.",
+  "confidence": "high",
+  "notes": "Form 25 2014-03-20, 15-12B 2014-03-31."
+}

@@ -1,0 +1,21 @@
+{
+  "case": 53,
+  "deal_found": false,
+  "buyer": "n/a (company is the acquirer: Lakes Entertainment, Inc. acquired Sartini Gaming, Inc./Golden Gaming by issuing Lakes common stock)",
+  "deal_type": "company_is_buyer",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2015-01-26",
+  "first_public_source": "0001437749-15-001219_ex99-1.htm.txt: 'LAKES ENTERTAINMENT AND GOLDEN GAMING ANNOUNCE MERGER AGREEMENT ... Golden Gaming will combine with a wholly-owned subsidiary of Lakes ... Lakes will remain publicly traded and be renamed Golden Entertainment, Inc.'",
+  "first_public_time_note": "unknown (press release dated Monday 2015-01-26; premium measured vs Jan 23 close, suggesting before the open; 8-K accepted 2015-01-26 17:12)",
+  "first_sec_filing_with_price": {"accession": null, "accepted": null},
+  "outcome": "unknown",
+  "final_price": null,
+  "outcome_date": "2015-07-31",
+  "outcome_source": "0001437749-15-014619 8-K: 'on July 31, 2015, the Merger Subsidiary merged with and into Sartini Gaming ... the Company's name was changed to Golden Entertainment, Inc. The Company's common stock continues to be traded on NASDAQ'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "No cash offer for the company's common shares appears in these filings. The 2015 transaction is a reverse-style stock merger in which Lakes (this registrant, later Golden Entertainment) issued shares to the Golden Gaming owner; the '$9.57 per share' is a valuation of Lakes for the exchange ratio, not cash to Lakes holders. Later filings through 2020 are notes/stock offerings and Golden's purchase of American Casino & Entertainment Properties (company as buyer). Outcome field set to 'unknown' as not applicable; the stock merger itself closed 2015-07-31. all_forms.tsv shows an SC 13E3 dated 2025-12-05, outside the filings list."
+}

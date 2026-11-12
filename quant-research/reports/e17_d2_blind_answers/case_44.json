@@ -1,0 +1,21 @@
+{
+  "case": 44,
+  "deal_found": true,
+  "buyer": "The Hershey Company (via Alphabet Merger Sub, Inc.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 12.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2017-12-18",
+  "first_public_source": "0001193125-18-000250_d517636dsc14d9.htm.txt: 'On the morning of December 18, 2017, before the stock market opened, the Company and Hershey issued a joint press release announcing the execution of the Merger Agreement.'",
+  "first_public_time_note": "before the market opens",
+  "first_sec_filing_with_price": {"accession": "0001193125-17-371246", "accepted": "2017-12-18 07:33:06-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 12.00,
+  "outcome_date": "2018-01-31",
+  "outcome_source": "0001193125-18-026567_d533804d8k.htm.txt: offer expired end of January 30, 2018; 'consummation of the Merger pursuant to Section 251(h) of the DGCL on January 31, 2018' at $12.00 per Share",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Merger agreement dated 2017-12-17. First filing with price is Hershey's SC TO-C (contains Hershey 8-K). Tender closed with 251(h) merger the same day."
+}

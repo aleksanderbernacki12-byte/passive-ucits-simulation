@@ -1,0 +1,21 @@
+{
+  "case": 56,
+  "deal_found": true,
+  "buyer": "Durational Capital Management LP and The Jordan Company, L.P. (via Walker Parent, Inc. / Walker Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 16.10,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2018-11-06",
+  "first_public_source": "0001193125-18-319023_d561154dex991.htm.txt: 'Bojangles', Inc. to be Acquired by Durational Capital Management and The Jordan Company for $16.10 Per Share ... November 6, 2018'; DEFM14A: 'Prior to the opening of U.S. stock markets on November 6, 2018, Bojangles', Durational and TJC issued a joint press release'",
+  "first_public_time_note": "before the market opens",
+  "first_sec_filing_with_price": {"accession": "0001193125-18-319024", "accepted": "2018-11-06 08:06:11-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 16.10,
+  "outcome_date": "2019-01-28",
+  "outcome_source": "0001193125-19-018116_d674027d8k.htm.txt: 'On January 28, 2019 (the \"Closing Date\"), Walker Merger Sub, Inc. ... converted into the right to receive $16.10 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Merger agreement dated 2018-11-05. Press release references market speculation from February 2018, but no offer was public before Nov 6. DEFA14A 0001193125-18-319024 assumed to carry the same 8-K/press text as 0001193125-18-319023 (accepted 2 minutes later)."
+}

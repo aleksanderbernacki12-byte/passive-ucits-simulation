@@ -1,0 +1,25 @@
+{
+  "case": 3,
+  "deal_found": true,
+  "buyer": "Buyer Group led by Mr. Jie Han (Chairman/CEO) and XD. Engineering Plastics Company Limited, via Faith Dawn Limited / Faith Horizon Inc.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 1.10,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2020-05-08",
+  "first_public_source": "0001079973-20-000354_ex99x1.htm.txt: preliminary non-binding proposal 'to acquire all of the outstanding shares ... not currently owned by the Buyer Group in a \"going-private\" transaction for US$1.1 per Share in cash'",
+  "first_public_time_note": "before the market opens (likely); press release dated Friday 2020-05-08, 8-K accepted 09:26 ET",
+  "first_sec_filing_with_price": {"accession": "0001079973-20-000354", "acceptance_time": "2020-05-08 09:26:42-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2021-05-08",
+  "outcome_source": "0001493152-21-011291 (8-K Item 1.02): 'On May 8, 2021, the Company issued a notice of termination to Parent ... notifying Parent that the Company terminated the merger agreement ... based on Parent and Merger Sub's breaches'",
+  "amendments": [
+    {"date": "2020-06-15", "change": "Definitive merger agreement signed at US$1.20 per share in cash (up from US$1.10 proposal)"},
+    {"date": "2020-12-13", "change": "Amendment No.1 extended Termination Date to 2021-02-07"},
+    {"date": "2021-02-07", "change": "Amendment No.2 extended Termination Date to 2021-05-10"}
+  ],
+  "confidence": "medium",
+  "notes": "Going-private by controlling chairman. First announcement was a non-binding proposal at $1.10 (2020-05-08); signed agreement 2020-06-15 at $1.20 (8-K 0001079973-20-000497, accepted 07:49 ET, pre-market). Stockholders approved (8-K 2020-11-05) but the buyer failed to close; company terminated for buyer breach. Company later delisted (25-NSE 2022-02-09) for unrelated listing deficiencies."
+}

@@ -1,0 +1,21 @@
+{
+  "case": 22,
+  "deal_found": true,
+  "buyer": "New Mountain Capital (affiliates of New Mountain Partners IV, L.P.; Bolt parent/merger sub)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 17.55,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2017-03-31",
+  "first_public_source": "0001047469-17-002252_a2231634zex-99_2.htm.txt: 'March 31, 2017 - TRC Companies, Inc. (NYSE: TRR) today announced that it has entered into a definitive merger agreement with affiliates of New Mountain Partners IV ... all cash transaction valued at $17.55 per share'",
+  "first_public_time_note": "unknown (press release dated Friday 2017-03-31; 8-K/DEFA14A accepted 16:05-16:07 ET, i.e. after the close; the release time itself is not stated)",
+  "first_sec_filing_with_price": {"accession": "0001047469-17-002253", "form": "DEFA14A", "accepted": "2017-03-31 16:05:06-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 17.55,
+  "outcome_date": "2017-06-21",
+  "outcome_source": "0001104659-17-040619 (8-K Item 2.01): 'On June 21, 2017 (the Closing Date) ... The Merger became effective at 1:01 p.m.'; ex99.1: 'NMC acquired TRC for $17.55 per share in cash'",
+  "amendments": "None found. HSR early termination granted 2017-04-25.",
+  "confidence": "high",
+  "notes": "Merger agreement dated March 30, 2017. Form 25 filed 2017-06-22, 15-12B 2017-07-03."
+}

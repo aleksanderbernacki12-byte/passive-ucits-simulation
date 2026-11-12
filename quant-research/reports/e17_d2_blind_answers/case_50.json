@@ -1,0 +1,21 @@
+{
+  "case": 50,
+  "deal_found": true,
+  "buyer": "Crane Co. (via Crane Merger Co.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 16.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE American/AMEX",
+  "first_public_date": "2009-12-23",
+  "first_public_source": "0001144204-09-066181_v169825_ex99-1.htm.txt (joint release Dec 23, 2009): 'Crane will pay $16.00 cash per share of common stock of Merrimac'; SC 14D9: 'After the closing of the U.S. financial markets on December 23, 2009, the Company and Parent issued a joint press release'",
+  "first_public_time_note": "after the close",
+  "first_sec_filing_with_price": {"accession": "0001144204-09-066181", "accepted": "2009-12-23 16:58:50-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 16.00,
+  "outcome_date": "2010-02-03",
+  "outcome_source": "0000950123-10-008190_y02983sctovtza.htm.txt: 'The Offer expired at 12:00 midnight ... on Tuesday, February 2, 2010 ... have been accepted for payment ... Crane will complete the acquisition of Merrimac on February 3, 2010 through the merger'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Tender offer closed (shares accepted for payment) after expiry at midnight Feb 2, 2010; merger stated as to be completed Feb 3, 2010 (no post-merger 8-K saved, but Form 25 on Feb 5 and Form 15 follow). Listed on NYSE Amex per Form 25."
+}

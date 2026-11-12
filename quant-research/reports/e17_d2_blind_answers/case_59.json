@@ -1,0 +1,21 @@
+{
+  "case": 59,
+  "deal_found": true,
+  "buyer": "Zayo Group, LLC (via Zayo Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 11.45,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2009-05-28",
+  "first_public_source": "0001193125-09-121058_dex991.htm.txt: 'FIBERNET TELECOM GROUP, INC. AGREES TO BE ACQUIRED BY ZAYO GROUP FOR $11.45 PER SHARE IN CASH NEW YORK – May 28, 2009'; DEFM14A: 'May 28, 2009, the last trading day before we announced the execution of the merger agreement'",
+  "first_public_time_note": "after the close (May 28 described as last trading day before announcement; release dated May 28)",
+  "first_sec_filing_with_price": {"accession": "0001193125-09-121059", "accepted": "2009-05-29 10:40:21-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 11.45,
+  "outcome_date": "2009-09-09",
+  "outcome_source": "0001193125-09-189446_d8k.htm.txt: 'On September 9, 2009, the Merger was completed ... converted into the right to receive $11.45 in cash'",
+  "amendments": ["2009-06-16: RCN Corporation made a non-binding $12.50 per share cash proposal; board deemed RCN an 'Excluded Party' under the go-shop", "2009-07-09: RCN withdrew its proposal; Zayo deal continued at $11.45", "2009-07-29: MOU to settle stockholder litigation (no price change)"],
+  "confidence": "high",
+  "notes": "Competing RCN proposal never became an agreement and was withdrawn, so outcome is completed_as_agreed with Zayo. DEFA14A 0001193125-09-121059 assumed to contain the same 8-K text with price as 0001193125-09-121058 (2 minutes later)."
+}

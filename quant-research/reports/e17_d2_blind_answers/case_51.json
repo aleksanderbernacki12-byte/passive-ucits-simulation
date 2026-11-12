@@ -1,0 +1,21 @@
+{
+  "case": 51,
+  "deal_found": true,
+  "buyer": "PhotoMedex, Inc. (via Gatorade Acquisition Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 5.37,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2014-02-13",
+  "first_public_source": "0001437749-14-004923_lcav20140324_defm14a.htm.txt: 'On February 13, 2014, after the close of trading on NASDAQ, the Company and PhotoMedex issued a joint press release ... at a price of $5.37 per share in cash'; 0001437749-14-002081_ex99-1.htm.txt: 'PhotoMedex Signs Definitive Agreement to Acquire LCA-Vision for $5.37 per Share in Cash'",
+  "first_public_time_note": "after the close",
+  "first_sec_filing_with_price": {"accession": "0001437749-14-002082", "accepted": "2014-02-13 16:11:18-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 5.37,
+  "outcome_date": "2014-05-12",
+  "outcome_source": "0001437749-14-008760_lcav20140512_8k.htm.txt: 'On May 12, 2014, the Company completed the merger ... converted into the right to receive $5.37 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Merger agreement had a go-shop; no superior proposal emerged per the filings. DEFA14A 0001437749-14-002082 assumed to carry same 8-K text as 0001437749-14-002081 (accepted one second later)."
+}

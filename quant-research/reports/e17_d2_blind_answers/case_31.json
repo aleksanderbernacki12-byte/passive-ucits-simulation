@@ -1,0 +1,21 @@
+{
+  "case": 31,
+  "deal_found": true,
+  "buyer": "SPB Hospitality LLC (via Titan Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 14.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2021-07-02",
+  "first_public_source": "0001193125-21-207119_d199178dex991.htm.txt: 'J. ALEXANDER'S HOLDINGS, INC. TO BE ACQUIRED BY SPB HOSPITALITY LLC - SHAREHOLDERS TO RECEIVE $14.00 PER SHARE IN CASH - NASHVILLE, Tennessee, July 2, 2021'",
+  "first_public_time_note": "before the market opens (DEFM14A: 'On July 2, 2021, before the opening of trading on the NYSE, the Company issued a press release'; 8-K accepted 08:41 ET)",
+  "first_sec_filing_with_price": {"accession": "0001193125-21-207119", "form": "8-K", "accepted": "2021-07-02 08:41:02-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 14.00,
+  "outcome_date": "2021-09-30",
+  "outcome_source": "0001193125-21-288072 (8-K Item 2.01): 'On September 30, 2021, pursuant to the terms of the Merger Agreement, the Merger was completed ... right to receive an amount in cash equal to $14.00 per share'",
+  "amendments": "None found.",
+  "confidence": "high",
+  "notes": "Company had announced a strategic alternatives process in February 2021 (no price). Form 25 2021-09-30, 15-12B 2021-10-12."
+}

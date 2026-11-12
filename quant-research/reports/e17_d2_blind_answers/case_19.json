@@ -1,0 +1,23 @@
+{
+  "case": 19,
+  "deal_found": true,
+  "buyer": "Mr. Xianfu Han (Chairman/CEO, ~32.5% holder) and Mr. Weili He (Vice Chairman/COO), via Novel Gain Holdings Limited / CACMG Acquisition, Inc.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 2.65,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2011-07-26",
+  "first_public_source": "0001204459-11-002021_d8k.htm.txt: 'On July 26 2011, ... the Company issued a press release announcing that its board of directors received a preliminary, non-binding offer from its Chairman ... and its Vice Chairman ... at a proposed price of $2.65 per share, in cash'",
+  "first_public_time_note": "unknown; press release dated 2011-07-26, 8-K accepted 10:02 ET (during trading)",
+  "first_sec_filing_with_price": {"accession": "0001204459-11-002021", "acceptance_time": "2011-07-26 10:02:30-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2012-07-09",
+  "outcome_source": "0001204459-12-001573 (8-K Item 1.02): 'On July 9, 2012, the Board ... determined to terminate the merger agreement based on the determination by all parties that the conditions to consummate the Merger cannot be satisfied'",
+  "amendments": [
+    {"date": "2011-10-24", "change": "Definitive Agreement and Plan of Merger signed at $2.65 per share in cash (same as proposal)"}
+  ],
+  "confidence": "high",
+  "notes": "Management going-private (SC 13E3). Proposal and signed agreement both at $2.65. Company continued reporting afterward; a separate 2018 PREM14A/DEFM14A appears later (not examined, after termination by ~6 years)."
+}

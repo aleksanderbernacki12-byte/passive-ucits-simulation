@@ -1,0 +1,21 @@
+{
+  "case": 41,
+  "deal_found": true,
+  "buyer": "TPG (Aid Holdings, LLC / Aid Merger Sub, LLC, affiliates of TPG Capital, L.P.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 12.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2013-02-26",
+  "first_public_source": "0000950157-13-000095_ex99-1.htm.txt: 'February 26, 2013 ASSISTED LIVING CONCEPTS ENTERS INTO DEFINITIVE AGREEMENT TO BE ACQUIRED BY TPG ALC Class A Stockholders to Receive $12.00 per Share in Cash'; DEFM14A: 'Early on February 26, 2013, the Company issued a press release announcing its entry into the merger agreement.'",
+  "first_public_time_note": "before the market opens (DEFM14A says 'early on February 26, 2013'; agreement signed Feb 25)",
+  "first_sec_filing_with_price": {"accession": "0000950157-13-000096", "accepted": "2013-02-26 17:24:47-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 12.00,
+  "outcome_date": "2013-07-11",
+  "outcome_source": "0001341004-13-000746_form8k.htm.txt: 'On July 11, 2013, Aid Holdings, LLC ... completed its previously-announced acquisition ... converted automatically into the right to receive $12.00 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Price is for Class A common stock ($12.00); Class B common receives $12.90 per share under the charter. Class A holders get one fixed cash amount. Earlier 2012 8-Ks are lawsuits/press responses, not offers. No price amendments found."
+}

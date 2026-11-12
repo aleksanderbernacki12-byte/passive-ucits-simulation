@@ -1,0 +1,21 @@
+{
+  "case": 39,
+  "deal_found": true,
+  "buyer": "Olin Corporation (via Princeton Merger Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 35.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-05-21",
+  "first_public_source": "0000950129-07-002659 (DEFA14A press release): 'Olin and Pioneer ... have reached a definitive agreement under which Olin will acquire Pioneer ... calls for Olin to pay $35.00 in cash for each outstanding share of Pioneer common stock'; DEFM14A: 'On May 21, 2007, before the opening of The NASDAQ Global Market, the parties announced the Merger'",
+  "first_public_time_note": "before the market opens (Monday 2007-05-21; agreement executed Sunday 2007-05-20)",
+  "first_sec_filing_with_price": {"accession": "0000950129-07-002659", "form": "DEFA14A", "accepted": "2007-05-21 16:41:20-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 35.00,
+  "outcome_date": "2007-08-31",
+  "outcome_source": "0000950129-07-004422 (8-K Item 3.01): 'Following completion of the Merger on August 31, 2007 ... converted into the right to receive $35.00 in cash, without interest'",
+  "amendments": "None to price found.",
+  "confidence": "high",
+  "notes": "Form 25 2007-08-31; 15-12G 2007-09-07 and 2007-11-09."
+}

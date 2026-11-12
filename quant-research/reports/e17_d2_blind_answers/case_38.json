@@ -1,0 +1,25 @@
+{
+  "case": 38,
+  "deal_found": false,
+  "buyer": "None. Global Eagle Acquisition Corp. was a blank-check company that itself acquired Row 44, Inc. and ~86% of Advanced Inflight Alliance AG (AIA)",
+  "deal_type": "spac_combination",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2012-11-08",
+  "first_public_source": "0001144204-12-061900 (8-K Item 1.01): 'On November 8, 2012, Global Eagle Acquisition Corp. entered into an Agreement and Plan of Merger and Reorganization (the Row 44 Merger Agreement) ... providing for the merger of Merger Sub with and into Row 44'",
+  "first_public_time_note": "unknown (8-K/DEFA14A with announcement accepted 12:52-12:54 ET 2012-11-08, during trading; press release dated November 8, 2012)",
+  "first_sec_filing_with_price": {
+    "accession": null,
+    "form": null,
+    "accepted": null
+  },
+  "outcome": "unknown",
+  "final_price": null,
+  "outcome_date": null,
+  "outcome_source": "0001144204-13-006534 (8-K Item 2.01, 2013-02-06) reports completion of the Business Combination (the company as acquirer); not a cash sale of the company's shares",
+  "amendments": "n/a",
+  "confidence": "medium",
+  "notes": "No offer or agreement to pay cash for the company's common shares appears in these filings. The PREM14A/DEFM14A concern the SPAC's own business combination (company is buyer; stockholders had trust redemption rights only). The 2014-08-13 SC TO-I is an issuer exchange offer of 0.3333 shares per public warrant (not cash, not common shares). Listed on Nasdaq (press release: 'NASDAQ: EAGL; EAGLW; EAGLU'). first_public_date refers to the SPAC combination announcement, not a cash deal."
+}

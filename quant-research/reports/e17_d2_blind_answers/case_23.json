@@ -1,0 +1,21 @@
+{
+  "case": 23,
+  "deal_found": true,
+  "buyer": "NexPoint Hospitality Trust (via NHT Operating Partnership, LLC and merger subsidiaries)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 11.10,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE American/AMEX",
+  "first_public_date": "2019-07-22",
+  "first_public_source": "0001193125-19-198507_d781748dex992.htm.txt: 'July 22, 2019 - NexPoint Hospitality Trust ... and Condor Hospitality Trust, Inc. (NYSE American: CDOR) today announced the execution of a definitive agreement ... merger consideration of US$11.10 per share'",
+  "first_public_time_note": "before the market opens (DEFA14A/8-K accepted 07:16-07:17 ET Monday 2019-07-22; agreement dated Friday 2019-07-19)",
+  "first_sec_filing_with_price": {"accession": "0001193125-19-198508", "form": "DEFA14A", "accepted": "2019-07-22 07:16:04-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2020-09-18",
+  "outcome_source": "0000929545-20-000037 (8-K Item 1.02): 'On September 18, 2020, Condor Hospitality Trust, Inc. terminated the Agreement and Plan and Merger, dated July 19, 2019, as amended ... the closing of the acquisition did not occur on March 23, 2020'; company entitled to $11,925,000 termination fee",
+  "amendments": "2019-09-13 amendment to merger agreement adding financing-related remedy provisions (KeyBank debt commitment), price unchanged (8-K 0001193125-19-245899). Closing failed to occur 2020-03-23 (COVID period); parties discussed but did not sign restructuring amendments.",
+  "confidence": "high",
+  "notes": "Later filings (2021-09-23 8-K, PREM14A/DEFM14A 2021) concern a separate later transaction (apparently a sale of the hotel portfolio/plan of liquidation), not reviewed in depth as it is not the first cash deal; Form 25 filed 2021-12-20 and 15-12B 2022-04-25 relate to that later process. No other buyer replaced NexPoint within a month of termination."
+}

@@ -1,0 +1,21 @@
+{
+  "case": 43,
+  "deal_found": true,
+  "buyer": "Synopsys, Inc. (via Lotus Acquisition Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 7.35,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2011-11-30",
+  "first_public_source": "0001065034-11-000019_defa14asynopsysacquisition.htm.txt (press release dated Nov. 30, 2011): 'Under the terms of the merger agreement, Synopsys will acquire Magma for $7.35 per Magma share in cash'",
+  "first_public_time_note": "after the close (DEFM14A: 'On November 30, 2011, which was the last full trading day before we announced the transaction'; DEFA14A accepted 17:24)",
+  "first_sec_filing_with_price": {"accession": "0001065034-11-000019", "accepted": "2011-11-30 17:24:32-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 7.35,
+  "outcome_date": "2012-02-22",
+  "outcome_source": "0001193125-12-073041_d303515d8k.htm.txt: 'On February 22, 2012, Synopsys, Inc. ... completed its previously announced acquisition of Magma ... converted into the right to receive $7.35 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Feb 10, 2012 proxy supplement (litigation-related disclosures) did not change price."
+}

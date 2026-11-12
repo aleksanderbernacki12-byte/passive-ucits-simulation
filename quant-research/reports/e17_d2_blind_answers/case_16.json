@@ -1,0 +1,21 @@
+{
+  "case": 16,
+  "deal_found": true,
+  "buyer": "Pitney Bowes Inc. (via BrickBreaker Acquisition Corp.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 14.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2015-05-05",
+  "first_public_source": "0001277141-15-000027_ex991brdr.htm.txt: 'The company also announced that it signed a definitive agreement to be acquired by Pitney Bowes Inc. (NYSE: PBI) for $14.00 per share in cash'; Pitney 8-K 0000950157-15-000443: 'On May 5, 2015, Pitney Bowes ... and Borderfree ... announced that they had entered into an Agreement and Plan of Merger'",
+  "first_public_time_note": "after the close (Pitney SC TO-C/8-K accepted 17:30-17:31 ET on 2015-05-05; Borderfree 8-K 21:14 ET)",
+  "first_sec_filing_with_price": {"accession": "0001277141-15-000027", "acceptance_time": "2015-05-05 21:14:09-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 14.00,
+  "outcome_date": "2015-06-10",
+  "outcome_source": "0000950157-15-000538 (8-K): offer for '$14.00 per Share, net to the seller in cash' expired midnight 2015-06-09; 'On June 10, 2015, pursuant to the terms of the Merger Agreement, Purchaser merged with and into the Company'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Pitney Bowes' SC TO-C (0000950157-15-000442, 17:30:59) and 8-K (0000950157-15-000443, 17:31:02) announced the deal earlier the same evening, but the saved text of those filings does not include the price (press release exhibit not saved); they likely carried it in Exhibit 99.1. Earliest saved filing with the price is Borderfree's 8-K (earnings release including the deal)."
+}

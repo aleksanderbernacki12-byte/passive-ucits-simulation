@@ -1,0 +1,21 @@
+{
+  "case": 30,
+  "deal_found": true,
+  "buyer": "Investor group led by Lewis W. Dickey, Jr. (Chairman/CEO) and family with an affiliate of Merrill Lynch Global Private Equity (Cloud Acquisition Corporation / Cloud Merger Corporation)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 11.75,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-07-23",
+  "first_public_source": "0000950144-07-006731 (8-K Item 8.01): 'On July 23, 2007, the Company issued a press release announcing that it had entered into an agreement to be acquired by an investment group led by Lewis W. Dickey, Jr. ... and an affiliate of Merrill Lynch Global Private Equity'; price in 0000950144-07-006766: 'converted into the right to receive $11.75 per share in cash'",
+  "first_public_time_note": "probably before the market opens (Monday 2007-07-23; 8-K reporting the press release accepted 09:49 ET, DEFA14A 09:47 ET); exact release time not stated",
+  "first_sec_filing_with_price": {"accession": "0000950144-07-006767", "form": "DEFA14A", "accepted": "2007-07-23 17:30:33-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2008-05-11",
+  "outcome_source": "0000950144-08-003957 (8-K Item 1.02): 'On May 11, 2008, Cumulus Media Inc., Cloud Acquisition Corporation ... entered into a Termination Agreement and Release ... to terminate the Agreement and Plan of Merger, dated July 23, 2007 ... the investor group ... were unable to agree on terms on which they could proceed'; $15 million termination fee",
+  "amendments": "None to price found.",
+  "confidence": "high",
+  "notes": "Management-led going-private (SC 13E3 filed). Press release exhibit for 2007-07-23 not saved; the morning 8-K/DEFA14A text does not state the price, so first filing with price is the afternoon DEFA14A/8-K (0000950144-07-006767 / -006766). Later events are different transactions: 2008-12 SC TO-I is an issuer self-tender; 2011 filings concern Cumulus acquiring Citadel (company is buyer). Company kept reporting afterwards."
+}

@@ -597,7 +597,7 @@
     {
       "capital_requirement": "50 000-100 000 SEK",
       "data_prerequisites": [
-        "Hand verification of non-completed outcomes and a tightened definition (E17-D2), before any purchase",
+        "E17-D3 (not yet preregistered): proposal-before-agreement rule, wider contingent-payment check, tender flag from forms, price at decision, new blind timing sample; before any purchase",
         "Prices after announcement and after termination (Sharadar SEP), only after D2",
         "Spread substitute from daily high and low, checked against quotes on a sample",
         "Confirmation that IBKR's Swedish ISK accepts tender instructions"
@@ -626,6 +626,25 @@
             "downside": "pass 0.0056"
           },
           "note": "2026-11-11. SEC filings only, no prices. Hand sample: 2/30 should be excluded, 1/30 outcome wrong. Outcome rule finds 18 of 21 hand-labelled breaks with no false breaks. Next: E17-D2 at no cost. docs/E17_NEXT_DECISION.md"
+        },
+        {
+          "name": "edge_e17_d2",
+          "outcome": "further_data_validation_required",
+          "config": "config/edge_e17_d2.toml",
+          "freeze_commit": "cd6b4de",
+          "universe_b_deals": 905,
+          "terminated_in_b": 27,
+          "unresolved_in_b": 0,
+          "criteria": {
+            "K1": "pass 0 unresolved vs 0.0112",
+            "K2": "pass 0/41 false completions, upper 0.086",
+            "K3": "pass 0 outcome, 1 eligibility error of 60",
+            "K4": "fail: frozen code timed 45/52; by hand China XD decision before the signed agreement, or 5/52 late if a public cash proposal counts",
+            "K5": "pass 0.0022",
+            "K6": "pass 25/27",
+            "K7": "pass median 18"
+          },
+          "note": "2026-11-12. SEC filings only, no prices. Blind review by three AI agents of the same model family, one per case, not fully independent. Main defect: going-private proposals before the signed agreement and a timing rule that can move the decision onto a proposal. docs/E17_D2_RESEARCH_DECISION.md"
         }
       ],
       "status": "evidence_gathering",
@@ -641,7 +660,7 @@
       "universe": "982 US cash acquisitions of exchange-listed targets worth 25 million to 1 billion dollars, announced 2007-2021, from SEC filings. config/edge_e17_d1.toml",
       "horizon": "To close",
       "falsification": "Not frozen",
-      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase."
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase. 2026-11-12 D2: FURTHER DATA VALIDATION REQUIRED. Outcomes and selection hold in the blind sample, K4 timing fails. No purchase, no prices."
     }
   ]
 }

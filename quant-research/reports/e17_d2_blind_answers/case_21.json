@@ -1,0 +1,21 @@
+{
+  "case": 21,
+  "deal_found": true,
+  "buyer": "TDK Corporation (via Headway Technologies, Inc. and Hydra Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 3.62,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2015-11-02",
+  "first_public_source": "0001193125-15-361413_d38505dex991.htm.txt: 'November 2, 2015 - TDK Corporation and Hutchinson Technology Incorporated (NASDAQ: HTCH) today jointly announced that they have entered into a definitive merger agreement ... base consideration of US$3.62 per share, plus additional consideration of up to US$0.38 per share'",
+  "first_public_time_note": "before the market opens (8-K/DEFA14A accepted 08:15-08:17 ET on Monday 2015-11-02)",
+  "first_sec_filing_with_price": {"accession": "0001193125-15-361415", "form": "DEFA14A", "accepted": "2015-11-02 08:15:41-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 4.00,
+  "outcome_date": "2016-10-05",
+  "outcome_source": "0001193125-16-731179 (8-K Item 2.01): 'On October 5, 2016, the Company completed its previously announced merger ... converted into the right to receive $4.00 in cash, without interest'",
+  "amendments": "None found in the documents. Closing price of $4.00 reflects the maximum of the original net-cash-dependent additional consideration (up to $0.38 on top of $3.62 base), not a renegotiation. Closing delayed by FTC review (8-K 2016-06-28).",
+  "confidence": "medium",
+  "notes": "Consideration was $3.62 base plus up to $0.38 contingent on HTI net cash, so not a fixed price; first-announced price recorded as the $3.62 base (range $3.62-$4.00). Paid $4.00 at close under original formula; could alternatively be coded completed_revised if final != base is treated as revision. Form 25 and 15-12B filed after closing."
+}

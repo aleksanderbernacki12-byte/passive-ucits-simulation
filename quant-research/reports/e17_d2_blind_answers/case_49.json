@@ -1,0 +1,21 @@
+{
+  "case": 49,
+  "deal_found": true,
+  "buyer": "Ultra Electronics Holdings plc (via Ultra Electronics Aneira Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 23.50,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2017-07-07",
+  "first_public_source": "0001193125-17-223927_d285060dex991.htm.txt: 'July 7, 2017 – Sparton Corporation (NYSE:SPA) ... announced today that it had entered into a merger agreement with Ultra ... Ultra will acquire Sparton for $23.50 per share in cash'; DEFM14A: 'issued a press release announcing entry into the merger agreement prior to the opening of trading on the NYSE that morning'",
+  "first_public_time_note": "before the market opens",
+  "first_sec_filing_with_price": {"accession": "0001193125-17-223928", "accepted": "2017-07-07 11:42:37-04:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2018-03-04",
+  "outcome_source": "0001193125-18-069593_d545464d8k.htm.txt: 'On March 4, 2018, Sparton Corporation ... entered into a Merger Termination Agreement ... with Ultra'; press release March 5, 2018: 'Sparton Announces Termination of Merger Agreement with Ultra' (DOJ/Navy antitrust opposition)",
+  "amendments": ["2018-01-31: outside date extended from 2018-01-31 to 2018-03-31 (no price change)"],
+  "confidence": "high",
+  "notes": "Termination announced publicly 2018-03-05 (8-K accepted 07:33). A separate later deal—Cerberus affiliate agreement announced 2018-12-12, completed per 8-K 2019-03-04—is more than a month after termination, so not a topping bid. Shareholders had approved the Ultra merger in Oct 2017."
+}

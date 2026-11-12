@@ -1,0 +1,21 @@
+{
+  "case": 58,
+  "deal_found": true,
+  "buyer": "Best Buy Co., Inc. (via its purchaser subsidiary)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 2.65,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2008-09-15",
+  "first_public_source": "0001144204-08-052693_v126371_ex99-1.htm.txt: 'Best Buy to Acquire Napster ... (Sept. 15, 2008) ... tender offer for all outstanding Napster shares at a price of $2.65 per share in cash'; SC 14D9: 'On the morning of September 15, 2008, Parent and the Company issued a joint press release'",
+  "first_public_time_note": "before the market opens (8-K/SC14D9C accepted 08:03-08:05 on 2008-09-15)",
+  "first_sec_filing_with_price": {"accession": "0001144204-08-052692", "accepted": "2008-09-15 08:03:09-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 2.65,
+  "outcome_date": "2008-10-30",
+  "outcome_source": "0001144204-08-060295_v130235_8k.htm.txt: offer expired end of Friday, October 24, 2008 (83.3% tendered), shares accepted for payment; subsequent offering period expired Oct 29; 'consummation of the Merger on Thursday, October 30, 2008'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Merger agreement dated 2008-09-14 (Sunday). Earlier Aug-Sep 2008 DEFA14As relate to a proxy contest with dissident director nominees, not an offer. Tender acceptance on ~2008-10-27 after initial expiry; merger completed 2008-10-30. SC14D9C 0001144204-08-052692 assumed to contain the price (press release); the 8-K 0001144204-08-052693 at 08:04:54 certainly does."
+}

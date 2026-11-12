@@ -1,0 +1,21 @@
+{
+  "case": 32,
+  "deal_found": true,
+  "buyer": "Liberty Bank (Middletown, CT)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 11.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2015-06-04",
+  "first_public_source": "0001144204-15-035388_v412380_ex99-1.htm.txt: 'LIBERTY BANK AND NAUGATUCK VALLEY FINANCIAL CORPORATION ANNOUNCE MERGER AGREEMENT ... June 4, 2015 ... each shareholder of Naugatuck Valley Financial Corporation will receive $11.00 per share in cash'",
+  "first_public_time_note": "before the market opens (DEFA14A/8-K accepted 08:05-08:07 ET Thursday 2015-06-04)",
+  "first_sec_filing_with_price": {"accession": "0001144204-15-035389", "form": "DEFA14A", "accepted": "2015-06-04 08:05:23-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 11.00,
+  "outcome_date": "2016-01-15",
+  "outcome_source": "0001144204-16-075870 (Form 15-12G dated 2016-01-15): signed by 'Liberty Bank (as successor to Naugatuck Valley Financial Corporation)', holders of record: 0",
+  "amendments": "None found. Approvals: FDIC (2015-09-29), shareholders (2015-10-08), Connecticut Dept. of Banking (2015-10-28); closing expected Q1 2016.",
+  "confidence": "medium",
+  "notes": "No 8-K or press release announcing the closing is in the filings; completion inferred from the Form 15 filed by Liberty Bank as successor with zero holders of record, so the exact closing date is not stated (on or before 2016-01-15). Price $11.00 assumed paid as agreed (no amendment seen). Press release says 'NASDAQ MKT' but DEFM14A says Nasdaq Global Market. April 2015 8-K 1.01 is a Seidman Group standstill amendment and May 2015 1.02 is termination of an OCC enforcement agreement, both unrelated."
+}

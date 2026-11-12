@@ -1,0 +1,21 @@
+{
+  "case": 25,
+  "deal_found": true,
+  "buyer": "Allergan, Inc. (via Groundhog Acquisition, Inc.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 25.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2013-01-22",
+  "first_public_source": "0001193125-13-019992_d474416dex991.htm.txt: 'January 22, 2013 ... Allergan, Inc. (NYSE:AGN) and MAP Pharmaceuticals, Inc. (Nasdaq: MAPP) today jointly announced that they have entered into a definitive merger agreement whereby Allergan will acquire 100% of the shares of MAP Pharmaceuticals for a price of $25.00 per share'",
+  "first_public_time_note": "after the close (SC 14D9 background: 'joint press release announcing the execution of the Merger Agreement following the closing of the trading markets on January 22, 2013'; SC TO-C accepted 21:54 ET)",
+  "first_sec_filing_with_price": {"accession": "0001193125-13-019728", "form": "SC TO-C", "accepted": "2013-01-22 21:54:42-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 25.00,
+  "outcome_date": "2013-03-01",
+  "outcome_source": "0001193125-13-088005 (8-K Item 2.01): 'On March 1, 2013, Allergan, Inc. ... completed its acquisition of all of the outstanding shares of common stock ... of MAP Pharmaceuticals'; SC 14D9/A 0001193125-13-087996: offer expired Feb 28, 2013, ~75.1% tendered, accepted for payment",
+  "amendments": "None to price. Offer commenced 2013-01-31, expired 2013-02-28 without extension; top-up option exercised.",
+  "confidence": "high",
+  "notes": "Earlier 2012 filings concern MAP's own public stock offering at $13.40 (company selling shares, not a takeover)."
+}

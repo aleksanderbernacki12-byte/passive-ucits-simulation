@@ -1,0 +1,21 @@
+{
+  "case": 36,
+  "deal_found": true,
+  "buyer": "No outside buyer of the common shares: Palm itself paid a $9.00/share cash distribution via a recapitalization merger (Passport Merger Corporation, a Palm subsidiary), funded partly by Elevation Partners' $325 million purchase of Series B convertible preferred",
+  "deal_type": "issuer_self_tender_or_recap",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 9.00,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-06-04",
+  "first_public_source": "0001193125-07-128989 (DEFA14A press release): 'Palm Announces Strategic Recapitalization with Elevation Partners ... Shareholders to Receive Distribution of $9 per Share in Cash - SUNNYVALE, Calif., June 4, 2007'",
+  "first_public_time_note": "before the market opens (conference call the same day at 10:00 a.m. EDT; Monday 2007-06-04; agreement signed Friday 2007-06-01)",
+  "first_sec_filing_with_price": {"accession": "0001193125-07-128989", "form": "DEFA14A", "accepted": "2007-06-04 17:19:07-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 9.00,
+  "outcome_date": "2007-10-24",
+  "outcome_source": "0001193125-07-229662 (8-K, event date 2007-10-24): 'in connection with the closing of the purchase by Elevation Partners ... of 325,000 shares of Series B Convertible Preferred Stock ... to pay the cash distribution of $9.00 per share to the stockholders of the Company as of the effective time of the merger of Passport Merger Corp'",
+  "amendments": "None to the $9.00 found.",
+  "confidence": "low",
+  "notes": "Holders kept a new Palm share in addition to the $9.00 cash, so this is a leveraged recapitalization, not a sale of the company; it is the first proxy-documented cash-per-share transaction (PREM14A 2007-07-03). If recaps are excluded, the first true acquisition is Hewlett-Packard's: merger agreement announced 2010-04-28 (8-K 0001193125-10-096840 ex99.1; earliest related filings accepted 16:24-16:26 ET, release time not stated) at $5.70 per share in cash (all-cash, fixed, merger_under_agreement), completed 2010-07-01 (8-K 0001193125-10-153620: 'On July 1, 2010, Palm, Inc. announced the completion of the previously announced merger of District Acquisition Corporation ... a wholly-owned subsidiary of Hewlett-Packard'), completed_as_agreed. Outcome date of the recap taken as the Oct 24, 2007 closing; exact merger effective date phrasing not quoted."
+}

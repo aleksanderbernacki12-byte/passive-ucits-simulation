@@ -1,0 +1,21 @@
+{
+  "case": 8,
+  "deal_found": true,
+  "buyer": "Cambium Holding Corp. (portfolio company of The Veritas Capital Fund VI, L.P.) via Empower Merger Sub Inc.",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 30.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "NYSE",
+  "first_public_date": "2020-08-31",
+  "first_public_source": "0001193125-20-235565_d60457d8k.htm.txt: 'On August 31, 2020, the Company and Parent issued a joint press release announcing the execution of the Merger Agreement' (signed August 29, 2020); tender offer 'at a price per share of $30'",
+  "first_public_time_note": "before the market opens (8-K accepted Monday 2020-08-31 08:11 ET; agreement signed Saturday 2020-08-29)",
+  "first_sec_filing_with_price": {"accession": "0001193125-20-235565", "acceptance_time": "2020-08-31 08:11:01-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 30.00,
+  "outcome_date": "2020-10-15",
+  "outcome_source": "0001193125-20-269980 (8-K): 'On October 15, 2020, the Company, Parent and Merger Sub consummated the Offer' and Merger Sub 'was merged with and into the Company' under DGCL 251(h)",
+  "amendments": [{"date": "2020-10", "change": "Tender offer extended (SC TO-T/A filings), no price change"}],
+  "confidence": "high",
+  "notes": ""
+}

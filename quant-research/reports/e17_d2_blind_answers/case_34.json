@@ -1,0 +1,21 @@
+{
+  "case": 34,
+  "deal_found": true,
+  "buyer": "Snapfish, LLC (via Snapfish Merger Sub, Inc.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 1.48,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2018-09-28",
+  "first_public_source": "0001193125-18-286554 (8-K, ex99.2 press release 'September 28, 2018 ... Snapfish ... and CafePress (NASDAQ:PRSS) today announced that they have entered into an Agreement and Plan of Merger'; 8-K Item 1.01: 'tender offer ... at a price of $1.48 per share in cash')",
+  "first_public_time_note": "before the market opens (SC 14D9: 'the transaction was announced prior to the opening of the Nasdaq Global Select Market'; 8-K accepted 08:54 ET Friday 2018-09-28)",
+  "first_sec_filing_with_price": {"accession": "0001193125-18-286554", "form": "8-K", "accepted": "2018-09-28 08:54:36-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 1.48,
+  "outcome_date": "2018-11-09",
+  "outcome_source": "0001193125-18-323223 (8-K Item 2.01): 'The Offer expired at midnight ... at the end of November 8, 2018 ... On November 9, 2018 ... Parent completed its acquisition of CafePress when Merger Sub merged with and into CafePress'",
+  "amendments": "None to price; offer expired as scheduled, not extended.",
+  "confidence": "high",
+  "notes": "The joint press release itself does not state the per-share price; the price appears in the same-morning 8-K Item 1.01. Form 25 2018-11-09, 15-12B 2018-11-19."
+}

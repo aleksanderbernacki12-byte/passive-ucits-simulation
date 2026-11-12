@@ -1,0 +1,21 @@
+{
+  "case": 14,
+  "deal_found": true,
+  "buyer": "Verizon Wireless (Cellco Partnership) via Airtouch Cellular / Rhino Merger Sub Corporation",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 45.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2007-07-30",
+  "first_public_source": "0001341004-07-002211_ex99-1.txt.txt: 'July 30, 2007 VERIZON WIRELESS TO ACQUIRE RURAL CELLULAR CORPORATION ... holders of Rural Cellular's common stock will receive $45 per share in cash'",
+  "first_public_time_note": "unknown; press release dated Monday 2007-07-30 (agreement signed Sunday 2007-07-29); DEFA14A/8-K accepted 16:25-16:27 ET",
+  "first_sec_filing_with_price": {"accession": "0001341004-07-002212", "acceptance_time": "2007-07-30 16:25:12-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 45.00,
+  "outcome_date": "2008-08-07",
+  "outcome_source": "0000869561-08-000017 (8-K Item 5.01): 'On August 7, 2008, the Company completed the merger ... each share of the Company's Class A and Class B common stock ... converted into the right to receive an amount in cash equal to $45.00'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Class A and Class B common both receive $45.00; preferred stock treated separately. DOJ consent 2008-06-10. DEFA14A 0001341004-07-002212 accepted 2 minutes before the 8-K; assumed to contain the same announcement text (file ch640771)."
+}

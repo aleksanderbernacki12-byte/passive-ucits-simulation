@@ -1,0 +1,21 @@
+{
+  "case": 35,
+  "deal_found": true,
+  "buyer": "L Catterton affiliates (Harlan Parent, Inc. / Harlan Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 8.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2019-06-24",
+  "first_public_source": "0001193125-19-180136_d713103dex991.htm.txt: 'Del Frisco's Restaurant Group, Inc. to Be Acquired by L Catterton - Stockholders to Receive $8.00 in Cash Per Share - IRVING, Texas, June 24, 2019'",
+  "first_public_time_note": "before the market opens (DEFM14A: 'prior to the commencement of trading on Nasdaq on June 24, 2019, the Company and L Catterton issued a joint press release')",
+  "first_sec_filing_with_price": {"accession": "0001193125-19-180139", "form": "DEFA14A", "accepted": "2019-06-24 16:32:03-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 8.00,
+  "outcome_date": "2019-09-25",
+  "outcome_source": "0001193125-19-254227 (8-K Item 2.01): 'On September 25, 2019, pursuant to the terms of an Agreement and Plan of Merger, dated June 23, 2019 ... the Company and Parent completed the merger ... converted into the right to receive cash in an amount equal to $8.00'",
+  "amendments": "None to price found.",
+  "confidence": "high",
+  "notes": "Strategic alternatives process announced December 2018 (no price). Feb 2019 8-K is a cooperation agreement with Engaged Capital (activist), not a takeover. Form 25 2019-09-25, 15-12B 2019-10-07."
+}

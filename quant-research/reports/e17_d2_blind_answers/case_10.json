@@ -1,0 +1,21 @@
+{
+  "case": 10,
+  "deal_found": true,
+  "buyer": "Liberty Media Corporation (via Washington Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 3.90,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2008-06-26",
+  "first_public_source": "0000950134-08-011961_v41820e8vk.htm.txt: 'On June 26, 2008, Celebrate and Liberty issued the joint press release announcing the execution of the Merger Agreement'; each share 'converted into the right to receive $3.90 in cash'",
+  "first_public_time_note": "after the close (DEFM14A: June 26, 2008 was 'the last trading day prior to the public announcement'; 8-K accepted 2008-06-27 08:02 ET)",
+  "first_sec_filing_with_price": {"accession": "0000950134-08-011962", "acceptance_time": "2008-06-27 08:00:54-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 3.90,
+  "outcome_date": "2008-08-29",
+  "outcome_source": "0000907303-08-000097 (Form 15-12G dated 08-29-2008): 'Approximate number of holders of record as of the certification or notice date: 1'; plus Form 25-NSE 2008-08-29",
+  "amendments": [],
+  "confidence": "medium",
+  "notes": "No saved document explicitly states the merger closed (no Item 2.01 8-K in the list). Completion inferred from Form 15 reporting a single holder of record and the Nasdaq Form 25 one day after the 2008-08-28 special meeting; exact closing date (2008-08-28 or 2008-08-29) not stated. Earlier, on 2008-04-09 the company disclosed approaches from unnamed third parties (no price). DEFA14A 0000950134-08-011962 accepted ~2 minutes before the 8-K with the same text."
+}

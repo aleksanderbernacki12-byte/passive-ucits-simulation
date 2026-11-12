@@ -1,0 +1,21 @@
+{
+  "case": 24,
+  "deal_found": true,
+  "buyer": "American Industrial Partners (AIP Waterjet Holdings, Inc. and AIP/FIC Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 4.05,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2013-09-25",
+  "first_public_source": "0001174947-13-000387 (DEFM14A background): 'On September 25, 2013, Flow, Parent, and its financing sources finalized and executed the Merger Agreement ... Flow issued a press release announcing the execution of the Merger Agreement after the close of trading on that day'; 8-K 0000898432-13-001271: 'On September 25, 2013, Parent issued a press release announcing the execution of the Merger Agreement'",
+  "first_public_time_note": "after the close (Wednesday 2013-09-25)",
+  "first_sec_filing_with_price": {"accession": "0000898432-13-001271", "form": "8-K", "accepted": "2013-09-26 17:28:01-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 4.05,
+  "outcome_date": "2014-01-31",
+  "outcome_source": "0000898432-14-000134 (8-K): 'On January 31, 2014, Flow International Corporation ... merged with and into AIP/FIC Merger Sub ... converted into the right to receive $4.05 in cash'",
+  "amendments": "None found. HSR waiting period expired (8-K 2013-12-30).",
+  "confidence": "high",
+  "notes": "Press release exhibit 99.1 text not saved; date/timing taken from 8-K Item 7.01 and DEFM14A background. Company had announced a strategic-alternatives review on 2013-06-07 (no offer). Form 25 filed 2014-02-03, 15-12G 2014-02-07."
+}

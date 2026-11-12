@@ -1,0 +1,21 @@
+{
+  "case": 18,
+  "deal_found": false,
+  "buyer": null,
+  "deal_type": "company_is_buyer",
+  "signed_agreement_at_first_announcement": null,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": null,
+  "listed_exchange": "NYSE",
+  "first_public_date": null,
+  "first_public_source": null,
+  "first_public_time_note": null,
+  "first_sec_filing_with_price": null,
+  "outcome": "unknown",
+  "final_price": null,
+  "outcome_date": null,
+  "outcome_source": null,
+  "amendments": [],
+  "confidence": "high",
+  "notes": "The PREM14A/DEFM14A (2008-12-23 / 2009-02-10) concern Assured Guaranty's own acquisition of Financial Security Assurance Holdings from Dexia (8-K 0001104659-08-071346, agreement announced 2008-11-14; closed per 8-K 2009-07-08 Item 2.01). The $8.10 per share figure is the price at which Assured may pay cash in lieu of issuing its own shares to Dexia, not an offer for Assured's shares. No cash offer for Assured's common shares appears; company kept filing 10-K/10-Q through 2026. listed_exchange NYSE is from general knowledge, not verified in the documents."
+}

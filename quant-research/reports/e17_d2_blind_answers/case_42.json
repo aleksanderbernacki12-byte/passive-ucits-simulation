@@ -1,0 +1,21 @@
+{
+  "case": 42,
+  "deal_found": true,
+  "buyer": "Mr. Tianfu Yang (Chairman/CEO) with Abax Global Capital, via Tech Full Electric Company Limited / Tech Full Electric Acquisition, Inc. (original Oct 2010 proposal was by Yang and Baring Private Equity Asia)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": false,
+  "cash_price_at_first_announcement": 24.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2010-10-11",
+  "first_public_source": "0001144204-11-055584_v236007_defm14a.htm.txt: 'On October 11, 2010, the Company issued a press release prior to the commencement of trading on NASDAQ announcing the Yang-Baring Proposal' ($24.00 per share in cash, non-binding). Merger agreement announced 2011-06-20 (0001144204-11-036574_v226400_ex99-1.htm.txt: 'HARBIN ELECTRIC ENTERS INTO MERGER AGREEMENT TO BE ACQUIRED FOR $24.00 PER SHARE IN CASH').",
+  "first_public_time_note": "before the market opens (2010-10-11 proposal release per DEFM14A); the 2011-06-20 merger-agreement 8-K was accepted 17:28, after the close",
+  "first_sec_filing_with_price": {"accession": "0001144204-11-022601", "accepted": "2011-04-15 17:31:03-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 24.00,
+  "outcome_date": "2011-11-01",
+  "outcome_source": "0001144204-11-061069_v238899_8k.htm.txt: 'On November 1, 2011, Harbin Electric, Inc. ... completed its merger ... converted into the right to receive $24.00 per share in cash'",
+  "amendments": ["2011-06-10: buyer group (Yang and Abax) reaffirmed $24.00 proposal with CDB financing", "2011-10-11: Amendment to merger agreement reducing company termination fee from $22,500,000 to $19,750,000 (no price change)"],
+  "confidence": "medium",
+  "notes": "Management buyout by ~40% holder group. The deal was first public as a non-binding $24.00 proposal on 2010-10-11 (before the filing window; known from the DEFM14A), with a signed merger agreement only on 2011-06-19/20. If first public date is taken as the signed agreement, use 2011-06-20 (8-K 0001144204-11-036574, accepted 17:28 after close). Earliest filing in the list stating the $24.00 offer is the 2011-04-15 8-K (Reg FD on the Oct 10, 2010 proposal). Price never changed."
+}

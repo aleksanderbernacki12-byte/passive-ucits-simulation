@@ -29,7 +29,20 @@ Regeln är fryst i [förregistreringen](E17_D2_PREREGISTRATION.md), punkt 4, och
 - **Ett fall i stickprovet förblev sent:** The Pantry, där Couche-Tards affär tillkännagavs i december 2014 men den första målbolagshandlingen med pris i fönstret var proxyn i januari.
 
 ## Jämförelse med det första offentliga meddelandet (K4)
-*Fylls i när det blinda provet är jämfört. Gränsen är fryst: ingen beslutstid före det första offentliga meddelandet, och högst 5 % mer än fyra handelsdagar efter.*
+**K4 faller.** Gränsen är fryst: ingen beslutstid före det första offentliga meddelandet, och högst 5 % mer än fyra handelsdagar efter. Detaljer i [den blinda granskningen](E17_D2_INDEPENDENT_REVIEW.md).
+
+| Grupp | Affärer i B | Före första meddelandet | Mer än 4 handelsdagar sent |
+|---|---:|---:|---:|
+| Tidsmätta av den frysta koden, båda tar med affären | 45 | 0 | 0 |
+| Handmätta, granskaren uteslöt men utslaget behöll i B | 7 | se nedan | se nedan |
+| **Alla, läsning "undertecknat avtal"** | 52 | **1 (China XD)** | 0 |
+| **Alla, läsning "offentligt kontantbud räcker"** | 52 | 0 | **5 (9,6 %)** |
+
+- **Koden mätte bara 45 av 52.** Den jämför tider bara när granskaren också tar med affären. Sju B-affärer, de flesta med ett offentligt förslag före avtalet, föll därför utanför. Förregistreringen gäller alla provets affärer i B, så de räknades för hand.
+- **Läsningen "undertecknat avtal",** som är punkt 4 i förregistreringen: China XD:s beslutstid ligger på det icke-bindande förslaget 2020-05-08 ($1,10), fem veckor före avtalet ($1,20). Det är just den kända bristen ovan, och gränsen tillåter noll sådana fall.
+- **Läsningen "offentligt kontantbud räcker":** Landry's (97 handelsdagar), Harbin Electric (174), EMC Insurance (117), China Advanced Construction (63) och Optical Communication Products (41) hade ett offentligt kontantförslag långt före avtalet.
+- **Mindre fel:** Pioneer låg en handelsdag sent, eftersom en DEFA14A med priset kom kvällen före B:s handling. Allied Defense och Bojangles' skilde sig med två minuter före öppning och fick samma inträde.
+- **Köparens egna handlingar:** granskarna fann inget tidigare offentliggörande från köparen eller nyhetstjänster som ändrade inträdet i de 45 tidsmätta fallen. De kunde bara se målbolagets handlingar, så det är inte ett bevis.
 
 ## Behövs en senare inträdesregel?
 Bedömning, inte mätning: en regel som väntar till nästa öppning efter SEC:s mottagningstid är redan försiktig om den inte flyttas till något som föregår avtalet. Det enda som skulle tala för en ännu senare regel är om kurstest visar att spreaden stänger mellan pressmeddelandet och den första SEC-handlingen. Det kan inte mätas utan kurser. **Ingen historisk strategi har ändrats.**

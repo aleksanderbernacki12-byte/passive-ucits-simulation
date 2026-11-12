@@ -1,0 +1,21 @@
+{
+  "case": 9,
+  "deal_found": true,
+  "buyer": "American Securities LLC funds via ASP GT Holding Corp. / ASP GT Acquisition Corp.",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 38.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2009-09-28",
+  "first_public_source": "0001299933-09-003874_htm_34473.htm.txt: 'On September 28, 2009, GenTek Inc. ... entered into an Agreement and Plan of Merger ... tender offer ... at a purchase price of $38.00 per share in cash'",
+  "first_public_time_note": "before the market opens (SC TO-C and 8-K accepted 08:03-08:04 ET on Monday 2009-09-28)",
+  "first_sec_filing_with_price": {"accession": "0001299933-09-003875", "acceptance_time": "2009-09-28 08:03:04-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 38.00,
+  "outcome_date": "2009-10-29",
+  "outcome_source": "0000950123-09-055722 (8-K): 'On October 29, 2009, pursuant to the Merger Agreement, Purchaser merged with and into the Company in a \"short-form\" merger'",
+  "amendments": [{"date": "2009-10-27", "change": "Offer expired midnight 2009-10-27; top-up option exercised 2009-10-28; no price change"}],
+  "confidence": "high",
+  "notes": "SC TO-C 0001299933-09-003875 (08:03:04) slightly precedes the 8-K 0001299933-09-003874 (08:04:59); both state $38.00. Press release time not explicitly stated."
+}

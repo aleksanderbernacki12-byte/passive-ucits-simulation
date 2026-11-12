@@ -1,0 +1,21 @@
+{
+  "case": 57,
+  "deal_found": false,
+  "buyer": "n/a (registrant is the SPAC Roth CH Acquisition II Co., which acquired Reservoir Holdings, Inc. and was renamed Reservoir Media, Inc.)",
+  "deal_type": "spac_combination",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2021-04-14",
+  "first_public_source": "0001104659-21-050411_tm2112832d1_ex99-1.htm.txt: 'Reservoir Holdings, Inc., a Leading Independent Music Company, to List on NASDAQ Through Merger with Roth CH Acquisition II Co.'; 8-K: 'On April 14, 2021, ROCC and Reservoir issued a joint press release announcing the execution of the Merger Agreement'",
+  "first_public_time_note": "after the close (8-K accepted 2021-04-14 21:34; exact release time not stated)",
+  "first_sec_filing_with_price": {"accession": null, "accepted": null},
+  "outcome": "unknown",
+  "final_price": null,
+  "outcome_date": "2021-07-28",
+  "outcome_source": "0001104659-21-097058_tm2122538d2_8k.htm.txt: 'Reservoir Media, Inc. (formerly known as Roth CH Acquisition II Co....) consummated its previously announced acquisition of Reservoir Holdings, Inc.'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "No cash offer for the company's common shares in these filings. The proxy documents describe the SPAC's business combination (Reservoir holders rolled 100% of equity; SPAC holders only had redemption rights). The company kept reporting through 2026; the 2026-07-27 Form 25 covers warrants expiring 7/28/2026, not common stock. Outcome 'unknown' used as not applicable; the business combination closed 2021-07-28."
+}

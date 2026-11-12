@@ -1,0 +1,21 @@
+{
+  "case": 7,
+  "deal_found": false,
+  "buyer": null,
+  "deal_type": "company_is_buyer",
+  "signed_agreement_at_first_announcement": null,
+  "cash_price_at_first_announcement": null,
+  "all_cash_fixed_price": null,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": null,
+  "first_public_source": null,
+  "first_public_time_note": null,
+  "first_sec_filing_with_price": null,
+  "outcome": "unknown",
+  "final_price": null,
+  "outcome_date": null,
+  "outcome_source": null,
+  "amendments": [],
+  "confidence": "medium",
+  "notes": "No offer to buy Cinedigm/Cineverse common shares for cash appears in the saved filings. The merger-related items are deals where the company is the buyer: Agreement and Plan of Merger of 2019-03-14 to acquire Future Today Inc for $45M cash + 10M Class A shares (8-K 0001144204-19-015115; amended 2019-07-26; terminated 2020-01-14 per 0001104659-20-005185), a 2019-12-27 stock purchase of ~29% of Starrise for company stock, and the 2022 DMR acquisition. The only merger-type documents (PREM14C/DEFM14C 2019, DEFA14A) relate to company-side actions; no PREM14A/DEFM14A/SC TO/SC 14D9 for a takeover of the company. Company kept filing 10-K/10-Q through 2026. listed_exchange 'Nasdaq' from general knowledge/ticker references not verified in detail."
+}

@@ -1,0 +1,26 @@
+{
+  "case": 11,
+  "deal_found": true,
+  "buyer": "Nyx Acquisitions, Inc. (affiliate of Q-Black; merger sub The Conceived Group, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 2.75,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2008-11-20",
+  "first_public_source": "0001362310-09-000366 DEFM14A: 'on November 20, 2008, after the closing of trading on NASDAQ, the Company and Nyx ... executed the merger agreement and issued a joint press release'; 8-K 0001362310-08-007600: 'right to receive $2.75 in cash'",
+  "first_public_time_note": "after the close (2008-11-20)",
+  "first_sec_filing_with_price": {"accession": "0001362310-08-007601", "acceptance_time": "2008-11-21 16:31:42-05:00"},
+  "outcome": "terminated",
+  "final_price": null,
+  "outcome_date": "2009-04-17",
+  "outcome_source": "0001362310-09-005739 (8-K Item 1.02): 'On April 17, 2009, Image Entertainment, Inc. ... terminated the Agreement and Plan of Merger ... Nyx had agreed to acquire 100% of the outstanding common stock of the Company for $2.75 per share in cash' (Nyx failed to make required payment / close)",
+  "amendments": [
+    {"date": "2009-02-27", "change": "First Amendment: additional $500,000 deposit to secure business interruption fee, closing timing changes"},
+    {"date": "2009-03-24", "change": "Second Amendment: additional $200,000 deposit"},
+    {"date": "2009-04-08", "change": "Third Amendment: deposit/closing date terms"},
+    {"date": "2009-04-14", "change": "Fourth Amendment: release of $1.5M trust funds to company"}
+  ],
+  "confidence": "high",
+  "notes": "No price change in amendments. An earlier BTP Acquisition merger (2007) lies before this filing window and was settled 2008-06-24. Much later (2012) Image was combined into RLJ Entertainment (425 filings, 8-K Item 2.01 2012-10-03) — a separate later transaction, not a replacement within a month. DEFA14A 0001362310-08-007601 accepted ~2 minutes before 8-K 0001362310-08-007600."
+}

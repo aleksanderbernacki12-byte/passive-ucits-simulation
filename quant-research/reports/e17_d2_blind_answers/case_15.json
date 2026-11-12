@@ -1,0 +1,21 @@
+{
+  "case": 15,
+  "deal_found": true,
+  "buyer": "Birch Communications, Inc. (via Hawks Merger Sub, Inc.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 9.97,
+  "all_cash_fixed_price": false,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2014-04-21",
+  "first_public_source": "0001193125-14-149833_d715496dex991.htm.txt: 'Birch will acquire Cbeyond in an all-cash transaction valued at approximately $323 million. Cbeyond stockholders will receive between $9.97 and $10.00 per share in cash.'",
+  "first_public_time_note": "before the market opens (8-K and DEFA14A accepted 09:20 ET Monday 2014-04-21; agreement signed Saturday 2014-04-19)",
+  "first_sec_filing_with_price": {"accession": "0001193125-14-149833", "acceptance_time": "2014-04-21 09:20:39-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 10.00,
+  "outcome_date": "2014-07-18",
+  "outcome_source": "0001193125-14-272932 (8-K Item 2.01): 'On July 18, 2014, Cbeyond, Inc. ... completed its previously announced merger with Birch' ... 'converted into the right to receive $10.00 per share in cash'",
+  "amendments": [],
+  "confidence": "medium",
+  "notes": "Announced price was a range, $9.97 to $10.00 per share in cash, depending on post-signing option exercises and director restricted stock (so all_cash_fixed_price = false). cash_price_at_first_announcement given as the $9.97 lower bound; upper bound $10.00. Final consideration $10.00 fell within the announced formula, so treated as completed as agreed. 8-K 0001193125-14-149833 and DEFA14A 0001193125-14-149834 accepted at the same second."
+}

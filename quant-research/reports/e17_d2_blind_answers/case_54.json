@@ -1,0 +1,21 @@
+{
+  "case": 54,
+  "deal_found": true,
+  "buyer": "Nichi-Iko Pharmaceutical Co., Ltd. (via Shepard Vision, Inc.)",
+  "deal_type": "tender_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 21.75,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2016-07-11",
+  "first_public_source": "0001193125-16-644957_d220825dex991.htm.txt: 'July 11, 2016 Nichi-Iko Pharmaceutical Co., Ltd to Acquire Sagent Pharmaceuticals for $21.75 Per Share in All Cash Transaction'; SC 14D9: 'On the morning of July 11, 2016, Nichi-Iko and Sagent issued a joint press release'",
+  "first_public_time_note": "before the market opens (8-K accepted 08:01 on Monday 2016-07-11; premium vs July 8 close)",
+  "first_sec_filing_with_price": {"accession": "0001193125-16-644957", "accepted": "2016-07-11 08:01:49-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 21.75,
+  "outcome_date": "2016-08-29",
+  "outcome_source": "0001193125-16-695556_d248018d8k.htm.txt: 'On August 29, 2016, Parent announced the completion of the Offer. The Offer expired ... on August 26, 2016 ... On August 29, 2016 ... Purchaser was merged with and into the Company'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Offer expired end of 2016-08-26; acceptance and 251(h) merger 2016-08-29. No price changes across SC TO-T amendments."
+}

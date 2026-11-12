@@ -1,0 +1,21 @@
+{
+  "case": 6,
+  "deal_found": true,
+  "buyer": "ABRY Partners fund via Yankee Cable Acquisition, LLC / Yankee Metro Parent, Inc. / Yankee Metro Merger Sub, Inc.",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 15.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2010-03-05",
+  "first_public_source": "0000950123-10-021650_w77623e8vk.htm.txt: 'On March 5, 2010, RCN and ABRY issued a joint press release announcing the execution of the Merger Agreement'; shares 'converted into the right to receive $15.00 in cash'",
+  "first_public_time_note": "unknown; joint press release dated Friday 2010-03-05, DEFA14A/8-K accepted 17:02-17:04 ET (after the close)",
+  "first_sec_filing_with_price": {"accession": "0000950123-10-021651", "acceptance_time": "2010-03-05 17:02:49-05:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 15.00,
+  "outcome_date": "2010-08-26",
+  "outcome_source": "0000950123-10-081153 (8-K): 'On August 26, 2010, RCN Corporation ... announced the completion of the previously announced merger'; each share 'converted into the right to receive $15.00 in cash'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Completion 8-K refers to the merger agreement 'as amended' but no amendment text was found in the saved documents; price unchanged at $15.00. DEFA14A (0000950123-10-021651) was accepted ~2 minutes before the 8-K and contains the same price text."
+}

@@ -1,0 +1,21 @@
+{
+  "case": 46,
+  "deal_found": true,
+  "buyer": "API Technologies Corp. (via Erie Merger Corp.)",
+  "deal_type": "merger_under_agreement",
+  "signed_agreement_at_first_announcement": true,
+  "cash_price_at_first_announcement": 20.00,
+  "all_cash_fixed_price": true,
+  "listed_exchange": "Nasdaq",
+  "first_public_date": "2011-03-28",
+  "first_public_source": "0001193125-11-080043_dex991.htm.txt (joint press release March 28, 2011): 'API will acquire 100% of the issued and outstanding equity of Spectrum for $20.00 per share'; DEFM14A: 'On the morning of March 28, 2011, the Company, API and Merger Sub executed the merger agreement and ... publicly announced the merger through the issuance of a joint press release.'",
+  "first_public_time_note": "during trading or before the open on the morning of 2011-03-28 (DEFM14A says 'on the morning'; exact time not stated)",
+  "first_sec_filing_with_price": {"accession": "0001193125-11-080044", "accepted": "2011-03-28 18:24:41-04:00"},
+  "outcome": "completed_as_agreed",
+  "final_price": 20.00,
+  "outcome_date": "2011-06-01",
+  "outcome_source": "0001193125-11-159313_d8k.htm.txt: 'On June 1, 2011 ... API completed its acquisition of the Company via the merger ... converted into the right to receive an amount in cash, without interest, equal to $20.00'",
+  "amendments": [],
+  "confidence": "high",
+  "notes": "Merger agreement included a go-shop; no superior proposal appears in the filings. Assumed DEFA14A 0001193125-11-080044 (accepted 2 minutes before the 8-K) carries the same 8-K text with the price; the 8-K 0001193125-11-080043 (18:26:36) certainly does."
+}
