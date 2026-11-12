@@ -1,0 +1,72 @@
+# E17-D2, frozen 2026-11-12 before any new classification, adjudication or announcement search.
+# SEC filings and cached vendor metadata only. No price, no return. E17-D1 results and gates stay as recorded.
+
+[source]
+d1_universe = "982 primary deals from load_events at commit 0979ed1 (924 completed, 21 broken, 21 topped, 5 superseded, 11 pending)"
+outcome_censor = "2022-12-31"
+
+[eligibility]
+# Applied by code to all 982 D1 primary deals from announcement-time documents, without reading any outcome field.
+spac = "out: SIC 6770 in SEC company metadata, or 'blank check' / 'special purpose acquisition' in the announcement"
+partial_or_issuer_offer = "out: self-tender, issuer tender, Dutch auction, mini-tender, recapitalization, or an offer for 'up to' a stated number or share of the shares (top-up options do not count)"
+mixed_consideration = "out: D1 stock pattern plus 'half in stock/cash', 'partly in stock', a stated percentage in stock, or the remainder in cash"
+contingent_payment = "out: a contingent payment, contingent right, earn-out, escrow or holdback within 200 characters before or 500 after the cash price"
+not_listed = "out: the last annual report before the decision says there is no public market or no exchange listing, and the announcement carries no exchange symbol tag"
+tender_offer = "in, when made under a signed agreement; flagged"
+statutory_merger = "in; flagged"
+controlling_holder_or_going_private = "in, when under a signed agreement; flagged"
+competing_bid = "the first agreement keeps its event; a later agreement with another buyer is its own event when it meets the rules"
+rule_text_window = 8000   # characters of the announcement read by the partial-offer and SPAC rules
+
+[outcomes]
+completed_as_agreed = "the original buyer paid the announced cash price"
+completed_revised = "the original buyer closed at a changed cash price, including a new agreement with the same buyer"
+topped = "the agreement ended because another buyer agreed to pay more; sub-status says whether that deal closed. Favourable for a holder, never counted as a break"
+terminated = "the agreement or offer ended with no replacing deal within 30 days"
+pending_at_censor = "the agreement was still live on 2022-12-31"
+unknown = "the SEC documents do not settle it; kept in the universe, counted as unresolved, never dropped"
+investor_groups = "favourable = completed_as_agreed, completed_revised, topped; adverse = terminated; open = pending_at_censor; unknown"
+
+[adjudication]
+scope = "all 58 D1 deals that are not 'completed', plus every D1 completed deal flagged by the screen"
+record = "accession numbers, SEC acceptance times, quoted passage, confidence (high, medium, low), open contradictions"
+no_disappearance_inference = "a completion needs a document that states it; a filer going quiet is not evidence"
+classifier = "the D1 outcome rule is not changed in D2, so no rule is tuned on adjudicated cases"
+
+[screen]
+# Mechanical census of the 924 D1 completions, defined without the D1 text rules. A flag only sends a deal to hand reading.
+S1 = "completion rests on an 8-K item 2.01 alone: no item 3.01 or 5.01 in that filing and no Form 25, 25-NSE or 15 within 60 days after"
+S2 = "the target filed a 10-K or 10-Q more than 120 days after the outcome time"
+S3 = "more than 365 days from decision to outcome"
+S4 = "an 8-K item 1.02 lies between the decision and the outcome time"
+cap = "if more than 120 deals are flagged: all with S4 or with both S1 and S2 are read, plus a seeded 60 of the rest (seed e17-d2-screen-20261112)"
+
+[blind_review]
+seed = "e17-d2-blind-20261112"
+completed_stratum = 45       # D1 completed, excluding the 30 D1 hand-sample deals and every deal named in the D1 hand labels
+non_completed_stratum = 15   # from all 58 D1 non-completed deals
+reviewer = "separate AI agents of the same model family; not a human and not fully independent, disclosed in every report"
+blinding = "reviewers get a bundle per deal: target name, CIK, the filing list with forms, items and times, and document text. No D1 label, no D1 hand call, no D2 adjudication, no decision time"
+fields = "eligible or not with reason, deal type, cash price, first public announcement date and source, outcome category, outcome date, amendments, confidence"
+freeze = "reviewer answers are written to file and hashed before any comparison"
+
+[timing]
+lookback_days = 45
+forms = ["8-K", "8-K/A", "DEFA14A", "SC TO-C", "SC14D9C", "SC 14D9", "SC TO-T", "PREM14A", "DEFM14A"]
+rule = "earliest target filing in the lookback whose main document or an EX-99 exhibit gives a cash price with a signed agreement or tender offer (D1 terms), or shows the D1 cash price together with a signed agreement"
+decision = "SEC acceptance time of that filing; entry at the next NYSE open. A press-release date is never used as a decision time"
+measured = "sessions from the first public release, as found by the blind reviewer, to the D2 decision time; share after hours, on weekends and before the open"
+
+[criteria]
+K1_completeness = "pending plus unknown, among universe B deals announced before 2021, <= half-width of the 95 % Wilson interval of the B break share. Same formula as D1 gate 2; D1's own result is not recomputed"
+K2_false_completions = "zero false completions among the blind completed stratum that stays in B, and every screen flag adjudicated or sampled as frozen. The one-sided 95 % upper bound is reported and is not a pass condition"
+K3_accuracy = "blind sample, after each disagreement is settled against the documents: universe B outcome errors <= 2 of 60 and eligibility errors <= 3 of 60. Raw agreement is reported"
+K4_timing = "blind sample deals in B: no D2 decision time before the first public release, and at most 5 % more than four sessions after it"
+K5_selection = "exclusions run by code on all 982; the B break share with and without removals made only by hand differs by <= the K1 half-width"
+K6_failed_deal_prices = "cached Sharadar metadata covers >= 90 % of B terminated deals to 21 days past the outcome, D1 gate 3 method. Dates only"
+K7_capital = "median open B deals per month >= 8 and >= 10, D1 gate 5 formula; deals per year and break clustering are reported"
+
+[decision]
+go_to_price_data_review = "K1 to K7 all pass. Authorises a purchase review only, never a purchase or a return test"
+further_data_validation = "K1 passes and any of K2, K3, K4, K5 fails"
+no_go = "K1 fails (E17 data-blocked on outcome quality, as the D1 decision stated), or K6 or K7 fails"
