@@ -2,6 +2,21 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## E17-D2: exakt läge 2026-11-12 (för nästa session)
+**Klart och committat** (senaste `ffb8760` plus denna commit): förregistrering `docs/E17_D2_PREREGISTRATION.md` och `config/edge_e17_d2.toml` (fryst `cd6b4de`), kod `src/quant_research/research_edge_e17_d2.py` och `edge/e17_blind.py` med tester, handbeslut på 166 affärer `config/edge_e17_d2_adjudication.toml`, regelbeslut `config/edge_e17_d2_rule_calls.toml`, universum B i `reports/e17_d2_universe*.json(l)`, rapporterna `docs/E17_D2_OUTCOME_AUDIT.md` och `docs/E17_D2_UNIVERSE_CHANGES.md`. Utkast, inte committat före denna commit: `docs/E17_D2_ANNOUNCEMENT_TIMING.md` (K4-avsnittet tomt).
+
+**Uppmätt hittills:** B 905 affärer (77 borttagna, 24 omklassade, 143 tidigare beslutstid). K1 klarad (0 oavgjorda mot halvbredd 1,12 %), K5 klarad (0,22 punkter), K6 klarad (25/27 = 92,6 %), K7 klarad (median 18 öppna). Styrka på B: minsta upptäckbara alfa 2,4 % centralt (1,7–3,5 %). Avvikelser från protokollet redovisas i rapporterna (regelflaggor bekräftade för hand, 21 handborttagningar utanför regellistan).
+
+**Blind granskning:** 60 paket (45 fullbordade, 15 övriga, frö `e17-d2-blind-20261112`) i `~/Projects/e17-d2-blind-review/cases/`, instruktioner `INSTRUCTIONS.md`, svar i `answers/case_NN.json` (utanför repot, skrivs av tre AI-granskare). Nyckeln case→affär ligger i `data/raw/E17SEC/d2/blind_key.jsonl`. Paketen kan byggas om med `edge-e17-d2-bundles <mapp>` från cachen.
+
+**Kvar, i ordning:**
+1. Kontrollera att alla 60 svar finns. Kör `edge-e17-d2-blind-compare ~/Projects/e17-d2-blind-review/answers` (hashar och kopierar svaren till `reports/e17_d2_blind_answers/` före jämförelse).
+2. Avgör varje oenighet mot handlingarna i `config/edge_e17_d2_blind_resolution.toml` (`[cases."<event_id>"] outcome = "d2"|"reviewer"|"both_wrong"`, samma för eligibility, price, first_public, first_filing), kör jämförelsen igen → K2, K3, K4.
+3. Skriv `docs/E17_D2_INDEPENDENT_REVIEW.md`, fyll K4 i tidsrapporten, skriv `docs/E17_D2_RESEARCH_DECISION.md` med beslutsregeln i förregistreringen punkt 7.
+4. Uppdatera `experiments/edge_hypotheses.json` (E17), `docs/DECISION_LOG.md` och denna handover. Kör pytest, `.venv/bin/python -m mypy` och `audit/verify_closure.py`. Committa.
+
+**Miljö:** repot flyttades till `~/Projects/passive-ucits-simulation`; `.venv` är ominstallerad (`pip install -e ".[dev]"`). `.venv/bin/mypy` har fel tolkarväg, använd `python -m mypy`. Starta inga parallella subagenter utan att fråga användaren (kvotskäl).
+
 ## Forskningsresultat
 **Ingen av de undersökta aktiva strategierna har hittills visat en tillräckligt robust nettofördel under testade förutsättningar.**
 
@@ -18,7 +33,7 @@ Plattformen gjorde det den byggdes för: den prövade idéer mot låsta kriterie
 | E10, avknoppningar i USA (2026-11-04) | **E10-T1 faller på händelsekravet, hypotesen oprövad** | 79–89 händelser mot 150. Inga kurser analyserade. [Täckning](docs/E10_DATA_COVERAGE_REPORT.md), [protokoll](docs/NEXT_EDGE_EXPERIMENT.md) |
 | E13, avknoppningar oberoende av formulär (2026-11-05) | **NO-GO, LOW-PRIORITY. Hypotesen oprövad** | 89 händelser, cirka 51 effektiva. Fryst symbolprov föll knappt, serier okontrollerade. Se `docs/E13_RESEARCH_DECISION.md` och `docs/NEXT_EDGE_PRIORITY.md` |
 | E12, insynskluster i USA (2026-11-05, G2 2026-11-10) | **NO-GO, LOW-PRIORITY. Hypotesen oprövad** | Fryst CIK-spärr föll. E12-G2: börsnoterade rörelsebolag täcks utan väsentlig överlevnadsbias (försvunna 96 %), men minsta upptäckbara alfa 8,3 % per år ligger över kostnaden. Slutgranskning 2026-11-11: kostnad med IBKR cirka 3–4 %, styrka 3,8–6,4 %, E12-G3 inte motiverad. Se `docs/E12_G3_DECISION.md` och `docs/NEXT_RESEARCH_PRIORITY.md` |
-| E17, små kontantuppköp i USA (2026-11-11) | **Datainsamling. Inte redo för lönsamhetstest** | 982 affärer 2007–2021, 2,2 % brutna, median 75 dagar. Spärr 2 (oavgjorda utfall) föll. Nästa: E17-D2 utan kostnad. Se `docs/E17_NEXT_DECISION.md` |
+| E17, små kontantuppköp i USA (D1 2026-11-11, D2 pågår 2026-11-12) | **Datainsamling. D2 halvvägs, inget beslut** | D1: 982 affärer, spärr 2 föll (står kvar). D2-universum B: 905 affärer, 27 brutna (3,0 %), 0 oavgjorda, K1/K5/K6/K7 klarade; K2–K4 väntar på blind granskning. Se avsnittet E17-D2 nedan |
 | E11, odd-lot-erbjudanden i USA (2026-11-04) | **Avvisad som handelsregel före test** | Källskatt på bruttobeloppet. [Karta](docs/GLOBAL_EDGE_OPPORTUNITY_MAP.md) |
 | Strategi C, kort mean reversion | **Inte empiriskt testad** | Inte implementerad. Bara en kostnadsberäkning finns, så inget är sagt om dess fördel före kostnad |
 | Fast 50/30/20 | **Kandidat vald i efterhand, inte godkänd** | Robust enligt låst regel, ingen trovärdig fördel. CAGR 8,20 %, Sharpe 0,85 |
