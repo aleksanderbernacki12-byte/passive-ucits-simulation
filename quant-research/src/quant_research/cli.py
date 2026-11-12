@@ -46,7 +46,7 @@ from quant_research.research_edge_e12_g2 import (
     run_e12_g2_first_gate_diagnostic,
 )
 from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
-from quant_research.research_edge_e17_d2 import run_e17_d2_bundles, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
+from quant_research.research_edge_e17_d2 import run_e17_d2_blind_compare, run_e17_d2_bundles, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
@@ -138,6 +138,8 @@ def main() -> None:
     commands.add_parser("edge-e17-d2-timing", help="E17-D2 first-announcement rule, fetches earlier target filings from SEC")
     bundles = commands.add_parser("edge-e17-d2-bundles", help="E17-D2 blind-review bundles without labels")
     bundles.add_argument("out")
+    blind = commands.add_parser("edge-e17-d2-blind-compare", help="E17-D2 blind answers against universe B; hashes and copies the answers first")
+    blind.add_argument("answers")
     commands.add_parser("edge-e17-d2-universe", help="E17-D2 corrected universe B, change log and criteria, no prices")
     commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
@@ -222,6 +224,8 @@ def main() -> None:
         print(run_e17_d2_timing(root, dict(os.environ)))
     elif arguments.command == "edge-e17-d2-bundles":
         print(run_e17_d2_bundles(root, dict(os.environ), Path(arguments.out)))
+    elif arguments.command == "edge-e17-d2-blind-compare":
+        print(run_e17_d2_blind_compare(root, Path(arguments.answers))["summary"])
     elif arguments.command == "edge-e17-d2-universe":
         print(run_e17_d2_universe(root)["K1_completeness"])
     elif arguments.command == "edge-e17-execution":

@@ -1,0 +1,866 @@
+[
+ {
+  "event_id": "1080014|2007-08-01",
+  "target_name": "Innoviva, Inc.",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1100389|2007-07-03",
+  "target_name": "PALM INC",
+  "d1": "superseded",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1271831|2007-03-27",
+  "target_name": "FIELDSTONE INVESTMENT CORP",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1364714|2007-10-24",
+  "target_name": "Oceanaut, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "23019|2007-01-05",
+  "target_name": "COMPUTER HORIZONS CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "69488|2007-06-05",
+  "target_name": "MYERS INDUSTRIES INC",
+  "d1": "completed",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "894738|2007-06-15",
+  "target_name": "EASYLINK SERVICES INTERNATIONAL CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "9779|2007-12-05",
+  "target_name": "FAIRCHILD CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1017813|2008-09-05",
+  "target_name": "CAREGUIDE INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1042351|2008-03-21",
+  "target_name": "INDUSTRIAL DISTRIBUTION GROUP INC",
+  "d1": "completed",
+  "d2": "topped",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1054836|2008-03-12",
+  "target_name": "FUNDTECH LTD",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1121439|2008-10-31",
+  "target_name": "EMAGEON INC",
+  "d1": "topped",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1273813|2008-12-24",
+  "target_name": "ASSURED GUARANTY LTD",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1405287|2008-02-12",
+  "target_name": "Stream Global Services, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "724941|2008-04-24",
+  "target_name": "MERISEL INC /DE/",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_listed",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "880460|2008-03-12",
+  "target_name": "Perfumania Holdings, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "896264|2008-05-20",
+  "target_name": "USANA HEALTH SCIENCES INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1091756|2009-07-13",
+  "target_name": "IBASIS INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1105519|2009-05-13",
+  "target_name": "RADVISION LTD",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1378451|2009-01-30",
+  "target_name": "Alyst Acquisition Corp.",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1393726|2009-12-11",
+  "target_name": "TIPTREE INC.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1398161|2009-01-13",
+  "target_name": "Targanta Therapeutics Corp.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "350917|2009-05-15",
+  "target_name": "EMULEX CORP /DE/",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "887150|2009-02-24",
+  "target_name": "HAMPSHIRE GROUP LTD",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_listed",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "908652|2009-12-01",
+  "target_name": "LANDRYS RESTAURANTS INC",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1013606|2010-11-09",
+  "target_name": "ENDOLOGIX INC /DE/",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1028584|2010-01-08",
+  "target_name": "AMICAS, Inc.",
+  "d1": "completed",
+  "d2": "topped",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1099958|2010-07-09",
+  "target_name": "SANTANDER BANCORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1301787|2010-07-22",
+  "target_name": "BlueLinx Holdings Inc.",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "783005|2010-05-26",
+  "target_name": "EMMIS CORP",
+  "d1": "completed",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "856250|2010-03-15",
+  "target_name": "CRAFTMADE INTERNATIONAL INC",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "865754|2010-03-10",
+  "target_name": "SAUER DANFOSS INC",
+  "d1": "superseded",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "929351|2010-03-12",
+  "target_name": "STARZ ENTERTAINMENT CORP /CN/",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1069258|2011-06-21",
+  "target_name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1069353|2011-03-03",
+  "target_name": "CONEXANT SYSTEMS INC",
+  "d1": "topped",
+  "d2": "removed",
+  "reason": "mixed_consideration",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1076167|2011-10-24",
+  "target_name": "ADOLOR CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1392363|2011-10-31",
+  "target_name": "China Advanced Construction Materials Group, Inc",
+  "d1": "pending",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1469606|2011-11-23",
+  "target_name": "Andatee China Marine Fuel Services Corp",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "700721|2011-11-02",
+  "target_name": "AMERICAN MEDICAL ALERT CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "716646|2011-02-22",
+  "target_name": "CLINICAL DATA INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "78749|2011-06-16",
+  "target_name": "AGILYSYS INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1067419|2012-11-14",
+  "target_name": "MISSION WEST PROPERTIES INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1294538|2012-03-13",
+  "target_name": "Great Wolf Resorts, Inc.",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1512077|2012-11-14",
+  "target_name": "Global Eagle Entertainment Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "77449|2012-03-07",
+  "target_name": "PEP BOYS MANNY MOE & JACK",
+  "d1": "superseded",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "847383|2012-10-15",
+  "target_name": "NEW FRONTIER MEDIA INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "865917|2012-11-13",
+  "target_name": "VERSANT CORP",
+  "d1": "completed",
+  "d2": "topped",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1230355|2013-03-08",
+  "target_name": "BAXANO SURGICAL, INC.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1375200|2013-12-16",
+  "target_name": "NUPATHE INC.",
+  "d1": "topped",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1393744|2013-02-08",
+  "target_name": "EnergySolutions, Inc.",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1499961|2013-09-27",
+  "target_name": "BOLLINGER INNOVATIONS, INC.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "354260|2013-09-18",
+  "target_name": "SOFTECH INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "5133|2013-04-17",
+  "target_name": "AMERICAN GREETINGS CORP",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "800457|2013-04-03",
+  "target_name": "DONEGAL GROUP INC",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "95521|2013-01-10",
+  "target_name": "SUPERVALU INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "97196|2013-09-18",
+  "target_name": "AMIC Holdings, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1289592|2014-02-13",
+  "target_name": "Tower Group International, Ltd.",
+  "d1": "completed",
+  "d2": "completed_revised",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1301106|2014-02-19",
+  "target_name": "National Interstate CORP",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "95052|2014-09-08",
+  "target_name": "ELIZABETH ARDEN INC",
+  "d1": "superseded",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1071255|2015-04-10",
+  "target_name": "NEW ROYAL HOLDCO I INC.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1340127|2015-01-09",
+  "target_name": "Carbonite Inc",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1354513|2015-10-22",
+  "target_name": "CTC Media, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "price_not_fixed",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1492426|2015-09-11",
+  "target_name": "Horizon Therapeutics Public Ltd Co",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1585583|2015-04-02",
+  "target_name": "Del Taco Restaurants, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "77449|2015-10-26",
+  "target_name": "PEP BOYS MANNY MOE & JACK",
+  "d1": "completed",
+  "d2": "topped",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1001258|2016-04-01",
+  "target_name": "ASTA FUNDING INC",
+  "d1": "superseded",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1299033|2016-12-20",
+  "target_name": "Calamos Asset Management, Inc. /DE/",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1440292|2016-10-24",
+  "target_name": "United Development Funding IV",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1499268|2016-10-14",
+  "target_name": "Affinity Gaming",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_listed",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1004673|2017-05-19",
+  "target_name": "Entertainment Gaming Asia Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "no_signed_agreement",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1274792|2017-01-24",
+  "target_name": "MERRIMACK PHARMACEUTICALS INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1422142|2017-03-17",
+  "target_name": "Whitehawk Therapeutics, Inc.",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1668428|2017-06-30",
+  "target_name": "FGL Holdings",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1672985|2017-06-15",
+  "target_name": "Conyers Park Acquisition Corp.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1024725|2018-06-26",
+  "target_name": "TENNECO INC",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1379785|2018-04-18",
+  "target_name": "Barings BDC, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1558235|2018-11-14",
+  "target_name": "CORPORATE PROPERTY ASSOCIATES 18 GLOBAL INC",
+  "d1": "pending",
+  "d2": "removed",
+  "reason": "partial_or_issuer_offer",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1698209|2018-12-17",
+  "target_name": "Vantage Energy Acquisition Corp.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "790715|2018-02-23",
+  "target_name": "SIGMA DESIGNS INC",
+  "d1": "completed",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "90896|2018-02-27",
+  "target_name": "Champion Homes, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "mixed_consideration",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1173204|2019-04-03",
+  "target_name": "Cineverse Corp.",
+  "d1": "broken",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1421182|2019-12-11",
+  "target_name": "Billerud Americas Corp",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1353970|2020-06-22",
+  "target_name": "China XD Plastics Co Ltd",
+  "d1": "topped",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1555039|2020-03-11",
+  "target_name": "Front Yard Residential Corp",
+  "d1": "completed",
+  "d2": "terminated",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1626853|2020-08-14",
+  "target_name": "Majesco",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1746037|2020-06-10",
+  "target_name": "ARYA SCIENCES ACQUISITION CORP.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1089511|2021-01-25",
+  "target_name": "ALASKA COMMUNICATIONS SYSTEMS GROUP INC",
+  "d1": "completed",
+  "d2": "topped",
+  "reason": "adjudicated",
+  "affects": "label",
+  "by": "hand"
+ },
+ {
+  "event_id": "1296205|2021-01-07",
+  "target_name": "ZAGG Inc",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "contingent_payment",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1760689|2021-02-16",
+  "target_name": "Microvast Holdings, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1799850|2021-06-04",
+  "target_name": "Renovacor, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1816816|2021-07-07",
+  "target_name": "Ardagh MP USA Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1820302|2021-09-17",
+  "target_name": "Bakkt, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1824403|2021-05-14",
+  "target_name": "Reservoir Media, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1704760|2022-02-04",
+  "target_name": "American Virtual Cloud Technologies, Inc.",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "not_target_cash_acquisition",
+  "affects": "population",
+  "by": "hand"
+ },
+ {
+  "event_id": "1828817|2022-02-14",
+  "target_name": "Highland Transcend Partners I Corp.",
+  "d1": "broken",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ },
+ {
+  "event_id": "1836190|2022-03-15",
+  "target_name": "Queen's Gambit Growth Capital",
+  "d1": "completed",
+  "d2": "removed",
+  "reason": "spac",
+  "affects": "population",
+  "by": "rule"
+ }
+]

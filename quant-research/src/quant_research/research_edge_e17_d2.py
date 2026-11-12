@@ -429,3 +429,17 @@ def run_e17_d2_universe(root: Path) -> dict[str, Any]:
     (root / "reports" / "e17_d2_universe_changes.json").write_text(json.dumps(changes, indent=1, default=str) + "\n")
     pd.DataFrame(rows).to_json(root / "reports" / "e17_d2_universe_b.jsonl", orient="records", lines=True)
     return payload
+
+
+def run_e17_d2_blind_compare(root: Path, answers: Path) -> dict[str, Any]:
+    """Compare the frozen blind answers with universe B. The answers are hashed and copied into reports/ before the comparison."""
+    from quant_research.edge.e17_blind import run_blind_compare
+
+    key = _read(root, "blind_key.jsonl")
+    universe_b = {str(row["event_id"]): row for row in (json.loads(line) for line in (root / "reports" / "e17_d2_universe_b.jsonl").read_text().splitlines())}
+    primary = {str(event["event_id"]): event for event in _primary(root)}
+    timing = {row["event_id"]: row for row in _read(root, "timing.jsonl")}
+    prices = {event_id: float(event["price"]) for event_id, event in primary.items()}
+    accessions = {event_id: str(((timing.get(event_id) or {}).get("earlier") or {}).get("accession") or event["announcement_accession"]) for event_id, event in primary.items()}
+    return run_blind_compare(root, answers, key, universe_b, prices, accessions, root / RESOLUTION, root / "reports" / "e17_d2_blind_answers")
+
