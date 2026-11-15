@@ -1,0 +1,112 @@
+{
+ "statuses": {
+  "tradable": 880,
+  "unresolved_consideration": 13,
+  "excluded_d2": 77,
+  "excluded_consideration": 10,
+  "unresolved_timing": 2
+ },
+ "in_universe": 895,
+ "tradable": 880,
+ "unresolved_share_of_universe": 0.0168,
+ "consideration_classes_in_b": {
+  "fixed": 880,
+  "bounded_range": 2,
+  "price_unparsed": 13,
+  "economic_adjustment": 3,
+  "mixed_or_election": 3,
+  "contingent": 4
+ },
+ "disclosure_source_in_b": {
+  "sec_acceptance": 808,
+  "exhibit_description": 66,
+  "background": 18
+ },
+ "precision_in_b": {
+  "exact": 808,
+  "date_only": 76,
+  "date_with_session": 8
+ },
+ "proposal_before_agreement_tradable": 101,
+ "structure_tradable": {
+  "two_step_tender": 264,
+  "statutory_merger": 586,
+  "tender_and_vote": 19,
+  "unknown": 11
+ },
+ "holder_action_tradable": {
+  "tender_optional_back_end_cash_out": 264,
+  "none_cash_out_by_merger": 586,
+  "tender_needed_back_end_unconfirmed": 19,
+  "unknown": 11
+ },
+ "tradable_per_year": {
+  "2006": 1,
+  "2007": 117,
+  "2008": 70,
+  "2009": 44,
+  "2010": 91,
+  "2011": 70,
+  "2012": 75,
+  "2013": 65,
+  "2014": 39,
+  "2015": 49,
+  "2016": 57,
+  "2017": 59,
+  "2018": 42,
+  "2019": 39,
+  "2020": 28,
+  "2021": 34
+ },
+ "median_open": 17.5,
+ "monthly_break_hazard": 0.00762,
+ "breaks": 27,
+ "power_grid": [
+  {
+   "loss": 0.15,
+   "noise": 0.01,
+   "mde": 0.0177
+  },
+  {
+   "loss": 0.15,
+   "noise": 0.02,
+   "mde": 0.0207
+  },
+  {
+   "loss": 0.15,
+   "noise": 0.03,
+   "mde": 0.025
+  },
+  {
+   "loss": 0.25,
+   "noise": 0.01,
+   "mde": 0.0226
+  },
+  {
+   "loss": 0.25,
+   "noise": 0.02,
+   "mde": 0.025
+  },
+  {
+   "loss": 0.25,
+   "noise": 0.03,
+   "mde": 0.0287
+  },
+  {
+   "loss": 0.4,
+   "noise": 0.01,
+   "mde": 0.0315
+  },
+  {
+   "loss": 0.4,
+   "noise": 0.02,
+   "mde": 0.0333
+  },
+  {
+   "loss": 0.4,
+   "noise": 0.03,
+   "mde": 0.0361
+  }
+ ],
+ "central_mde": 0.025
+}

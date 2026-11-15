@@ -1,0 +1,8 @@
+{
+ "sha256": "5ed3f8d2b3bcea5ef995fac66d16ac5f8b8584fb2c0ce6ecaf09fd490afff728",
+ "cases": 108,
+ "strata": {
+  "universe": 100,
+  "excluded": 8
+ }
+}

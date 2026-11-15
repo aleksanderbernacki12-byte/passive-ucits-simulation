@@ -197,7 +197,9 @@ def universe_summary(rows: Sequence[Mapping[str, Any]], universe_b: Mapping[str,
     breaks = np.zeros(len(months), dtype=int)
     for row in tradable:
         b_row = universe_b[str(row["event_id"])]
-        end = pd.Timestamp(b_row["outcome_time"]).tz_convert(NY).tz_localize(None) if b_row.get("outcome_time") else censor
+        end = pd.Timestamp(b_row["outcome_time"]) if b_row.get("outcome_time") else censor
+        if end.tzinfo is not None:
+            end = end.tz_convert(NY).tz_localize(None)
         ends.append(end)
         if b_row["category"] == "terminated":
             period = end.to_period("M")
