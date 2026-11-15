@@ -97,3 +97,45 @@ def test_run_records_digests_copies_answers_and_lists_missing_cases(tmp_path: Pa
     assert payload["digests"] == {"case_01.json": file_digest(answers / "case_01.json")}
     assert payload["missing_cases"] == [2] and (tmp_path / "copy" / "case_01.json").exists()
     assert json.loads((tmp_path / "reports" / "e17_d2_blind_review.json").read_text())["summary"]["cases"] == 1
+
+
+def _proposal_case(case: int, event_id: str) -> dict[str, Any]:
+    proposal = answer(case=case, signed_agreement_at_first_announcement=False, first_public_date="2014-01-02")
+    return {"case": case} | compare_case(proposal, row(event_id=event_id), 12.5, "0001193125-14-000001")
+
+
+def test_regression_frozen_k4_skips_b_deals_the_reviewer_excluded() -> None:
+    """The D2 defect: a B deal the reviewer called ineligible never reached the K4 denominator."""
+    rules = {"outcome_errors_max": 2, "eligibility_errors_max": 3}
+    cases = [{"case": 1} | compare_case(answer(), row(), 12.5, "0001193125-14-000001")] + [_proposal_case(n, f"{n}|2014-02-01") for n in range(2, 9)]
+    resolution = {f"{n}|2014-02-01": {"eligibility": "d2"} for n in range(2, 9)}
+    frozen = summarise(cases, resolution, rules)["K4_timing"]
+    assert frozen["timed"] == 1 and frozen["passed"]
+
+
+def test_amended_k4_keeps_every_sampled_b_deal_and_separates_statuses() -> None:
+    from quant_research.edge.e17_blind import k4_amended
+
+    cases = [{"case": 1} | compare_case(answer(), row(), 12.5, "0001193125-14-000001")] + [_proposal_case(n, f"{n}|2014-02-01") for n in range(2, 9)]
+    cases.append({"case": 9} | compare_case(answer(case=9, deal_type="spac_combination"), row(event_id="9|2014-02-01", in_b=False, category="unknown"), 12.5, "x"))
+    cases.append({"case": 10} | compare_case(answer(case=10, all_cash_fixed_price=False), row(event_id="10|2014-02-01"), 12.5, "x"))
+    answers = {int(case["case"]): answer(case=case["case"], signed_agreement_at_first_announcement=case["case"] not in range(2, 9), first_public_date="2014-01-02" if case["case"] in range(2, 9) else "2014-02-19") for case in cases}
+    resolution = {f"{n}|2014-02-01": {"eligibility": "d2"} for n in range(2, 9)} | {"10|2014-02-01": {"eligibility": "reviewer"}}
+    disclosure = {"2|2014-02-01": {"date": "2014-02-19"}, "3|2014-02-01": {"date": "2014-03-03"}}
+    out = k4_amended(cases, answers, resolution, disclosure)
+    signed, broad = out["readings"]["signed_agreement"], out["readings"]["any_public_cash_offer"]
+    assert signed["denominator"] == broad["denominator"] == 9
+    assert signed["counts"] == {"correct": 2, "incorrect_before": 1, "not_comparable": 5, "out_of_b": 1, "eligibility_disagreement": 1}
+    assert signed["before_first_public"] == ["3|2014-02-01"] and len(signed["unresolved"]) == 5 and not signed["passed"]
+    assert broad["counts"]["incorrect_late"] == 7 and broad["share_late"] == 7 / 9 and not broad["passed"]
+    assert not out["passed_under_every_reading"]
+
+
+def test_amended_k4_counts_a_missing_date_against_a_pass() -> None:
+    from quant_research.edge.e17_blind import k4_amended
+
+    cases = [{"case": 1} | compare_case(answer(first_public_date="unknown"), row(), 12.5, "0001193125-14-000001")]
+    out = k4_amended(cases, {1: answer(first_public_date="unknown")}, {}, {})
+    assert out["readings"]["signed_agreement"]["counts"] == {"missing": 1} and not out["readings"]["signed_agreement"]["passed"]
+    clean = [{"case": 1} | compare_case(answer(), row(), 12.5, "0001193125-14-000001")]
+    assert k4_amended(clean, {1: answer()}, {}, {})["passed_under_every_reading"]

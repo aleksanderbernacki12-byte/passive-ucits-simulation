@@ -149,3 +149,65 @@ def run_blind_compare(root: Path, answers: Path, key: Sequence[Mapping[str, Any]
     payload = {"digests": digests, "missing_cases": missing, "resolution_file": str(resolution_path.name), "summary": summarise(cases, resolution, rules), "cases": cases}
     (root / "reports" / "e17_d2_blind_review.json").write_text(json.dumps(payload, indent=1, default=str) + "\n")
     return payload
+
+
+K4_READINGS = ("signed_agreement", "any_public_cash_offer")
+K4_AMENDMENT_VERSION = "e17-d2-k4-amendment-v1"
+
+
+def _k4_reference(case: Mapping[str, Any], answer: Mapping[str, Any], reading: str, agreement_disclosure: Mapping[str, Mapping[str, Any]]) -> tuple[pd.Timestamp | None, str]:
+    reviewer_date = _date(answer.get("first_public_date"))
+    if reading == "any_public_cash_offer":
+        return (reviewer_date, "reviewer") if reviewer_date is not None else (None, "missing")
+    adjudicated = agreement_disclosure.get(str(case["event_id"]))
+    if adjudicated is not None:
+        return _date(adjudicated.get("date")), "adjudicated_agreement"
+    if reviewer_date is None:
+        return None, "missing"
+    if answer.get("signed_agreement_at_first_announcement"):
+        return reviewer_date, "reviewer"
+    return None, "not_comparable"
+
+
+def k4_case_status(case: Mapping[str, Any], answer: Mapping[str, Any], resolution: Mapping[str, Any], reading: str, agreement_disclosure: Mapping[str, Mapping[str, Any]]) -> dict[str, Any]:
+    """One preregistered review case under one reading of 'first public'. Every case gets a status; none is dropped."""
+    eligibility_verdict = resolution.get("eligibility")
+    if not case["d2_eligible"]:
+        disputed = case["reviewer_eligible"] and eligibility_verdict != "d2"
+        return {"status": "eligibility_disagreement" if disputed else "out_of_b", "in_denominator": False}
+    if not case["reviewer_eligible"] and eligibility_verdict != "d2":
+        return {"status": "eligibility_disagreement", "in_denominator": True, "eligibility_verdict": eligibility_verdict}
+    reference, source = _k4_reference(case, answer, reading, agreement_disclosure)
+    if reference is None:
+        return {"status": source, "in_denominator": True}
+    decision = pd.Timestamp(case["d2_decision_time"])
+    decision = decision.tz_convert(NY).tz_localize(None) if decision.tzinfo is not None else decision
+    sessions = business_days_between(reference, decision)
+    before = bool(decision.normalize() < reference)
+    status = "incorrect_before" if before else "incorrect_late" if sessions > 4 else "correct"
+    if status != "correct" and resolution.get("first_public") == "d2":
+        status = "correct"
+    return {"status": status, "in_denominator": True, "reference": str(reference.date()), "reference_source": source, "sessions_after": sessions}
+
+
+def k4_amended(cases: Sequence[Mapping[str, Any]], answers: Mapping[int, Mapping[str, Any]], resolution: Mapping[str, Mapping[str, Any]], agreement_disclosure: Mapping[str, Mapping[str, Any]], limit: float = 0.05) -> dict[str, Any]:
+    """K4 over every sampled deal in B. Missing or non-comparable timings count against a pass instead of leaving the denominator."""
+    out: dict[str, Any] = {"version": K4_AMENDMENT_VERSION, "readings": {}}
+    for reading in K4_READINGS:
+        rows = []
+        for case in cases:
+            status = k4_case_status(case, answers[int(case["case"])], resolution.get(str(case["event_id"]), {}), reading, agreement_disclosure)
+            rows.append({"case": case["case"], "event_id": case["event_id"]} | status)
+        denominator = [row for row in rows if row["in_denominator"]]
+        counts = Counter(row["status"] for row in rows)
+        before = [row["event_id"] for row in denominator if row["status"] == "incorrect_before"]
+        late = [row["event_id"] for row in denominator if row["status"] == "incorrect_late"]
+        unresolved = [row["event_id"] for row in denominator if row["status"] in ("missing", "not_comparable")]
+        share_late = len(late) / len(denominator) if denominator else None
+        out["readings"][reading] = {
+            "cases": rows, "counts": dict(counts), "denominator": len(denominator), "before_first_public": before,
+            "late_over_four_sessions": late, "unresolved": unresolved, "share_late": share_late, "limit": limit,
+            "passed": bool(denominator) and not before and not unresolved and share_late is not None and share_late <= limit,
+        }
+    out["passed_under_every_reading"] = all(reading["passed"] for reading in out["readings"].values())
+    return out

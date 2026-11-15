@@ -443,3 +443,25 @@ def run_e17_d2_blind_compare(root: Path, answers: Path) -> dict[str, Any]:
     accessions = {event_id: str(((timing.get(event_id) or {}).get("earlier") or {}).get("accession") or event["announcement_accession"]) for event_id, event in primary.items()}
     return run_blind_compare(root, answers, key, universe_b, prices, accessions, root / RESOLUTION, root / "reports" / "e17_d2_blind_answers")
 
+
+
+K4_AMENDMENT = "config/edge_e17_d2_k4_amendment.toml"
+
+
+def run_e17_d2_k4_amendment(root: Path) -> dict[str, Any]:
+    """Versioned K4 amendment from the frozen, hashed answer copies and the original comparison. The D2 report is read, never rewritten."""
+    import tomllib
+
+    from quant_research.edge.e17_blind import file_digest, k4_amended
+
+    review = json.loads((root / "reports" / "e17_d2_blind_review.json").read_text())
+    copies = root / "reports" / "e17_d2_blind_answers"
+    for name, digest in review["digests"].items():
+        if file_digest(copies / name) != digest:
+            raise ValueError(f"answer copy {name} no longer matches its recorded digest")
+    answers = {int(case["case"]): json.loads((copies / f"case_{int(case['case']):02d}.json").read_text()) for case in review["cases"]}
+    resolution = tomllib.loads((root / RESOLUTION).read_text()).get("cases", {})
+    disclosure = tomllib.loads((root / K4_AMENDMENT).read_text()).get("agreement_disclosure", {})
+    payload = {"original_k4": review["summary"]["K4_timing"], "d2_decision_unchanged": "FURTHER DATA VALIDATION REQUIRED, K4 failed"} | k4_amended(review["cases"], answers, resolution, disclosure)
+    (root / "reports" / "e17_d2_k4_amendment_v1.json").write_text(json.dumps(payload, indent=1, default=str) + "\n")
+    return payload

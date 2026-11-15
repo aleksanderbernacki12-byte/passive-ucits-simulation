@@ -1,0 +1,40 @@
+# E17-D2 K4 amendment v1, 2026-11-15. Not part of the D2 freeze and does not change the D2 decision (K4 failed).
+# First public disclosure of the executed definitive agreement for the seven sampled B deals the frozen
+# comparison never timed because the reviewer called them ineligible. Hand-read from the cached SEC filings
+# during the D2 adjudication (docs/E17_D2_INDEPENDENT_REVIEW.md). Hutchinson (772897) is omitted on purpose:
+# its eligibility was settled against B, so it stays in the denominator as an eligibility disagreement.
+
+[agreement_disclosure."908652|2008-07-17"]
+date = "2008-06-16"
+accession = "0001299933-08-003026"
+source = "Landry's DEFA14A 19:26:38; 8-K Item 1.01 0001299933-08-003025 19:28"
+
+[agreement_disclosure."1353970|2020-06-22"]
+date = "2020-06-15"
+accession = "0001079973-20-000496"
+source = "China XD DEFA14A 07:45:22; 8-K Item 1.01 0001079973-20-000497. B's decision sits on the 2020-05-08 non-binding proposal"
+
+[agreement_disclosure."1205727|2014-05-16"]
+date = "2014-04-21"
+accession = "0001193125-14-149833"
+source = "Cbeyond 8-K ex99.1: 'entered into a definitive agreement'"
+
+[agreement_disclosure."1392363|2011-10-31"]
+date = "2011-10-24"
+accession = "0001204459-11-002802"
+source = "China Advanced Construction 8-K Item 1.01 17:07:16"
+
+[agreement_disclosure."1266719|2011-07-13"]
+date = "2011-06-20"
+accession = "0001144204-11-036574"
+source = "Harbin Electric 8-K Item 1.01 17:28:10, ex99.1 'ENTERS INTO MERGER AGREEMENT'"
+
+[agreement_disclosure."1122668|2007-08-27"]
+date = "2007-06-20"
+accession = "0001104659-07-048875"
+source = "OCP DEFA14A 17:10:03: 'On June 20, 2007 ... entered into a definitive merger agreement'"
+
+[agreement_disclosure."356130|2019-06-24"]
+date = "2019-05-09"
+accession = "0001104659-19-028039"
+source = "EMC Insurance DEFA14A 08:36:04; 8-K Item 1.01 0001104659-19-028038"
