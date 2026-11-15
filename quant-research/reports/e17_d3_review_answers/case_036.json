@@ -1,0 +1,24 @@
+{
+  "case": "036",
+  "deal_found": true,
+  "buyer": "Sonesta International Hotels Corporation via Roar Merger Sub Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2020-12-30",
+  "agreement_first_public_date": "2020-12-30",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001193125-21-033478_d114949ddefm14a.htm.txt: \"Following the Company Board meeting on the evening of December 30, 2020, the Company, Parent and Merger Sub executed and delivered the merger agreement and issued press releases announcing the execution of the merger agreement.\"; press release dated December 30, 2020",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-20-330320",
+    "acceptance_time": "2020-12-31 08:51:01-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 3.5,
+  "cash_price_high": 3.5,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "medium",
+  "notes": "Washington corporation; shareholder vote. after_close inferred from execution and press releases 'on the evening of December 30, 2020' (not literally 'after the close'). Earlier bidder approaches in the Background (Party A/B) were private."
+}

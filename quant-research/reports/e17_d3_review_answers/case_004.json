@@ -1,0 +1,24 @@
+{
+  "case": "004",
+  "deal_found": true,
+  "buyer": "News Corporation via Magpie Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2014-09-30",
+  "agreement_first_public_date": "2014-09-30",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-14-372671_d804413dsc14d9.htm.txt: \"The Merger Agreement and related documents were finalized and executed prior to the commencement of trading on September 30, 2014, and Parent, Move and the NAR then jointly issued a press release announcing the execution of the Merger Agreement\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-14-358159",
+    "acceptance_time": "2014-09-30 08:20:41-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 21.0,
+  "cash_price_high": 21.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "First filing is News Corp 8-K filed as SC TO-C at 08:20:41; Move's own 8-K came at 16:17. Merger intended under DGCL 251(h). Board approved Sept 29, agreement executed before trading Sept 30."
+}

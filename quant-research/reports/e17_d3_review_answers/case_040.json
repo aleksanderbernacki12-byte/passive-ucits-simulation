@@ -1,0 +1,24 @@
+{
+  "case": 40,
+  "deal_found": true,
+  "buyer": "Assa Abloy Inc. (ASSA US, subsidiary of ASSA ABLOY AB / HID Global) via FitAcquisition, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-10-11",
+  "agreement_first_public_date": "2010-10-11",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001047469-10-009609_a2200959zdefm14a.htm.txt: 'Later that same day [October 11, 2010], ActivIdentity and ASSA US executed the final merger agreement and ActivIdentity issued a press release'; 'October 11, 2010, the last full trading day before we publicly announced the signed Merger Agreement'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-10-051949",
+    "acceptance_time": "2010-10-12 06:22:13-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 3.25,
+  "cash_price_high": 3.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Press release dated October 11, 2010; after_close inferred from proxy statement that October 11 was the last full trading day before the public announcement. Earlier private indications of interest (Party A, B, D) not public."
+}

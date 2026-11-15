@@ -1,0 +1,29 @@
+{
+  "case": 67,
+  "deal_found": true,
+  "buyer": "B. Riley Financial, Inc. (via B. Riley Principal Merger Corp. III)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2021-01-10",
+  "agreement_first_public_date": "2021-01-11",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001437749-21-000468_nhld20210110_8k.htm.txt: 'On January 11, 2021, the Company and Parent jointly issued a press release announcing their entry into the Merger Agreement' ($3.25 per share in cash tender offer); 8-K accepted 08:38 ET",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001437749-21-000468",
+    "acceptance_time": "2021-01-11 08:38:42-05:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2020-05-01",
+    "binding": false,
+    "price": 2.0,
+    "source": "0001213900-20-010716 SC 13D/A (accepted 2020-05-01 10:45): 'on April 30, 2020, BRF ... has made a non-binding proposal to the Board of Directors of the Issuer to acquire the outstanding shares of Common Stock not held by management at a price per share of $2.00'"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 3.25,
+  "cash_price_high": 3.25,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Buyer B. Riley already owned ~45%; going-private (SC 13E-3). Tender offer followed by DGCL 251(h) merger at the Offer Price. Proposal made April 30, 2020 and disclosed in 13D/A filed May 1, 2020 (14D-9 says BRF publicly announced it after April 30 trading). Later public non-binding proposals: $2.75 on July 24, 2020, and a Nov 11, 2020 letter. before_open inferred from 08:38 acceptance of the 8-K; 14D-9 does not state hour."
+}

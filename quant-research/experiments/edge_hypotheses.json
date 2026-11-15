@@ -597,7 +597,7 @@
     {
       "capital_requirement": "50 000-100 000 SEK",
       "data_prerequisites": [
-        "E17-D3 (not yet preregistered): proposal-before-agreement rule, wider contingent-payment check, tender flag from forms, price at decision, new blind timing sample; before any purchase",
+        "E17-D3 done 2026-11-15: NO-GO. Reopen only by explicit decision on full hand verification or a purchased point-in-time M&A dataset",
         "Prices after announcement and after termination (Sharadar SEP), only after D2",
         "Spread substitute from daily high and low, checked against quotes on a sample",
         "Confirmation that IBKR's Swedish ISK accepts tender instructions"
@@ -645,9 +645,38 @@
             "K7": "pass median 18"
           },
           "note": "2026-11-12. SEC filings only, no prices. Blind review by three AI agents of the same model family, one per case, not fully independent. Main defect: going-private proposals before the signed agreement and a timing rule that can move the decision onto a proposal. docs/E17_D2_RESEARCH_DECISION.md"
+        },
+        {
+          "name": "edge_e17_d3",
+          "outcome": "no_go_t1_failed",
+          "config": "config/edge_e17_d3.toml",
+          "freeze_commit": "bfdeb33",
+          "sealed_commit": "b9f86fe",
+          "k4_amendment": "e17-d2-k4-amendment-v1 (f6b1c3d): K4 still fails on both readings; D2 decision unchanged",
+          "deals": 982,
+          "tradable": 880,
+          "in_universe": 895,
+          "unresolved_share": 0.0168,
+          "sample": {
+            "universe": 100,
+            "excluded": 8,
+            "note": "excluded pool exhausted; 20 preregistered"
+          },
+          "criteria": {
+            "T1": "fail 1/100 early (Frozen Food Express, ~32 sessions)",
+            "T2": "fail 5/100, upper 0.102",
+            "C1": "fail 3/100, upper 0.076",
+            "C2": "pass 0/100, upper 0.030",
+            "E1": "fail 9/100, upper 0.152",
+            "E2": "fail 3/8 (4/8 with one shared error), upper 0.71",
+            "U1": "pass 0.017",
+            "U2": "pass 0",
+            "P1": "pass MDE 0.025, median open 17.5"
+          },
+          "note": "2026-11-15. SEC filings only, no prices, no purchase. Blind review by three AI agents of the same model family, one per case, not fully independent; 18 disagreements settled against filings, 17 for the reviewer. D4 not recommended. docs/E17_D3_RESEARCH_DECISION.md"
         }
       ],
-      "status": "evidence_gathering",
+      "status": "rejected",
       "signal": "Not frozen",
       "entry_exit": "Not frozen",
       "validation": "Not frozen",
@@ -660,7 +689,7 @@
       "universe": "982 US cash acquisitions of exchange-listed targets worth 25 million to 1 billion dollars, announced 2007-2021, from SEC filings. config/edge_e17_d1.toml",
       "horizon": "To close",
       "falsification": "Not frozen",
-      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase. 2026-11-12 D2: FURTHER DATA VALIDATION REQUIRED. Outcomes and selection hold in the blind sample, K4 timing fails. No purchase, no prices."
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase. 2026-11-12 D2: FURTHER DATA VALIDATION REQUIRED. Outcomes and selection hold in the blind sample, K4 timing fails. No purchase, no prices. 2026-11-15 D3: NO-GO (T1 failed: one early signal; T2, C1, E1, E2 also failed). Rejected on free-data point-in-time feasibility, not on the premium itself. No purchase, no prices."
     }
   ]
 }

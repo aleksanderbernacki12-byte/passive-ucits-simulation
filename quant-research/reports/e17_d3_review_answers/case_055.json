@@ -1,0 +1,24 @@
+{
+  "case": 55,
+  "deal_found": true,
+  "buyer": "Hotel Acquisition Company, LLC (50/50 JV of Thayer Lodging Group fund and Shanghai Jin Jiang International Hotels) via HAC Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2009-12-18",
+  "agreement_first_public_date": "2009-12-18",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0000950123-10-009272 DEFM14A: 'Later that morning, the Company ... executed the merger agreement. Before the market opened on December 18, 2009, we issued a press release announcing the execution of the merger agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950142-09-001971",
+    "acceptance_time": "2009-12-18 17:10:43-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 2.25,
+  "cash_price_high": 2.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Agreement dated as of December 18, 2009, executed that morning and announced before market open. Operating partnership units also cashed out at $2.25. After announcement, Party P privately indicated interest at >= $2.50 (Dec 21, 2009); DEFM14A (Feb 2010) still shows $2.25."
+}

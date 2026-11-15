@@ -1,0 +1,29 @@
+{
+  "case": "010",
+  "deal_found": true,
+  "buyer": "Green Dynasty Holdings Limited / Green Dynasty Limited (affiliates of Chairman Li Fu and Abax Global Capital) via Green Dynasty Acquisition, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-06-28",
+  "agreement_first_public_date": "2012-06-28",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001144204-12-056876_v325648_defm14a.htm.txt: \"On June 28, 2012, CDB delivered the executed debt facility agreement and, subsequently, the parties executed the merger agreement and related transaction documents. Following the close of market, the Company issued a press release announcing the execution of the merger agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001144204-12-037179",
+    "acceptance_time": "2012-06-29 11:30:32-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2010-11-03",
+    "binding": false,
+    "price": 11.5,
+    "source": "0001144204-12-056876_v325648_defm14a.htm.txt: \"On November 3, 2010 ... Mr. Fu and Abax delivered ... a preliminary, non-binding proposal ... for $11.50 per share in cash\" and \"Later, on November 3, 2010, the Company issued a press release announcing receipt of the Initial Fu-Abax Proposal\"; revised $9.25 proposal announced by 8-K 2011-11-21"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 9.5,
+  "cash_price_high": 9.5,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Management/insider going-private (SC 13E-3); rollover holders (~29.4%) excluded from cash. Nevada merger with stockholder vote. Earliest public proposal predates the filings window (Nov 2010, $11.50, non-binding), later reduced to $9.25 (Nov 2011). DEFA14A copy of the 8-K accepted 11:30:32 June 29, two minutes before the 8-K."
+}

@@ -1,0 +1,24 @@
+{
+  "case": "013",
+  "deal_found": true,
+  "buyer": "Pinnacle Foods Inc. (via Pinnacle Foods Finance LLC / purchaser subsidiary)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2015-11-24",
+  "agreement_first_public_date": "2015-11-24",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-15-399051_d98190dsc14d9.htm.txt: \"The Merger Agreement was executed by the parties on the morning of November 24, 2015 before the open of trading on the NASDAQ Global Select Market. Following the execution of the Merger Agreement, Boulder Brands and Pinnacle issued a joint press release\"; Pinnacle SC TO-C 8-K accepted 07:51 announcing the agreement",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-15-387008",
+    "acceptance_time": "2015-11-24 16:18:41-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 11.0,
+  "cash_price_high": 11.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Earliest listed filing announcing the agreement is Pinnacle's SC TO-C 0001193125-15-386092 (07:51:39), but its saved text omits the press-release exhibit and the price; the first saved filing stating the $11.00 price is 0001193125-15-387008 (16:18:41). before_open session inferred from execution before open plus 07:51 filing. Merger under DGCL 251(h)."
+}

@@ -1,0 +1,24 @@
+{
+  "case": 41,
+  "deal_found": true,
+  "buyer": "Danone North America, Inc. (via Ristretto Acquisition Corp.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-06-10",
+  "agreement_first_public_date": "2010-06-11",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001019056-10-000751_ex99_1.htm.txt: 'ENGLEWOOD, NJ, June 11, 2010 - Medical Nutrition USA, Inc. ... today announced that it has entered into a definitive merger agreement with Danone North America ... for $4.00 per share in cash'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001019056-10-000751",
+    "acceptance_time": "2010-06-14 16:58:55-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 4.0,
+  "cash_price_high": 4.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Merger approved by written consent of ~56% holders on June 10, 2010 (information statement DEFM14C, no vote meeting, no tender offer). Press release dated June 11, 2010; time of day not stated; the 8-K was filed only June 14. Danone's Feb 2010 non-binding $4.00 proposal was private."
+}

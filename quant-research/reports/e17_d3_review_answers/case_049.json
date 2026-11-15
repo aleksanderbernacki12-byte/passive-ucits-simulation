@@ -1,0 +1,24 @@
+{
+  "case": 49,
+  "deal_found": true,
+  "buyer": "Getinge AB (via DaVinci Merger Sub, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-09-15",
+  "agreement_first_public_date": "2008-09-15",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0000950144-08-007098_g15100sctovc.htm.txt (SC TO-C accepted 2008-09-15 20:57 ET): 'Getinge agrees to acquire Datascope ... Getinge to pay $53 per share in cash'; 14D-9 instead says 'On September 16, 2008, Datascope and Parent each issued a press release'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950144-08-007098",
+    "acceptance_time": "2008-09-15 20:57:00-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 53.0,
+  "cash_price_high": 53.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "medium",
+  "notes": "Board approved and agreement signed Sept 15, 2008. Getinge's SC TO-C with announcement materials was accepted Sept 15 at 20:57 ET (after US close, i.e. Sept 16 morning in Sweden), while the 14D-9 dates the press releases Sept 16, 2008 and Lehman refers to Sept 12 as 'the last trading day prior to the public announcement' (inconsistent with Sept 15 being a trading day). Public date taken as Sept 15 after close from the SEC filing; Sept 16 per 14D-9. Datascope announced a strategic alternatives review June 4, 2008 (no price). Rival Party B bid $53 privately."
+}

@@ -1,0 +1,24 @@
+{
+  "case": 39,
+  "deal_found": true,
+  "buyer": "Opto Circuits (India) Limited (via Packer Acquisition Corporation)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-02-24",
+  "agreement_first_public_date": "2008-02-25",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001047469-08-002360_a2183457zsc14d9.htm.txt: 'On February 25, 2008, the Company and Opto Circuits issued a joint press release publicly announcing the proposed transaction.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950137-08-002658",
+    "acceptance_time": "2008-02-25 11:01:56-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 5.5,
+  "cash_price_high": 5.5,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE American/AMEX",
+  "confidence": "high",
+  "notes": "Tender offer minimum condition 65% fully diluted; if between 65% and 90% tendered, a stockholder vote is needed for the merger (Opto would hold majority). Merger converts untendered shares into the Offer Price in cash. Opto's Nov 29, 2007 $4.50 partial-tender proposal (65-75%) was private (disclosed only later in the 14D-9), so not counted as public. Press release time of day not stated; 8-K accepted 11:01 ET."
+}

@@ -1,0 +1,29 @@
+{
+  "case": "027",
+  "deal_found": true,
+  "buyer": "Sierra Private Holdings II Ltd. (affiliate of Siris Capital Group, LLC) via Sierra Private Merger Sub Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2016-05-23",
+  "agreement_first_public_date": "2016-05-23",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-16-645915_d217021ddefm14a.htm.txt: \"Shortly before the market opened on May 23, 2016, the definitive merger agreement was executed and delivered ... The Company issued a press release announcing the transaction.\" (DEFA14A accepted 08:24:23)",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-16-598292",
+    "acceptance_time": "2016-05-23 08:24:23-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2016-04-15",
+    "binding": false,
+    "price": 25.0,
+    "source": "0001193125-16-645915_d217021ddefm14a.htm.txt: \"On April 15, 2016, the Company ... also announced it entered exclusive negotiations for the potential sale of the Company to a third party at a purchase price of $25.00 per share in cash.\" (8-K 0001549872-16-000082 accepted 2016-04-15 06:47; saved text lacks the price)"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 25.0,
+  "cash_price_high": 25.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Go-shop through July 7, 2016. Prior public disclosure on April 15, 2016 of exclusive negotiations with an unnamed buyer at $25.00 (not a definitive agreement). Company had Nasdaq listing-deficiency notices (late 10-K) but remained listed."
+}

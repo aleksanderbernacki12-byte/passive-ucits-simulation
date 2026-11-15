@@ -1,0 +1,24 @@
+{
+  "case": "005",
+  "deal_found": true,
+  "buyer": "Stryker Corporation via Owl Acquisition Corporation",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2011-05-16",
+  "agreement_first_public_date": "2011-05-16",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-11-152492_dsc14d9.htm.txt: \"On May 16, 2011, before the opening of the market, Stryker and Orthovita issued press releases announcing the transaction.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-11-140926",
+    "acceptance_time": "2011-05-16 12:34:14-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 3.85,
+  "cash_price_high": 3.85,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Pennsylvania target; back-end merger converts untendered shares into $3.85 (or any greater offer price); short-form merger at 80% under PBCL, otherwise shareholder vote if required. Earliest listed SEC filing is Stryker 8-K filed as SC TO-C at 12:34, after the pre-open press release."
+}

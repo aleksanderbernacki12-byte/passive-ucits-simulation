@@ -1,0 +1,24 @@
+{
+  "case": "034",
+  "deal_found": true,
+  "buyer": "People's United Financial, Inc. via Bridgeport Merger Corporation",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-07-15",
+  "agreement_first_public_date": "2010-07-15",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0000950123-10-086354_b81713dmdefm14a.htm.txt: \"the parties then entered into the Merger Agreement. Shortly after the close of trading in LSB common stock on July 15, 2010, each of LSB and People's United issued a press release publicly announcing the Merger Agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950123-10-066028",
+    "acceptance_time": "2010-07-16 16:42:47-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 21.0,
+  "cash_price_high": 21.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Bank holding company merger with stockholder vote. DEFA14A (copy of 8-K) accepted 16:42:47 on July 16, two minutes before the 8-K. July 2010 SC 13D relates to voting agreements, not a proposal."
+}

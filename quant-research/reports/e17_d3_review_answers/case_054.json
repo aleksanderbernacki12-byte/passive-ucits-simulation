@@ -1,0 +1,24 @@
+{
+  "case": 54,
+  "deal_found": true,
+  "buyer": "Employers Holdings, Inc. (via Sapphire Acquisition Corp.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-01-10",
+  "agreement_first_public_date": "2008-01-10",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0000950123-08-004916 DEFM14A: 'On January 10, 2008, Parent, Merger Sub, and we executed the Merger Agreement ... Also on January 10, 2008, we issued a press release announcing the signing of the Merger Agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000921895-08-000114",
+    "acceptance_time": "2008-01-10 17:17:12-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 12.5,
+  "cash_price_high": 12.5,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Original agreement Jan 10, 2008 at $12.50 cash; Amendment No. 2 on Aug 29, 2008 reduced price to $12.15 per share (amount actually paid differs from announced). Time of day of Jan 10 press release not stated; first filing DEFA14A at 17:17."
+}

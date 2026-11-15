@@ -1,0 +1,24 @@
+{
+  "case": "008",
+  "deal_found": true,
+  "buyer": "Ziff Davis, LLC (subsidiary of j2 Global, Inc.) via Project Echo Acquisition Corp",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2016-10-21",
+  "agreement_first_public_date": "2016-10-21",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001571049-16-019348_t1602614-sc14d9c.htm.txt (SC 14D9): \"On October 21, 2016, prior to the opening of the stock markets in the United States, the parties finalized the Merger Agreement and disclosure schedules, and the Merger Agreement was executed, following which Everyday Health and Parent announced the Transaction via separate press releases.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-16-743872",
+    "acceptance_time": "2016-10-21 16:32:01-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 10.5,
+  "cash_price_high": 10.5,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Agreement executed before market open Oct 21; press releases followed, but documents do not state explicitly that the announcement preceded the open (likely before_open). First SEC filing is j2's 8-K filed as SC TO-C at 16:32. Reuters reported on Oct 20 shortly before close that the company was exploring a sale (no price/proposal). Merger under DGCL 251(h)."
+}

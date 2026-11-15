@@ -1,0 +1,24 @@
+{
+  "case": "031",
+  "deal_found": true,
+  "buyer": "Laboratory Corporation of America Holdings (LabCorp) via purchaser subsidiary",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2009-06-22",
+  "agreement_first_public_date": "2009-06-23",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-09-142874_dsc14d9.htm.txt: \"On June 22, 2009, late in the day after the markets closed, the merger agreement ... were signed. On June 23, 2009, prior to the opening of the public markets, LabCorp and Monogram issued a joint press release announcing the transaction.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-09-135692",
+    "acceptance_time": "2009-06-23 16:03:49-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 4.55,
+  "cash_price_high": 4.55,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Delaware; tender offer with top-up option followed by merger at $4.55. First SEC filing is the company's SC14D9C with the joint press release at 16:03 on June 23."
+}

@@ -1,0 +1,24 @@
+{
+  "case": "035",
+  "deal_found": true,
+  "buyer": "Rising Tide Parent Inc. (affiliate of Monomoy Capital Partners) via Rising Tide Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2017-06-29",
+  "agreement_first_public_date": "2017-06-29",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001144204-17-042353_v472720_defm14a.htm.txt: \"Shortly after the June 29 meeting, the Company and Monomoy executed the Merger Agreement ... The Company and Monomoy issued a joint press release announcing the execution of the Merger Agreement.\"; also \"June 29, 2017, the last full trading day prior to the public announcement of the Merger\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001144204-17-034990",
+    "acceptance_time": "2017-06-29 17:50:58-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 12.97,
+  "cash_price_high": 12.97,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Proxy treats June 29 as the last full trading day before the announcement and filings came at 17:50, implying an after-close announcement, but no explicit statement. Founder Repass 13D/As concern trading plans, not a proposal; Repass signed voting/support agreement."
+}

@@ -1,0 +1,24 @@
+{
+  "case": 71,
+  "deal_found": true,
+  "buyer": "Kimberly-Clark Corporation (via Boxer Acquisition, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2009-10-08",
+  "agreement_first_public_date": "2009-10-09",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0000950123-09-051602_a54061sc14d9.htm.txt: 'On October 9, 2009, and prior to the opening of trading on The Nasdaq Stock Market and the New York Stock Exchange, the Company and Parent issued a joint press release announcing that they had entered into the Merger Agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950123-09-049431",
+    "acceptance_time": "2009-10-09 08:42:39-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 12.65,
+  "cash_price_high": 12.65,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Tender offer at $12.65 per share then merger at the same price. The company's 8-K (0000950123-09-049611) misdates the agreement as 'October 8, 2008'; 14D-9 confirms October 8, 2009."
+}

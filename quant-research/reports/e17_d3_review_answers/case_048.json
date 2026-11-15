@@ -1,0 +1,29 @@
+{
+  "case": 48,
+  "deal_found": true,
+  "buyer": "Family Acquisition Holdings, Inc. (Anderson family, incl. Executive Chairman Clyde B. Anderson) via Family Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2015-07-13",
+  "agreement_first_public_date": "2015-07-13",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001193125-15-297982 PREM14A: 'On July 13, 2015, following the close of trading on the U.S. public stock markets, the Company issued a press release announcing the execution of the Merger Agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001157523-15-002320",
+    "acceptance_time": "2015-07-13 21:38:58-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2015-01-29",
+    "binding": false,
+    "price": 2.75,
+    "source": "0000891919-15-000005_privateoffer8k.htm.txt: 'On January 29, 2015, Books-A-Million, Inc. announced the receipt of a non-binding proposal from Clyde B. Anderson ... at a cash purchase price of $2.75 per share'"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 3.25,
+  "cash_price_high": 3.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Going-private (Schedule 13E-3) by the Anderson family, who owned ~57.6%; family and electing management shares rolled over. Non-binding $2.75 proposal publicly announced Jan 29, 2015 (8-K accepted 20:51; also SC 13D/A same day)."
+}

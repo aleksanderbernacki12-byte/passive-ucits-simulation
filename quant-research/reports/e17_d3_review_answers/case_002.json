@@ -1,0 +1,24 @@
+{
+  "case": "002",
+  "deal_found": true,
+  "buyer": "Autokiniton US Holdings, Inc. (Autokiniton Global Group, KPS Capital Partners portfolio company) via Tiger Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-07-12",
+  "agreement_first_public_date": "2019-07-12",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-19-222481_d781323dsc14d9.htm.txt: \"Current Report on Form 8-K filed by us with the SEC prior to the opening of the U.S. capital markets on July 12, 2019\"; press release ex99.1 dated July 12, 2019 \"Autokiniton Global Group to Acquire Tower International for $31 Per Share in Cash\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-19-192847",
+    "acceptance_time": "2019-07-12 09:07:57-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 31.0,
+  "cash_price_high": 31.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Merger under DGCL 251(h). Tender offer commenced only on 2019-08-15 (about a month after signing). No public proposal found before the agreement."
+}

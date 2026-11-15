@@ -1,0 +1,24 @@
+{
+  "case": "025",
+  "deal_found": true,
+  "buyer": "Celtic Intermediate Corp. (funds advised by Centerbridge Partners, L.P.) via Celtic Tier II Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2018-12-18",
+  "agreement_first_public_date": "2018-12-18",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001193125-19-039441_d689911ddefm14a.htm.txt: \"Later that day, the parties to the merger agreement ... entered into the merger agreement and such other agreements and issued a press release announcing the execution of the merger agreement\"; press release dated December 18, 2018",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-18-352388",
+    "acceptance_time": "2018-12-18 19:21:04-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 17.75,
+  "cash_price_high": 17.75,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Session not stated; filings came at 19:19-19:21 and the press release cites a 30-day VWAP 'as of December 18', suggesting after close. DEFA14A 0001193125-18-352389 (19:19:09) is the same 8-K but its saved text lacks the price exhibit. Vestar (~54%) signed voting agreement. Reuters reported a possible sale on Oct 5, 2018 (no proposal/price)."
+}

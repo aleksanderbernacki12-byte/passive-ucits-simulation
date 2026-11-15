@@ -1,0 +1,24 @@
+{
+  "case": 43,
+  "deal_found": true,
+  "buyer": "Sterling Energy plc (via Sterling Onshore, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2007-01-19",
+  "agreement_first_public_date": "2007-01-19",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001104659-07-014712_a07-4437_1defm14a.htm.txt: 'The parties issued separate press releases announcing the execution of the merger agreement on the morning of January 19, 2007.'; 8-K with press release accepted 09:15:48 ET",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-07-003335",
+    "acceptance_time": "2007-01-19 09:15:48-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 11.0,
+  "cash_price_high": 11.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Agreement dated as of January 19, 2007; signed into escrow January 18 and released from escrow on the morning of January 19 after Sterling's UK equity offering. Proxy says press releases issued 'on the morning' of Jan 19; before_open supported by DEFA14A/8-K acceptance at 09:13/09:15 and Jan 18 being described as last full trading day prior. DEFA14A 0001104659-07-003336 (09:13:53) saved text does not include the $11.00 price, so the 8-K is used."
+}

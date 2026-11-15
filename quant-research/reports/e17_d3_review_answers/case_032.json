@@ -1,0 +1,24 @@
+{
+  "case": "032",
+  "deal_found": true,
+  "buyer": "Carlisle Companies Incorporated via HC Corporation",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-10-14",
+  "agreement_first_public_date": "2010-10-15",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001047469-10-009031_a2200603zsc14d9.htm.txt: \"In the evening of October 14, 2010, Hawk, Carlisle and the Purchaser entered into the Merger Agreement ... A joint press release and a press release by Hawk, each announcing the entry into the Merger Agreement, were issued in the early morning of October 15, 2010.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-10-052416",
+    "acceptance_time": "2010-10-15 10:10:44-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 50.0,
+  "cash_price_high": 50.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE American/AMEX",
+  "confidence": "medium",
+  "notes": "Session inferred from 'early morning of October 15' (not explicitly 'before the open'). Class A common stock listed on NYSE Amex. Tender with top-up option followed by merger. Company announced exploration of strategic alternatives incl. possible sale on July 1, 2010 (no proposal). First SEC filing is Carlisle 8-K filed as SC TO-C at 10:10."
+}

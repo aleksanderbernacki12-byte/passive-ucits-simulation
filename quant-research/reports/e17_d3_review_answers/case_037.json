@@ -1,0 +1,24 @@
+{
+  "case": 37,
+  "deal_found": true,
+  "buyer": "Grand Prix Holdings LLC / Grand Prix Acquisition Trust (affiliates of Apollo Investment Corporation)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2007-04-15",
+  "agreement_first_public_date": "2007-04-16",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-07-124131_ddefm14a.htm.txt: 'The transactions were announced on the morning of April 16, 2007 in a press release issued jointly by the Company and Apollo.'; DEFA14A/8-K accepted 08:34/08:36 on 2007-04-16",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000898822-07-000574",
+    "acceptance_time": "2007-04-16 08:34:46-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 17.75,
+  "cash_price_high": 17.75,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Maryland REIT; common shares converted into $17.75 cash. Proxy says announced 'on the morning' of April 16; session before_open inferred from 08:34 acceptance of DEFA14A plus 'morning' wording. Preferred shares treated separately. No public proposal found before agreement."
+}

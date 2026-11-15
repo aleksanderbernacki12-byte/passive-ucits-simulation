@@ -1,0 +1,24 @@
+{
+  "case": 47,
+  "deal_found": true,
+  "buyer": "Speedway Motorsports, LLC (via Speedco II, Inc.; ultimate parent Sonic Financial Corporation)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2021-11-08",
+  "agreement_first_public_date": "2021-11-08",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001104659-21-136033_tm2132344d1_ex99-1.htm.txt: 'CHARLOTTE, N.C. and DOVER, DE (Nov. 8, 2021) - Speedway Motorsports ... and Dover Motorsports, Inc. (NYSE: DVD) today announced ... definitive agreement ... $3.61 per share in cash'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-21-136033",
+    "acceptance_time": "2021-11-09 08:30:39-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 3.61,
+  "cash_price_high": 3.61,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Tender offer for common stock and class A common stock followed by DGCL 251(h) merger at the Offer Price. SC TO-C filed 2021-11-08 20:15 references the Nov 8 merger agreement but its saved text does not state the price, so the Nov 9 8-K is the first listed filing with agreement and price. Time of day of the Nov 8 press release not stated (SC TO-C acceptance at 20:15 suggests evening). Earlier 'Developer' proposal (2021) was private."
+}

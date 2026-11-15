@@ -1,0 +1,29 @@
+{
+  "case": "022",
+  "deal_found": true,
+  "buyer": "Duff Brothers Capital Corporation (Thomas M. Duff and James E. Duff) via Duff Brothers Subsidiary, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2013-07-12",
+  "agreement_first_public_date": "2013-07-15",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001104659-13-055531_a13-16873_1sc14d9.htm.txt: \"the parties executed and delivered counterparts of the merger agreement to be effective as of July 12, 2013. On July 15, 2013, at 8:00 a.m. Central time, the Company and Parent issued a joint press release announcing the transaction.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-13-290126",
+    "acceptance_time": "2013-07-15 09:02:33-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2013-05-10",
+    "binding": false,
+    "price": "unknown",
+    "source": "0001104659-13-040092_a13-12105_1sc13da.htm.txt (Duff SC 13D/A filed 2013-05-10): \"On May 8, 2013, Thomas Milton Duff and James Ernest Duff ... made a non-binding proposal to the Special Committee ... to acquire all of the remaining issued and outstanding shares\" (price not disclosed publicly; 14D-9 later states it was $2.00 per share)"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 2.1,
+  "cash_price_high": 2.1,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Texas corporation; Duffs already held a stake (13D since March 2013). Agreement dated/effective July 12, 2013; counterparts delivered after due diligence completion (exact execution day may be after July 12). Top-up option; untendered shares converted to $2.10 in follow-on merger. Post-signing market check of 29 strategic buyers."
+}

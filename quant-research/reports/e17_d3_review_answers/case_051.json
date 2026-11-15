@@ -1,0 +1,29 @@
+{
+  "case": 51,
+  "deal_found": true,
+  "buyer": "HPJ Parent Limited (consortium: Dang Yu (George) Pan, Wen Liang Li, Wen Wei Ma, Essence International Capital Limited) via HPJ Merger Sub Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-06-28",
+  "agreement_first_public_date": "2019-06-28",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001144204-19-033112_tv524544_ex99-1.htm.txt: 'SAN DIEGO and SHENZHEN, China, June 28, 2019 /PRNewswire/ - Highpower International, Inc. (NASDAQ: HPJ) ... today announced that it has entered into a definitive agreement and plan of merger'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001144204-19-033112",
+    "acceptance_time": "2019-06-28 17:32:22-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2018-06-04",
+    "binding": false,
+    "price": 4.8,
+    "source": "0001144204-19-046279 DEFM14A: 'On June 4, 2018, the Company issued a press release and filed a Current Report on Form 8-K that included the Proposal Letter' (preliminary non-binding proposal of June 2, 2018 from Mr. Pan at $4.80 per share; 0001144204-19-021616 8-K says 'on June 2, 2018, Highpower ... announced the receipt of a non-binding proposal')"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 4.8,
+  "cash_price_high": 4.8,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Going-private (13E-3) by chairman/CEO-led buyer group with rollover shares (~32%); majority-of-unaffiliated vote condition. Proposal public date inconsistent across documents (8-K says announced June 2, 2018, a Saturday; DEFM14A says press release and 8-K on June 4, 2018; June 1, 2018 described as last trading day before announcement). The June 2018 8-K itself is not in the case folder. DEFA14A 0001144204-19-033113 saved text lacks the price, so the 8-K is used."
+}

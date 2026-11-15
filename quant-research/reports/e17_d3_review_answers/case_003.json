@@ -1,0 +1,24 @@
+{
+  "case": "003",
+  "deal_found": true,
+  "buyer": "Cape Bancorp, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2014-09-10",
+  "agreement_first_public_date": "2014-09-10",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001571049-15-001150_t1500339_def14a.htm.txt: \"The Merger was announced on the evening of September 10, 2014, after trading markets had closed for the day.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001571049-14-004518",
+    "acceptance_time": "2014-09-11 08:38:16-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "election",
+  "cash_price_low": 14.5,
+  "cash_price_high": 14.5,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "mixed_consideration",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Holders elect $14.50 cash or 1.412 Cape shares, prorated so 50% stock / 50% cash; cash per share reduced if Colonial net book value at closing below $63.1 million. Not an all-cash deal. DEFA14A (8-K text) filed 08:38:16 on 2014-09-11, two minutes before the 8-K. Stilwell 13D/A was activist board-seat filing, not a proposal."
+}

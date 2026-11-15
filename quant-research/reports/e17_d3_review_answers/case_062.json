@@ -1,0 +1,24 @@
+{
+  "case": 62,
+  "deal_found": true,
+  "buyer": "Ericsson Inc. (via Cindy Acquisition Corp.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2015-09-10",
+  "agreement_first_public_date": "2015-09-10",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001047469-15-007589_a2226121zsc14d9.htm.txt: 'On September 10, 2015, the parties executed the Merger Agreement ... On that same day, Ericsson and Envivio issued separate press releases announcing the execution of the Merger Agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-15-317304",
+    "acceptance_time": "2015-09-10 16:36:38-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 4.1,
+  "cash_price_high": 4.1,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Tender offer followed by DGCL 251(h) merger at the offer price. Time of day of Sept 10 press releases not stated; first filing 16:36 ET. Cannell activist 13D filings had no price proposal; Company A's interest was private."
+}

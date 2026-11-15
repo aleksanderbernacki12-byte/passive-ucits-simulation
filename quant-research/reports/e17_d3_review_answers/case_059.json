@@ -1,0 +1,24 @@
+{
+  "case": 59,
+  "deal_found": true,
+  "buyer": "Galderma Laboratories, Inc. (via Galderma Acquisition Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-02-25",
+  "agreement_first_public_date": "2008-02-26",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0000950123-08-002748_y50838sc14d9.htm.txt: 'On February 26, 2008, before the opening of the markets, Galderma and the Company both issued press releases announcing the execution of the Merger Agreement.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950123-08-002195",
+    "acceptance_time": "2008-02-27 16:34:42-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 16.6,
+  "cash_price_high": 16.6,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Agreement signed evening of Feb 25, 2008; press releases before market open Feb 26. SC TO-C 0000950123-08-002179 (Feb 27 12:34) saved text does not state the price, so DEFA14A at 16:34 is the first listed filing with agreement and price. Top-up option; Series D-1 preferred converted on as-converted basis at Offer Price."
+}

@@ -2,6 +2,15 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## E17-D3: avslutad 2026-11-15, NO-GO
+**Beslut:** [E17_D3_RESEARCH_DECISION.md](docs/E17_D3_RESEARCH_DECISION.md). **T1 föll** (en signal cirka 32 handelsdagar för tidigt), liksom T2, C1, E1 och E2. C2 (anbudsflagga), U1, U2 och P1 klarade. E17 är `rejected` för genomförbarhet med fria SEC-data, inte för premien. D4 rekommenderas inte.
+
+**Underlag:** förregistrering `docs/E17_D3_PREREGISTRATION.md` och `config/edge_e17_d3.toml` (fryst `bfdeb33`), kod `src/quant_research/edge/e17_d3.py` och `research_edge_e17_d3.py`, rekonstruktion `data/raw/E17SEC/d3/reconstruct.jsonl` (gitignorerad), universum `reports/e17_d3_universe.json(l)`, förseglade förutsägelser `reports/e17_d3_predictions*.json(l)` (`b9f86fe`), jämförelse `reports/e17_d3_review.json`, utslag `config/edge_e17_d3_resolution.toml`. Rapporter: `docs/E17_D2_K4_CORRECTION.md`, `docs/E17_D3_TIMING_VALIDATION.md`, `docs/E17_D3_CONSIDERATION_AUDIT.md`, `docs/E17_D3_INDEPENDENT_REVIEW.md`. Blindpaketen ligger i `~/Projects/e17-d3-blind-review/` utanför repot.
+
+**Mätt:** 880 handelsbara av 982 (cirka 800 efter skattad E1-felandel), 1,7 % oavgjorda, central MDE 2,5 %. Blindprov 100 + 8: 1 tidig, 4 sena eller missade, 3 prisfel, 9 felaktigt medtagna (5 OTC ärvda från D2, 2 aktier, 2 villkorade), 3 falskt uteslutna (ticker "CVRS", "net cash position", "earn-out"-not), 0 fel anbudsflaggor.
+
+**Nästa steg, inte beslutat:** E17 återupptas bara om användaren beslutar om full handverifiering (cirka 150–220 timmar) eller en köpt punkt-i-tid-databas för uppköp. 546 olästa universumaffärer finns kvar för ett eventuellt nytt prov.
+
 ## E17-D2: avslutad 2026-11-12, FURTHER DATA VALIDATION REQUIRED
 **Beslut:** [E17_D2_RESEARCH_DECISION.md](docs/E17_D2_RESEARCH_DECISION.md). K1, K2, K3, K5, K6 och K7 klarade, **K4 föll**. E17 stannar i `evidence_gathering`. Inget köp, inga kurser, inget avkastningstest.
 

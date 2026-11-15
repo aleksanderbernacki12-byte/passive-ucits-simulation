@@ -1,0 +1,24 @@
+{
+  "case": "024",
+  "deal_found": true,
+  "buyer": "Bellisio Foods, Inc. via Bellisio Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2013-05-14",
+  "agreement_first_public_date": "2013-05-15",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001101020-13-000012_ex99_1.htm.txt: press release \"Overhill Farms Signs Definitive Agreement To Be Acquired By Bellisio Foods LOS ANGELES, CA (May 15, 2013)\"; DEFM14A: \"Later in the evening on May 14, 2013, Overhill and Bellisio executed the merger agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001101020-13-000013",
+    "acceptance_time": "2013-05-15 15:43:33-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 5.0,
+  "cash_price_high": 5.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE American/AMEX",
+  "confidence": "high",
+  "notes": "Nevada corporation, stockholder vote. Listed on NYSE MKT. Time of day of the May 15 press release not stated; first SEC filing (DEFA14A copy of 8-K) at 15:43. May 2013 13Ds were investment-purpose holders. Strategic alternatives review announced August 2012."
+}

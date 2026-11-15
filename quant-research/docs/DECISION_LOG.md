@@ -267,3 +267,16 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | **Avvikelse** | Den frysta koden tidsmäter K4 bara när granskaren också tar med affären, och mätte därför 45 av provets 52 B-affärer. Förregistreringen gäller alla 52. De sju räknades för hand, och handräkningen går före kodens `passed: true`. Koden ändrades inte efter att svaren lästs |
 | Kriterier | K1, K2, K3, K5, K6 och K7 klarade. **K4 föll:** med läsningen "undertecknat avtal" ligger China XD före avtalet, och med läsningen "kontantbud räcker" är 5 av 52 (9,6 %) mer än fyra handelsdagar sena |
 | **Beslut** | **FURTHER DATA VALIDATION REQUIRED.** E17 `evidence_gathering`. Inget köp, inga kurser. Förslag till nästa steg: E17-D3, förregistrerad, för förslag före avtal, villkorad betalning, anbudsflagga, pris vid beslut och ett nytt blint tidsprov. Gränserna sänks inte |
+
+## E17-D3, punkt-i-tid-validering, 2026-11-15
+| Beslut | Val och skäl |
+|---|---|
+| K4-rättelse | Versionerat tillägg `e17-d2-k4-amendment-v1` (`f6b1c3d`) med regressionstester. K4 faller på båda läsningarna. D2:s beslut står kvar, och rättelsen är inget belägg för att D2 klarades |
+| Frysning | Händelse, ersättning, struktur, provet och T1–P1 med koden i `bfdeb33`, innan reglerna kördes utanför D2:s 60 utvecklingsfall. Förutsägelserna förseglade i `b9f86fe` innan paketen byggdes |
+| Data | 982 affärer, 14 724 fria SEC-anrop. Inga kurser, inga köp, inget konto |
+| **Avvikelse 1** | Uteslutet stratum 8 i stället för 20: poolen var slut efter att lästa affärer tagits bort. E2 kan inte klaras med 8 fall. Gränsen ändrades inte |
+| **Avvikelse 2** | `universe_summary` kraschade på utfallstider utan tidszon. Rättat i `b9f86fe` före förseglingen. Ingen regel ändrad |
+| **Avvikelse 3** | Två pressmeddelandebilagor hämtades från EDGAR för att avgöra oenigheter. Granskarna såg dem inte |
+| Blind granskning | 108 fall, tre AI-agenter ur samma modellfamilj, 36 var. Inte människor och inte fullt oberoende. 18 oenigheter, 17 avgjorda för granskaren. Ett gemensamt fel (CPI International) hittat vid utslagen och redovisat men inte räknat av koden |
+| Kriterier | **T1 föll** (Frozen Food Express cirka 32 handelsdagar för tidigt, från en bakgrundsmening om förhandlingar). T2 5/100, C1 3/100, E1 9/100 och E2 3/8 föll. C2, U1, U2 och P1 klarade |
+| **Beslut** | **NO-GO.** E17 `rejected` för genomförbarhet med fria SEC-data. D4 rekommenderas inte. Återupptas bara genom uttryckligt beslut om full handverifiering eller köpt punkt-i-tid-data |

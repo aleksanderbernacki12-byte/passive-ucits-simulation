@@ -1,0 +1,24 @@
+{
+  "case": "017",
+  "deal_found": true,
+  "buyer": "Cavalier Acquisition JV LP (joint venture of Highgate and Cerberus Capital Management affiliates) via Cavalier Acquisition Owner LP",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2021-11-06",
+  "agreement_first_public_date": "2021-11-08",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-22-010050_d279397ddefm14a.htm.txt: \"In the evening of November 6, 2021, CorePoint and Cavalier executed the merger agreement ... On November 8, 2021, prior to the opening of trading, CorePoint and Highgate/Cerberus issued a joint press release announcing the execution of the merger agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-21-322229",
+    "acceptance_time": "2021-11-08 06:12:04-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "base_plus_contingent",
+  "cash_price_low": 15.65,
+  "cash_price_high": 15.65,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "not_fixed_cash",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "$15.65 cash plus, if applicable, incremental cash if the IRS Matter settles below $160 million before closing; company expected the extra to be about $0.10 per share. cash_price fields give the base. Maryland REIT merger with stockholder vote. Strategic review was announced July 2021; bidder proposals in the Background were private."
+}

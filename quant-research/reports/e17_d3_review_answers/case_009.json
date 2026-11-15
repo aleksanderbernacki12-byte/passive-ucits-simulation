@@ -1,0 +1,29 @@
+{
+  "case": "009",
+  "deal_found": true,
+  "buyer": "ANVC Holding Corp. (The Veritas Capital Fund IV, L.P.) via ANVC Merger Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2013-11-04",
+  "agreement_first_public_date": "2013-11-04",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001437749-13-016298_anen20131219_defm14a.htm.txt: \"Also on November 4, 2013, prior to the commencement of trading on the NASDAQ Global Select Market, Anaren issued a press release announcing the signing of the merger agreement\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001171843-13-004375",
+    "acceptance_time": "2013-11-04 11:39:24-05:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2013-04-15",
+    "binding": false,
+    "price": 23.0,
+    "source": "0001193125-13-155217_d521792dsc13da.htm.txt (Vintage Capital SC 13D/A filed 2013-04-15 17:25): \"On April 15, 2013, Vintage Capital submitted a letter to the board of directors of the Issuer containing a proposal to acquire the Issuer for $23.00 per share.\"; company 8-K 2013-04-18 calls it a non-binding offer"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 28.0,
+  "cash_price_high": 28.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "New York corporation; shareholder vote (PREM14A/DEFM14A). Amendment No. 1 (2013-11-26) only clarified appraisal rights, no price change. Vintage Capital (13D filer) made the earlier public $23.00 non-binding offer."
+}

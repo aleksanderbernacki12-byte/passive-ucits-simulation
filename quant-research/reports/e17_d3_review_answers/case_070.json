@@ -1,0 +1,24 @@
+{
+  "case": 70,
+  "deal_found": false,
+  "buyer": "Majesco (via Majesco Merger Sub, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2020-01-30",
+  "agreement_first_public_date": "2020-01-30",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001104659-20-027964_tm209373-2_defm14a.htm.txt: 'On January 30, 2020, Majesco released a press release announcing its entry into the Merger Agreement with the Company.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-20-009135",
+    "acceptance_time": "2020-01-31 12:45:42-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "other",
+  "cash_price_low": 0.0,
+  "cash_price_high": 0.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "other",
+  "listed_exchange": "OTC/pink sheets",
+  "confidence": "high",
+  "notes": "Merger agreement with Majesco for aggregate $12 million cash (subject to cash/debt adjustments), allocated per charter liquidation preferences entirely to Series C and Series B preferred; 8-K: 'the holders of the Company's common stock ... will not receive any consideration in the Merger.' So no cash is paid for common shares (deal_found false). Common stock quoted on OTC Pink (also would be not_listed)."
+}

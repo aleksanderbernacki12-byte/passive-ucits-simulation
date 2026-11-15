@@ -1,0 +1,24 @@
+{
+  "case": "019",
+  "deal_found": true,
+  "buyer": "Saleen Holdings, Inc. (affiliates of Silver Lake Partners and Silver Lake Sumeru) via Saleen Acquisition, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2011-04-26",
+  "agreement_first_public_date": "2011-04-26",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0000950123-11-053668_f59253prprem14a.htm.txt: \"In the early morning hours of April 26, 2011, the Company, Parent and Merger Sub executed the Merger Agreement ... Prior to the opening of the market on April 26, 2011, the parties issued a press release announcing the Merger Agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950123-11-039017",
+    "acceptance_time": "2011-04-26 08:30:33-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 9.25,
+  "cash_price_high": 9.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Cayman Islands company; shareholder vote at extraordinary general meeting; SC 13E-3 filed because executives roll over equity. DEFA14A (8-K copy) accepted 08:30:33, two minutes before the 8-K."
+}

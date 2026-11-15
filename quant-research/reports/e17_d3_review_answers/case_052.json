@@ -1,0 +1,24 @@
+{
+  "case": 52,
+  "deal_found": true,
+  "buyer": "Novartis AG (via Medusa Merger Corporation)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-11-23",
+  "agreement_first_public_date": "2019-11-24",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001047469-19-006661_a2240222zsc14d9.htm.txt: 'During the afternoon of November 24, 2019, Parent and the Company each issued a press release announcing the execution of the Merger Agreement ... at a price of $85.00 per Share in cash.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950142-19-002353",
+    "acceptance_time": "2019-11-25 06:35:46-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 85.0,
+  "cash_price_high": 85.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Agreement executed afternoon of Saturday Nov 23, 2019; announced afternoon of Sunday Nov 24 (non-trading day), first SEC filing Monday Nov 25 06:35 before open. Tender offer followed by DGCL 251(h) merger at the same price."
+}

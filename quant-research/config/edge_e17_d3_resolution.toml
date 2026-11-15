@@ -1,0 +1,85 @@
+# E17-D3 settlement of every disagreement between the sealed D3 predictions and the blind reviewers, written 2026-11-15
+# after reports/e17_d3_review.json. Each verdict was checked against the target's SEC filings (bundle text, plus the two
+# press-release exhibits fetched from EDGAR where the bundle lacked them). No rule or limit changed. "d3" means the frozen
+# D3 output was right; anything else counts as a D3 error.
+
+# Timing
+[cases."1563407|2019-04-16"]
+timing = "reviewer"
+consideration = "reviewer"
+note = "Smart & Final: SC TO-C 0001193125-19-107982 accepted 2019-04-16 17:26 carries Ex. 99.1 'Cash Price of $6.50 per share' (fetched from EDGAR). D3 found no qualifying filing: a missed agreement and no price."
+
+[cases."1326973|2011-05-25"]
+timing = "reviewer"
+note = "SMART Modular: DEFA14A 0000950123-11-039017 accepted 2011-04-26 08:30 states the merger agreement and $9.25 in cash. D3 used the 2011-04-27 21:25 DEFA14A: two sessions late."
+
+[cases."39273|2013-07-15"]
+timing = "reviewer"
+note = "Frozen Food Express: D3 took 2013-05-28 from a SC 14D9 Background sentence 'prior to public announcement of a definitive agreement', which describes negotiations, not an announcement. The agreement was first public in 8-K 0001193125-13-290126 accepted 2013-07-15 09:02. D3 is about 32 sessions early (look-ahead)."
+
+[cases."1289001|2008-08-15"]
+timing = "reviewer"
+note = "PeopleSupport: DEFA14A 0000950134-08-013938 accepted 2008-08-04 08:19 states the executed agreement of 2008-08-03 and $12.25 in cash. D3 used the 2008-08-15 PREM14A: ten sessions late."
+
+[cases."1601669|2021-01-04"]
+timing = "reviewer"
+note = "Watford: 8-K 0001601669-20-000096 accepted 2020-10-09 08:39 has Ex. 99.1 (exhibit991-october9.htm, fetched from EDGAR) 'for $31.10 per Common Share in All-Cash Transaction'. D3 did not read that exhibit and used 2020-10-13 17:01: three sessions late."
+
+# Incorrect inclusions (universe stratum)
+[cases."6720|2007-04-26"]
+eligibility = "reviewer"
+note = "K2: $10.85 in cash and 0.1086 Jarden share per share (8-K 0001193125-07-089444). Mixed consideration; D3 missed the stock part."
+
+[cases."919956|2021-10-06"]
+eligibility = "reviewer"
+note = "Diversicare: 8-K cover lists 'DVCR OTCQX' as the market; no exchange listing (D2 not_listed rule)."
+
+[cases."1707178|2021-12-17"]
+eligibility = "reviewer"
+consideration = "reviewer"
+note = "CorePoint: $15.65 plus incremental cash per share if the IRS Matter resolves below a $160 million reserve (8-K 0001193125-21-322229). Contingent; D3 classed fixed."
+
+[cases."1548309|2019-07-26"]
+eligibility = "reviewer"
+consideration = "reviewer"
+note = "Sears Hometown: '$2.25 per Company Common Share ... subject to an upward adjustment in the event that an Outlet Sale ... has occurred' (8-K 0001193125-19-163460). Contingent; D3 classed fixed."
+
+[cases."1315320|2010-12-17"]
+eligibility = "reviewer"
+note = "InfoLogix: DEFM14C 'quoted on the OTCQB tier of the Pink OTC Markets under the trading symbol IFLG.PK'. Not listed."
+
+[cases."1096689|2008-03-10"]
+eligibility = "reviewer"
+note = "Optio: DEFM14A 'quoted on the Over-the-Counter Bulletin Board under the symbol OPTO.OB'. Not listed."
+
+[cases."919015|2010-06-10"]
+eligibility = "d3"
+note = "BioSphere: the announcement states $4.38 per share in cash; the per-share figure is derived from a $96 million aggregate and assumes preferred conversion. No frozen exclusion (contingent, net-cash, escrow, stock) applies; the reviewer's 'other' is a reasonable caution but not a rule exclusion."
+
+[cases."1594617|2018-02-22"]
+eligibility = "reviewer"
+note = "La Quinta: holders receive $8.40 per pre-split share in cash only after La Quinta distributes CorePoint shares to them; the share traded at announcement is cash plus stock, not a single cash amount (D1 cash_only). D3 also recorded $16.80, the post-reverse-split figure."
+
+[cases."1309442|2020-02-20"]
+eligibility = "reviewer"
+note = "InsPro: 8-K 'the holders of the Company's common stock ... will not receive any consideration in the Merger'; quoted on OTC Pink. D3 kept a $5.00 figure that is not a common-share price."
+
+[cases."1365997|2015-06-04"]
+eligibility = "reviewer"
+note = "Bank of the Carolinas: the merger with Bank of the Ozarks pays in Ozarks stock (DEFM14A); quoted on OTCQB. D3's $0.14 is not cash consideration for the common shares."
+
+# Incorrect exclusions (excluded stratum)
+[cases."1528557|2019-08-30"]
+eligibility = "reviewer"
+consideration = "reviewer"
+note = "Corindus: fixed $4.28 in cash. D3's contingent flag came from the ticker 'CVRS' matching the CVR cue."
+
+[cases."27096|2008-09-16"]
+eligibility = "reviewer"
+consideration = "reviewer"
+note = "Datascope: fixed $53.00 in cash. D3's economic-adjustment flag came from 'Adjusting for Datascope's net cash position' in an enterprise-value sentence."
+
+[cases."1031028|2013-09-30"]
+eligibility = "reviewer"
+consideration = "reviewer"
+note = "Globecomm (buyer Wasserstein): fixed $14.15 in cash. D3's contingent flag came from 'earn-out fair value adjustments' in an Adjusted EBITDA note. D3's 2013-01-11 Background date (strategic review) would also have been early."

@@ -1,0 +1,24 @@
+{
+  "case": 58,
+  "deal_found": true,
+  "buyer": "Taylor Made Golf Company, Inc. (TaylorMade-adidas) via Apple Tree Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-03-18",
+  "agreement_first_public_date": "2012-03-19",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001193125-12-212341 DEFM14A: 'On March 18, 2012, the parties executed and delivered the Merger Agreement, and on March 19, 2012, the parties announced the signing of the Merger Agreement.'; 8-K: 'On March 19, 2012, the Company and Parent issued a joint press release'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001171843-12-000951",
+    "acceptance_time": "2012-03-19 17:00:37-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 10.8,
+  "cash_price_high": 10.8,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Company announced a strategic alternatives review Jan 4, 2012 (no price). Agreement signed Sunday March 18, announced Monday March 19; time of day not stated. Activist 13D filings found with no pre-agreement price proposal."
+}

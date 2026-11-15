@@ -1,0 +1,24 @@
+{
+  "case": "011",
+  "deal_found": true,
+  "buyer": "International Business Machines Corporation (IBM) via Datong Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2015-08-06",
+  "agreement_first_public_date": "2015-08-06",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001567619-15-001166_h10032560x1_defm14a.htm.txt: \"The merger agreement was finalized, executed and delivered by IBM and us early on August 6, 2015 ... The signing of the merger agreement was publicly announced on the morning of August 6, 2015.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001140361-15-030221",
+    "acceptance_time": "2015-08-06 17:21:11-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 7.13,
+  "cash_price_high": 7.13,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Announced 'on the morning of August 6, 2015' (not explicitly stated as before the open; likely pre-open). DEFA14A of Aug 6 (press release, $7.13) is the first listed filing; the 8-K Item 1.01 came Aug 12. Series A preferred receives $1,500/share. Guggenheim 13D filings relate to preferred stock, not a proposal."
+}

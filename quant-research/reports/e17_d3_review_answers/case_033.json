@@ -1,0 +1,24 @@
+{
+  "case": "033",
+  "deal_found": true,
+  "buyer": "Johnson & Johnson via Kite Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2009-05-21",
+  "agreement_first_public_date": "2009-05-21",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0000950123-09-011929_y77633sc14d9.htm.txt: \"On May 21, 2009, at approximately 1:30 p.m. Pacific Time Cougar, Johnson & Johnson and Purchaser executed and delivered the Merger Agreement.\"; joint press release dated May 21, 2009 (filed under SC TO-C at 19:27)",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950157-09-000298",
+    "acceptance_time": "2009-05-21 19:27:17-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 43.0,
+  "cash_price_high": 43.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "after_close inferred: agreement executed ~4:30 p.m. ET, so the announcement necessarily followed the close; documents do not literally say 'after the close'. SC TO-C 0000950157-09-000297 (19:22:59) is a cover-only filing without the price. Tender with top-up option and back-end merger at $43.00."
+}

@@ -1,0 +1,29 @@
+{
+  "case": 56,
+  "deal_found": true,
+  "buyer": "Essar Services, Mauritius (via Easter Merger Sub, Inc.; Aegis/Essar group)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-08-03",
+  "agreement_first_public_date": "2008-08-04",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0000950137-08-011578 DEFM14A: 'On August 3, 2008, the parties executed the Merger Agreement and on August 4, 2008, prior to the opening of the NASDAQ Global Select Market, the parties announced the Merger.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950134-08-013938",
+    "acceptance_time": "2008-08-04 08:19:30-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2007-11-30",
+    "binding": "unknown",
+    "price": 15.0,
+    "source": "0000950137-08-011578 DEFM14A: 'On November 30, 2007, we received an unsolicited proposal by letter from IPVG Corp. (IPVG) and AO Capital (AO) to acquire all of our outstanding common stock at a price of $15.00 per share. IPVG issued a press release, which included the text of its letter'"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 12.25,
+  "cash_price_high": 12.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Earlier public unsolicited proposals by a different bidder group (IPVG/AO): $15.00 on Nov 30, 2007 and revised $17.00 on Jan 11, 2008, both public via press releases; rejected/not pursued. Agreement with Essar was at a lower price $12.25. Proposal binding status not stated (letter proposal, no agreement)."
+}

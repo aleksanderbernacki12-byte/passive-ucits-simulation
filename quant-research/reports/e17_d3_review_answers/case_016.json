@@ -1,0 +1,29 @@
+{
+  "case": "016",
+  "deal_found": true,
+  "buyer": "DAC Acquisition LLC (Ephram Lahasky affiliate) via DVCR Acquisition Corporation",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2021-08-26",
+  "agreement_first_public_date": "2021-08-27",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001157523-21-001223_a52500393.htm.txt: \"The merger agreement was executed ... on the evening of August 26, 2021. On the morning of August 27, 2021, the Company issued a press release and filed a Form 8-K announcing the execution of the merger agreement.\" (8-K accepted 08:29:10)",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000919956-21-000067",
+    "acceptance_time": "2021-08-27 08:29:10-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2021-08-20",
+    "binding": false,
+    "price": 10.1,
+    "source": "0000919956-21-000064 8-K (accepted 2021-08-20 08:30) with Ex. 99.1 DAC Acquisition letter dated Aug 19, 2021 offering \"a purchase price of $10.10 per share\", subject to due diligence; Lahasky SC 13D filed 2021-08-19 19:36 disclosed the interest without a price"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 10.1,
+  "cash_price_high": 10.1,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "not_listed",
+  "listed_exchange": "OTC/pink sheets",
+  "confidence": "high",
+  "notes": "Shares quoted on OTCQX (not an exchange listing), hence exclusion not_listed; otherwise a fixed-cash merger with go-shop. Proposal letter dated 2021-08-19 was announced by press release dated 2021-08-20; 13D of 2021-08-19 evening mentioned interest in acquiring control without a price."
+}

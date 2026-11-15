@@ -1,0 +1,24 @@
+{
+  "case": "018",
+  "deal_found": true,
+  "buyer": "ITT Corporation via Oyster Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-09-13",
+  "agreement_first_public_date": "2010-09-14",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001144204-10-053652_v198688_def14a.htm.txt: \"On September 13, 2010 the parties executed the merger agreement ... Before the opening of trading on September 14, 2010, we issued a joint press release with ITT announcing the signing of the merger agreement\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001144204-10-049161",
+    "acceptance_time": "2010-09-14 09:15:50-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "base_plus_contingent",
+  "cash_price_low": 12.0,
+  "cash_price_high": 12.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "not_fixed_cash",
+  "listed_exchange": "Nasdaq",
+  "confidence": "medium",
+  "notes": "$12.00 cash merger price plus a contingent closing special dividend of up to $0.50 per share payable by OI if its Net Cash Amount stays at least $4,145,000 (so holders could get up to $12.50). Could alternatively be classed as fixed $12.00 merger consideration with a separate dividend. Oklahoma corporation; shareholder vote. Amendment of 2010-10-12 only changed dividend timing."
+}

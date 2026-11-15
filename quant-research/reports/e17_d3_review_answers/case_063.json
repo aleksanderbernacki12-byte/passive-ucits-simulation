@@ -1,0 +1,24 @@
+{
+  "case": 63,
+  "deal_found": true,
+  "buyer": "Comtech Telecommunications Corp. (via Angels Acquisition Corp.) - first agreement; later all-cash agreement with Catalyst Holdings, Inc. (Veritas Capital Fund IV)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-05-08",
+  "agreement_first_public_date": "2010-05-10",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0000950123-10-047323_y84474e8vk.htm.txt: 'On May 10, 2010, Comtech and CPI issued a joint press release announcing the execution of the Merger Agreement'; each CPI share to receive '(i) $9.00 in cash and (ii) a fraction of a share of Comtech's common stock equal to $8.10 divided by the average closing price ... not greater than 0.2382 nor less than 0.2132'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950123-10-047323",
+    "acceptance_time": "2010-05-10 17:15:42-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "mixed_cash_stock",
+  "cash_price_low": 9.0,
+  "cash_price_high": 9.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "mixed_consideration",
+  "listed_exchange": "Nasdaq",
+  "confidence": "medium",
+  "notes": "The first executed definitive agreement (Comtech, May 8, 2010) was cash ($9.00) plus Comtech stock (~$8.10 with collar); terminated Sept 7, 2010 (CPI paid $15M fee). Second agreement, all cash: Catalyst Holdings (Veritas Capital) signed Nov 24, 2010 at $19.50 per share in cash, statutory merger; DEFM14A 0001047469-11-000072: 'On November 26, 2010, prior to the commencement of trading on the NASDAQ Global Select Market, CPI issued a press release announcing the signing' (first filing with price: DEFA14A 0000950123-10-108965, 2010-11-26 14:56:47). Veritas non-binding proposals ($16.50 on Sept 8, 2010, raised to $18 on Sept 13) were private. If the reviewer key targets the all-cash deal: buyer Veritas/Catalyst, executed 2010-11-24, public 2010-11-26 before_open, fixed $19.50, exclusion none."
+}

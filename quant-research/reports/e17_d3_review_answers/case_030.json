@@ -1,0 +1,24 @@
+{
+  "case": "030",
+  "deal_found": true,
+  "buyer": "Enstar Group Limited via AML Acquisition, Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-08-27",
+  "agreement_first_public_date": "2012-08-27",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001193125-12-424704_d413208ddefm14a.htm.txt: \"Later that day, following the close of the markets, the Company and Enstar executed and delivered the merger agreement, and the parties issued a joint press release announcing the transaction.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-12-370235",
+    "acceptance_time": "2012-08-27 21:57:02-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 11.11,
+  "cash_price_high": 11.11,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Delaware merger with stockholder vote. Previously declared regular dividend paid separately; no price adjustment. Mariano 13D (Jan 2012) was investment/activist, no acquisition proposal."
+}

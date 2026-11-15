@@ -1,0 +1,24 @@
+{
+  "case": "028",
+  "deal_found": true,
+  "buyer": "Danaher Corporation via Termessos Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-04-10",
+  "agreement_first_public_date": "2012-04-10",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-12-166497_d336126dsc14d9.htm.txt: \"The Merger Agreement was executed by Danaher and the Company at approximately 2:30 a.m. Eastern Daylight Time on April 10, 2012 ... On April 10, 2012, before the opening of the U.S. financial markets, the Company and Danaher each issued a press release announcing the execution of the Merger Agreement.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-12-157716",
+    "acceptance_time": "2012-04-10 21:49:52-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 5.55,
+  "cash_price_high": 5.55,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Michigan corporation; tender offer with top-up option followed by merger at the same $5.55. Earliest listed filing announcing the agreement is Danaher's SC TO-C 0001193125-12-157358 (2012-04-10 17:11:07) but its saved text omits the press release/price; the 8-K at 21:49:52 is the first saved filing stating $5.55 (SC 14D9C 0001193125-12-157715 at 21:48:56 also lacks the price in saved text). Principal shareholders (~40%) signed support agreements. Sagard 13D/A was ownership update only."
+}

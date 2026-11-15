@@ -1,0 +1,29 @@
+{
+  "case": "023",
+  "deal_found": true,
+  "buyer": "Transform Holdco LLC (affiliate of ESL Investments / Edward S. Lampert, majority holder) via Transform Merger Corporation",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-06-01",
+  "agreement_first_public_date": "2019-06-03",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-19-244427_d754394ddefm14c.htm.txt: \"The Merger Agreement, the Equity Commitment Letter and the ESL Letter Agreement were executed on June 1, 2019, and the Company and Transform issued a joint press release on June 3, 2019 prior to the open of trading on NASDAQ announcing the transaction.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-19-163460",
+    "acceptance_time": "2019-06-03 08:08:33-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2019-04-08",
+    "binding": false,
+    "price": 2.25,
+    "source": "0001193125-19-099957_d702590dsc13da.htm.txt (ESL SC 13D/A accepted 2019-04-08 08:08): \"On April 5, 2019, Transform Holdco LLC ... made a non-binding offer ... for a price of $2.25 per share of Common Stock in cash\"; company 8-K/news release of April 8, 2019 announced receipt of the proposal"
+  },
+  "consideration_type": "base_plus_contingent",
+  "cash_price_low": 2.25,
+  "cash_price_high": 2.25,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "not_fixed_cash",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Controlling-holder (ESL >58%) going-private; adopted by written consent of majority holder immediately after signing (PREM14C/DEFM14C, SC 13E-3). Base $2.25 per share increased if an Outlet segment sale with net proceeds above $97.5 million closes. Aug 27, 2019 8-K amended the merger agreement (Outlet sale terms); base price unchanged at $2.25."
+}

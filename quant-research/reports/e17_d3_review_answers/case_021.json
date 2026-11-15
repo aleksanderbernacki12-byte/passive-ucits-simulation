@@ -1,0 +1,24 @@
+{
+  "case": "021",
+  "deal_found": true,
+  "buyer": "Horizon Pharma plc (via Horizon Pharma, Inc. subsidiary Ghrian Acquisition Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2015-03-29",
+  "agreement_first_public_date": "2015-03-30",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-15-124299_d905321dsc14d9.htm.txt: \"The Company and Parent issued a joint press release announcing the execution of the Merger Agreement on March 30, 2015 prior to the opening of trading on NASDAQ.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-15-110284",
+    "acceptance_time": "2015-03-30 06:20:49-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 46.0,
+  "cash_price_high": 46.0,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Merger Agreement executed late night March 29, 2015 (Pacific time). Merger under DGCL 251(h). First filing is Horizon's 8-K filed as SC TO-C at 06:20:49 on March 30. 13D/A filings by holders were investment-purpose, no public proposal."
+}

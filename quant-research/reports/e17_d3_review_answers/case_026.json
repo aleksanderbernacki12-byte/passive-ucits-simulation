@@ -1,0 +1,29 @@
+{
+  "case": "026",
+  "deal_found": true,
+  "buyer": "Rosalia Capital LLC (formed by Chairman Kevin T. Keane and CEO Daniel G. Keane) via Mandan Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2013-04-11",
+  "agreement_first_public_date": "2013-04-11",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001437749-13-011236_mpac20130814_defm14a.htm.txt: \"Immediately following the meeting, the Merger Agreement and the Ancillary Agreements were executed by the applicable parties and the Company issued a press release publicly announcing the transaction.\"; press release (0001437749-13-004402_ex99-1) dated April 11, 2013",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001437749-13-004402",
+    "acceptance_time": "2013-04-15 14:28:22-04:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2012-10-26",
+    "binding": false,
+    "price": 7.2,
+    "source": "0000902664-12-001324_p12-1733sc13d.htm.txt (Keane SC 13D filed 2012-10-26 17:29): \"a non-binding proposal to acquire all outstanding shares of Common Stock and Class B Common Stock not beneficially owned by the Reporting Persons ... at a price of $7.20 in cash per share\"; company press release Oct 29, 2012"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 8.4,
+  "cash_price_high": 8.4,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Management/family going-private (SC 13E-3), New York corporation, majority-of-minority vote condition. Price raised from $8.40 to $9.25 by First Amendment dated Sept 3, 2013 (8-K Sept 9). Time of day of April 11 announcement not stated; first SEC filing April 15."
+}

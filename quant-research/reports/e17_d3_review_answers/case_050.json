@@ -1,0 +1,24 @@
+{
+  "case": 50,
+  "deal_found": true,
+  "buyer": "Serco Inc. / Serco Group plc (via Matador Acquisition Corporation)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2008-08-26",
+  "agreement_first_public_date": "2008-08-27",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001104659-08-055479_a08-22458_1ex99d1.htm.txt: 'Reston, VA - August 27, 2008 - Serco Inc. ... and SI International, Inc. (NASDAQ: SINT) today announced that they have entered into a definitive merger agreement ... $32 per share in cash'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-08-055480",
+    "acceptance_time": "2008-08-27 16:30:58-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 32.0,
+  "cash_price_high": 32.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Target filer later renamed Serco Services Inc.; at signing it was SI International, Inc. (Nasdaq: SINT). DEFM14A: Aug 26, 2008 'was the last trading day before the announcement'. Time of day of Aug 27 press release not stated. July 2008 Arrowpoint agreement was an acquisition by the company (terminated), not relevant."
+}

@@ -1,0 +1,24 @@
+{
+  "case": 72,
+  "deal_found": true,
+  "buyer": "Ingram Micro Inc. (via Beacon Sub, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-06-29",
+  "agreement_first_public_date": "2012-07-02",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-12-361393_d382345ddefm14a.htm.txt: 'Later, on June 29, 2012, the Company and Ingram Micro executed the final merger agreement. On the morning of July 2, 2012, the Company and Ingram Micro issued a joint press release'; DEFA14A/8-K accepted 08:05/08:07 ET",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-12-290890",
+    "acceptance_time": "2012-07-02 08:05:39-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 9.0,
+  "cash_price_high": 9.0,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Agreement executed Friday June 29, 2012; announced 'on the morning of July 2, 2012' (Monday); before_open inferred from 'morning' plus 08:05 acceptance of the DEFA14A with the $9.00 price. Indiana corporation. Party A interest was private."
+}

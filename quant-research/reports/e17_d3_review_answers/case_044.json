@@ -1,0 +1,24 @@
+{
+  "case": 44,
+  "deal_found": true,
+  "buyer": "Dakota Holding Corporation (consortium: Carlyle Group, Stone Point Capital, Pictet & Cie, Edmond de Rothschild Group)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2012-12-30",
+  "agreement_first_public_date": "2012-12-30",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001193125-13-118801_d501820ddefm14a.htm.txt: 'on December 30, 2012, the parties entered into the merger agreement and other transaction documents, and the transaction was publicly announced on December 30, 2012.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001397821-12-000098",
+    "acceptance_time": "2012-12-31 08:49:16-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 15.55,
+  "cash_price_high": 15.55,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "Class A common stock $15.55 cash plus any unpaid regular dividends declared per the merger agreement; DPA New Class A Units also cashed out at $15.55. Announced Sunday December 30, 2012 (non-trading day); first SEC filing Dec 31 08:49 before market open. Go-shop through Feb 8, 2013."
+}

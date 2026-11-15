@@ -1,0 +1,29 @@
+{
+  "case": 69,
+  "deal_found": true,
+  "buyer": "Appleseed's Topco, Inc. (Golden Gate Capital portfolio company) via BLR Acquisition Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2007-01-23",
+  "agreement_first_public_date": "2007-01-23",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0000950152-07-002359_l24566bdefm14a.htm.txt: 'the parties executed the merger agreement and, then, on January 23, 2007, publicly announced the transaction by joint press release.'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000950152-07-000411",
+    "acceptance_time": "2007-01-23 17:28:30-05:00"
+  },
+  "earliest_public_proposal": {
+    "date": "2007-01-18",
+    "binding": false,
+    "price": 37.5,
+    "source": "0001104659-07-003194_a07-2130_1sc13da.htm.txt (filed 2007-01-18 17:24): 'On January 3, 2007, Appleseed's delivered a preliminary acquisition proposal to the Issuer ... for a cash purchase price of $37.50 per share'; DEFM14A: Blair also issued a press release that day"
+  },
+  "consideration_type": "fixed",
+  "cash_price_low": 42.5,
+  "cash_price_high": 42.5,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE American/AMEX",
+  "confidence": "high",
+  "notes": "Go-shop period Jan 23 - Feb 22, 2007. Time of day of Jan 23 announcement not stated (DEFM14A calls Jan 22 the last trading day preceding public announcement). Preliminary proposal of Jan 3, 2007 made public Jan 18 via buyer 13D and company press release."
+}

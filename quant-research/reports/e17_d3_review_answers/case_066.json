@@ -1,0 +1,24 @@
+{
+  "case": 66,
+  "deal_found": true,
+  "buyer": "EMD Group Holding II, Inc. (Merck KGaA, Darmstadt, Germany) via EMD Performance Materials Semiconductor Services Corp.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-05-06",
+  "agreement_first_public_date": "2019-05-06",
+  "agreement_first_public_session": "before_open",
+  "agreement_first_public_source": "0001193125-19-170789_d751426ddefm14a.htm.txt: 'On May 6, 2019, the Company and Parent executed the Merger Agreement ... and each of the parties issued a press release announcing the execution of the Merger Agreement.'; DEFA14A/8-K with the release accepted 09:15/09:16 ET",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-19-137699",
+    "acceptance_time": "2019-05-06 09:15:04-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 1.2,
+  "cash_price_high": 1.2,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Board approved May 3, 2019; agreement executed and announced May 6. before_open inferred from 09:15 acceptance of the DEFA14A containing the $1.20 price; proxy does not state the hour."
+}

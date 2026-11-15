@@ -1,0 +1,24 @@
+{
+  "case": "020",
+  "deal_found": true,
+  "buyer": "Ben Holdings, Inc. (Apax Partners funds) via Ben Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2009-07-22",
+  "agreement_first_public_date": "2009-07-22",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0000950123-09-026403_y78478sc14d9.htm.txt: \"Following the Board meeting, the parties and their respective counsel finalized and the parties executed the definitive transaction documents. Bankrate and Apax then issued a joint press release announcing the transaction.\" (press release dated July 22, 2009; board met the morning of July 22)",
+  "first_sec_filing_with_agreement": {
+    "accession": "0000898822-09-000376",
+    "acceptance_time": "2009-07-22 17:22:57-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 28.5,
+  "cash_price_high": 28.5,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Florida corporation; tender offer with top-up option followed by merger in which untendered shares receive $28.50 (except management rollover shares under Support Agreements; SC 13E-3 filed). Time of the July 22 announcement relative to market hours not stated (8-K accepted 17:22 together with Q2 results). Warburg Pincus 13D (Mar 2009) was investment-purpose, not a proposal."
+}

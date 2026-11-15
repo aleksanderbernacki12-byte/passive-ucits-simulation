@@ -1,0 +1,24 @@
+{
+  "case": "015",
+  "deal_found": true,
+  "buyer": "First Street Parent, Inc. (Apollo Management IX funds) via First Street Merger Sub, Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2019-04-16",
+  "agreement_first_public_date": "2019-04-16",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001047469-19-003077_a2238807zsc14d9.htm.txt: \"after the closing of trading on the New York Stock Exchange on April 16, 2019, the Company and Apollo, on behalf of the Apollo Funds, issued a joint press release announcing the execution of the Merger Agreement\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-19-022383",
+    "acceptance_time": "2019-04-18 17:15:23-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 6.5,
+  "cash_price_high": 6.5,
+  "structure": "two_step_tender",
+  "back_end_merger_for_untendered_shares": true,
+  "exclusion_reason": "none",
+  "listed_exchange": "NYSE",
+  "confidence": "high",
+  "notes": "SC TO-C 0001193125-19-107982 (2019-04-16 17:26:32) and SC14D9C (17:28:09) announced the agreement and attached the joint press release as Ex. 99.1, but the saved text lacks the exhibit/price; the first saved filing stating the $6.50 price is the 8-K of 2019-04-18. If exhibits count, the first filing is 0001193125-19-107982. Merger under DGCL 251(h); Ares holders signed tender and support agreement."
+}

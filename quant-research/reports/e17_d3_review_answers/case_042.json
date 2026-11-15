@@ -1,0 +1,24 @@
+{
+  "case": 42,
+  "deal_found": true,
+  "buyer": "Stanley Black & Decker, Inc. (via Iconic Merger Sub, Inc.)",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2010-12-15",
+  "agreement_first_public_date": "2010-12-15",
+  "agreement_first_public_session": "unknown",
+  "agreement_first_public_source": "0001104659-10-062894_a10-22900_1ex99d1.htm.txt: 'NEW BRITAIN, CT and HATBORO, PA - DECEMBER 15, 2010 - Stanley Black & Decker ... and InfoLogix, Inc. (OTCQB: IFLG) ... announced today that they have entered into a definitive agreement'",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001104659-10-062894",
+    "acceptance_time": "2010-12-15 19:29:34-05:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "fixed",
+  "cash_price_low": 4.75,
+  "cash_price_high": 4.75,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "not_listed",
+  "listed_exchange": "OTC/pink sheets",
+  "confidence": "medium",
+  "notes": "Fixed $4.75 cash merger approved by written consent of Hercules (~70.1%) immediately after signing; information statement DEFM14C. Stock quoted on OTCQB tier of Pink OTC Markets (IFLG.PK) at the time of the deal per DEFM14C, hence exclusion not_listed; a 25-NSE was filed 2010-12-20 (apparently prior Nasdaq delisting being completed). Escrow/earnout items relate to Hercules/contributors, not public holders' price. Time of day of press release not stated."
+}

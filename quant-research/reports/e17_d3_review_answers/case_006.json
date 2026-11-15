@@ -1,0 +1,24 @@
+{
+  "case": "006",
+  "deal_found": true,
+  "buyer": "Peoples Bancorp Inc.",
+  "definitive_agreement_executed": true,
+  "agreement_executed_date": "2014-08-04",
+  "agreement_first_public_date": "2014-08-04",
+  "agreement_first_public_session": "after_close",
+  "agreement_first_public_source": "0001193125-15-027059_d784708ddefm14a.htm.txt: \"The parties issued a joint press release announcing the Merger following the close of the market on August 4, 2014, and filed Forms 8-K disclosing the Merger Agreement and its terms.\"",
+  "first_sec_filing_with_agreement": {
+    "accession": "0001193125-14-293551",
+    "acceptance_time": "2014-08-04 16:22:07-04:00"
+  },
+  "earliest_public_proposal": null,
+  "consideration_type": "mixed_cash_stock",
+  "cash_price_low": 7.75,
+  "cash_price_high": 7.75,
+  "structure": "statutory_merger",
+  "back_end_merger_for_untendered_shares": "unknown",
+  "exclusion_reason": "mixed_consideration",
+  "listed_exchange": "Nasdaq",
+  "confidence": "high",
+  "notes": "Each NB&T share receives 0.9319 Peoples shares plus $7.75 cash (valued ~$31.00/share total at announcement). cash_price fields give only the cash component. DEFA14A (copy of 8-K) accepted 16:22:07, two minutes before the 8-K."
+}

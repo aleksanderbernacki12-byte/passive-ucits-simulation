@@ -157,3 +157,8 @@ Answer from the documents:
 ## Output
 One JSON file per case at `answers/case_NNN.json` (three digits) in the review folder, with exactly the keys above plus `case` (the number). Dates as YYYY-MM-DD, times as given in filings.tsv. Write each file as soon as the case is done. When all your cases are done, reply with one line per case.
 <!-- REVIEW-INSTRUCTIONS-END -->
+
+**Avvikelser efter frysningen, 2026-11-15:**
+1. **Uteslutet stratum 8 i stället för 20.** När alla redan lästa affärer tagits bort fanns bara 8 uteslutna kvar. Med 8 fall kan E2 inte klaras ens med noll fel (övre gräns 31 % mot 25 %). Gränsen ändrades inte. E2 redovisas som underkänd, och ett fel i E2 avgör inte beslutet ensamt.
+2. **Krasch i universumsammanställningen.** Handavgjorda utfallstider utan tidszon fick `universe_summary` att krascha. Rättat i `b9f86fe` före förseglingen av provet. Ingen regel ändrades.
+3. **Bilagor hämtade vid avgörandet.** I två fall (Smart & Final, Watford) saknade paketet pressmeddelandet som bilaga. Bilagan hämtades från EDGAR för att avgöra oenigheten. Granskarna såg den inte.
