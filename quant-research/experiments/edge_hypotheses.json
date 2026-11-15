@@ -149,7 +149,7 @@
       "falsification": "From next open after publication: no excess against same-stock placebo above the 95th percentile, or clusters no better than single purchases, or nothing net in the tradable universe",
       "validation": "Draft: 2018-2022 main. 2023 onward is not treated as untouched and cannot give support alone",
       "experiments": [],
-      "notes": "No return test run. Audit on capped, December-heavy samples only, and no further exports to get round the cap. Status is today's and must never filter signals. Instrument type blank in 2016-2017 samples. Threshold moved to 20 000 EUR on 2024-12-04. Protocol draft in docs/EDGE_E4_DECISION.md. Acquisition routes, fields, delivery checks and revised FI draft in docs/EDGE_E4_DATA_ACQUISITION.md. Not sent."
+      "notes": "No return test run. Audit on capped, December-heavy samples only, and no further exports to get round the cap. Status is today's and must never filter signals. Instrument type blank in 2016-2017 samples. Threshold moved to 20 000 EUR on 2024-12-04. Protocol draft in docs/EDGE_E4_DECISION.md. Acquisition routes, fields, delivery checks and revised FI draft in docs/EDGE_E4_DATA_ACQUISITION.md. Not sent. 2026-11-15: re-evaluated as mechanism C; still blocked on FI register and delisted Swedish prices. Not next."
     },
     {
       "id": "E5",
@@ -250,23 +250,25 @@
     {
       "id": "E9",
       "name": "Dividend reinvestment price pressure in the Swedish season",
-      "status": "idea",
+      "status": "evidence_gathering",
       "research_source": [
-        "Hartzmark & Solomon 2025 [S]"
+        "Hartzmark & Solomon, AER 2025, Market-Wide Predictable Price Pressure [S]",
+        "Hartzmark & Solomon, NBER w30688 2022 [S]",
+        "Nordic dividend month premium, Aalto thesis [S]"
       ],
       "mechanism": "Dividends paid on known dates are partly reinvested, lifting the market around payment.",
-      "universe": "Not frozen",
+      "universe": "Broad Swedish index (OMXS30 or wider) or an ISK-tradable Swedish index fund/ETF; payment schedule of Swedish listed companies. Not frozen",
       "signal": "Not frozen",
       "entry_exit": "Not frozen",
       "horizon": "Days",
       "capital_requirement": "Needs near zero trading cost",
       "data_prerequisites": [
-        "Payment dates and amounts",
-        "low cost instrument with timely pricing"
+        "E9-G1 (free, no signal-day returns read): index series 2008-2022, aggregate payment schedule from decided dividends, Euroclear payment lag, decided vs paid (2020), delisted payers share, power from off-season volatility, instrument cost terms"
       ],
-      "falsification": "No excess return around large payment days, after real execution lag",
+      "falsification": "Proposed: reject before any return is read if the year-clustered MDE per signal day exceeds break-even for an ISK round trip, or the schedule cannot be built from free data; after G1, reject if T1 (2016-2022) shows no excess return on preregistered payment days",
       "validation": "Not frozen",
-      "experiments": []
+      "experiments": [],
+      "notes": "2026-11-15: selected as next experiment after E17-D3 NO-GO (docs/NEXT_RESEARCH_PRIORITY.md). Only candidate with a decisive free answer, no text classification and no survivorship in the traded instrument. Weakness: one season per year and modest SEK gain. First step E9-G1, to be frozen before any data is fetched. Nothing run."
     },
     {
       "id": "R1",
@@ -570,7 +572,7 @@
       "universe": "US small and mid caps, not frozen",
       "horizon": "60 days",
       "falsification": "Not frozen",
-      "notes": "2026-11-05: compared in docs/E12_VS_PEAD_DECISION.md. Same price blocker, no ticker in the XBRL data, drift reported gone. Below E12. Not run."
+      "notes": "2026-11-05: compared in docs/E12_VS_PEAD_DECISION.md. Same price blocker, no ticker in the XBRL data, drift reported gone. Below E12. Not run. 2026-11-15: re-evaluated in docs/NEXT_RESEARCH_PRIORITY.md; 2025 papers dispute Martineau, but delisted-price blocker unchanged. Not next."
     },
     {
       "capital_requirement": "50 000-100 000 SEK",
@@ -689,7 +691,15 @@
       "universe": "982 US cash acquisitions of exchange-listed targets worth 25 million to 1 billion dollars, announced 2007-2021, from SEC filings. config/edge_e17_d1.toml",
       "horizon": "To close",
       "falsification": "Not frozen",
-      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase. 2026-11-12 D2: FURTHER DATA VALIDATION REQUIRED. Outcomes and selection hold in the blind sample, K4 timing fails. No purchase, no prices. 2026-11-15 D3: NO-GO (T1 failed: one early signal; T2, C1, E1, E2 also failed). Rejected on free-data point-in-time feasibility, not on the premium itself. No purchase, no prices."
+      "notes": "Ranked in docs/NEXT_EDGE_PRIORITY.md. Deal terms by hand, tail risk. Not run. 2026-11-11: recommended next direction. First step E17-D1 uses free SEC filings only (deal list, outcomes, durations), gate to be frozen before counting. docs/NEXT_RESEARCH_PRIORITY.md 2026-11-11 D1: enough deals and power, but gate 2 (unresolved outcomes) failed; next step E17-D2 data cleaning, no purchase. 2026-11-12 D2: FURTHER DATA VALIDATION REQUIRED. Outcomes and selection hold in the blind sample, K4 timing fails. No purchase, no prices. 2026-11-15 D3: NO-GO (T1 failed: one early signal; T2, C1, E1, E2 also failed). Rejected on free-data point-in-time feasibility, not on the premium itself. No purchase, no prices.",
+      "rejection_basis": {
+        "type": "methodological",
+        "economic_hypothesis_tested": false,
+        "what_failed": "point-in-time reconstruction of announcement time and cash terms from free SEC filings with frozen rules (E17-D3 T1, T2, C1, E1, E2)",
+        "what_was_not_tested": "whether small cash merger spreads earn a premium net of cost; no price was read and no return computed",
+        "reopen_only_by": "explicit user decision on full hand verification or a purchased point-in-time M&A dataset; both declined 2026-11-15",
+        "reproduce": "edge-e17-d3-reconstruct (free SEC, about 7 h) then edge-e17-d3-universe; data/raw/E17SEC/d3/reconstruct.jsonl sha256 69be4f842146e6a9bc91bf0d399a72f9955369dbb51931c4e3c891376aedaaf9; sealed predictions sha256 5ed3f8d2b3bcea5ef995fac66d16ac5f8b8584fb2c0ce6ecaf09fd490afff728"
+      }
     }
   ]
 }

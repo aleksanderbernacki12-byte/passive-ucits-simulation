@@ -2,6 +2,9 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## Nästa riktning: E9, beslutad 2026-11-15
+**Rekommendation:** [NEXT_RESEARCH_PRIORITY.md](docs/NEXT_RESEARCH_PRIORITY.md). E9, kurstryck från återinvesterade utdelningar under den svenska säsongen, på ett brett svenskt index. Valt framför PEAD (A) och svenska insynsköp (C), som båda är blockerade på kurser för försvunna bolag. **Första steget E9-G1 är gratis och läser ingen avkastning på signaldagar.** Det låses i Git innan någon data hämtas. Inget är startat. E17 är stängd och `rejected` på metod, inte ekonomi.
+
 ## E17-D3: avslutad 2026-11-15, NO-GO
 **Beslut:** [E17_D3_RESEARCH_DECISION.md](docs/E17_D3_RESEARCH_DECISION.md). **T1 föll** (en signal cirka 32 handelsdagar för tidigt), liksom T2, C1, E1 och E2. C2 (anbudsflagga), U1, U2 och P1 klarade. E17 är `rejected` för genomförbarhet med fria SEC-data, inte för premien. D4 rekommenderas inte.
 

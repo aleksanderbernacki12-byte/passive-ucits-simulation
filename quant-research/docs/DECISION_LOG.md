@@ -280,3 +280,12 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Blind granskning | 108 fall, tre AI-agenter ur samma modellfamilj, 36 var. Inte människor och inte fullt oberoende. 18 oenigheter, 17 avgjorda för granskaren. Ett gemensamt fel (CPI International) hittat vid utslagen och redovisat men inte räknat av koden |
 | Kriterier | **T1 föll** (Frozen Food Express cirka 32 handelsdagar för tidigt, från en bakgrundsmening om förhandlingar). T2 5/100, C1 3/100, E1 9/100 och E2 3/8 föll. C2, U1, U2 och P1 klarade |
 | **Beslut** | **NO-GO.** E17 `rejected` för genomförbarhet med fria SEC-data. D4 rekommenderas inte. Återupptas bara genom uttryckligt beslut om full handverifiering eller köpt punkt-i-tid-data |
+
+## Prioritering efter E17, 2026-11-15
+| Beslut | Val och skäl |
+|---|---|
+| E17 | Stängd utan ändring av historiska beslut. Registret skiljer nu metodavslag från ekonomiskt falsifierad (`rejection_basis`, `economic_hypothesis_tested: false`) och sparar kontrollsummor för rekonstruktion och förseglade förutsägelser. Användaren avstår D4, full handgranskning och köp |
+| Kandidater | A PEAD, B återinvesterade utdelningar (E9), C svenska insynsköp (E4). Inga sannolikheter. Jämförda på ekonomi, data, prövbarhet, genomförande, insats och kostnad för ett avgörande svar |
+| Lärdom | Hinder i nästan varje hypotes om enskilda aktier är kurser för försvunna bolag (E12 mätte 73–84 %). E17 visade att händelser som måste tolkas ur text inte går att återskapa punkt-i-tid med fasta regler |
+| **Val** | **E9.** Enda kandidaten med ett avgörande svar utan köp, utan textklassning och utan överlevarbias i instrumentet. Svagheter, sagda före data: en säsong per år och liten vinst i kronor |
+| Nästa steg | E9-G1, gratis och utan avkastning på signaldagar: indexserie, utdelningsschema, betalningsfördröjning, beslutat mot utbetalt, avnoterade, styrka och kostnad. Låses innan data hämtas. Inget lönsamhetstest |
