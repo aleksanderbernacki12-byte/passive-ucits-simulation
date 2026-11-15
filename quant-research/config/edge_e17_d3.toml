@@ -1,0 +1,93 @@
+# E17-D3, frozen 2026-11-15 before the rules run on any deal outside the development set and before any validation case is drawn.
+# Human-readable protocol: docs/E17_D3_PREREGISTRATION.md. SEC filings only; no price, no return, no purchase.
+# Development set (not validation evidence): the 60 D2 blind cases, data/raw/E17SEC/d3/dev_d2_blind.jsonl.
+
+[source]
+universe = "the 982 D1 primary deals; D2 exclusions stand (reports/e17_d2_universe_b.jsonl in_b = false)"
+outcomes = "D2 universe B categories and outcome times, unchanged; D3 does not re-adjudicate outcomes"
+documents = "target-company SEC filings and their exhibits, including filings where the target is the subject (SC TO-T, SC 13D)"
+
+[event]
+primary = "first public disclosure of an executed, definitive, cash acquisition agreement for the target's common shares"
+proposal_never_trigger = "a non-binding proposal, indication of interest, letter of intent or unagreed offer is recorded but never the event"
+qualifying_filing = "edge/e17_d3.py qualifies(): an executed-agreement phrase (entered into, signed, executed, reached, announced a definitive, has agreed to be acquired, pursuant to, merger agreement dated) whose surrounding 300 characters concern an acquisition or merger, plus a cash price per share, and a lead (first 2500 characters) that is not a proposal unless it also states the executed agreement. Main document and up to four exhibits of an 8-K are read together"
+disclosure = "earliest of: SEC acceptance of the qualifying filing; its press-release dateline if an earlier date; a press-release date stated in the filing's exhibit list (within 30 days, not before execution); a dated 'press release / publicly announced' sentence about the agreement in the Background section of the first proxy, information statement, SC 14D9 or SC 13E3 (not before execution)"
+executable_open = "exact SEC time: next NYSE open strictly after acceptance; a date without a time: the next session after that date, or that day's open only when the source says before the opening of trading"
+unresolved = "no qualifying filing, an execution date after the disclosure, or a dateline more than a day before the stated execution date. Unresolved deals stay in the universe and are counted; they are not tradable"
+recorded = "earliest public proposal (filing or background), binding flag, execution date, disclosure date and source, SEC acceptance, initial cash consideration, earliest executable open"
+
+[timing]
+agreement_lookback_days = 120
+agreement_after_d1_days = 2
+proposal_lookback_days = 365
+proposal_max_filings = 60
+background_days = 250
+exhibits_per_8k = 4
+
+[consideration]
+price = "the amount the agreement defines as Merger Consideration or Offer Price, else the first cash price per share; par values, conversion and exercise prices, 'up to' ceilings and per-$ rates are never the price"
+fixed = "keep"
+bounded_range = "keep when the stated range is at most 2 % of its lower bound; the lower bound is the price"
+range_wide = "exclude: not fixed cash"
+contingent = "exclude: CVR, earn-out, milestone payment, additional or contingent consideration, an 'up to' price, a defined 'Additional Consideration'"
+economic_adjustment = "exclude: price depends on net cash, working capital or closing debt near the price"
+escrow_or_holdback = "exclude: escrow or holdback near the price"
+mixed_or_election = "exclude: stock or election"
+price_unparsed = "kept in the universe as unresolved consideration, not tradable"
+later_changes = "competing bids, revisions and amendments never change the event price; they belong to the D2 outcome categories"
+
+[structure]
+source = "forms actually filed with the target as filer or subject from 5 days before the disclosure to the D2 outcome time or 400 days"
+two_step_tender = "SC TO-T or SC 14D9 (not 14D9-C) filed"
+statutory_merger = "DEFM14A, PREM14A, DEFM14C or PREM14C filed and no tender form"
+tender_and_vote = "both"
+unknown = "neither"
+announced = "also recorded from the qualifying text: 'will commence a tender offer' or a stockholder vote"
+holder_action = "statutory: none, cash-out by merger; tender with a stated back-end merger (251(h), short-form, second-step, top-up): tendering optional; tender without: tender needed, back end unconfirmed"
+
+[validation]
+seed = "e17-d3-validation-20261115"
+universe_cases = 100
+excluded_cases = 20
+exclusions_from_pool = "every deal already read for E17: D1 hand sample (30), D2 adjudication (166), D2 confirmed rule calls and every D2 rule flag (rules.jsonl), D2 blind sample (60)"
+universe_stratum = "D3 status tradable, unresolved_timing or unresolved_consideration"
+excluded_stratum = "D3 status excluded_d2 or excluded_consideration"
+reviewers = "three AI agents of the same model family, about 40 cases each, one reviewer per case; not human and not fully independent"
+blinding = "bundles hold the target name, CIK, a period of interest, the filing list and document text; no D1, D2 or D3 field and no stratum. D3 predictions for the sample are written and hashed (reports/e17_d3_predictions_digest.json) before bundles are built"
+settlement = "each disagreement is settled against the filings in config/edge_e17_d3_resolution.toml; an unsettled disagreement counts as a D3 error; a missing answer counts as an error in every check"
+reuse = "the D2 cases are development only; a rule changed after this freeze becomes a new version and is never re-scored on this sample"
+
+[limits]
+# One-sided 95 % Clopper-Pearson upper bound below the limit. With 100 cases: timing, consideration, inclusion allow 1 error; tender allows 3.
+timing = 0.05
+consideration = 0.05
+tender = 0.08
+inclusion = 0.05
+exclusion = 0.25
+universe_unresolved = 0.05
+sample_unresolved = 0.05
+worthwhile_mde = 0.03
+median_open = 10
+
+[criteria]
+T1_early_signals = "zero sampled universe deals whose D3 executable open is before the reviewer-verified earliest executable open"
+T2_timing_errors = "early, more than one session late, a missed agreement (D3 unresolved, agreement verifiable) or a timed deal with no executed agreement: upper bound < 5 %"
+C1_consideration = "D3 price differs from the verified initial cash price by more than $0.005, or a contingent payment is misclassified either way: upper bound < 5 %"
+C2_tender = "D3 tender flag differs from the verified structure: upper bound < 8 %"
+E1_incorrect_inclusions = "D3 keeps a deal the frozen rules exclude, on verified facts: upper bound < 5 %"
+E2_incorrect_exclusions = "among 20 excluded deals, D2 or D3 excluded a deal the rules keep: upper bound < 25 % (weak, reported as such)"
+U1_universe_unresolved = "unresolved timing or consideration among the D3 universe <= 5 %"
+U2_sample_unresolved = "sampled universe deals with no verified executable open <= 5"
+P1_power = "central MDE (loss 0.25, noise 0.02, D1 formula) on tradable deals <= 3 % and median open tradable deals per month >= 10"
+
+[power]
+loss_given_break_assumed = [0.15, 0.25, 0.40]
+noise_assumed = [0.01, 0.02, 0.03]
+t_limit = 2.0
+power_z = 0.8416
+
+[decision]
+go = "all of T1, T2, C1, C2, E1, E2, U1, U2, P1 pass: GO TO PRICE-DATA REVIEW. Authorises a procurement review only"
+no_go = "T1 or P1 fails, or more than two checks fail, or the failures have no specific resolvable obstacle"
+data_blocked = "T1 and P1 pass, at most two other checks fail, and the report names a specific obstacle with a concrete fix that does not consist of re-validating the same rules"
+d4 = "not recommended by default; only if the named obstacle has a realistic fix that could change the decision"

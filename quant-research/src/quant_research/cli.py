@@ -47,6 +47,7 @@ from quant_research.research_edge_e12_g2 import (
 )
 from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
 from quant_research.research_edge_e17_d2 import run_e17_d2_blind_compare, run_e17_d2_bundles, run_e17_d2_k4_amendment, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
+from quant_research.research_edge_e17_d3 import run_e17_d3_bundles, run_e17_d3_compare, run_e17_d3_reconstruct, run_e17_d3_sample, run_e17_d3_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
 from quant_research.research_edge_e8 import run_e8_economics
@@ -142,6 +143,13 @@ def main() -> None:
     blind.add_argument("answers")
     commands.add_parser("edge-e17-d2-k4-amendment", help="E17-D2 K4 recounted over every sampled B deal, versioned amendment; the D2 decision stands")
     commands.add_parser("edge-e17-d2-universe", help="E17-D2 corrected universe B, change log and criteria, no prices")
+    commands.add_parser("edge-e17-d3-reconstruct", help="E17-D3 frozen event, consideration and structure rules on every D1 primary deal, fetches SEC filings, resumable")
+    commands.add_parser("edge-e17-d3-universe", help="E17-D3 universe counts, unresolved share and power from the reconstruction, no prices")
+    commands.add_parser("edge-e17-d3-sample", help="E17-D3 frozen validation sample; seals D3 predictions with a digest")
+    d3_bundles = commands.add_parser("edge-e17-d3-bundles", help="E17-D3 blind-review bundles and instructions, no D1/D2/D3 field")
+    d3_bundles.add_argument("out")
+    d3_compare = commands.add_parser("edge-e17-d3-compare", help="E17-D3 blind answers against the sealed predictions and frozen criteria")
+    d3_compare.add_argument("answers")
     commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
     commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
@@ -230,6 +238,16 @@ def main() -> None:
     elif arguments.command == "edge-e17-d2-k4-amendment":
         amendment = run_e17_d2_k4_amendment(root)
         print({reading: {key: value[key] for key in ("denominator", "counts", "before_first_public", "late_over_four_sessions", "share_late", "passed")} for reading, value in amendment["readings"].items()})
+    elif arguments.command == "edge-e17-d3-reconstruct":
+        print(run_e17_d3_reconstruct(root, dict(os.environ)))
+    elif arguments.command == "edge-e17-d3-universe":
+        print({key: value for key, value in run_e17_d3_universe(root).items() if key != "power_grid"})
+    elif arguments.command == "edge-e17-d3-sample":
+        print(run_e17_d3_sample(root))
+    elif arguments.command == "edge-e17-d3-bundles":
+        print(run_e17_d3_bundles(root, dict(os.environ), Path(arguments.out)))
+    elif arguments.command == "edge-e17-d3-compare":
+        print({name: {key: value for key, value in item.items() if key != "errors"} for name, item in run_e17_d3_compare(root, Path(arguments.answers))["criteria"].items()})
     elif arguments.command == "edge-e17-d2-universe":
         print(run_e17_d2_universe(root)["K1_completeness"])
     elif arguments.command == "edge-e17-execution":
