@@ -1,0 +1,77 @@
+# E9-G1, frozen 2026-11-16 before any G1 measurement. Human-readable protocol: docs/E9_G1_PREREGISTRATION.md.
+# Free data only. No return on any March-June day is computed or shown by G1 code. No profitability test, no purchase.
+
+[mechanism]
+signal = "expected aggregate cash dividends paid on Swedish listed shares on day t and t-1, from dividends already decided at the decision time, divided by aggregate market capitalisation 20 sessions before"
+date = "legal payment date; reinvestment possible from the payment date, so the paper's [t-1, t] window is kept"
+not_signal = "ex-dates and the index ex-dividend adjustment are never the signal and are never mapped to payment flows"
+
+[sources]
+indices = "indexes.nasdaqomx.com /Index/HistoryChartData (free, no login): OMXS30, OMXS30GI, OMXSPI, OMXSGI"
+index_crosscheck = "Yahoo chart ^OMX"
+instrument = "Yahoo chart XACT-OMXS30.ST (price and distributions)"
+announcements = "Nasdaq Nordic company news archive (api.news.eu.nasdaq.com, exchange-distributed releases with publication time); company IR archive only if the release is missing there"
+dividend_frame = "Yahoo dividend events of the 78 E1 tickers (data/raw/E1-20261103T233356): a survivor frame, used only to draw the validation sample, never as the universe"
+universe_candidates = ["api.nasdaq.com/api/nordic", "indexes.nasdaqomx.com free pages", "api.news.eu.nasdaq.com", "Yahoo chart", "Euroclear Sweden public pages", "Finansinspektionen public registers"]
+excluded_sources = "paid or subscription sources (Nasdaq index corporate actions and weights behind registration, Börsdata, Holdings, FactSet, Bloomberg), and FinBas without an affiliation"
+
+[period]
+index_first = "2008-11-17"
+seasons = "2009-2022 (14); development 2009-2015, validation 2016-2022; from 2023 the locked final test, never used"
+control_months = [7, 8, 9, 10, 11, 12, 1, 2]
+signal_window_months = [3, 4, 5, 6]
+
+[universe]
+flow_market = "all common shares on Nasdaq Stockholm Main Market, including those later delisted"
+instrument = "OMXS30-tracking ETF or index fund; OMXS30 is never described as the market"
+U1 = "a free source gives, for >= 95 % of aggregate cash dividends in every season: point-in-time listing, shares or market capitalisation at a lagged date, and decided cash dividends with record and payment dates"
+no_substitution = "if U1 fails, G1 does not replace the market with OMXS30 members or survivors"
+
+[validation]
+seed = "e9-g1-20261116"
+sample = 42
+per_year = 3
+years = [2009, 2022]
+frame_filter = "Yahoo cash dividend events whose ex-date falls in a season year; split-adjusted values compared after the split factor"
+V1_payment_rule = "payment date equals record date plus 3 Nasdaq Stockholm sessions (Euroclear practice), per the primary release; pass at most 2 errors of 42"
+V1_source = "a dated primary release (proposal, AGM decision with record and payment date) found; pass at most 2 missing of 42"
+V1_point_in_time = "record and payment dates published at least 5 sessions before payment; pass at most 2 failures of 42"
+V2_yahoo = "Yahoo ex-date equals the primary ex-date and amount within 0.5 % after split adjustment; pass at most 2 errors of 42"
+V3_2020 = "frame companies with a spring-2019 cash dividend and no spring-2020 Yahoo dividend, or a 2020 amount below half of 2019, are 2020 candidates; up to 10 drawn with the seed are checked; pass if a dated primary release of the proposal and its withdrawal, postponement or cut exists for at least 9 of 10 (or all but one if fewer)"
+V4_delisted = "coverage of later-delisted companies is evaluable only with a U1 source; otherwise reported as not evaluable"
+classification_record = ["proposed", "approved", "cancelled or postponed", "payment date", "special", "multiple payments", "split-adjusted amount", "cash or stock"]
+
+[index_audit]
+D1 = "each of OMXS30, OMXS30GI, OMXSPI, OMXSGI present on >= 99 % of the session dates in the union of Nasdaq OMXSPI and Yahoo ^OMX dates, 2008-11-17 to 2022-12-30"
+D1_agreement = "Nasdaq OMXS30 and Yahoo ^OMX close within 0.10 % on >= 99 % of common dates"
+D2 = "XACT OMXS30 close on >= 99 % of OMXS30 sessions 2009-2022; distributions listed; daily and annual tracking difference versus OMXS30GI reported, all months included because tracking is not a signal-day return"
+
+[power]
+unit = "season year; 14 clusters (7 in the validation half)"
+statistic = "per year: mean index return on the K signal days minus mean on the other sessions of March-June; t-test over years (df = years - 1)"
+K = 8
+two_day_window = true
+alpha = 0.05
+power = 0.80
+sigma_source = "OMXSPI daily log returns in control months only, seasons 2009-2022"
+dependence = "AR(1) and Newey-West variance ratio from control months; moving-block bootstrap (block 10 sessions) of control-month returns placed on 14 pseudo-seasons of 85 sessions with K signal days on a fixed planning pattern"
+plausible_beta = [30, 60]
+plausible_beta_central = 60
+annual_dividend_yield = "planning magnitude only: mean of annual (OMXSGI return - OMXSPI return), seasons 2009-2022; never a daily signal"
+concentration_share = [0.3, 0.5, 0.7]
+concentration_central = 0.5
+P1 = "MDE per signal day <= plausible effect per signal day at central assumptions (beta 60, share 0.5, K 8)"
+
+[economics]
+round_trips_per_year = 4
+E1 = "net expected alpha at central plausible effect after round-trip costs >= 1.0 % of capital per year (SEK 500-1 000 for SEK 50 000-100 000)"
+note = "equity premium earned while holding is not alpha"
+
+[costs]
+K1 = "courtage, product fee and spread taken from official broker, issuer or exchange documentation for at least one ISK-tradable OMXS30 instrument; fund route only if its terms allow repeated short holdings"
+
+[decision]
+no_go = "P1 or E1 fails. Not a falsification of the mechanism"
+data_blocked = "P1 and E1 pass, any of U1, D1, D2, V1, V2, V3 fails, and a specific obstacle with a concrete fix is named"
+go = "all pass: GO TO E9-T1 PREREGISTRATION; authorises writing T1, not running it"
+order = "all gates are run and reported even if an earlier one fails"
