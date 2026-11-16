@@ -1,0 +1,973 @@
+{
+ "sample_size": 30,
+ "delisted_in_sample": 15,
+ "measured": {
+  "D1_TR_series": 0,
+  "D1_TR_series_delisted": 0,
+  "D2_share_series": 11,
+  "D2_share_series_delisted": 0,
+  "D3_BTA_series": 0,
+  "D4_volume": 0,
+  "D5_bid_ask": 0,
+  "D6_terms_before_trading": 12,
+  "D7_issuer_subscription_period": 18,
+  "D8_isin_mismatches": 0
+ },
+ "passed": {
+  "D1": false,
+  "D2": false,
+  "D3": false,
+  "D4": false,
+  "D5": false,
+  "D6": false,
+  "D7": false,
+  "D8": true
+ },
+ "E1_median_tr_closing_spread_last3": null,
+ "decision_rule_outcome": "DATA_BLOCKED",
+ "results": [
+  {
+   "id": "395892",
+   "issuer": "SAS AB",
+   "stratum": "delisted",
+   "first_day": "2010-04-15",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 27,
+    "subscription_price": true,
+    "ratio": false,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "478208",
+   "issuer": "KappAhl AB",
+   "stratum": "delisted",
+   "first_day": "2011-11-16",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "531595",
+   "issuer": "Karo Bio AB",
+   "stratum": "delisted",
+   "first_day": "2012-11-28",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "535914",
+   "issuer": "Nordic Mines",
+   "stratum": "delisted",
+   "first_day": "2013-01-04",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "557601",
+   "issuer": "CDON Group AB",
+   "stratum": "delisted",
+   "first_day": "2013-05-21",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "600009",
+   "issuer": "Karo Bio AB",
+   "stratum": "delisted",
+   "first_day": "2014-03-24",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "620037",
+   "issuer": "Venue Retail Group AB",
+   "stratum": "delisted",
+   "first_day": "2014-08-12",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "715617",
+   "issuer": "CLX Communications AB",
+   "stratum": "delisted",
+   "first_day": "2016-06-13",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "925115",
+   "issuer": "Collector AB",
+   "stratum": "delisted",
+   "first_day": "2020-03-05",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 12,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2020-02-25 08:00:00 +0100 The Board of Directors of Collector resolves on a rights issue"
+   }
+  },
+  {
+   "id": "943784",
+   "issuer": "Recipharm AB",
+   "stratum": "delisted",
+   "first_day": "2020-06-05",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 12,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "957013",
+   "issuer": "SAS AB",
+   "stratum": "delisted",
+   "first_day": "2020-10-02",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 23,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2020-09-23 16:00:45 +0200 SAS resolves to issue new hybrid notes and shares in accordance with its recapitalization plan"
+   }
+  },
+  {
+   "id": "964207",
+   "issuer": "Old Molly International AB",
+   "stratum": "delisted",
+   "first_day": "2020-11-24",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "964787",
+   "issuer": "Oscar Properties Holding AB",
+   "stratum": "delisted",
+   "first_day": "2020-11-30",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 9,
+    "subscription_price": false,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "1004610",
+   "issuer": "ITAB Shop Concept AB",
+   "stratum": "delisted",
+   "first_day": "2021-02-19",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "not_listed"
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "1144705",
+   "issuer": "Oasmia Pharmaceuticals AB",
+   "stratum": "delisted",
+   "first_day": "2022-03-08",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "status": "missing",
+    "route": "issuer not in public search",
+    "isin_match": null
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "452508",
+   "issuer": "Swedish Orphan Biovitrum AB",
+   "stratum": "listed",
+   "first_day": "2011-05-11",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": null,
+    "status": "missing",
+    "route": "TX211528",
+    "isin_match": true,
+    "rows": 0,
+    "traded_rows": 0,
+    "volume_observable": false,
+    "bid_ask_observable": false
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 12,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2011-04-28 20:45:00 +0200 Resolutions from Swedish Orphan Biovitrum's (\"Sobi\") Annual General Meeting (AGM)"
+   }
+  },
+  {
+   "id": "521394",
+   "issuer": "Precise Biometrics AB (publ)",
+   "stratum": "listed",
+   "first_day": "2012-09-19",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": null,
+    "status": "missing",
+    "route": "TX336",
+    "isin_match": true,
+    "rows": 0,
+    "traded_rows": 0,
+    "volume_observable": false,
+    "bid_ask_observable": false
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 12,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2012-09-07 08:00:00 +0200 Board of Directors in Precise Biometrics Sets Terms for New Issue of Shares"
+   }
+  },
+  {
+   "id": "601397",
+   "issuer": "BioInvent International AB (publ)",
+   "stratum": "listed",
+   "first_day": "2014-03-28",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": null,
+    "status": "missing",
+    "route": "TX351",
+    "isin_match": true,
+    "rows": 0,
+    "traded_rows": 0,
+    "volume_observable": false,
+    "bid_ask_observable": false
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 6,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2014-03-19 12:00:00 +0100 Kommuniké från extra bolagsstämma i BioInvent"
+   }
+  },
+  {
+   "id": "727412",
+   "issuer": "Midsona AB (publ)",
+   "stratum": "listed",
+   "first_day": "2016-09-20",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": null,
+    "status": "missing",
+    "route": "TX287",
+    "isin_match": true,
+    "rows": 0,
+    "traded_rows": 0,
+    "volume_observable": false,
+    "bid_ask_observable": false
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 12,
+    "subscription_price": false,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "748620",
+   "issuer": "Viking Supply Ships AB (publ)",
+   "stratum": "listed",
+   "first_day": "2016-12-05",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.020477679707652425,
+    "status": "traded",
+    "route": "TX187",
+    "isin_match": true,
+    "rows": 19,
+    "traded_rows": 19,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 7,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "753055",
+   "issuer": "Diös Fastigheter AB (publ)",
+   "stratum": "listed",
+   "first_day": "2017-01-09",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.0023174971031286536,
+    "status": "traded",
+    "route": "TX183938",
+    "isin_match": true,
+    "rows": 18,
+    "traded_rows": 18,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 13,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2016-12-28 08:00:00 +0100 Diös announces terms for rights issue"
+   }
+  },
+  {
+   "id": "776902",
+   "issuer": "Ortivus AB",
+   "stratum": "listed",
+   "first_day": "2017-05-30",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.013921113689095162,
+    "status": "traded",
+    "route": "TX228",
+    "isin_match": true,
+    "rows": 19,
+    "traded_rows": 19,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 7,
+    "subscription_price": false,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "812554",
+   "issuer": "Academedia AB (publ)",
+   "stratum": "listed",
+   "first_day": "2017-11-30",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.00412285744828964,
+    "status": "traded",
+    "route": "TX2100146",
+    "isin_match": true,
+    "rows": 19,
+    "traded_rows": 19,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": false,
+    "releases_in_window": 0,
+    "subscription_price": false,
+    "ratio": false,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "859093",
+   "issuer": "Dustin Group AB",
+   "stratum": "listed",
+   "first_day": "2018-10-19",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.002517166117032388,
+    "status": "traded",
+    "route": "TX1724242",
+    "isin_match": true,
+    "rows": 22,
+    "traded_rows": 22,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 13,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2018-10-10 14:25:00 +0200 Bulletin from the Extraordinary General Meeting in Dustin"
+   }
+  },
+  {
+   "id": "878830",
+   "issuer": "Camurus AB",
+   "stratum": "listed",
+   "first_day": "2019-03-11",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.006220839813374894,
+    "status": "traded",
+    "route": "TX1933658",
+    "isin_match": true,
+    "rows": 19,
+    "traded_rows": 19,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 10,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2019-03-05 11:40:00 +0100 Resolutions at the Extraordinary General Meeting in Camurus"
+   }
+  },
+  {
+   "id": "893206",
+   "issuer": "Saniona AB",
+   "stratum": "listed",
+   "first_day": "2019-06-10",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.004162330905307069,
+    "status": "traded",
+    "route": "TX1551532",
+    "isin_match": true,
+    "rows": 17,
+    "traded_rows": 17,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 5,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2019-05-28 17:45:00 +0200 Saniona announces rights issue of SEK 78 million underwritten up to 85 percent"
+   }
+  },
+  {
+   "id": "1116124",
+   "issuer": "Viking Supply Ships AB",
+   "stratum": "listed",
+   "first_day": "2021-09-27",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.049803407601572695,
+    "status": "traded",
+    "route": "TX187",
+    "isin_match": true,
+    "rows": 18,
+    "traded_rows": 18,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 10,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": null
+   }
+  },
+  {
+   "id": "1157918",
+   "issuer": "Egetis Therapeutics AB",
+   "stratum": "listed",
+   "first_day": "2022-05-03",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.0272197018794556,
+    "status": "traded",
+    "route": "TX868732",
+    "isin_match": true,
+    "rows": 18,
+    "traded_rows": 18,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 6,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2022-03-21 08:05:00 +0100 NOTICE OF EXTRAORDINARY GENERAL MEETING IN EGETIS THERAPEUTICS"
+   }
+  },
+  {
+   "id": "1181656",
+   "issuer": "Nanologica AB",
+   "stratum": "listed",
+   "first_day": "2022-09-21",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.035242491075691836,
+    "status": "traded",
+    "route": "TX4295850",
+    "isin_match": true,
+    "rows": 18,
+    "traded_rows": 18,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 6,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": true,
+    "price_and_ratio_in_one_release": "2022-09-20 15:14:36 +0200 Nanologica offentliggör prospekt med anledning av företrädesemission"
+   }
+  },
+  {
+   "id": "1191697",
+   "issuer": "Boule Diagnostics AB",
+   "stratum": "listed",
+   "first_day": "2022-11-15",
+   "TR": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "BTA": {
+    "status": "missing",
+    "route": "not in public search",
+    "isin_match": null
+   },
+   "share": {
+    "closing_spread_last3": 0.024896265560165887,
+    "status": "traded",
+    "route": "TX913524",
+    "isin_match": true,
+    "rows": 17,
+    "traded_rows": 17,
+    "volume_observable": true,
+    "bid_ask_observable": true
+   },
+   "terms": {
+    "company_in_archive": true,
+    "releases_in_window": 6,
+    "subscription_price": true,
+    "ratio": true,
+    "subscription_period": false,
+    "price_and_ratio_in_one_release": "2022-10-03 08:02:00 +0200 KALLELSE TILL EXTRA BOLAGSSTÄMMA I BOULE DIAGNOSTICS AB"
+   }
+  }
+ ]
+}

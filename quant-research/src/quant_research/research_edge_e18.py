@@ -96,8 +96,11 @@ def _chart(root: Path, identifier: str, first: date, last: date) -> tuple[str | 
     data = payload.get("data")
     if not data:
         return None, None
-    rows: list[dict[str, str]] = data["charts"]["rows"]
-    isin: str | None = data["chartData"].get("isin")
+    isin: str | None = (data.get("chartData") or {}).get("isin")
+    charts = data.get("charts")
+    if not charts:
+        return isin, None
+    rows: list[dict[str, str]] = charts["rows"]
     return isin, rows
 
 

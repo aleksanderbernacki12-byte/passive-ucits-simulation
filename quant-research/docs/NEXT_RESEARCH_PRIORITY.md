@@ -1,5 +1,7 @@
 # Nästa forskningsriktning efter E9
 
+**Uppdatering 2026-11-17:** E18-G0 gav DATA-BLOCKED. Se [E18_G0_RESEARCH_DECISION.md](E18_G0_RESEARCH_DECISION.md). Listan har nu ingen kandidat som kan prövas gratis. Den förmåga som skulle vidga urvalet mest är fortfarande överlevnadsfri nordisk prisdata med förfallna instrument.
+
 **Rekommendation 2026-11-16: E18, rabatt i teckningsrätter i svenska företrädesemissioner. Första steget är datakontrollen E18-G0, gratis, högst en dag och utan avkastning.** Hela granskningen finns i [NEXT_EDGE_CANDIDATE_REVIEW.md](NEXT_EDGE_CANDIDATE_REVIEW.md). Inga sannolikheter för framgång anges.
 
 | Kandidat | Utfall |

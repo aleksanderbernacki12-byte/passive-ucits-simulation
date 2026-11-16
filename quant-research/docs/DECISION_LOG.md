@@ -312,3 +312,14 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | C, teckningsrätter (E18) | Vald villkorat. 265 vanliga emissioner på Main Market 2009–2022 och 155 på First North 2020–2022 ur börsmeddelanden med orderboks-ID och datum. Pris för förfallna rätter är inte bekräftat: Yahoo ger 404, och försöket mot Nasdaqs nedladdningsadress stoppades av sessionens behörighetskontroll och kördes inte |
 | Nästa steg | E18-G0: gratis datakontroll, högst en dag och utan avkastning. Gränserna låses före hämtning. Kräver användarens godkännande av priskällan. Faller G0 är listan utan stark kandidat, och då rekommenderas en överlevnadsfri nordisk prisdatabas |
 | Läst avkastning | Ingen. Inga köp, inga affärer |
+
+## E18-G0, datakontroll för teckningsrätter, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| Åtkomst före frysning | api.nasdaq.com (sökning och prisnedladdning) svarar med ett ärligt klientnamn och ger pågående rätter per dag med köp- och säljkurs, volym och antal avslut. Förfallna rätter försvinner ur sökningen inom två handelsdagar. API-id står inte i börsmeddelandet. Ett enda prov med ett härlett id visade att serien finns kvar; härledda id används inte |
+| Frysning | Ram, strata, frö, gränserna D1–D8 och E1 samt beslutsregeln låstes i `ef0912c` innan urvalet drogs |
+| **Tillägg 1–4** | Fel i tolkningen av börsmeddelandena (mallen "rights in Nasdaq", datumformat, skrivfel, äldre formuleringar) och strypta frågor rättades **innan någon täckning mättes**. Ramen gick från 222 till 242 emissioner. Urvalet förseglades i `f28d930` |
+| **Tillägg 5** | `charts: null` räknas som saknad serie. Rättat efter en krasch, innan något resultat visades |
+| Resultat | D1 0/30, D2 11/30 (0/15 avnoterade, inga rader för listade före cirka 2016), D3–D5 0/30, D6 12/30, D7 18/30, D8 klarad |
+| Behörighet | Två uppföljande försök om historikens djup stoppades av sessionens behörighetskontroll, det första med rätta eftersom det innehöll ett gissat id. De gjordes inte om. De fem handlästa fallen är inte gjorda och ändrar inte utslaget |
+| **Beslut** | **DATA-BLOCKED.** E18 `data_blocked`. En framåtriktad observationsstudie är bedömd men inte startad. Köp (HistoricalView) eller FinBas kräver användarens beslut |

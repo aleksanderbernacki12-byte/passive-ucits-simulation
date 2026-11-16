@@ -733,7 +733,7 @@
     {
       "id": "E18",
       "name": "Subscription-right discount at the end of Swedish rights issues",
-      "status": "evidence_gathering",
+      "status": "data_blocked",
       "research_source": [
         "No peer-reviewed Swedish study found [S]",
         "Rights mispricing studies in Malaysia and Singapore [S]",
@@ -752,8 +752,28 @@
       ],
       "falsification": "Proposed: E18-G0 data gate (30 sampled Main Market issues 2010-2022, >=10 later delisted; D1 prices >=27/30, D2 terms >=27/30, D3 parity sanity >=27/30, D4 custodian sale clause in 5) fails -> data_blocked. E18-G1 (prereg after G0, reads no holding returns) NO-GO if median ask-side discount of tradable events < 2x measured round-trip cost, fewer than 100 events pass the liquidity filter, or >20 % of discounts rest on stale prices",
       "validation": "Not frozen. Profitability test only after G1, preregistered, 2009-2022; holdout from 2023 not used for development",
-      "experiments": [],
-      "notes": "2026-11-16: chosen in docs/NEXT_EDGE_CANDIDATE_REVIEW.md over Nasdaq announcement drift (needs text to sign events; delisted prices) and index changes (too few events). Not arbitrage on ISK: holder bears share risk. Probe of Nasdaq price download for expired order book 517511 was stopped by the session permission check and not run; G0 needs the user's approval for that source or a manual check."
+      "experiments": [
+        {
+          "name": "edge_e18_g0",
+          "outcome": "data_blocked",
+          "config": "config/edge_e18_g0.toml",
+          "freeze_commit": "ef0912c",
+          "sample_commit": "f28d930",
+          "gates": {
+            "D1": "fail 0/30 rights series (0/15 delisted) via documented route",
+            "D2": "fail 11/30 share series (0/15 delisted; listed shares empty before about 2016)",
+            "D3": "fail 0/30 BTA",
+            "D4": "fail 0/30",
+            "D5": "fail 0/30",
+            "D6": "fail 12/30 (automated; 11 issuers not found by exact archive name)",
+            "D7": "fail 18/30",
+            "D8": "pass 0 ISIN mismatches",
+            "E1": "not evaluable"
+          },
+          "note": "2026-11-17. No parity, discount or return computed; no purchase. Expired rights leave public search within two sessions; their series persists only behind an API id absent from the notice; ids were not inferred or enumerated in the gate. Paid route: Nasdaq Nordic HistoricalView. docs/E18_G0_RESEARCH_DECISION.md"
+        }
+      ],
+      "notes": "2026-11-16: chosen in docs/NEXT_EDGE_CANDIDATE_REVIEW.md over Nasdaq announcement drift (needs text to sign events; delisted prices) and index changes (too few events). Not arbitrage on ISK: holder bears share risk. Probe of Nasdaq price download for expired order book 517511 was stopped by the session permission check and not run; G0 needs the user's approval for that source or a manual check. 2026-11-17: E18-G0 DATA-BLOCKED. Live rights quote spreads 13-29 % at ore prices; BTA often untraded. Prospective observation study (record ids while listed) judged possible but not started; needs user decision on the undocumented source and its terms."
     }
   ]
 }

@@ -2,7 +2,17 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
-## Nästa kandidat: E18, vald 2026-11-16, inte startad
+## E18-G0: avslutad 2026-11-17, DATA-BLOCKED
+**Beslut:** [E18_G0_RESEARCH_DECISION.md](docs/E18_G0_RESEARCH_DECISION.md). Fryst i `ef0912c`, urvalet förseglat i `f28d930`.
+- **Utfall:** 0 av 30 förfallna rätter och BTA:er har en serie via dokumenterad fri väg. Avnoterade aktier har ingen serie. Listade aktier har serier bara från cirka 2016.
+- **Prisadressen:** api.nasdaq.com ger pågående rätter med köp- och säljkurs. Förfallna rätter finns bara bakom ett API-id som inte står i börsmeddelandet. Gissa eller räkna aldrig upp sådana id.
+- **Spread:** öresrätter har 13–29 % spread.
+- **E18:** `data_blocked`, oprövad.
+- **Vägar framåt, alla kräver ditt beslut:** köpt HistoricalView, FinBas via lärosäte, eller en framåtriktad observationsstudie som sparar id medan rätten handlas.
+
+**Kod:** `edge/e18.py`, `research_edge_e18.py`, kommandona `edge-e18-g0-sample` och `edge-e18-g0-check`. Rådata i `data/raw/E18/` (gitignorerad).
+
+## Nästa kandidat: E18, vald 2026-11-16, G0 körd 2026-11-17
 **Granskning:** [NEXT_EDGE_CANDIDATE_REVIEW.md](docs/NEXT_EDGE_CANDIDATE_REVIEW.md). Tre mekanismer prövades mot verkliga källor.
 - **A. Nasdaq-meddelanden:** avvisad. Riktning kräver text, och avnoterade saknar kurser.
 - **B. OMXS30-ändringar:** avvisad. Historiken är gratis, men det finns cirka 7 tillägg och 7 borttagningar 2009–2022.
