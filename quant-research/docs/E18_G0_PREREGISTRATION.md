@@ -83,3 +83,17 @@ Faller D1 bedöms om en framåtriktad observationsstudie med pappershandel går 
 - Den räknar ingen paritet, rabatt eller avkastning.
 - Den läser ingen stängningskurs efter rättens sista handelsdag i något analytiskt syfte. Serierna hämtas bara för att räkna rader och fält.
 - Den använder inga härledda id, inga inloggningar och inga betalda källor.
+
+## Tillägg före förseglingen, 2026-11-17
+Alla fyra ändringar gjordes efter frysningen `ef0912c` men **innan någon täckning mättes**. De rör bara tolkningen av börsmeddelandena och frågegränsen. Fröet, strata, gränserna och beslutsregeln är oförändrade. Urvalet drogs om med samma regel efter varje rättelse.
+
+| # | Fel | Rättelse |
+|---|---|---|
+| 1 | Från 2020 skriver Nasdaqs mall "the subscription rights in Nasdaq". Sju meddelanden fick emittenten "Nasdaq" och hamnade fel som avnoterade. Vissa meddelanden har datum som 1/11/2021 | Emittenten tas ur rubriken i första hand. Datum i formen M/D/ÅÅÅÅ läses |
+| 2 | api.nasdaq.com svarar ibland 400 under belastning | Upp till tre nya försök med väntetid, så att en strypt fråga inte räknas som saknad data |
+| 3 | En rubrik har ett skrivfel i meddelandenumret ("(16/!2)"). Tecknet "!" gav 400 i sökningen | Parenteser med siffror tas bort ur rubriken, och skiljetecken tas bort ur namnnyckeln |
+| 4 | Äldre formuleringar: "Or derbook ID", inget kommatecken före "the", "25 th , 2011", "2013 ," och rubriker utan "paid subscription" | Texten normaliseras före tolkningen, och rubriken läses också som "subscription rights of/in X" |
+
+**Ram efter tilläggen:** 242 emissioner, 103 listade och 139 avnoterade. 6 är uteslutna: två med två rättklasser (Sweco, Midsona), en med företrädesrätter för preferensaktier (Sagax) och tre utan rättblock i meddelandet (Eniro, Karo Pharma, Nordic Mines). Före tilläggen var ramen 222 emissioner med 26 uteslutna.
+
+**Kända felklassningar i strata, inte rättade:** namnbyten räknas som avnoterade, till exempel CLX (nu Sinch) och Oasmia (nu Vivesto).

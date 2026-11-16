@@ -1,0 +1,911 @@
+{
+ "frame_size": 242,
+ "strata": {
+  "listed": 103,
+  "delisted": 139
+ },
+ "excluded": [
+  {
+   "disclosure": "803155",
+   "headline": "Listing of subscription rights and paid subscription shares in Eniro AB (129/17)",
+   "reason": "rights blocks 0, issuer found"
+  },
+  {
+   "disclosure": "708198",
+   "headline": "Listing of subscription rights and paid subscription shares in Karo Pharma AB (publ) (42/16)",
+   "reason": "rights blocks 0, issuer found"
+  },
+  {
+   "disclosure": "683882",
+   "headline": "Listing of subscription rights and paid subscription shares in Sweco AB (180/15)",
+   "reason": "rights blocks 2, issuer found"
+  },
+  {
+   "disclosure": "672323",
+   "headline": "Listing of subscription rights and paid subscription shares in Midsona AB (publ) (149/15)",
+   "reason": "rights blocks 2, issuer found"
+  },
+  {
+   "disclosure": "623922",
+   "headline": "Listing of subscription rights and paid subscription shares in Nordic Mines AB (134/14)",
+   "reason": "rights blocks 0, issuer found"
+  },
+  {
+   "disclosure": "389207",
+   "headline": "Listing of preference subscription rights and preference paid subscription shares in AB Sagax (37/10)",
+   "reason": "rights blocks 0, issuer found"
+  }
+ ],
+ "sample": [
+  {
+   "id": "395892",
+   "release_time": "2010-04-12 13:30:00 +0200",
+   "issuer": "SAS AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "SAS TR",
+     "isin": "SE0003213479",
+     "order_book_id": "75099",
+     "first_day": "2010-04-15",
+     "last_day": "2010-04-26"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "SAS BTA 1",
+     "isin": "SE0003213487",
+     "order_book_id": "75100",
+     "first_day": "2010-04-15",
+     "last_day": "2010-05-06"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "478208",
+   "release_time": "2011-11-14 16:11:01 +0100",
+   "issuer": "KappAhl AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "KAHL TR",
+     "isin": "SE0004297240",
+     "order_book_id": "85324",
+     "first_day": "2011-11-16",
+     "last_day": "2011-11-25"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "KAHL BTA",
+     "isin": "SE0004297257",
+     "order_book_id": "85325",
+     "first_day": "2011-11-16",
+     "last_day": null
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "531595",
+   "release_time": "2012-11-26 17:45:54 +0100",
+   "issuer": "Karo Bio AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "KARO TR",
+     "isin": "SE0004926335",
+     "order_book_id": "90739",
+     "first_day": "2012-11-28",
+     "last_day": "2012-12-07"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "KARO BTA",
+     "isin": "SE0004926343",
+     "order_book_id": "90740",
+     "first_day": "2012-11-28",
+     "last_day": null
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "535914",
+   "release_time": "2012-12-28 13:57:42 +0100",
+   "issuer": "Nordic Mines",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "NOMI TR",
+     "isin": "SE0004977338",
+     "order_book_id": "91359",
+     "first_day": "2013-01-04",
+     "last_day": "2013-01-15"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "NOMI BTA1",
+     "isin": "SE0004977346",
+     "order_book_id": "91360",
+     "first_day": "2013-01-04",
+     "last_day": "2013-01-22"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "557601",
+   "release_time": "2013-05-17 08:46:00 +0200",
+   "issuer": "CDON Group AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "CDON TR",
+     "isin": "SE0005191772",
+     "order_book_id": "94216",
+     "first_day": "2013-05-21",
+     "last_day": "2013-05-31"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "CDON BTA",
+     "isin": "SE0005191780",
+     "order_book_id": "94217",
+     "first_day": "2013-05-21",
+     "last_day": "2013-06-12"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "600009",
+   "release_time": "2014-03-20 16:06:31 +0100",
+   "issuer": "Karo Bio AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "KARO TR",
+     "isin": "SE0005798485",
+     "order_book_id": "100195",
+     "first_day": "2014-03-24",
+     "last_day": "2014-04-02"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "KARO BTA 1",
+     "isin": "SE0005798493",
+     "order_book_id": "100196",
+     "first_day": "2014-03-24",
+     "last_day": null
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "620037",
+   "release_time": "2014-08-11 13:59:49 +0200",
+   "issuer": "Venue Retail Group AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "VRG TR B",
+     "isin": "SE0006168712",
+     "order_book_id": "102096",
+     "first_day": "2014-08-12",
+     "last_day": "2014-08-21"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "VRG BTA B",
+     "isin": "SE0006168720",
+     "order_book_id": "102095",
+     "first_day": "2014-08-12",
+     "last_day": "2014-08-29"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "715617",
+   "release_time": "2016-06-10 16:52:25 +0200",
+   "issuer": "CLX Communications AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "CLX TR",
+     "isin": "SE0008432041",
+     "order_book_id": "123398",
+     "first_day": "2016-06-13",
+     "last_day": "2016-06-22"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "CLX BTA",
+     "isin": "SE0008432058",
+     "order_book_id": "123399",
+     "first_day": "2016-06-13",
+     "last_day": "2016-06-29"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "925115",
+   "release_time": "2020-03-03 17:14:28 +0100",
+   "issuer": "Collector AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "COLL TR",
+     "isin": "SE0013888237",
+     "order_book_id": "191034",
+     "first_day": "2020-03-05",
+     "last_day": "2020-03-17"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "COLL BTA",
+     "isin": "SE0013888245",
+     "order_book_id": "191035",
+     "first_day": "2020-03-05",
+     "last_day": "2020-03-30"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "943784",
+   "release_time": "2020-06-04 15:39:28 +0200",
+   "issuer": "Recipharm AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "RECI TR B",
+     "isin": "SE0014429569",
+     "order_book_id": "197665",
+     "first_day": "2020-06-05",
+     "last_day": "2020-06-17"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "RECI BTA B",
+     "isin": "SE0014429577",
+     "order_book_id": "197666",
+     "first_day": "2020-06-05",
+     "last_day": "2020-07-02"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "957013",
+   "release_time": "2020-10-01 09:30:04 +0200",
+   "issuer": "SAS AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "SAS TR",
+     "isin": "SE0014957031",
+     "order_book_id": "204135",
+     "first_day": "2020-10-02",
+     "last_day": "2020-10-15"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "SAS BTA 1",
+     "isin": "SE0014957049",
+     "order_book_id": "204170",
+     "first_day": "2020-10-02",
+     "last_day": "2020-10-30"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "SAS BTA 2",
+     "isin": "SE0014957072",
+     "order_book_id": "204171",
+     "first_day": "2020-10-23",
+     "last_day": "2020-10-30"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "964207",
+   "release_time": "2020-11-23 14:47:30 +0100",
+   "issuer": "Old Molly International AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "ODD TR",
+     "isin": "SE0015221304",
+     "order_book_id": "209566",
+     "first_day": "2020-11-24",
+     "last_day": "2020-12-04"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "ODD BTA",
+     "isin": "SE0015221312",
+     "order_book_id": "209567",
+     "first_day": "2020-11-24",
+     "last_day": null
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "964787",
+   "release_time": "2020-11-26 15:49:41 +0100",
+   "issuer": "Oscar Properties Holding AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "OP TR",
+     "isin": "SE0015222047",
+     "order_book_id": "209907",
+     "first_day": "2020-11-30",
+     "last_day": "2020-12-10"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "OP BTA",
+     "isin": "SE0015222054",
+     "order_book_id": "209908",
+     "first_day": "2020-11-30",
+     "last_day": null
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "1004610",
+   "release_time": "2021-02-15 13:03:32 +0100",
+   "issuer": "ITAB Shop Concept AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "ITAB TR B",
+     "isin": "SE0015556899",
+     "order_book_id": "216891",
+     "first_day": "2021-02-19",
+     "last_day": "2021-03-03"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "1144705",
+   "release_time": "2022-03-07 11:55:59 +0100",
+   "issuer": "Oasmia Pharmaceuticals AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "OASM TR",
+     "isin": "SE0017564941",
+     "order_book_id": "251493",
+     "first_day": "2022-03-08",
+     "last_day": "2022-03-17"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "OASM BTA",
+     "isin": "SE0017564958",
+     "order_book_id": "251494",
+     "first_day": "2022-03-08",
+     "last_day": "2022-04-04"
+    }
+   ],
+   "stratum": "delisted",
+   "current_share": null
+  },
+  {
+   "id": "452508",
+   "release_time": "2011-05-05 11:54:54 +0200",
+   "issuer": "Swedish Orphan Biovitrum AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "SOBI TR",
+     "isin": "SE0003950583",
+     "order_book_id": "81901",
+     "first_day": "2011-05-11",
+     "last_day": "2011-05-23"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "SOBI BTA",
+     "isin": "SE0003950591",
+     "order_book_id": "81902",
+     "first_day": "2011-05-11",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX211528",
+    "fullName": "Swedish Orphan Biovitrum",
+    "isin": "SE0000872095",
+    "symbol": "SOBI",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "521394",
+   "release_time": "2012-09-12 13:52:26 +0200",
+   "issuer": "Precise Biometrics AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "PREC TR",
+     "isin": "SE0004810117",
+     "order_book_id": "89660",
+     "first_day": "2012-09-19",
+     "last_day": "2012-09-28"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "PREC BTA",
+     "isin": "SE0004810125",
+     "order_book_id": "89661",
+     "first_day": "2012-09-19",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX336",
+    "fullName": "Precise Biometrics",
+    "isin": "SE0018013849",
+    "symbol": "PREC",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "601397",
+   "release_time": "2014-03-27 16:22:00 +0100",
+   "issuer": "BioInvent International AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "BINV TR",
+     "isin": "SE0005849254",
+     "order_book_id": "100209",
+     "first_day": "2014-03-28",
+     "last_day": "2014-04-11"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "BINV BTA",
+     "isin": "SE0005849262",
+     "order_book_id": "100210",
+     "first_day": "2014-03-28",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX351",
+    "fullName": "BioInvent International",
+    "isin": "SE0015244520",
+    "symbol": "BINV",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "727412",
+   "release_time": "2016-09-15 17:00:51 +0200",
+   "issuer": "Midsona AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "MSON TR A",
+     "isin": "SE0008991962",
+     "order_book_id": "126462",
+     "first_day": "2016-09-20",
+     "last_day": "2016-10-03"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "MSON BTA A",
+     "isin": "SE0008991970",
+     "order_book_id": "126464",
+     "first_day": "2016-09-20",
+     "last_day": "2016-10-06"
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX287",
+    "fullName": "Midsona A",
+    "isin": "SE0000565210",
+    "symbol": "MSON A",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "748620",
+   "release_time": "2016-12-02 09:40:06 +0100",
+   "issuer": "Viking Supply Ships AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "VSSAB TR B",
+     "isin": "SE0009382856",
+     "order_book_id": "129571",
+     "first_day": "2016-12-05",
+     "last_day": "2016-12-15"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "VSSAB BTA B",
+     "isin": "SE0009382864",
+     "order_book_id": "129572",
+     "first_day": "2016-12-05",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX187",
+    "fullName": "Viking Supply Ships B",
+    "isin": "SE0010820613",
+    "symbol": "VSSAB B",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares First North"
+   }
+  },
+  {
+   "id": "753055",
+   "release_time": "2017-01-05 12:06:47 +0100",
+   "issuer": "Diös Fastigheter AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "DIOS TR",
+     "isin": "SE0009496391",
+     "order_book_id": "131364",
+     "first_day": "2017-01-09",
+     "last_day": "2017-01-19"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "DIOS BTA",
+     "isin": "SE0009496409",
+     "order_book_id": "131365",
+     "first_day": "2017-01-09",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX183938",
+    "fullName": "Diös Fastigheter",
+    "isin": "SE0001634262",
+    "symbol": "DIOS",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "776902",
+   "release_time": "2017-05-26 17:31:12 +0200",
+   "issuer": "Ortivus AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "ORTI TR A",
+     "isin": "SE0009984040",
+     "order_book_id": "138602",
+     "first_day": "2017-05-30",
+     "last_day": "2017-06-13"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "ORTI BTA A",
+     "isin": "SE0009984057",
+     "order_book_id": "138604",
+     "first_day": "2017-05-30",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX228",
+    "fullName": "Ortivus A",
+    "isin": "SE0000188930",
+    "symbol": "ORTI A",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares First North"
+   }
+  },
+  {
+   "id": "812554",
+   "release_time": "2017-11-28 13:32:19 +0100",
+   "issuer": "Academedia AB (publ)",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "ACAD TR",
+     "isin": "SE0010520478",
+     "order_book_id": "146698",
+     "first_day": "2017-11-30",
+     "last_day": "2017-12-12"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "ACAD BTA",
+     "isin": "SE0010520486",
+     "order_book_id": "146699",
+     "first_day": "2017-11-30",
+     "last_day": "2017-12-21"
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX2100146",
+    "fullName": "AcadeMedia",
+    "isin": "SE0007897079",
+    "symbol": "ACAD",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "859093",
+   "release_time": "2018-10-17 14:55:03 +0200",
+   "issuer": "Dustin Group AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "DUST TR",
+     "isin": "SE0011788033",
+     "order_book_id": "160922",
+     "first_day": "2018-10-19",
+     "last_day": "2018-11-05"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "DUST BTA",
+     "isin": "SE0011788041",
+     "order_book_id": "160923",
+     "first_day": "2018-10-19",
+     "last_day": "2018-11-09"
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX1724242",
+    "fullName": "Dustin Group",
+    "isin": "SE0006625471",
+    "symbol": "DUST",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "878830",
+   "release_time": "2019-03-08 16:10:38 +0100",
+   "issuer": "Camurus AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "CAMX TR",
+     "isin": "SE0012351732",
+     "order_book_id": "170222",
+     "first_day": "2019-03-11",
+     "last_day": "2019-03-21"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "CAMX BTA",
+     "isin": "SE0012351740",
+     "order_book_id": "170223",
+     "first_day": "2019-03-11",
+     "last_day": "2019-03-27"
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX1933658",
+    "fullName": "Camurus",
+    "isin": "SE0007692850",
+    "symbol": "CAMX",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "893206",
+   "release_time": "2019-06-07 11:36:53 +0200",
+   "issuer": "Saniona AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "SANION TR",
+     "isin": "SE0012703635",
+     "order_book_id": "174697",
+     "first_day": "2019-06-10",
+     "last_day": "2019-06-20"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "SANION BTA",
+     "isin": "SE0012703643",
+     "order_book_id": "174698",
+     "first_day": "2019-06-10",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX1551532",
+    "fullName": "Saniona",
+    "isin": "SE0005794617",
+    "symbol": "SANION",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "1116124",
+   "release_time": "2021-09-24 14:46:13 +0200",
+   "issuer": "Viking Supply Ships AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "VSSAB TR B",
+     "isin": "SE0016829022",
+     "order_book_id": "235957",
+     "first_day": "2021-09-27",
+     "last_day": "2021-10-06"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "VSSAB BTA B",
+     "isin": "SE0016829030",
+     "order_book_id": "235958",
+     "first_day": "2021-09-27",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX187",
+    "fullName": "Viking Supply Ships B",
+    "isin": "SE0010820613",
+    "symbol": "VSSAB B",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares First North"
+   }
+  },
+  {
+   "id": "1157918",
+   "release_time": "2022-05-02 09:47:26 +0200",
+   "issuer": "Egetis Therapeutics AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "EGTX TR",
+     "isin": "SE0017770019",
+     "order_book_id": "255851",
+     "first_day": "2022-05-03",
+     "last_day": "2022-05-12"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "EGTX BTA",
+     "isin": "SE0017770027",
+     "order_book_id": "255852",
+     "first_day": "2022-05-03",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX868732",
+    "fullName": "Egetis Therapeutics",
+    "isin": "SE0003815604",
+    "symbol": "EGTX",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "1181656",
+   "release_time": "2022-09-20 16:04:43 +0200",
+   "issuer": "Nanologica AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "NICA TR",
+     "isin": "SE0018689069",
+     "order_book_id": "268335",
+     "first_day": "2022-09-21",
+     "last_day": "2022-09-30"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "NICA BTA",
+     "isin": "SE0018689077",
+     "order_book_id": "268353",
+     "first_day": "2022-09-21",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX4295850",
+    "fullName": "Nanologica",
+    "isin": "SE0005454873",
+    "symbol": "NICA",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  },
+  {
+   "id": "1191697",
+   "release_time": "2022-11-14 15:40:41 +0100",
+   "issuer": "Boule Diagnostics AB",
+   "instruments": [
+    {
+     "kind": "TR",
+     "short_name": "BOUL TR",
+     "isin": "SE0018768178",
+     "order_book_id": "274971",
+     "first_day": "2022-11-15",
+     "last_day": "2022-11-23"
+    },
+    {
+     "kind": "BTA",
+     "short_name": "BOUL BTA",
+     "isin": "SE0018768186",
+     "order_book_id": "274970",
+     "first_day": "2022-11-15",
+     "last_day": null
+    }
+   ],
+   "stratum": "listed",
+   "current_share": {
+    "orderbookId": "TX913524",
+    "fullName": "Boule Diagnostics",
+    "isin": "SE0011231158",
+    "symbol": "BOUL",
+    "assetClass": "SHARES",
+    "currency": "SEK",
+    "group": "Shares Main Market"
+   }
+  }
+ ]
+}

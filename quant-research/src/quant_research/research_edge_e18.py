@@ -46,8 +46,16 @@ def _get(url: str, cache: Path | None = None) -> str:
     if cache is not None and cache.exists():
         return cache.read_text()
     request = urllib.request.Request(url, headers={"User-Agent": CLIENT, "Accept": "application/json, text/html"})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        body: str = response.read().decode("utf-8", "replace")
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                body: str = response.read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as error:
+            # Amendment 2: api.nasdaq.com answers transient 400s under load; a throttled call must not be scored as missing data.
+            if attempt == 3 or error.code not in (400, 429, 500, 502, 503, 504):
+                raise
+            time.sleep(10.0 * (attempt + 1))
     time.sleep(1.0)
     if cache is not None:
         cache.parent.mkdir(parents=True, exist_ok=True)
@@ -119,7 +127,7 @@ def run_e18_g0_sample(root: Path) -> str:
         instruments = parse_rights_notice(text)
         rights = [instrument for instrument in instruments if instrument.kind == "TR"]
         try:
-            issuer = issuer_from_notice(text)
+            issuer = issuer_from_notice(text, notice["headline"])
         except ValueError:
             issuer = ""
         if len(rights) != 1 or not issuer:

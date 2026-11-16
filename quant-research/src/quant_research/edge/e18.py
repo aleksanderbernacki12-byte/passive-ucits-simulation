@@ -29,10 +29,13 @@ class TermsEvidence:
     subscription_period: bool
 
 
-_DATE = r"[A-Za-z]+ \d{1,2}(?:st|nd|rd|th)?, \d{4}"
+_DATE = r"(?:[A-Za-z]+ \d{1,2}(?:st|nd|rd|th)?, \d{4}|\d{1,2}/\d{1,2}/\d{4})"
 
 
 def _english_date(text: str) -> date:
+    numeric = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", text.strip())
+    if numeric is not None:
+        return date(int(numeric.group(3)), int(numeric.group(1)), int(numeric.group(2)))
     match = re.fullmatch(r"([A-Za-z]+) (\d{1,2})(?:st|nd|rd|th)?, (\d{4})", text.strip())
     if match is None or match.group(1).lower() not in _MONTHS:
         raise ValueError(f"not an English date: {text!r}")
@@ -42,10 +45,12 @@ def _english_date(text: str) -> date:
 def parse_rights_notice(text: str) -> list[ListedInstrument]:
     """Instrument blocks of a Nasdaq Stockholm 'Listing of subscription rights' notice, 2009 to today's wording."""
     instruments = []
-    for block in re.split(r"(?=With effect from )", " ".join(text.split()))[1:]:
-        head = re.match(rf"With effect from (?P<first>{_DATE}), the (?P<what>subscription rights|paid subscription shares)\b", block, re.I)
+    normalised = re.sub(r"(\d{1,2}) ?(?:st|nd|rd|th|h)? ?, ?(\d{4})", r"\1, \2", " ".join(text.split()))
+    normalised = re.sub(r"(\d{4}) ([,.])", r"\1\2", normalised)
+    for block in re.split(r"(?=With effect from )", normalised)[1:]:
+        head = re.match(rf"With effect from (?P<first>{_DATE}),? the (?P<what>subscription rights|paid subscription shares)\b", block, re.I)
         isin = re.search(r"ISIN code: (?P<isin>[A-Z]{2}[A-Z0-9]{10})", block)
-        book = re.search(r"Order ?book ID: (?P<book>\d+)", block, re.I)
+        book = re.search(r"Or ?der ?book ID: (?P<book>\d+)", block, re.I)
         short = re.search(r"Short name: (?P<short>.+?) (?:Round lot|Clearing|ISIN)", block)
         if head is None or isin is None or book is None or short is None:
             continue
@@ -56,15 +61,20 @@ def parse_rights_notice(text: str) -> list[ListedInstrument]:
     return instruments
 
 
-def issuer_from_notice(text: str) -> str:
-    match = re.search(r"the subscription rights (?:in|of) (.+?)\.? will be (?:quoted|traded)", " ".join(text.split()), re.I)
-    if match is None:
-        raise ValueError("no issuer in notice text")
-    return match.group(1).strip()
+def issuer_from_notice(text: str, headline: str = "") -> str:
+    """Headline first: from 2020 Nasdaq's template writes 'the subscription rights in Nasdaq' in the body (amendment 1)."""
+    title = re.search(r"(?:paid subscription (?:shares (?:of|in) )?(?!shares\b)|subscription rights (?:of|in) )(.+?)(?:\s*\([^)]*\d[^)]*\))?\s*$", headline, re.I)
+    if title is not None and title.group(1).strip().lower() not in ("", "nasdaq"):
+        return title.group(1).strip()
+    for match in re.finditer(r"the (?:subscription rights|paid subscription shares) (?:in|of) (.+?)\.? will be (?:quoted|traded)", " ".join(text.split()), re.I):
+        if match.group(1).strip().lower() != "nasdaq":
+            return match.group(1).strip()
+    raise ValueError("no issuer in notice")
 
 
 def name_key(name: str) -> str:
-    cleaned = re.sub(r"\((?:publ)\)|\b(?:AB|ASA|Oyj|A/S|plc|Ltd|Inc\.?|S\.A\.|SE)\b|[.,]", " ", name, flags=re.I)
+    cleaned = re.sub(r"\((?:publ)\)|\b(?:AB|ASA|Oyj|A/S|plc|Ltd|Inc\.?|S\.A\.|SE)\b", " ", name, flags=re.I)
+    cleaned = re.sub(r"[^\w\s&-]", " ", cleaned)
     return " ".join(cleaned.lower().split())
 
 
