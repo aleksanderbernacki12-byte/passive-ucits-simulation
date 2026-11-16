@@ -2,6 +2,14 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## E18-F1: stoppad 2026-11-17, rekommendation C
+**Dokument:** [E18_F1_ECONOMIC_FEASIBILITY.md](docs/E18_F1_ECONOMIC_FEASIBILITY.md) och [E18_NEXT_DECISION.md](docs/E18_NEXT_DECISION.md).
+- **Ingen auktoriserad automatisk källa för kurser:** api.nasdaq.com robots.txt `Disallow: /`, Nordnet förbjuder skrapning, Avanza kräver skriftligt tillstånd.
+- **Gör inte fler anrop till api.nasdaq.com** eller mäklarnas sidor utan bekräftat tillstånd. G0 gjorde det innan robots.txt kontrollerades; det är redovisat i beslutsloggen.
+- **Urval:** bara två vanliga emissioner handlades. Inga rabatter är räknade.
+- **E18:** fortsatt `data_blocked` och lågprioriterad. Manuell observation för personligt bruk är beskriven men inte startad.
+- **Öppen fråga till användaren:** ska den lokala cachen i `data/raw/E18/` och `data/raw/NEXTCAND/` raderas?
+
 ## E18-G0: avslutad 2026-11-17, DATA-BLOCKED
 **Beslut:** [E18_G0_RESEARCH_DECISION.md](docs/E18_G0_RESEARCH_DECISION.md). Fryst i `ef0912c`, urvalet förseglat i `f28d930`.
 - **Utfall:** 0 av 30 förfallna rätter och BTA:er har en serie via dokumenterad fri väg. Avnoterade aktier har ingen serie. Listade aktier har serier bara från cirka 2016.

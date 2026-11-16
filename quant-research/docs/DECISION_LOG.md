@@ -323,3 +323,12 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Resultat | D1 0/30, D2 11/30 (0/15 avnoterade, inga rader för listade före cirka 2016), D3–D5 0/30, D6 12/30, D7 18/30, D8 klarad |
 | Behörighet | Två uppföljande försök om historikens djup stoppades av sessionens behörighetskontroll, det första med rätta eftersom det innehöll ett gissat id. De gjordes inte om. De fem handlästa fallen är inte gjorda och ändrar inte utslaget |
 | **Beslut** | **DATA-BLOCKED.** E18 `data_blocked`. En framåtriktad observationsstudie är bedömd men inte startad. Köp (HistoricalView) eller FinBas kräver användarens beslut |
+
+## E18-F1, snabb ekonomisk genomförbarhet, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| Åtkomst | api.nasdaq.com har `Disallow: /` för alla robotar. Nordnet förbjuder skrapning och automatisk insamling. Avanza kräver skriftligt tillstånd. Ingen auktoriserad automatisk källa för samtidiga köp- och säljkurser |
+| **Efterlevnad** | E18-G0 anropade api.nasdaq.com innan robots.txt kontrollerades. G0:s utslag DATA-BLOCKED står kvar. Rådatan ligger kvar lokalt och gitignorerad och sprids inte. Om den ska raderas är användarens beslut. Inga fler anrop utan bekräftat tillstånd |
+| Urval | Två vanliga emissioner handlas (Orexo, Xspray), inte 10–15. Orexos villkor är offentliga (0,80 kr, 9 rätter per aktie, en rätt per ny aktie). Xsprays är inte bekräftade. Inga kurser är insamlade och ingen rabatt är räknad |
+| Spärr | Belagt: 10–30 % spread i öresrätter, BTA:er utan avslut, bundet kapital. Ingen belagd rabatt. Frekvensen är 15–30 per år på Main Market |
+| **Beslut** | **C: E18 behålls som DATA-BLOCKED och lågprioriterad.** B är möjlig bara som användarens egen manuella observation enligt proceduren i `docs/E18_F1_ECONOMIC_FEASIBILITY.md` |

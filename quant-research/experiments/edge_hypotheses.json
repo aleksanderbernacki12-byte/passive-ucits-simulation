@@ -771,9 +771,14 @@
             "E1": "not evaluable"
           },
           "note": "2026-11-17. No parity, discount or return computed; no purchase. Expired rights leave public search within two sessions; their series persists only behind an API id absent from the notice; ids were not inferred or enumerated in the gate. Paid route: Nasdaq Nordic HistoricalView. docs/E18_G0_RESEARCH_DECISION.md"
+        },
+        {
+          "name": "edge_e18_f1",
+          "outcome": "stopped_no_authorized_source",
+          "note": "2026-11-17, exploratory. api.nasdaq.com robots.txt disallows all agents; Nordnet forbids scraping; Avanza requires written permission. Only two ordinary rights issues trading (Orexo, Xspray); no synchronized quotes collected, no discount computed. Recommendation C: keep data_blocked, low priority; B only as the user's own manual personal-use observation. docs/E18_F1_ECONOMIC_FEASIBILITY.md, docs/E18_NEXT_DECISION.md"
         }
       ],
-      "notes": "2026-11-16: chosen in docs/NEXT_EDGE_CANDIDATE_REVIEW.md over Nasdaq announcement drift (needs text to sign events; delisted prices) and index changes (too few events). Not arbitrage on ISK: holder bears share risk. Probe of Nasdaq price download for expired order book 517511 was stopped by the session permission check and not run; G0 needs the user's approval for that source or a manual check. 2026-11-17: E18-G0 DATA-BLOCKED. Live rights quote spreads 13-29 % at ore prices; BTA often untraded. Prospective observation study (record ids while listed) judged possible but not started; needs user decision on the undocumented source and its terms."
+      "notes": "2026-11-16: chosen in docs/NEXT_EDGE_CANDIDATE_REVIEW.md over Nasdaq announcement drift (needs text to sign events; delisted prices) and index changes (too few events). Not arbitrage on ISK: holder bears share risk. Probe of Nasdaq price download for expired order book 517511 was stopped by the session permission check and not run; G0 needs the user's approval for that source or a manual check. 2026-11-17: E18-G0 DATA-BLOCKED. Live rights quote spreads 13-29 % at ore prices; BTA often untraded. Prospective observation study (record ids while listed) judged possible but not started; needs user decision on the undocumented source and its terms. 2026-11-17 F1: no authorized automated quote source; E18-G0 had used api.nasdaq.com before its robots.txt (Disallow: /) was checked; local caches kept, not redistributed, deletion is the user's call. No further calls without confirmed authorization."
     }
   ]
 }
