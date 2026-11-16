@@ -2,6 +2,18 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## Nästa kandidat: E18, vald 2026-11-16, inte startad
+**Granskning:** [NEXT_EDGE_CANDIDATE_REVIEW.md](docs/NEXT_EDGE_CANDIDATE_REVIEW.md). Tre mekanismer prövades mot verkliga källor.
+- **A. Nasdaq-meddelanden:** avvisad. Riktning kräver text, och avnoterade saknar kurser.
+- **B. OMXS30-ändringar:** avvisad. Historiken är gratis, men det finns cirka 7 tillägg och 7 borttagningar 2009–2022.
+- **C. Teckningsrätter, E18 (`evidence_gathering`):** vald villkorat. Tvingad försäljning före förfall, och blankning saknas. Händelserna kommer ur Nasdaq Stockholms börsmeddelanden med orderboks-ID och datum: 265 på Main Market 2009–2022.
+
+**Blockering att lösa först:** priser för förfallna rätter. Yahoo ger 404. Hämtning från Nasdaqs nedladdningsadress stoppades av sessionens behörighetskontroll och kräver användarens godkännande.
+
+**Nästa steg:** E18-G0, 30 emissioner, högst en dag, utan avkastning, med gränserna låsta före hämtning.
+
+**Underlag:** räkning i `reports/next_candidate_rights_counts.json`, rådata i `data/raw/NEXTCAND/` (gitignorerad).
+
 ## E9-G1: avslutad 2026-11-16, NO-GO
 **Beslut:** [E9_G1_RESEARCH_DECISION.md](docs/E9_G1_RESEARCH_DECISION.md). Protokoll fryst i `4b6ee27`. **P1 föll** (minsta upptäckbara effekt 0,34 % per signaldag med 14 säsonger mot rimliga 0,14 %) och **E1 föll** (cirka 380 kr netto per år vid 100 000 kr). Datakontrollerna U1, D1, D2, V1 (källa, punkt-i-tid), V2 och K1 föll också; betalningsregeln (avstämning + 3 handelsdagar) och dateringen av 2020-indragningarna höll. E9 `rejected` på styrka och ekonomi, inte falsifierad.
 

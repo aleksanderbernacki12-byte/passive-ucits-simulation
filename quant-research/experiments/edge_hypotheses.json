@@ -371,7 +371,8 @@
       ],
       "falsification": "Not applicable",
       "validation": "Rejected on documented decay and missing data, not tested",
-      "experiments": []
+      "experiments": [],
+      "notes": "2026-11-16, docs/NEXT_EDGE_CANDIDATE_REVIEW.md: status unchanged. The data half of the reason does not hold for OMXS30: semi-annual review announcements 2009-12 to 2026-05 are free and timestamped in the Nasdaq news archive (weights still need a subscription). But 20 of 29 reviews read had no change; about 7 ordinary additions and 7 deletions in 2009-2022, too few for a test, and Swedish thesis evidence shows only brief pressure."
     },
     {
       "id": "E10",
@@ -728,6 +729,31 @@
         "reopen_only_by": "explicit user decision on full hand verification or a purchased point-in-time M&A dataset; both declined 2026-11-15",
         "reproduce": "edge-e17-d3-reconstruct (free SEC, about 7 h) then edge-e17-d3-universe; data/raw/E17SEC/d3/reconstruct.jsonl sha256 69be4f842146e6a9bc91bf0d399a72f9955369dbb51931c4e3c891376aedaaf9; sealed predictions sha256 5ed3f8d2b3bcea5ef995fac66d16ac5f8b8584fb2c0ce6ecaf09fd490afff728"
       }
+    },
+    {
+      "id": "E18",
+      "name": "Subscription-right discount at the end of Swedish rights issues",
+      "status": "evidence_gathering",
+      "research_source": [
+        "No peer-reviewed Swedish study found [S]",
+        "Rights mispricing studies in Malaysia and Singapore [S]",
+        "Practitioner notes: Placera, Affarsvarlden (Allgon) [S]"
+      ],
+      "mechanism": "Holders who will not or cannot subscribe must sell rights before a fixed last trading day, ineligible foreign holders' rights may be sold by custodians, and the hedge (buy right, short share) needs borrowing that is costly or impossible in small Swedish shares, so rights may trade below parity late in the window.",
+      "universe": "Ordinary subscription rights (TR) on Nasdaq Stockholm Main Market 2009-2022 (265 issues [M]); First North 2020-2022 (155) secondary; unit rights excluded",
+      "signal": "Not frozen. Proposed: discount of the right to parity ((share - subscription price)/rights per share) at simultaneous prices, computed against the ask",
+      "entry_exit": "Not frozen. Proposed long-only: buy right no earlier than the day after the signal prices, subscribe, sell BTA or share at first possibility (about 5-10 sessions)",
+      "horizon": "Days to two weeks",
+      "capital_requirement": "SEK 5 000-20 000 per issue; subscription must be possible inside ISK (Avanza/Nordnet assumed, IBKR unverified)",
+      "data_prerequisites": [
+        "Event list, ISIN, order book ID and trading dates from Nasdaq Stockholm exchange notices (free, verified 2026-11-16)",
+        "Daily prices, ideally bid/ask, for expired right, BTA and share including later delisted issuers: NOT verified free; Yahoo 404 for expired rights and no bars for a live right",
+        "Subscription price and ratio from issuer release before the first trading day, checked against parity"
+      ],
+      "falsification": "Proposed: E18-G0 data gate (30 sampled Main Market issues 2010-2022, >=10 later delisted; D1 prices >=27/30, D2 terms >=27/30, D3 parity sanity >=27/30, D4 custodian sale clause in 5) fails -> data_blocked. E18-G1 (prereg after G0, reads no holding returns) NO-GO if median ask-side discount of tradable events < 2x measured round-trip cost, fewer than 100 events pass the liquidity filter, or >20 % of discounts rest on stale prices",
+      "validation": "Not frozen. Profitability test only after G1, preregistered, 2009-2022; holdout from 2023 not used for development",
+      "experiments": [],
+      "notes": "2026-11-16: chosen in docs/NEXT_EDGE_CANDIDATE_REVIEW.md over Nasdaq announcement drift (needs text to sign events; delisted prices) and index changes (too few events). Not arbitrage on ISK: holder bears share risk. Probe of Nasdaq price download for expired order book 517511 was stopped by the session permission check and not run; G0 needs the user's approval for that source or a manual check."
     }
   ]
 }

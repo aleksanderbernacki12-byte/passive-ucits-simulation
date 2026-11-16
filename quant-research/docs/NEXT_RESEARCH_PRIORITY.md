@@ -1,4 +1,18 @@
-# Nästa forskningsriktning efter E17
+# Nästa forskningsriktning efter E9
+
+**Rekommendation 2026-11-16: E18, rabatt i teckningsrätter i svenska företrädesemissioner. Första steget är datakontrollen E18-G0, gratis, högst en dag och utan avkastning.** Hela granskningen finns i [NEXT_EDGE_CANDIDATE_REVIEW.md](NEXT_EDGE_CANDIDATE_REVIEW.md). Inga sannolikheter för framgång anges.
+
+| Kandidat | Utfall |
+|---|---|
+| A. Underreaktion på Nasdaq Nordic-meddelanden | Avvisad: riktning kräver textklassning, och kurser för avnoterade saknas |
+| B. Indexändringar (OMXS30) | Avvisad: data gratis men cirka 7 + 7 händelser 2009–2022, och effekten avtar. R4 kvarstår |
+| C. Teckningsrätter, registrerad som **E18** | Vald villkorat: tvingad försäljning före känt slutdatum, objektiva händelser, 265 på Main Market 2009–2022. **Pris för förfallna rätter är inte bekräftat** |
+
+**Före G0 krävs ditt beslut:** godkänn hämtning från Nasdaqs publika prisadress för förfallna orderböcker, eller kontrollera en förfallen rätt manuellt på nasdaq.com. Om G0 faller saknar listan en stark kandidat. Nästa steg blir då att skaffa en överlevnadsfri nordisk prisdatabas, inte att starta ett nytt experiment.
+
+---
+
+# Tidigare: nästa forskningsriktning efter E17
 
 **Rekommendation: E9, kurstryck från återinvesterade utdelningar under den svenska utdelningssäsongen, prövad på ett brett svenskt index. Första steget är en gratis datakontroll, E9-G1, som inte läser någon avkastning på signaldagar.** Ingenting är startat, köpt eller testat. Inga sannolikheter för framgång anges. Skriven 2026-11-15 efter att E17-D3 blev NO-GO. Den förra rekommendationen (E17, 2026-11-11) står kvar längst ned.
 

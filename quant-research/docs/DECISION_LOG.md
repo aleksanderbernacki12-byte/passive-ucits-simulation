@@ -301,3 +301,14 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | **Avvikelse 3** | IR-arkiv söktes inte för fyra fall; de räknas som saknade. Euroclear och FI prövades genom sökning, inte förfrågan |
 | Resultat | P1 föll (MDE 0,34 % mot 0,14 % per signaldag), E1 föll (0,38 % netto vid 100 000 kr). U1, D1, D2, V1 källa och punkt-i-tid, V2 och K1 föll. V1-regeln och V3 (2020, 10/10) klarade |
 | **Beslut** | **NO-GO.** E9 `rejected` på styrka och ekonomi, inte falsifierad. Inget lönsamhetstest |
+
+## Val av nästa kandidat efter E9, 2026-11-16
+| Beslut | Val och skäl |
+|---|---|
+| E9 | Oförändrad: protokoll, resultat och NO-GO står kvar. Ingen E9-G2 |
+| Felmönster | Kurser för försvunna bolag, händelser ur text, för få oberoende tillfällen, effekt under kostnad, sent upptäckta hinder. Hårda krav och preferenser skrivna i `docs/NEXT_EDGE_CANDIDATE_REVIEW.md`. Gratis data är en preferens, inte ett krav |
+| A, Nasdaq-meddelanden | Avvisad före test. Kategorierna saknar riktning, så signalen kräver textklassning. Yahoo ger 404 för avnoterade (KLED.ST, MEDA-A.ST) |
+| B, indexändringar | Avvisad före test, R4 kvarstår. OMXS30-översynerna 2009–2026 är gratis och tidsstämplade, men 20 av 29 lästa saknar ändring. Cirka 7 tillägg och 7 borttagningar 2009–2022 |
+| C, teckningsrätter (E18) | Vald villkorat. 265 vanliga emissioner på Main Market 2009–2022 och 155 på First North 2020–2022 ur börsmeddelanden med orderboks-ID och datum. Pris för förfallna rätter är inte bekräftat: Yahoo ger 404, och försöket mot Nasdaqs nedladdningsadress stoppades av sessionens behörighetskontroll och kördes inte |
+| Nästa steg | E18-G0: gratis datakontroll, högst en dag och utan avkastning. Gränserna låses före hämtning. Kräver användarens godkännande av priskällan. Faller G0 är listan utan stark kandidat, och då rekommenderas en överlevnadsfri nordisk prisdatabas |
+| Läst avkastning | Ingen. Inga köp, inga affärer |
