@@ -2,6 +2,13 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## E9-G1: avslutad 2026-11-16, NO-GO
+**Beslut:** [E9_G1_RESEARCH_DECISION.md](docs/E9_G1_RESEARCH_DECISION.md). Protokoll fryst i `4b6ee27`. **P1 föll** (minsta upptäckbara effekt 0,34 % per signaldag med 14 säsonger mot rimliga 0,14 %) och **E1 föll** (cirka 380 kr netto per år vid 100 000 kr). Datakontrollerna U1, D1, D2, V1 (källa, punkt-i-tid), V2 och K1 föll också; betalningsregeln (avstämning + 3 handelsdagar) och dateringen av 2020-indragningarna höll. E9 `rejected` på styrka och ekonomi, inte falsifierad.
+
+**Underlag:** `config/edge_e9_g1.toml`, `src/quant_research/edge/e9.py`, `research_edge_e9.py`, kommandon `edge-e9-g1-sample` och `edge-e9-g1-data`, rapporter `reports/e9_g1_*.json/csv`, rådata `data/raw/E9/` (gitignorerad). Dokument `docs/E9_*.md`.
+
+**Lärdom för nästa kandidat:** mekanismer på marknadsnivå i ett land med en säsong per år ger för få oberoende observationer. Sök många oberoende händelser per år, i instrument som inte försvinner, med gratis punkt-i-tid-data. Nästa riktning är inte vald.
+
 ## Nästa riktning: E9, beslutad 2026-11-15
 **Rekommendation:** [NEXT_RESEARCH_PRIORITY.md](docs/NEXT_RESEARCH_PRIORITY.md). E9, kurstryck från återinvesterade utdelningar under den svenska säsongen, på ett brett svenskt index. Valt framför PEAD (A) och svenska insynsköp (C), som båda är blockerade på kurser för försvunna bolag. **Första steget E9-G1 är gratis och läser ingen avkastning på signaldagar.** Det låses i Git innan någon data hämtas. Inget är startat. E17 är stängd och `rejected` på metod, inte ekonomi.
 

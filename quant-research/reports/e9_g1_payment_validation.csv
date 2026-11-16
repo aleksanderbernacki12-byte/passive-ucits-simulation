@@ -1,0 +1,43 @@
+case,ticker,yahoo_ex_date,yahoo_amount,record_date,payment_date,primary_amount,rule_ok,source_ok,point_in_time_strict_ok,yahoo_ex_ok,yahoo_amount_ok,source_time,source_url,note
+1,ADDT-B.ST,2009-08-25,0.416667,2009-08-27,2009-09-01,5.0,1,1,1,1,1,2009-08-24 16:30,https://view.news.eu.nasdaq.com/view?id=b779a8e75d534071e3fecde534cb2ea42&lang=sv&src=listed,
+2,SVOL-B.ST,2009-11-20,0.375,2009-11-24,2009-11-27,3.0,1,1,1,1,1,2009-11-19 17:39,https://view.news.eu.nasdaq.com/view?id=bf391f4c3347c95700b7ec54a13da8d8d&lang=sv&src=listed,
+3,SKIS-B.ST,2009-12-14,2.5,,,,,0,0,,,,,no release with record date in the Nasdaq archive (247 SkiStar releases); IR archive not searched
+4,NCC-B.ST,2010-04-15,6.0,2010-04-19,2010-04-22,6.0,1,1,1,1,1,2010-04-14 16:20,https://view.news.eu.nasdaq.com/view?id=b9c29e1a9638c8017d937b96d24953caa&lang=sv&src=listed,
+5,GETI-B.ST,2010-04-21,2.592747,2010-04-26,,2.75,,0,0,0,0,2010-04-21 16:08,https://view.news.eu.nasdaq.com/view?id=b8b0d3e94aa2bff63efe19845e7695478&lang=en&src=listed,payment date not published; Yahoo ex-date one day early; Yahoo amount adjusted by a non-split factor
+6,LATO-B.ST,2010-05-12,0.6875,,,,,0,0,,,,,no release with record date in the Nasdaq archive window
+7,INTRUM.ST,2011-04-01,0.821924,2011-04-05,2011-04-08,4.1,1,1,1,1,0,2011-03-31 16:00,https://view.news.eu.nasdaq.com/view?id=b3c18b8edb25093b3b2c0d3f15aaef492&lang=en&src=listed,Yahoo amount 0.82 (factor 0.20) not explained by splits
+8,ATRLJ-B.ST,2011-04-08,0.48,2011-04-12,2011-04-15,2.4,1,1,0,1,0,2011-04-08 09:37,https://view.news.eu.nasdaq.com/view?id=b5037396e706b1dbf66c6810e940a1fd5&lang=sv&src=listed,dates only in AGM communique 4 sessions before payment; Yahoo amount 0.48
+9,BETS-B.ST,2011-05-13,2.675,2011-05-20,2011-06-16,,0,1,1,0,,2011-05-12 13:20,https://view.news.eu.nasdaq.com/view?id=b6ff1b623b1356ef7b8688e643e35b892&lang=sv&src=listed,"share redemption programme, not a dividend; cash about 16 June; Yahoo books it as a dividend"
+10,FABG.ST,2012-03-30,1.5,2012-04-03,2012-04-10,3.0,1,1,1,1,1,2012-03-29 16:45,https://view.news.eu.nasdaq.com/view?id=bb0db68e4ce27d3d7c761ef025fd182b5&lang=en&src=listed,Easter
+11,HOLM-B.ST,2012-03-30,4.0,2012-04-03,2012-04-10,8.0,1,1,1,1,1,2012-02-21 10:00,https://view.news.eu.nasdaq.com/view?id=b7b0ce1d508a1d94c2e003859c5038bd6&lang=en&src=listed,Easter
+12,INVE-B.ST,2012-04-18,1.5,,,,,0,0,,,2012-01-24 07:16,https://view.news.eu.nasdaq.com/view?id=bb501822e6d97812c8d23329980aa8b39&lang=en&src=listed,only the year-end report found; no AGM release with record date
+13,CAST.ST,2013-03-22,2.879045,2013-03-26,,3.95,,0,0,1,0,2013-03-21 18:43,https://view.news.eu.nasdaq.com/view?id=b411d452637c53644d8670fd8e9e20c2f&lang=sv&src=listed,payment date not published; Yahoo amount 2.88 (rights-issue factor)
+14,ASSA-B.ST,2013-04-26,1.7,2013-04-30,2013-05-06,5.1,1,1,1,1,1,2013-04-25 15:00,https://view.news.eu.nasdaq.com/view?id=bf519ad02812973c2dc1a4a37beb2cd5f&lang=sv&src=listed,1 May
+15,MTG-B.ST,2013-05-15,8.842554,2013-05-17,2013-05-22,10.0,1,1,1,1,0,2013-05-14 10:30,https://view.news.eu.nasdaq.com/view?id=ba6b8776a3cdf907d596c59a9505137e0&lang=en&src=listed,Yahoo amount 8.84 (spin-off factor)
+16,INTRUM.ST,2014-04-24,1.152699,2014-04-28,2014-05-02,5.75,1,1,1,1,0,2014-04-23 15:00,https://view.news.eu.nasdaq.com/view?id=b5d65e90e3f5c62e78379ffea5e35f349&lang=sv&src=listed,Yahoo amount 1.15
+17,WALL-B.ST,2014-04-30,0.5,2014-05-05,2014-05-08,2.0,1,1,1,1,1,2014-04-29 18:30,https://view.news.eu.nasdaq.com/view?id=be602c431c1abb690b9e970de1a7734d5&lang=sv&src=listed,
+18,ADDT-B.ST,2014-08-28,0.75,2014-09-01,2014-09-04,3.0,1,1,1,1,1,2014-08-27 17:00,https://view.news.eu.nasdaq.com/view?id=b8b63500f3488866a5408bc1ea41865c3&lang=sv&src=listed,
+19,HPOL-B.ST,2015-05-05,1.2,2015-05-06,2015-05-11,12.0,1,1,1,1,1,2015-05-04 16:00,https://view.news.eu.nasdaq.com/view?id=b84947c050ae46617a876fce346659ff5&lang=sv&src=listed,
+20,SAND.ST,2015-05-08,3.5,2015-05-11,2015-05-15,3.5,1,1,1,1,1,2015-03-30 11:00,https://view.news.eu.nasdaq.com/view?id=ba5837cb287fbb32b78f25d70759afc13&lang=en&src=listed,Ascension
+21,HUSQ-B.ST,2015-10-22,1.1,2015-10-23,2015-10-28,1.1,1,1,1,1,1,2015-04-21 17:15,https://view.news.eu.nasdaq.com/view?id=bdc70f57ad5ccea278f8cebae2509b2b9&lang=sv&src=listed,second instalment decided in April
+22,SHB-A.ST,2016-03-17,6.0,2016-03-18,2016-03-23,6.0,1,1,0,1,1,2016-03-16 14:20,https://view.news.eu.nasdaq.com/view?id=be70f331339ac6ffe3cd4156a6d4d6f89&lang=en&src=listed,dates found only in AGM communique 4 sessions before payment
+23,SCA-B.ST,2016-04-15,5.75,2016-04-18,2016-04-21,5.75,1,1,1,1,1,2016-03-09 18:35,https://view.news.eu.nasdaq.com/view?id=bd2e47c8f18f64761bd4c927deb0e5249&lang=sv&src=listed,
+24,SKIS-B.ST,2016-12-12,2.25,,,,,0,0,,,,,no release with record date in the Nasdaq archive
+25,CAST.ST,2017-03-24,2.100112,2017-03-27,,2.5,,0,0,1,0,2017-03-23 18:39,https://view.news.eu.nasdaq.com/view?id=bb4ff6bcb6d57deb9b84f86a4811d585b&lang=sv&src=listed,payment date not published; Yahoo amount 2.10 (rights-issue factor)
+26,WALL-B.ST,2017-04-27,0.425,2017-04-28,2017-05-04,0.85,1,1,1,1,1,2017-04-26 18:00,https://view.news.eu.nasdaq.com/view?id=ba5bd0c96c099eb32bf47663d5f8f1b3c&lang=sv&src=listed,two instalments
+27,HUSQ-B.ST,2017-10-05,1.3,2017-10-06,2017-10-11,1.3,1,1,1,1,1,2017-04-04 16:30,https://view.news.eu.nasdaq.com/view?id=b41153455761a889ac7f05829b6651b44&lang=sv&src=listed,second instalment
+28,AZA.ST,2018-03-21,2.1,2018-03-22,2018-03-27,10.5,1,1,1,1,1,2018-03-20 16:30,https://view.news.eu.nasdaq.com/view?id=b1aa67a486a421c1bca0db8b4cae8c191&lang=en&src=listed,
+29,ATCO-A.ST,2018-04-25,1.75,2018-04-26,2018-05-02,7.0,1,1,1,1,1,2018-04-24 17:00,https://view.news.eu.nasdaq.com/view?id=bb8aab43bfe77ac20871bd15ceb282034&lang=en&src=listed,1 May
+30,CATE.ST,2018-04-27,4.5,2018-04-30,2018-05-04,4.5,1,1,1,1,1,2018-04-26 16:15,https://view.news.eu.nasdaq.com/view?id=b252780e317fc79bcc7d77b842ec65de4&lang=sv&src=listed,1 May
+31,SWEC-B.ST,2019-04-12,1.833333,2019-04-15,2019-04-18,5.5,1,1,0,1,1,2019-04-11 16:15,https://view.news.eu.nasdaq.com/view?id=bd06e8b87ef46a82bc50c73c50e5ad906&lang=en&src=listed,dates found only in AGM communique 4 sessions before payment
+32,THULE.ST,2019-04-29,3.5,2019-04-30,2019-05-06,3.5,1,1,1,1,1,2019-04-26 12:15,https://view.news.eu.nasdaq.com/view?id=b64925558aeceb0ee2410ee8fcf44484a&lang=en&src=listed,1 May
+33,BOL.ST,2019-05-23,4.25,2019-06-19,2019-06-25,4.25,1,1,1,0,1,2019-05-03 12:40,https://view.news.eu.nasdaq.com/view?id=b7dacdd9f816b78e1ffa8d4d6b66ee246&lang=sv&src=listed,"redemption: cash 25 June, a month after the Yahoo date"
+34,EKTA-B.ST,2020-02-21,0.9,2020-02-24,2020-02-27,0.9,1,1,1,1,1,2019-08-22 15:00,https://view.news.eu.nasdaq.com/view?id=b83b227c2a4e7c6dcc8e4c39fbbca2a20&lang=sv&src=listed,second instalment decided in August
+35,GETI-B.ST,2020-06-29,1.5,2020-06-30,2020-07-03,1.5,1,1,0,1,1,2020-06-26 10:30,https://view.news.eu.nasdaq.com/view?id=b727c1f3a8192d19ab5ffc899723285a6&lang=en&src=listed,postponed AGM; dates found only 4 sessions before payment
+36,HOLM-B.ST,2020-09-17,3.5,2020-09-18,2020-09-23,3.5,1,1,0,1,1,2020-09-16 12:00,https://view.news.eu.nasdaq.com/view?id=bd4201c90216113789795d514a69f4ca7&lang=sv&src=listed,EGM after 2020 withdrawal; payment date only 4 sessions before
+37,AAK.ST,2021-05-10,2.3,2021-05-11,2021-05-17,2.3,1,1,0,1,1,2021-05-07 13:00,https://view.news.eu.nasdaq.com/view?id=be7f04b9b900ababd3792cbe7e2eb3e2c&lang=sv&src=listed,Ascension; payment date found only 4 sessions before
+38,LUMI.ST,2021-06-03,0.419244,,,,0,0,0,,,2021-02-19 01:06,https://view.news.eu.nasdaq.com/view?id=b127de94c302f1b9c9b6d8ec3359e7b72&lang=en&src=listed,Canadian issuer: SEK paid about 20 days after record in every quarterly release found; June 2021 release not retrieved
+39,HM-B.ST,2021-10-29,6.5,2021-11-01,2021-11-04,6.5,1,1,0,1,1,2021-10-28 12:10,https://view.news.eu.nasdaq.com/view?id=b82386456a10739c23aec2479f576529c&lang=sv&src=listed,payment date found only 4 sessions before
+40,NCC-B.ST,2022-04-06,3.0,2022-04-07,,3.0,,0,0,1,1,2022-04-05 16:30,https://view.news.eu.nasdaq.com/view?id=b97751b827375817154e7d5d18fb3b2dc&lang=sv&src=listed,payment date not published
+41,INVE-B.ST,2022-11-04,1.0,2022-11-07,2022-11-10,1.0,1,1,1,1,1,2022-05-03 15:30,https://view.news.eu.nasdaq.com/view?id=b386aff8d81703a1b4dd5650548e9d694&lang=sv&src=listed,second instalment decided in May
+42,SKIS-B.ST,2022-12-12,3.0,2022-12-13,2022-12-16,3.0,1,1,1,1,1,2022-11-03 09:30,https://view.news.eu.nasdaq.com/view?id=b4fdcfba334f15dd4a115db65328dd04d&lang=en&src=listed,

@@ -289,3 +289,15 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Lärdom | Hinder i nästan varje hypotes om enskilda aktier är kurser för försvunna bolag (E12 mätte 73–84 %). E17 visade att händelser som måste tolkas ur text inte går att återskapa punkt-i-tid med fasta regler |
 | **Val** | **E9.** Enda kandidaten med ett avgörande svar utan köp, utan textklassning och utan överlevarbias i instrumentet. Svagheter, sagda före data: en säsong per år och liten vinst i kronor |
 | Nästa steg | E9-G1, gratis och utan avkastning på signaldagar: indexserie, utdelningsschema, betalningsfördröjning, beslutat mot utbetalt, avnoterade, styrka och kostnad. Låses innan data hämtas. Inget lönsamhetstest |
+
+## E9-G1, kurstryck från återinvesterade utdelningar, 2026-11-16
+| Beslut | Val och skäl |
+|---|---|
+| Mekanism | NBER 2022 läst i fulltext: signalen är betalningsdagen och dagen före, delade med marknadsvärdet dagen före. Ex-dagen och indexets ex-justering är aldrig signal. Sverige ingår i studiens 58 marknader, men det finns ingen landsvis siffra |
+| Revision före frysning | Utkastets schema från bruttoindex minus prisindex ströks (ger ex-dagar, inte betalningar). P1 jämförs med rimlig effekt, inte med rundkostnad; E1 tillagd för netto. Säsongsåret är enheten. U1, D2 och V3 tillagda |
+| Frysning | Protokoll, kod och tester i `4b6ee27`, innan någon G1-mätning |
+| **Avvikelse 1** | D1:s referens (Nasdaq OMXSPI ∪ Yahoo ^OMX) hade ickedagar och saknade amerikanska helgdagar. D1 redovisas som underkänd (98,94 %); mot riktig kalender 99,41 % |
+| **Avvikelse 2** | V1 mättes mot riktig svensk handelskalender. Två skenbara fel från en första kalender (1 maj 2018) rättades före sammanställningen |
+| **Avvikelse 3** | IR-arkiv söktes inte för fyra fall; de räknas som saknade. Euroclear och FI prövades genom sökning, inte förfrågan |
+| Resultat | P1 föll (MDE 0,34 % mot 0,14 % per signaldag), E1 föll (0,38 % netto vid 100 000 kr). U1, D1, D2, V1 källa och punkt-i-tid, V2 och K1 föll. V1-regeln och V3 (2020, 10/10) klarade |
+| **Beslut** | **NO-GO.** E9 `rejected` på styrka och ekonomi, inte falsifierad. Inget lönsamhetstest |

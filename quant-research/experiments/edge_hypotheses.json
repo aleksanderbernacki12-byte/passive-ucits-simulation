@@ -250,7 +250,7 @@
     {
       "id": "E9",
       "name": "Dividend reinvestment price pressure in the Swedish season",
-      "status": "evidence_gathering",
+      "status": "rejected",
       "research_source": [
         "Hartzmark & Solomon, AER 2025, Market-Wide Predictable Price Pressure [S]",
         "Hartzmark & Solomon, NBER w30688 2022 [S]",
@@ -267,8 +267,36 @@
       ],
       "falsification": "Proposed: reject before any return is read if the year-clustered MDE per signal day exceeds break-even for an ISK round trip, or the schedule cannot be built from free data; after G1, reject if T1 (2016-2022) shows no excess return on preregistered payment days",
       "validation": "Not frozen",
-      "experiments": [],
-      "notes": "2026-11-15: selected as next experiment after E17-D3 NO-GO (docs/NEXT_RESEARCH_PRIORITY.md). Only candidate with a decisive free answer, no text classification and no survivorship in the traded instrument. Weakness: one season per year and modest SEK gain. First step E9-G1, to be frozen before any data is fetched. Nothing run."
+      "experiments": [
+        {
+          "name": "edge_e9_g1",
+          "outcome": "no_go_power_and_economics",
+          "config": "config/edge_e9_g1.toml",
+          "freeze_commit": "4b6ee27",
+          "gates": {
+            "U1": "fail: no free full-market source with market cap and payment dates",
+            "D1": "fail 0.9894 vs 0.99 under frozen reference (0.9941 against a true Swedish calendar; definition defect reported)",
+            "D1_agreement": "pass 0.9991",
+            "D2": "fail XACT OMXS30 coverage 0.508 (Yahoo gap 2008-2013)",
+            "V1_rule": "pass literally: 2 errors, 8 not verifiable of 42",
+            "V1_source": "fail 9 missing",
+            "V1_point_in_time": "fail 16",
+            "V2_yahoo": "fail 9 of 37",
+            "V3_2020": "pass 10/10",
+            "V4": "not evaluable",
+            "P1": "fail MDE 0.0034 per signal day (14 years) vs central plausible 0.0014",
+            "E1": "fail net 0.38 % a year at SEK 100 000, -0.18 % at SEK 50 000",
+            "K1": "fail: spread undocumented, courtage only from search excerpts"
+          },
+          "note": "2026-11-16. Free data only, no signal-month return read, no purchase. Not a falsification: 14 Swedish seasons cannot detect an effect of the paper's size, and that size is not worth trading at this capital. docs/E9_G1_RESEARCH_DECISION.md"
+        }
+      ],
+      "notes": "2026-11-15: selected as next experiment after E17-D3 NO-GO (docs/NEXT_RESEARCH_PRIORITY.md). Only candidate with a decisive free answer, no text classification and no survivorship in the traded instrument. Weakness: one season per year and modest SEK gain. First step E9-G1, to be frozen before any data is fetched. Nothing run. 2026-11-16 G1: NO-GO (P1 and E1 failed; data gates U1, D1, D2, V1, V2, K1 also failed). Mechanism not falsified.",
+      "rejection_basis": {
+        "type": "power_and_economics",
+        "economic_hypothesis_tested": false,
+        "reopen_only_by": "a source with many more independent seasons (multi-country panel) or direct reinvestment-flow data"
+      }
     },
     {
       "id": "R1",
