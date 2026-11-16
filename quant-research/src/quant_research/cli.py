@@ -48,6 +48,7 @@ from quant_research.research_edge_e12_g2 import (
 from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12_power_audit
 from quant_research.research_edge_e17_d2 import run_e17_d2_blind_compare, run_e17_d2_bundles, run_e17_d2_k4_amendment, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
 from quant_research.research_edge_e9 import run_e9_g1_data, run_e9_g1_sample
+from quant_research.research_edge_e18 import run_e18_g0_check, run_e18_g0_sample
 from quant_research.research_edge_e17_d3 import run_e17_d3_bundles, run_e17_d3_compare, run_e17_d3_reconstruct, run_e17_d3_sample, run_e17_d3_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
@@ -154,6 +155,8 @@ def main() -> None:
     commands.add_parser("edge-e9-g1-sample", help="E9-G1 frozen payment-date sample and 2020 candidates from the E1 survivor frame")
     e9_data = commands.add_parser("edge-e9-g1-data", help="E9-G1 free index audit and power from control months only; no signal-month return")
     e9_data.add_argument("--cost-per-round-trip", type=float, default=None)
+    commands.add_parser("edge-e18-g0-sample", help="E18-G0 frozen frame and stratified sample from Nasdaq Stockholm rights notices")
+    commands.add_parser("edge-e18-g0-check", help="E18-G0 free coverage of rights, BTA, share series and terms; no returns or discounts")
     commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
     commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
@@ -248,6 +251,10 @@ def main() -> None:
         print(run_e9_g1_sample(root))
     elif arguments.command == "edge-e9-g1-data":
         print(run_e9_g1_data(root, arguments.cost_per_round_trip))
+    elif arguments.command == "edge-e18-g0-sample":
+        print(run_e18_g0_sample(root))
+    elif arguments.command == "edge-e18-g0-check":
+        print(run_e18_g0_check(root))
     elif arguments.command == "edge-e17-d3-universe":
         print({key: value for key, value in run_e17_d3_universe(root).items() if key != "power_grid"})
     elif arguments.command == "edge-e17-d3-sample":

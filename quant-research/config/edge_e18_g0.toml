@@ -1,0 +1,28 @@
+# E18-G0, frozen 2026-11-17 before the sample is drawn and before any coverage is measured.
+# Human-readable protocol: docs/E18_G0_PREREGISTRATION.md. Free data only, no returns, no discounts, no purchase.
+
+[frame]
+source = "Nasdaq Stockholm exchange notices 'Listing of subscription rights ...' (data/raw/NEXTCAND, sha256 3c7b0f98d40f72cbd954d926fe9ea8c2723a32f7221dd2b31c262811d37cdad)"
+first_year = 2010
+last_year = 2022
+market = "Main Market (notice category not First North)"
+excluded = "unit rights; notices without exactly one subscription-rights block or without an issuer sentence (listed in the sample report)"
+
+[sample]
+seed = "e18-g0-20261117"
+per_stratum = 15
+strata = "listed = issuer found today as a 'Shares' instrument in api.nasdaq.com/api/nordic/search under the frozen name rule; delisted = not found"
+
+[access]
+documented_route = "api.nasdaq.com nordic search (today's instruments) and chart/download for the identifier search returns; honest client name"
+not_used = "inferred or enumerated instrument identifiers, logins, broker sessions, paid sources"
+
+[terms]
+lookback_days = 180
+max_texts = 8
+
+[gates]
+series_min = 27
+delisted_min = 13
+terms_min = 27
+max_median_tr_spread = 0.10
