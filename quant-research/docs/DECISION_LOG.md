@@ -360,3 +360,13 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Prov | 23 nya tester: gates och säkerhet med markördata. Hela sviten och `mypy --strict` gröna |
 | SEC-listor | E12: 11 059, exakt som frysta E12. E14: 18 878 första SC 13D 2010–2022 före börsfilter. E15 byggs ur SEC:s datamängder. Rättelse: EPS finns i 52–61 % av rapporterna, inte 90–93 % |
 | Status | Inget köpt, ingen data hämtad, ingen avkastning läst |
+
+## Sharadar: slutkontroll före köp, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| Utslag | **PURCHASE NOT READY.** Hinder B1–B6 i `docs/SHARADAR_FINAL_PURCHASE_GATE.md`: kontot inte skapat, inget ja på egen handel, CIK i `secfilings` obekräftat, C1:s nämnare för E14/E15 kräver beslut, E14/E15-listor ej klara, pris ej bekräftat |
+| Styrka | Tillägg T11 (placebo följer emittentens överlappande signaler), T12 (P1 med T_eff = T(1−ρ)/(1+ρ)), T13 (σ_m × volatilitetskvot före händelsen, signaldagen läses aldrig). Före data, bara strängare. Gränserna oförändrade |
+| Definitioner | T14: C1 utan okopplade händelser som Sharadar listar som annan värdepapperstyp. T15: dollaromsättning = close × volume (båda split-justerade enligt sharadar.com/prices) |
+| Export | Positionsantal flyttade till §8-fält, eftersom de med offentliga SEC-antal avslöjar täckningen |
+| Schema | Schemakontrollen provar kategorier, CIK i `secfilings` och åtgärdskoder. Ska köras på det fria provet före köp. Fråga 6 tillagd i mejlet |
+| SEC | E12 återskapad med samma SHA-256. E14-hämtningen begränsades av SEC efter 8 398 huvuden. Den återupptas från cachen med 0,5 s mellan anropen, utan ändrad identitet |

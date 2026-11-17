@@ -122,8 +122,10 @@ class SecClient:
         transport: Transport = urllib_transport,
         clock: Callable[[], float] = time.monotonic,
         sleep: Callable[[float], None] = time.sleep,
+        min_interval: float = SEC_MIN_INTERVAL_SECONDS,
     ) -> None:
         self._agent = sec_user_agent(environment)
+        self._min_interval = max(min_interval, SEC_MIN_INTERVAL_SECONDS)
         self._transport = transport
         self._clock = clock
         self._sleep = sleep
@@ -131,7 +133,7 @@ class SecClient:
 
     def _pace(self) -> None:
         if self._last_request is not None:
-            wait = SEC_MIN_INTERVAL_SECONDS - (self._clock() - self._last_request)
+            wait = self._min_interval - (self._clock() - self._last_request)
             if wait > 0.0:
                 self._sleep(wait)
         self._last_request = self._clock()

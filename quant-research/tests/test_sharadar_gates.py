@@ -18,11 +18,15 @@ from quant_research.edge.sec_signals import (
 )
 from quant_research.edge.sharadar_gates import (
     Positions,
+    adjusted_sigma,
     build_panel,
+    carry_over_pairs,
     coverage,
     daily_portfolio,
     distribution_consistent,
+    draw_from_cells,
     drop_repeats,
+    effective_months,
     entry_sessions,
     last_price_near_delisting,
     link_events,
@@ -34,6 +38,7 @@ from quant_research.edge.sharadar_gates import (
     security_master,
     split_consistent,
     total_z,
+    trailing_volatility,
 )
 from quant_research.research_sharadar_gates import run_sharadar_gate
 from tests.sharadar_synthetic import MARKER, build_world
@@ -84,6 +89,14 @@ def test_coverage_separates_link_rate_and_delisted_gap() -> None:
     result = coverage(linked, pd.Series([True, True, False, False]))
     assert result.linked_share == 0.5 and result.entry_share_active == 1.0 and result.entry_share_delisted == 0.5
     assert result.gap_pp == pytest.approx(50.0)
+
+
+def test_coverage_drops_only_unlinked_events_known_as_another_security_type() -> None:
+    linked = pd.DataFrame({"link": ["linked", "linked", "unlinked", "unlinked"], "delisted": [False, False, None, None]})
+    fund = pd.Series([False, True, True, False])
+    result = coverage(linked, pd.Series([True, True, False, False]), fund)
+    assert result.linked_share == pytest.approx(2 / 3) and result.out_of_universe_share == 0.25
+    assert result.absent_share == pytest.approx(1 / 3)
 
 
 def test_corporate_action_checks() -> None:
@@ -150,6 +163,46 @@ def test_placebos_match_cells_exclude_signal_names_and_are_deterministic(tmp_pat
     assert np.array_equal(first.sigma, second.sigma) and first.months_with_positions >= 4
 
 
+def test_placebo_keeps_one_name_through_overlapping_signals_of_one_issuer(tmp_path: Path) -> None:
+    world = build_world(tmp_path)
+    prices = pd.read_csv(world.root / "sharadar" / "SHARADAR_SEP.csv")
+    tickers = pd.read_csv(world.root / "sharadar" / "SHARADAR_TICKERS.csv", dtype=str)
+    panel = build_panel(prices, security_master(tickers).set_index("ticker")["sic2"], pd.Timestamp("2022-12-30"))
+    signal = Positions(np.array([1, 1, 1, 2]), np.array([100, 130, 400, 130]), np.array([162, 192, 462, 192]))
+    later, earlier = carry_over_pairs(signal)
+    assert later.tolist() == [1] and earlier.tolist() == [0]
+    cells = prepare_cells(panel, signal, 365)
+    rng = np.random.default_rng(0)
+    carried = 0
+    for _ in range(20):
+        placebo = draw_from_cells(panel, signal, cells, rng, 63, (later, earlier))
+        first = placebo.security[placebo.start == 100]
+        second = placebo.security[placebo.start == 130]
+        if first.size and panel.last_index[first[0]] >= 130:
+            assert first[0] in second.tolist()
+            carried += 1
+    assert carried > 0
+
+
+def test_volatility_window_ends_before_the_signal_day() -> None:
+    panel = build_panel(tiny_prices(), pd.Series({"X": 28, "Y": 35}), pd.Timestamp("2022-12-30"))
+    entry = 40
+    calm = trailing_volatility(panel, Positions(np.array([0]), np.array([entry]), np.array([entry])), window=20, gap=2)
+    panel.close_to_close[entry - 1:entry + 1, 0] = np.array([0.5, -0.5], dtype=panel.close_to_close.dtype)
+    assert np.array_equal(calm, trailing_volatility(panel, Positions(np.array([0]), np.array([entry]), np.array([entry])), window=20, gap=2))
+    panel.close_to_close[entry - 2, 0] = 0.5
+    assert trailing_volatility(panel, Positions(np.array([0]), np.array([entry]), np.array([entry])), window=20, gap=2)[0] > calm[0]
+
+
+def test_power_corrections_only_raise_sigma() -> None:
+    assert effective_months(200, 0.0) == 200 and effective_months(200, -0.3) == 200
+    assert effective_months(200, 0.2) == pytest.approx(200 * 0.8 / 1.2)
+    assert adjusted_sigma(0.015, 0.8, 204, 204.0) == pytest.approx(0.015)
+    assert adjusted_sigma(0.015, 1.2, 204, 204.0) == pytest.approx(0.018)
+    assert adjusted_sigma(0.015, float("nan"), 204, 102.0) == pytest.approx(0.015 * np.sqrt(2))
+    assert mde_annual(adjusted_sigma(0.0182, 1.0, 204, 136.0), 204, 3.236) == pytest.approx(mde_annual(0.0182, 136, 3.236))
+
+
 def test_french_parser_stops_at_annual_block() -> None:
     text = "intro\n\n,Mkt-RF,SMB,HML,RF\n200601,1.00,2.00,-1.00,0.10\n200602,0.50,0.00,0.00,0.10\n\n Annual Factors\n2006,1,1,1,1\n"
     frame = parse_french_monthly(text, ["Mkt-RF", "SMB", "HML", "RF"])
@@ -165,6 +218,9 @@ def test_end_to_end_gate_runs_on_synthetic_data_and_exports_only_allowlisted_fie
     assert MARKER not in exported and MARKER not in console.getvalue()
     assert report["evaluation"] == "not_exported_section_8" and "C1" not in report
     assert report["placebo_portfolios"] == 200 and report["P1"] in {"pass", "fail"}
+    assert "mean_positions_per_month" not in report and "positions_executable" not in report
+    assert report["sigma_m_adjusted"] >= report["sigma_m_upper80_median"] and report["months_effective"] <= report["months_with_positions"]
+    assert report["P1"] == ("pass" if report["sigma_m_adjusted"] <= report["sigma_m_upper80_limit"] else "fail")
     assert len(report["config_sha256"]) == 64
     full = json.loads((world.root / "out" / "E12_full.json").read_text())
     assert full["evaluation"]["actions_checked"] > 0 and full["evaluation"]["actions_passed"] == full["evaluation"]["actions_checked"]
@@ -227,3 +283,14 @@ def test_sue_needs_full_history_and_decile_uses_only_earlier_months() -> None:
     early = picked[picked["accepted"] < pd.Timestamp("2015-05-01")]
     again = top_decile_trailing(future, months=3)
     assert early["threshold"].tolist() == again[again["accepted"] < pd.Timestamp("2015-05-01")]["threshold"].tolist()
+
+
+def test_event_summary_counts_repeats_overlap_and_late_timestamps() -> None:
+    from quant_research.research_sharadar_events import summarize_events
+
+    frame = pd.DataFrame({"cik": ["1", "1", "2", "3"],
+                          "accepted": ["2019-01-02 16:31:00", "2019-01-10 10:00:00", "2019-01-05 08:00:00", "2019-06-03 18:00:00"]})
+    result = summarize_events(frame, "accepted", 63, "2019-01-01", "2019-12-31")
+    assert result["rows"] == 4 and result["issuers"] == 3 and result["same_issuer_within_holding"] == 1
+    assert result["weekend_share"] == 0.25 and result["after_1730_share"] == 0.25 and result["before_0930_share"] == 0.25
+    assert result["issuer_effective_n"] == pytest.approx(16 / 6) and result["months"] == 12

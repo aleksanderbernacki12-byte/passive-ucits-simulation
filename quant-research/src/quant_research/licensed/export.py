@@ -4,6 +4,7 @@ Two classes of field:
 - research: power results (sigma_m, MDE). Kept as research outputs under the licence (section 10).
 - evaluation: coverage and adjustment checks. These are conclusions about the data's fitness, which section 8 forbids
   disclosing to outsiders without Sharadar's written approval, so they are exported only with an approval reference.
+  Position counts are evaluation fields too: with the public SEC event counts they would reveal coverage.
 
 Every value is a number, a bool or one of a few fixed words. No ticker, name, date, identifier or free text can pass."""
 
@@ -29,7 +30,11 @@ RESEARCH_FIELDS: dict[str, type | tuple[type, ...]] = {
     "mde_annual": float,
     "mde_annual_upper80": float,
     "residual_autocorrelation_median": float,
-    "mean_positions_per_month": float,
+    "months_effective": float,
+    "issuer_repeat_share": float,
+    "volatility_ratio": float,
+    "sigma_m_adjusted": float,
+    "mde_annual_adjusted": float,
     "P1": str,
 }
 EVALUATION_FIELDS: dict[str, type | tuple[type, ...]] = {
@@ -39,6 +44,10 @@ EVALUATION_FIELDS: dict[str, type | tuple[type, ...]] = {
     "entry_price_share_delisted": float,
     "delisted_gap_pp": float,
     "ambiguous_link_share": float,
+    "out_of_universe_share": float,
+    "absent_share": float,
+    "positions_executable": int,
+    "mean_positions_per_month": float,
     "actions_checked": int,
     "actions_passed": int,
     "delisted_checked": int,

@@ -172,3 +172,21 @@ def test_schema_check_prints_only_fixed_column_names(tmp_path: Path) -> None:
     console = io.StringIO()
     assert not run_schema_check(console, world.environment)
     assert "missing action" in console.getvalue() and MARKER not in console.getvalue()
+
+
+def test_schema_check_fails_when_secfilings_carries_no_cik(tmp_path: Path) -> None:
+    import pandas as pd
+
+    from quant_research.research_sharadar_gates import run_schema_check
+
+    world = build_world(tmp_path, securities=6, events=3)
+    console = io.StringIO()
+    assert run_schema_check(console, world.environment)
+    assert console.getvalue().count(": ok") == 6
+    path = world.root / "sharadar" / "SHARADAR_TICKERS.csv"
+    tickers = pd.read_csv(path, dtype=str)
+    tickers["secfilings"] = f"https://example.invalid/{MARKER}"
+    tickers.to_csv(path, index=False)
+    console = io.StringIO()
+    assert not run_schema_check(console, world.environment)
+    assert "cik_in_secfilings: fail" in console.getvalue() and MARKER not in console.getvalue()

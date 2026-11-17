@@ -49,7 +49,7 @@ from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12
 from quant_research.research_edge_e17_d2 import run_e17_d2_blind_compare, run_e17_d2_bundles, run_e17_d2_k4_amendment, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
 from quant_research.research_edge_e9 import run_e9_g1_data, run_e9_g1_sample
 from quant_research.research_edge_e18 import run_e18_g0_check, run_e18_g0_sample
-from quant_research.research_sharadar_events import run_e12_event_list, run_e14_event_list, run_e15_event_list
+from quant_research.research_sharadar_events import run_e12_event_list, run_e14_event_list, run_e15_event_list, run_event_summary
 from quant_research.research_sharadar_gates import run_schema_check, run_sharadar_gate
 from quant_research.research_edge_e17_d3 import run_e17_d3_bundles, run_e17_d3_compare, run_e17_d3_reconstruct, run_e17_d3_sample, run_e17_d3_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
@@ -163,6 +163,7 @@ def main() -> None:
     e14_events = commands.add_parser("sharadar-events-e14", help="E14-G1 public event list: initial SC 13D from EDGAR indexes and headers")
     e14_events.add_argument("--fetch-headers", action="store_true", help="fetch one EDGAR header per accession (slow, SEC rate limit)")
     commands.add_parser("sharadar-events-e15", help="E15-G1 public event list: SUE top decile from SEC financial statement data sets")
+    commands.add_parser("sharadar-event-summary", help="Counts, issuer concentration, overlap and timestamp checks of the public event lists")
     commands.add_parser("sharadar-schema-check", help="Licensed account only: required column names in the bulk files (header rows only)")
     gate = commands.add_parser("sharadar-gate", help="Licensed account only: C1-C3 and placebo power P1; writes an allowlisted export")
     gate.add_argument("--hypothesis", choices=["E12", "E14", "E15"], required=True)
@@ -272,6 +273,8 @@ def main() -> None:
         print(run_e14_event_list(root, dict(os.environ), arguments.fetch_headers))
     elif arguments.command == "sharadar-events-e15":
         print(run_e15_event_list(root, dict(os.environ)))
+    elif arguments.command == "sharadar-event-summary":
+        print(json.dumps(run_event_summary(root), indent=1))
     elif arguments.command == "sharadar-schema-check":
         raise SystemExit(0 if run_schema_check() else 1)
     elif arguments.command == "sharadar-gate":

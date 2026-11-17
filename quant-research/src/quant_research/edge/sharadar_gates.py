@@ -2,11 +2,13 @@
 
 Frozen protocol: config/sharadar_gates.toml and docs/SHARADAR_GATES_PREREGISTRATION.md, with the pre-data amendments in
 docs/E12_E14_E15_GATE_READINESS.md. Nothing here computes a return for a signal event: signal events only supply entry
-days, holding lengths and matching cells for placebo portfolios. Placebo dispersion is the null distribution of a portfolio
+days, holding lengths, matching cells for placebo portfolios and the volatility of signal names over sessions that end
+two sessions before entry, so the signal day and everything after it are never read. Placebo dispersion is the null distribution of a portfolio
 built the same way without skill, not the residual volatility of the untested strategy."""
 
 import hashlib
 import re
+import warnings
 from collections.abc import Sequence
 from dataclasses import dataclass
 from statistics import NormalDist
@@ -17,6 +19,8 @@ import pandas as pd
 COMMON_CATEGORIES = ("Domestic Common Stock", "Domestic Common Stock Primary Class", "Domestic Common Stock Secondary Class")
 SIZE_GROUPS = 5
 SIZE_WINDOW = 21
+VOLATILITY_WINDOW = 60
+VOLATILITY_GAP = 2
 
 
 def seeded_rng(seed: str, label: str) -> np.random.Generator:
@@ -101,12 +105,20 @@ class Coverage:
     entry_share_active: float
     entry_share_delisted: float
     gap_pp: float
+    out_of_universe_share: float
+    absent_share: float
 
 
-def coverage(linked: pd.DataFrame, has_price: pd.Series) -> Coverage:
-    """C1: share of all events linked and priced on the entry day; entry-day price share among linked events by
-    later-delisted status. `has_price` is aligned to `linked` and False for unlinked events."""
+def coverage(linked: pd.DataFrame, has_price: pd.Series, out_of_universe: pd.Series | None = None) -> Coverage:
+    """C1: share of in-universe events linked and priced on the entry day; entry-day price share among linked events by
+    later-delisted status. `has_price` is aligned to `linked` and False for unlinked events. `out_of_universe` marks
+    unlinked events whose CIK Sharadar lists only as another security type (fund, ETF, ADR, preferred): the frozen event
+    definitions cover common stock, so these leave the denominator and are reported (amendment T14). An unlinked CIK
+    that Sharadar does not list at all stays in the denominator and counts against C1."""
     total = len(linked)
+    outside = (out_of_universe.reindex(linked.index).fillna(False).astype(bool) if out_of_universe is not None
+               else pd.Series(False, index=linked.index)) & (linked["link"] == "unlinked")
+    inside = ~outside
     usable = linked["link"] != "unlinked"
     priced = has_price.reindex(linked.index).fillna(False).astype(bool)
     delisted = linked["delisted"].fillna(False).astype(bool)
@@ -114,9 +126,11 @@ def coverage(linked: pd.DataFrame, has_price: pd.Series) -> Coverage:
     gone = priced[usable & delisted]
     share_active = float(active.mean()) if len(active) else 0.0
     share_gone = float(gone.mean()) if len(gone) else 0.0
-    return Coverage(total, float((priced & usable).sum()) / total if total else 0.0,
+    denominator = int(inside.sum())
+    return Coverage(total, float((priced & usable).sum()) / denominator if denominator else 0.0,
                     float((linked["link"] == "ambiguous").mean()) if total else 0.0, share_active, share_gone,
-                    100.0 * (share_active - share_gone))
+                    100.0 * (share_active - share_gone), float(outside.mean()) if total else 0.0,
+                    float((~usable & inside).sum()) / denominator if denominator else 0.0)
 
 
 def priced_on_entry(panel: "Panel", tickers: pd.Series, entries: pd.Series) -> pd.Series:
@@ -174,7 +188,8 @@ class Panel:
 def build_panel(prices: pd.DataFrame, sic2: pd.Series, research_end: pd.Timestamp) -> Panel:
     """prices: ticker, date, open, close, closeadj, closeunadj, volume. Rows after research_end are dropped first.
 
-    Size group: quintile of the trailing 21-session median dollar volume (closeunadj x volume), the day before use."""
+    Size group: quintile of the trailing 21-session median dollar volume, the day before use. Sharadar documents both
+    close and volume as split adjusted, so close x volume is the traded dollar amount (amendment T15)."""
     frame = prices[pd.to_datetime(prices["date"]) <= research_end]
     dates = pd.to_datetime(frame["date"])
     days = pd.DatetimeIndex(sorted(dates.unique()))
@@ -193,7 +208,7 @@ def build_panel(prices: pd.DataFrame, sic2: pd.Series, research_end: pd.Timestam
     close = matrix("close")
     with np.errstate(invalid="ignore", divide="ignore"):
         open_to_close = close / matrix("open") - 1.0
-    dollars = pd.DataFrame(matrix("closeunadj") * matrix("volume"), index=days, columns=tickers)
+    dollars = pd.DataFrame(close * matrix("volume"), index=days, columns=tickers)
     del close
     dollars = dollars.rolling(SIZE_WINDOW, min_periods=SIZE_WINDOW).median()
     ranks = dollars.rank(axis=1, pct=True).to_numpy()
@@ -286,7 +301,7 @@ def total_z(alpha_two_sided: float, power: float) -> float:
     return normal.inv_cdf(1.0 - alpha_two_sided / 2.0) + normal.inv_cdf(power)
 
 
-def mde_annual(sigma_monthly: float, months: int, z: float) -> float:
+def mde_annual(sigma_monthly: float, months: float, z: float) -> float:
     return z * sigma_monthly * 12.0 / float(np.sqrt(months))
 
 
@@ -340,13 +355,65 @@ def prepare_cells(panel: Panel, signal: Positions, window_days: int) -> Cells:
     return Cells(flat, offsets, lengths, fallback)
 
 
-def draw_from_cells(panel: Panel, signal: Positions, cells: Cells, rng: np.random.Generator, holding: int) -> Positions:
+def carry_over_pairs(signal: Positions) -> tuple[np.ndarray, np.ndarray]:
+    """Pairs (later, earlier) of positions in the same security whose holding periods overlap, ordered by the later
+    start. The strategy then holds that security twice; a placebo keeps its earlier pick so it is as concentrated."""
+    order = np.lexsort((signal.start, signal.security))
+    previous, current = order[:-1], order[1:]
+    overlap = (signal.security[previous] == signal.security[current]) & (signal.start[current] <= signal.end[previous])
+    later, earlier = current[overlap], previous[overlap]
+    by_start = np.argsort(signal.start[later], kind="stable")
+    return later[by_start], earlier[by_start]
+
+
+def draw_from_cells(panel: Panel, signal: Positions, cells: Cells, rng: np.random.Generator, holding: int,
+                    carry: tuple[np.ndarray, np.ndarray] | None = None) -> Positions:
+    picks = np.full(len(signal.security), -1, dtype=np.int64)
     matched = cells.lengths > 0
-    picks = cells.flat[cells.offsets[matched] + np.floor(rng.random(int(matched.sum())) * cells.lengths[matched]).astype(np.int64)]
-    starts = signal.start[matched]
+    picks[matched] = cells.flat[cells.offsets[matched] + np.floor(rng.random(int(matched.sum())) * cells.lengths[matched]).astype(np.int64)]
+    if carry is not None:
+        for later, earlier in zip(carry[0].tolist(), carry[1].tolist(), strict=True):
+            held = picks[earlier]
+            if held >= 0 and panel.last_index[held] >= signal.start[later]:
+                picks[later] = held
+    chosen = picks >= 0
+    picks, starts = picks[chosen], signal.start[chosen]
     ends = np.minimum(starts + holding - 1, panel.last_index[picks])
     keep = ends >= starts
     return Positions(picks[keep], starts[keep], ends[keep])
+
+
+def trailing_volatility(panel: Panel, positions: Positions, window: int = VOLATILITY_WINDOW, gap: int = VOLATILITY_GAP) -> np.ndarray:
+    """Standard deviation of daily close-to-close returns over `window` sessions ending `gap` sessions before entry, so
+    neither the signal day nor the entry day is read. NaN when less than two thirds of the window is priced."""
+    out = np.full(len(positions.security), np.nan)
+    last = positions.start - gap
+    ok = last - window + 1 >= 0
+    if not ok.any():
+        return out
+    rows = last[ok, None] - np.arange(window)[None, :]
+    values = panel.close_to_close[rows, positions.security[ok, None]].astype(np.float64)
+    enough = np.isfinite(values).sum(axis=1) >= (2 * window) // 3
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        spread = np.nanstd(values, axis=1, ddof=1)
+    out[ok] = np.where(enough, spread, np.nan)
+    return out
+
+
+def effective_months(months: int, rho: float) -> float:
+    """AR(1) variance inflation of a mean, T(1 - rho)/(1 + rho). Negative autocorrelation is not credited."""
+    positive = max(0.0, rho) if np.isfinite(rho) else 0.0
+    return months * (1.0 - positive) / (1.0 + positive)
+
+
+def adjusted_sigma(upper80: float, volatility_ratio: float, planned_months: int, months_effective: float) -> float:
+    """sigma_m compared with the frozen limit after two conservative corrections (amendments T12, T13): scaled up when
+    signal names were more volatile than their placebos before entry, and up by sqrt(T_planned / T_effective) because the
+    limit was derived as MDE <= 5 % with T_planned independent months. Neither correction can lower sigma_m."""
+    ratio = volatility_ratio if np.isfinite(volatility_ratio) else 1.0
+    months_factor = planned_months / months_effective if months_effective > 0 else float("inf")
+    return float(upper80 * max(1.0, ratio) * np.sqrt(max(1.0, months_factor)))
 
 
 @dataclass(frozen=True)
@@ -358,6 +425,8 @@ class PowerResult:
     mean_positions_per_month: float
     unmatched_share: float
     fallback_share: float
+    repeat_share: float
+    volatility_ratio: float
 
 
 def placebo_power(panel: Panel, signal: Positions, factors: pd.DataFrame, *, portfolios: int, seed: str, label: str,
@@ -368,17 +437,27 @@ def placebo_power(panel: Panel, signal: Positions, factors: pd.DataFrame, *, por
     months_with_positions = int(pd.Series(signal_count > 0, index=panel.days).groupby(panel.days.to_period("M")).any().sum())
     monthly_count = pd.Series(signal_count, index=panel.days).groupby(panel.days.to_period("M")).mean()
     cells = prepare_cells(panel, signal, window_days)
+    carry = carry_over_pairs(signal)
     unmatched_total = int((cells.lengths == 0).sum()) * portfolios
+    placebo_volatility_sum, placebo_volatility_count = 0.0, 0
     for _ in range(portfolios):
-        daily, _ = daily_portfolio(panel, draw_from_cells(panel, signal, cells, rng, holding))
+        placebo = draw_from_cells(panel, signal, cells, rng, holding, carry)
+        volatility = trailing_volatility(panel, placebo)
+        placebo_volatility_sum += float(np.nansum(volatility))
+        placebo_volatility_count += int(np.isfinite(volatility).sum())
+        daily, _ = daily_portfolio(panel, placebo)
         value, residuals = residual_sigma(monthly_returns(panel.days, daily), factors)
         sigma.append(value)
         upper.append(block_bootstrap_upper(residuals, rng, block, draws, 0.80))
         rho.append(autocorrelation(residuals))
+    signal_volatility = trailing_volatility(panel, signal)
+    signal_mean = float(np.nanmean(signal_volatility)) if np.isfinite(signal_volatility).any() else float("nan")
+    placebo_mean = placebo_volatility_sum / placebo_volatility_count if placebo_volatility_count else float("nan")
     attempts = max(portfolios * len(signal.security), 1)
     return PowerResult(np.array(sigma), np.array(upper), np.array(rho), months_with_positions,
                        float(monthly_count[monthly_count > 0].mean()) if (monthly_count > 0).any() else 0.0, unmatched_total / attempts,
-                       cells.fallback / max(len(signal.security), 1))
+                       cells.fallback / max(len(signal.security), 1), len(carry[0]) / max(len(signal.security), 1),
+                       signal_mean / placebo_mean if placebo_mean > 0 else float("nan"))
 
 
 def parse_french_monthly(text: str, columns: Sequence[str]) -> pd.DataFrame:

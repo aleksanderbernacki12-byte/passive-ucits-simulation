@@ -15,13 +15,17 @@ import numpy as np
 import pandas as pd
 
 from quant_research.edge.sharadar_gates import (
+    COMMON_CATEGORIES,
     Panel,
     Positions,
+    adjusted_sigma,
     build_panel,
+    cik_from_secfilings,
     coverage,
     distribution_consistent,
     entry_sessions,
     drop_repeats,
+    effective_months,
     last_price_near_delisting,
     link_events,
     mde_annual,
@@ -142,7 +146,11 @@ def evaluate(root: LicensedRoot, hypothesis: str) -> tuple[dict[str, Any], dict[
     first, last = first_month.start_time, min(last_month.end_time.normalize(), research_end)
     holding = int(specific["holding_sessions"])
 
-    master = security_master(_read_csv(root, INPUTS["tickers"], dtype=str, keep_default_na=False))
+    tickers = _read_csv(root, INPUTS["tickers"], dtype=str, keep_default_na=False)
+    master = security_master(tickers)
+    other_types = set(tickers.loc[~tickers["category"].isin(COMMON_CATEGORIES), "secfilings"].map(cik_from_secfilings).dropna())
+    other_types -= set(master["cik"])
+    del tickers
     events, intraday = _events(root, hypothesis, first, last)
     linked = link_events(events, master)
     prices = _prices(root, set(master["ticker"]), first - pd.Timedelta(days=60), research_end)
@@ -151,7 +159,7 @@ def evaluate(root: LicensedRoot, hypothesis: str) -> tuple[dict[str, Any], dict[
     if hypothesis == "E14":
         linked = drop_repeats(linked.dropna(subset=["entry"]), panel.days, "cik", holding)
     has_price = priced_on_entry(panel, linked["ticker"].astype(str), linked["entry"])
-    c1 = coverage(linked, has_price)
+    c1 = coverage(linked, has_price, linked["cik"].isin(other_types))
 
     actions = _read_csv(root, INPUTS["actions"], dtype={"ticker": str})
     actions_checked, actions_passed = _actions_check(actions, prices, panel, common["sample_seed"], int(checks["actions_sample"]), first, last)
@@ -167,6 +175,10 @@ def evaluate(root: LicensedRoot, hypothesis: str) -> tuple[dict[str, Any], dict[
     z = float(common["z_total"])
     upper_median = float(np.nanmedian(power.upper80))
     limit = float(specific["sigma_m_upper80_max"])
+    rho = float(np.nanmedian(power.autocorrelation))
+    months_effective = effective_months(months, rho)
+    volatility_ratio = power.volatility_ratio if np.isfinite(power.volatility_ratio) else 1.0
+    sigma_adjusted = adjusted_sigma(upper_median, volatility_ratio, int(specific["months"]), months_effective)
     research = {
         "hypothesis": hypothesis, "months": int(specific["months"]), "months_with_positions": months,
         "placebo_portfolios": int(len(power.sigma)), "sigma_m_median": float(np.median(power.sigma)),
@@ -174,9 +186,11 @@ def evaluate(root: LicensedRoot, hypothesis: str) -> tuple[dict[str, Any], dict[
         "sigma_m_upper80_median": upper_median, "sigma_m_upper80_limit": limit,
         "mde_annual": mde_annual(float(np.median(power.sigma)), max(months, 1), z),
         "mde_annual_upper80": mde_annual(upper_median, max(months, 1), z),
-        "residual_autocorrelation_median": float(np.nanmedian(power.autocorrelation)),
-        "mean_positions_per_month": power.mean_positions_per_month,
-        "P1": "pass" if upper_median <= limit else "fail",
+        "residual_autocorrelation_median": rho,
+        "months_effective": months_effective, "issuer_repeat_share": power.repeat_share,
+        "volatility_ratio": volatility_ratio, "sigma_m_adjusted": sigma_adjusted,
+        "mde_annual_adjusted": mde_annual(upper_median * max(1.0, volatility_ratio), max(months_effective, 1.0), z),
+        "P1": "pass" if sigma_adjusted <= limit else "fail",
     }
     c1_pass = c1.linked_share >= checks["link_min"] and c1.gap_pp <= checks["delisted_gap_max_pp"]
     c2_pass = actions_checked >= int(checks["actions_sample"]) and actions_passed >= int(checks["actions_pass_min"])
@@ -184,6 +198,8 @@ def evaluate(root: LicensedRoot, hypothesis: str) -> tuple[dict[str, Any], dict[
     evaluation = {
         "events_total": c1.events_total, "events_linked_share": c1.linked_share, "entry_price_share_active": c1.entry_share_active,
         "entry_price_share_delisted": c1.entry_share_delisted, "delisted_gap_pp": c1.gap_pp, "ambiguous_link_share": c1.ambiguous_share,
+        "out_of_universe_share": c1.out_of_universe_share, "absent_share": c1.absent_share,
+        "positions_executable": int(len(signal.security)), "mean_positions_per_month": power.mean_positions_per_month,
         "actions_checked": actions_checked, "actions_passed": actions_passed, "delisted_checked": delisted_checked,
         "delisted_last_price_share": delisted_passed / delisted_checked if delisted_checked else 0.0,
         "placebo_unmatched_share": power.unmatched_share, "placebo_fallback_share": power.fallback_share,
@@ -221,8 +237,15 @@ REQUIRED_COLUMNS = {
 }
 
 
+CONTENT_CHECKS = ("categories", "cik_in_secfilings", "action_codes")
+REQUIRED_ACTIONS = ("split", "dividend", "delisted")
+CIK_SHARE_MIN = 0.9
+
+
 def run_schema_check(console: TextIO | None = None, environment: dict[str, str] | None = None) -> bool:
-    """Read only the header row of each bulk file; print missing required column names from the fixed list, nothing else."""
+    """Required column names, then three content checks the gates depend on but Sharadar's documentation does not
+    settle: the common-stock category strings exist, secfilings carries a CIK for at least 90 % of common-stock rows, and
+    the split, dividend and delisted action codes exist. Prints only fixed names and the words ok or fail."""
     out = console if console is not None else sys.stdout
     root = LicensedRoot.from_environment(environment)
     ok = True
@@ -233,4 +256,16 @@ def run_schema_check(console: TextIO | None = None, environment: dict[str, str] 
             missing = [column for column in columns if column not in header]
             ok = ok and not missing
             out.write(f"{table}: {'ok' if not missing else 'missing ' + ', '.join(missing)}\n")
+        if not ok:
+            return False
+        tickers = _read_csv(root, INPUTS["tickers"], dtype=str, keep_default_na=False, usecols=["table", "category", "secfilings"])
+        common = tickers[(tickers["table"] == "SEP") & tickers["category"].isin(COMMON_CATEGORIES)]
+        ciks = common["secfilings"].map(cik_from_secfilings)
+        actions = set(_read_csv(root, INPUTS["actions"], dtype=str, usecols=["action"])["action"].dropna().str.strip())
+        results = {"categories": len(common) > 0,
+                   "cik_in_secfilings": len(common) > 0 and float(ciks.notna().mean()) >= CIK_SHARE_MIN,
+                   "action_codes": all(code in actions for code in REQUIRED_ACTIONS)}
+        for name in CONTENT_CHECKS:
+            out.write(f"{name}: {'ok' if results[name] else 'fail'}\n")
+        ok = all(results.values())
     return ok

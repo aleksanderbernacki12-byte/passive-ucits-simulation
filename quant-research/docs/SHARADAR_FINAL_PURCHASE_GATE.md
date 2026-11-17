@@ -1,29 +1,42 @@
 # Sharadar: slutlig köpspärr
 
-**2026-11-17. Inget är köpt.** Nästa beslut gäller bara om datan ska köpas. Ingen ny hypotes ingår.
+**2026-11-17, slutkontroll före köp. Beslut: PURCHASE NOT READY.** Inget är köpt, ingen betald data är hämtad och ingen avkastning är läst. Nästa beslut gäller bara om datan ska köpas. Ingen ny hypotes ingår.
 
-## Svar på de sex frågorna
-| # | Fråga | Svar |
+## Hinder som återstår
+| # | Hinder | Vem | Hur det löses |
+|---|---|---|---|
+| B1 | **Licenskontot `qrlicensed` finns inte** (`id qrlicensed` → no such user). Säkerhetsspärren räknas därför inte som klarad | Du | Kör `audit/sharadar_isolation_setup.sh` och `audit/sharadar_isolation_verify.sh`. Alla rader ska vara OK, och Claude Code ska nekas kanariefilen |
+| B2 | **Inget skriftligt ja på egen handel** (fråga 1). Utan det är svaret NO-GO, eftersom syftet med forskningen är egen handel | Du | Skicka mejlet i [licensfrågorna](SHARADAR_LICENSE_QUESTIONS.md) |
+| B3 | **CIK i `TICKERS.secfilings` är inte bekräftat.** TICKERS har ingen CIK-kolumn enligt sharadar.com/docs/tickers. Utan CIK går ingen händelse att koppla, eftersom kopplingen aldrig görs på symbol | Du och Sharadar | Fråga 6 i mejlet, och schemakontrollen på det fria provet (runbooken steg 0.7). **Säger `cik_in_secfilings` fail: köp inte** |
+| B4 | **C1:s nämnare för E14 och E15.** SEC-listorna innehåller registrerade bolag som inte är börsnoterade. De räknas som `absent` och fäller C1 av definitionsskäl, inte på grund av datakvaliteten. T14 löser det bara för bolag som Sharadar listar som en annan värdepapperstyp | Ditt beslut, före data | **Förslag:** för E14 och E15 räknas C1 på händelser från bolag som SEC klassar som accelererade filers (afs LAF/ACC). De har minst 75 miljoner dollar i fritt börsvärde och är i praktiken alltid börsnoterade. Urvalet bestäms ur SEC-data, utan Sharadar, så det blir inte cirkulärt. Gränsen 95 % behålls. Alternativet är att stryka E14 och E15 och bara köra E12 |
+| B5 | **E14- och E15-listorna är inte klara.** SEC begränsade takten 18:26. 8 398 av 18 878 E14-huvuden är sparade. Körningen fortsätter från cachen med 0,5 sekunder mellan anropen | Claude Code (bakgrund) | Se [beredskapsdokumentet](E12_E14_E15_GATE_READINESS.md) |
+| B6 | Pris och plan är inte bekräftade på dagen för köp | Du | sharadar.com/subscribe |
+
+E12 kan köras utan B4. **Ett köp som bara gäller E12 kräver alltså B1, B2, B3 och B6.**
+
+## Svar på de sju punkterna i slutkontrollen
+| # | Punkt | Utfall |
 |---|---|---|
-| 1 | Går alla tre spärrarna att köra? | **Ja, tekniskt.** `sharadar-gate --hypothesis E12/E14/E15` kör C1–C3, P1 och exporten från början till slut på syntetiska data. Riktiga Sharadar-format är inte provade, och det kontrolleras vecka 1 (schemakontroll och tillägg T4, T8) |
-| 2 | Klarar de syntetiska testerna sig? | **Ja.** 23 nya tester, gates och säkerhet, och hela sviten grön. `mypy --strict` ren |
-| 3 | Kan licensdata isoleras från Claude Code? | **Ja i princip, inte bevisat än.** Det bärande skyddet är ett separat macOS-konto. Mekanismen är provad (ett annat kontos 700-katalog går inte att läsa, och sudo kräver lösenord). Det riktiga kontot finns inte, så `sharadar_isolation_verify.sh` och kanarieprovet återstår. **Kvarvarande risk:** koden i licenskontot är skriven med Claude. Motmedlen är en granskad commit, inget nätverk, en exportlista och att du läser exporterna innan Claude ser dem |
-| 4 | Vilka licensfrågor är olösta? | Egen handel med eget kapital (§2), AI-verktyg och lokal data (§4), samlade resultat och utvärderingar (§8), startdag för raderingen och om CIK-listan får sparas (§10), samt förnyelse och bulkinnehåll. Se [licensfrågorna](SHARADAR_LICENSE_QUESTIONS.md) |
-| 5 | Vilka manuella steg måste du göra? | Skicka mejlet och spara svaret, stänga av Mac-analys, köra installationsskriptet och verifieringsskriptet, bygga och installera wheelen, köpa och säga upp, ladda ner i licenskontot, köra spärrarna, läsa exporterna, radera och skriva protokollet. Se [runbooken](SHARADAR_SUBSCRIPTION_RUNBOOK.md) |
-| 6 | Är projektet tekniskt redo för en månad? | **Ja, med tre villkor:** (a) kontot installerat och verifierat, (b) skriftligt ja från Sharadar på fråga 1, (c) E14- och E15-listorna klara (byggs ur SEC, se beredskapsdokumentet) |
+| 1 | SEC-listorna är fullständiga, går att återskapa och har rätt tidsstämplar | **E12: ja.** 11 059 rader, inga utanför perioden, inga på helgdagar och inga dubbletter. Byggd två gånger med samma SHA-256 (`bba1f9f2…`). Dagen är SEC:s inlämningsdag, och inträdet sker nästa handelsdag. **E14 och E15: inte klara** (B5). Kontrollen görs med `sharadar-event-summary` |
+| 2 | Antalen redovisas var för sig | Se tabellen nedan |
+| 3 | Styrkan tar hänsyn till överlapp, klustring per emittent och realistisk volatilitet | **Ja, efter tilläggen T11–T13** (före data, gränserna oförändrade): placebon följer emittentens upprepningar, månaderna räknas om till effektivt oberoende, och σ_m skalas med volatiliteten före händelsen. Före tilläggen underskattades σ_m. Begränsningen kvarstår: placebon mäter inte strategins egen residual |
+| 4 | Syntetisk implementation, och oprövade schemaantaganden | **Implementationen är komplett och testad.** 715 tester, `mypy --strict` och `verify_closure` gröna. Oprövade antaganden U3–U9 finns i beredskapsdokumentet. Det kritiska är U3 (CIK) |
+| 5 | Kontot är skapat och provat innan säkerhetsspärren godkänns | **Nej** (B1). Säkerhetsspärren är inte godkänd |
+| 6 | Ingen licensdata och inga skyddade slutsatser kan exporteras av misstag | **Ja, i koden.** Två nya skydd: positionsantal räknas som §8-fält, eftersom de annars avslöjar täckningen tillsammans med de offentliga SEC-antalen, och schemakontrollen skriver bara fasta ord. Kvar finns en svag indirekt kanal via σ_m (se arkitekturdokumentet). Du läser exporten innan Claude ser den |
+| 7 | Frysta gränser och tidigare beslut är oförändrade | **Ja.** `config/sharadar_gates.toml` är orörd sedan `b6a1884`. Tilläggen T11–T15 gjordes före data och gör P1 strängare, aldrig mildare. T14 och T15 rättar definitioner |
 
-## Köpspärren
-| Villkor | Status |
-|---|---|
-| Skriftligt ja på egen handel (fråga 1) | **Väntar** |
-| Licenskonto installerat och `sharadar_isolation_verify.sh` helt OK, och Claude Code nekas kanariefilen | **Väntar** (din åtgärd) |
-| Kod och tester gröna, tillägg T1–T10 dokumenterade före data | **Klart** |
-| Händelselistor E12, E14 och E15 klara | E12 klar (11 059). E14 och E15: se beredskapsdokumentet |
-| Pris och plan bekräftade på sharadar.com/subscribe dagen för köp | **Väntar** |
+## Antal, var för sig
+| | E12 | E14 | E15 |
+|---|---|---|---|
+| Råa signaler ur SEC | 11 059 kluster 2006-01-03 till 2022-09-15 | 18 878 första SC 13D 2010–2022 (accessioner). Efter huvudkontroll: väntar | Väntar |
+| Unika emittenter | 4 145. Högst 26 händelser per emittent | Väntar | Väntar |
+| Kopplingsbara värdepapper | Kan bara mätas med Sharadar. E12-G2: 97,5 % av börsnoterade rörelsebolag täckta. Huvuduniversum cirka 10 400 (94 %) efter fonder och OTC | Okänt. Andel accelererade filers: väntar | Okänt. Andel accelererade filers: väntar |
+| Väntade köpbara portföljhändelser | Cirka 10 100 (11 059 × 0,94 × 0,975). Inga upprepningar inom 63 dagar | Väntar | Väntar |
+| Effektiva oberoende observationer | 201 månader med positioner, i snitt cirka 159 samtidiga. 2 294 effektiva emittenter (Σn)²/Σn². Testet är en tidsserie, så avgörande är T_eff = månader × (1−ρ)/(1+ρ), som mäts i placebon (T12) | Väntar | Väntar |
 
-**Rekommendation:** köp när de två första raderna är klara. Det kostar 39 dollar för en månad. Utan ja på fråga 1 är det **NO-GO**, eftersom syftet är egen handel. Utan godkännande enligt §8 körs spärrarna ändå, men Claude ser bara P1. Du läser C1–C3 själv och fattar beslutet om datakvaliteten.
+Positionsantalen ovan bygger på en kalender med bara vardagar, utan helgdagar, och är ungefärliga.
 
-## Väntat utfall
-- MDE före köpet: 3,5–6,3 % (E12), 4,1–7,2 % (E14) och 4,4–7,8 % (E15) per år, mot gränsen 5 %.
-- Ett NO-GO för alla tre är fullt möjligt, och även det ger ett avgörande svar.
-- Ett lönsamhetstest kräver ditt separata beslut, en egen förregistrering och att det görs inom samma månad.
+## Vad ett köp ger, om hindren löses
+- MDE före köpet: 3,5–6,3 % (E12), 4,1–7,2 % (E14) och 4,4–7,8 % (E15) per år, mot gränsen 5 %. T12 och T13 kan bara höja dem.
+- Ett NO-GO för alla tre är fullt möjligt, och även det är ett avgörande svar.
+- Ett lönsamhetstest kräver ditt separata beslut och en egen förregistrering, och det görs inom samma månad.

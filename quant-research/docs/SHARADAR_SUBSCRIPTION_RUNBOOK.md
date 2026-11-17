@@ -30,7 +30,10 @@
    shasum -a 256 sharadar_gates.toml   # ska stämma med repots fil
    exit
    ```
-7. **Valfritt:** prova formatet med Sharadars gratis DJIA-30-data i licenskontot, sparade under `~/licensed/sharadar/` med namnen nedan. Kör `QR_LICENSED_ROOT=/Users/qrlicensed/licensed ~/venv/bin/quant-research --root ~/licensed sharadar-schema-check`.
+7. **Krav före köpet:** prova formatet med Sharadars gratis DJIA-30-data i licenskontot, sparade under `~/licensed/sharadar/` med namnen nedan. Kör `QR_LICENSED_ROOT=/Users/qrlicensed/licensed ~/venv/bin/quant-research --root ~/licensed sharadar-schema-check`.
+   - Alla sex raderna ska säga `ok`: tre tabeller, `categories`, `cik_in_secfilings` och `action_codes`.
+   - **Säger `cik_in_secfilings` fail: köp inte.** TICKERS har ingen CIK-kolumn, så utan CIK i `secfilings` går ingen händelse att koppla.
+   - Radera provfilerna efteråt, innan bulkfilerna läggs dit.
 
 ## 1. Köp
 - Köp **Prices, Full History, monthly** på sharadar.com/subscribe, för 39 dollar.

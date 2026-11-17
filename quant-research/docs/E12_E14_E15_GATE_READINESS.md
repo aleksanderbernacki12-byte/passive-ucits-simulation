@@ -47,8 +47,27 @@ Alla gjordes efter frysningen `b6a1884` men innan någon Sharadar-data eller sig
 | T8 | **E14:** ett ensamt SUBJECT-COMPANY krävs i huvudet. Anmälare = målbolag utesluts. **Börsfiltret (NYSE, Nasdaq, NYSE MKT) är inte implementerat**, bara kategorin Domestic Common Stock | Sharadars börsfält för avnoterade är obekräftat. Ska läggas till eller avstås som tillägg vecka 1, innan C1 läses |
 | T9 | **E15:** EPS-enheten i datamängderna är `USD`, inte `USD/shares`. Acceptanstiden är New York-tid | Prövat på 2019q1: alla före 17:30 har samma inlämningsdag |
 | T10 | **Rättelse av ett tidigare påstående:** i 2019q1 har bara 61 % av 10-K och 52 % av 10-Q någon EPS i datamängderna, inte 90–93 % som angavs i E12_VS_PEAD_DECISION.md | Färre E15-händelser än antaget. C1 och P1 mäter följden |
+| T11 | **Klustring per emittent:** när samma aktie har överlappande signaler behåller placebon sin tidigare aktie (`carry_over_pairs`), så placebon blir lika koncentrerad som strategin. `issuer_repeat_share` rapporteras | Tidigare drogs en ny aktie per händelse. Placebon blev då mer diversifierad än strategin och σ_m underskattades |
+| T12 | **Överlappande innehav och autokorrelation:** P1 jämför `sigma_m_adjusted` = övre gränsen × √(T_plan / T_eff), där T_eff = månader med positioner × (1−ρ)/(1+ρ) och ρ är placebornas medianautokorrelation. Negativ ρ räknas inte till godo | Gränsen 1,82/1,60/1,47 % härleddes ur MDE ≤ 5 % med T_plan oberoende månader. 63 dagars överlappande innehav kan ge positiv ρ, och då är månaderna inte oberoende. Villkoret är matematiskt detsamma som MDE_eff ≤ 5 % |
+| T13 | **Realistisk residualvolatilitet:** σ_m skalas med max(1, volatilitetskvot). Kvoten = signalaktiernas genomsnittliga dagliga standardavvikelse ÷ placeboaktiernas, mätt över 60 handelsdagar som slutar 2 handelsdagar före inträdet | Placebon matchas på storlek och bransch men inte på volatilitet. 13D-mål och resultatöverraskningar är ofta mer volatila. Signaldagen och allt efter den läses aldrig (test `test_volatility_window_ends_before_the_signal_day`). Det här är en approximation och mäter fortfarande inte strategins egen residual |
+| T14 | **C1:s nämnare:** okopplade händelser vars CIK Sharadar bara listar som annan värdepapperstyp (fond, ETF, ADR, preferensaktie) räknas som utanför universumet och rapporteras som `out_of_universe_share`. CIK som Sharadar inte listar alls räknas fortfarande mot C1 (`absent_share`) | Händelsedefinitionerna gäller stamaktier. E12-G2 visade cirka 6 % fonder och OTC bland E12-händelserna, så C1 hade underkänts av definitionen och inte av datakvaliteten. Gränsen 95 % är oförändrad |
+| T15 | **Storlek:** dollaromsättning = `close × volume`, inte `closeunadj × volume` | Sharadars dokumentation (sharadar.com/prices) anger både `close` och `volume` som split-justerade. Den gamla formeln hade gett fel omsättning före varje split |
+
+## Antaganden om Sharadars schema som inte är provade
+Källa för det som är bekräftat: sharadar.com/prices, /docs/tickers och /docs/actions, lästa 2026-11-17.
+| # | Antagande | Status | Följd om det är fel | Kontroll |
+|---|---|---|---|---|
+| U1 | Kolumnnamnen i SEP, TICKERS och ACTIONS | **Bekräftade** i dokumentationen | — | `sharadar-schema-check` |
+| U2 | `close`, `open` och `volume` är split-justerade. `closeadj` är justerad för split, utdelning och avknoppning. `closeunadj` är ojusterad | **Bekräftat** (T15 följer av det) | — | — |
+| U3 | **CIK går att läsa ur `secfilings`** (`CIK=` i URL:en). TICKERS har ingen CIK-kolumn | **Inte dokumenterat.** Kritiskt | Ingen koppling alls, och C1 underkänns | Schemakontrollen: `cik_in_secfilings` för minst 90 % av stamaktieraderna. **Körs på det fria provet före köpet** |
+| U4 | Kategorierna heter exakt `Domestic Common Stock`, `… Primary Class` och `… Secondary Class`, och aktier har `table = SEP` | Inte dokumenterat | Tomt universum, och C1 underkänns | Schemakontrollen: `categories` |
+| U5 | Åtgärdskoderna `split`, `dividend`, `delisted` (och `spinoff`) | Bara `split` syns i dokumentationen | C2 och C3 kan inte köras | Schemakontrollen: `action_codes` |
+| U6 | Riktningen på `value` för split, och `value` för avknoppning | Inte dokumenterat | C2 kan underkännas felaktigt. Riktningen godtas åt båda hållen (T4) | Vecka 1, innan C2 läses |
+| U7 | Börsfältet för avnoterade bolag (E14:s börsfilter, T8) | Inte dokumenterat | E14 innehåller OTC | Vecka 1, innan C1 läses |
+| U8 | `firstpricedate`/`lastpricedate` täcker hela handelsperioden. `isdelisted` är Y/N | Format bekräftat, innehåll inte | Felaktiga giltighetsfönster för återanvända symboler | C1 visar ambiguous och absent |
+| U9 | Minne och tid med full SEP-historik (float32, cirka 200 MB per matris) | Inte provat i full skala | Körningen avbryts | 20 miljoner rader tog 9 s syntetiskt |
 
 ## Det som inte är provat
-- **Riktiga Sharadar-format:** kolumnnamn, betydelsen av `value` i ACTIONS, och börsfältet för avnoterade. Schemakontrollen fångar namnen. Betydelsen prövas vecka 1.
+- **Riktiga Sharadar-format:** se U3–U8. Schemakontrollen fångar U1 och U3–U5.
 - **Minne och tid** med full SEP-historik. Panelen är float32: cirka 4 300 dagar × 12 000 aktier ≈ 200 MB per matris, och fyra matriser.
 - **Isoleringen i ett riktigt licenskonto** (`audit/sharadar_isolation_verify.sh` efter installationen).

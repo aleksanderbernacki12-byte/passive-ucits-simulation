@@ -20,7 +20,7 @@
 | 2 | **sudo kräver lösenord** | Att Claude Code byter till licenskontot | Provat: `sudo -n true` → "a password is required". Skriv aldrig ett lösenord i Claude Code |
 | 3 | `LicensedRoot`: absolut sökväg, inga symlänkar i någon del, 700 och eget ägarskap, utanför Git, `O_NOFOLLOW`, bara vanliga filer | Fel sökväg, relativ flykt, symlänkar, rot i ett repo | Tester: direkt, relativ, `..`, tom, symlänkad fil, symlänkad rot, rättigheter, Git, förbjuden förälder |
 | 4 | `licensed_session`: inget nätverk, inga underprocesser, `os.system` spärrat, temporära filer i `<root>/tmp`, fel tvättas till "steg: failed (Typ)", full traceback bara i `<root>/logs` | Att data läcker via fel, loggar eller tempfiler, eller laddas upp | Tester med markördata: undantag med markör, korrupt fil i hela körningen, subprocess, socket, tempfile. **Kontrollen sitter i Python och kan kringgås av skadlig kod (ctypes, os.posix_spawn).** Den är ett extra skydd, inte en gräns |
-| 5 | **Exportlista:** bara fasta fält, tal eller fasta ord. Forskningsfält exporteras; utvärderingsfält (§8) bara med `--section-8-approval` | Att rader, symboler, datum eller fritext lämnar B | Tester: okänt fält, markörsträng, NaN, bool, okänd hypotes, listor, falsk referens |
+| 5 | **Exportlista:** bara fasta fält, tal eller fasta ord. Forskningsfält exporteras; utvärderingsfält (§8) bara med `--section-8-approval`. **Antal positioner (`positions_executable`, `mean_positions_per_month`) räknas som utvärdering**, eftersom de tillsammans med de offentliga SEC-antalen skulle avslöja täckningen | Att rader, symboler, datum, fritext eller indirekta täckningsslutsatser lämnar B | Tester: okänt fält, markörsträng, NaN, bool, okänd hypotes, listor, falsk referens, och att positionsantal saknas i en export utan godkännande |
 | 6 | **Git:** `data/raw/` ignoreras. Pre-commit-hook (`audit/check_no_licensed_data.py`) stoppar markörer, tabellhuvuden i Sharadar-format, SHARADAR_*-filnamn, filer över 5 MB och exporter utanför listan | Att något checkas in | Test i ett tillfälligt repo med fyra typer av läckor. Hooken är installerad i `.git/hooks/pre-commit` |
 | 7 | **Säkerhetskopior och analys:** Time Machine-undantag för `/Users/qrlicensed`. Stäng av "Dela Mac-analys" under månaden | Att kopior överlever raderingen, eller kraschrapporter laddas upp | Görs av installationsskriptet och dig. Inte provat |
 | 8 | **Mänsklig granskning av exporten** innan Claude ser den. Filerna är några rader JSON | Den kvarvarande risken nedan | Manuellt |
@@ -31,6 +31,7 @@
     - B installerar ett wheel från en commit som du har granskat (hash i runbooken).
     - Körningen har inget nätverk.
     - Exporterna är små JSON-filer som du läser innan du ger dem till Claude.
+- **Kvarvarande indirekt kanal:** forskningsfälten σ_m och antal månader med positioner beror svagt på hur många händelser som har kurs. Täckningen går inte att räkna ut ur dem, men de är inte helt oberoende av datakvaliteten. Ta bort fälten ur exporten om Sharadar säger att även det omfattas av §8.
 - **Felsökning:** fel som bara syns i riktig data kan Claude inte felsöka utan att se data. Du läser loggen i B och beskriver felet utan data, eller rättar själv.
 - **Claude Codes egen sandbox** och behörighetsregler används inte som skydd. Lager 1 gäller oavsett dem.
 
