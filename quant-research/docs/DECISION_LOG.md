@@ -341,3 +341,12 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Flaskhalsar | Kurser för försvunna bolag med stabil identitet stoppar E4, E5, E10, E13, E14, E15 och E16. Avvisade på ekonomi och därför inte lösbara med köp: A, B, E1, E2, E8, E11, R1–R3 och E9 (styrka och ekonomi) |
 | Källor | Sharadar (USA, 96,1 % av försvunna bolag täckta [M], cirka 69 dollar per månad). Norgate Platinum (630 dollar per år). EODHD (19,99 dollar per månad, Stockholm obekräftat). Börsdata (villkoren förbjuder vinstdrivande bruk). HistoricalView (minst 436 euro). FinBas och WRDS kräver anknytning till ett lärosäte |
 | **Rekommendation** | **A:** en månad Sharadar Core US Equities Bundle förtjänar övervägande, för styrkespärrarna E12-G3, E14-G1 och E15-G1. De låses före köpet och läser ingen signalavkastning. Inget köpt. Licens och pris läses om först. Svenska frågor till Börsdata och SHoF kan skickas parallellt |
+
+## Sharadar: köpberedskap och spärrar, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| Alternativ | Sharadar direkt: Prices med full historik 39 dollar per månad, Bundle 69, 10 år 19, 5 år 9 [V]. Nasdaq Data Links villkor gick inte att läsa (404). Prices räcker, eftersom signalerna kommer gratis från SEC |
+| Licens | Bara personligt bruk. Radering inom 30 dagar efter avslut. Härledda resultat som inte kan återskapa data får sparas. Ingen återbetalning. Egen handel nämns inte (troligen tillåten); AI-tjänster nämns inte (behandlas som otillåtet för rådata). Frågor till Sharadar formulerade |
+| Spärrar | E12-G3, E14-G1 och E15-G1 låsta i `config/sharadar_gates.toml` före köp. C1–C3 (täckning, justeringar, avnoteringar) och P1 (placebobaserad σ_m, MDE ≤ 5 % per år, α 0,05/3). Gränser för σ_m: 1,82 % (oförändrad), 1,60 % och 1,47 %. Ingen signalavkastning läses. G2:s prov används inte som belägg. Slutprovet från 2023 rörs inte |
+| Placebo | Mäter nollfördelningen för en portfölj med samma konstruktion, inte den oprövade strategins residual. Ett senare lönsamhetstest använder den högre skattningen |
+| **Utslag** | **Villkorat GO**, 39 dollar för en månad, efter (1) skriftligt svar om egen handel, (2) skydd för rådata mot Git och Claude, (3) kod testad på syntetiska data. Inget köpt |

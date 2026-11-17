@@ -1,5 +1,7 @@
 # Nästa forskningsriktning efter E9
 
+**Uppdatering 2026-11-17, Sharadar:** villkorat GO för Prices med full historik, 39 dollar för en månad. Spärrarna E12-G3, E14-G1 och E15-G1 är förregistrerade. Se [SHARADAR_PURCHASE_READINESS.md](SHARADAR_PURCHASE_READINESS.md).
+
 **Uppdatering 2026-11-17, datastrategi:** E18 stängd. Rekommendation A i [DATA_STRATEGY_REVIEW.md](DATA_STRATEGY_REVIEW.md): överväg en månad Sharadar (cirka 69 dollar) för frysta styrkespärrar i E12, E14 och E15. Inget köpt.
 
 **Uppdatering 2026-11-17:** E18-G0 gav DATA-BLOCKED och E18-F1 stoppades utan auktoriserad kurskälla; E18 är lågprioriterad ([E18_NEXT_DECISION.md](E18_NEXT_DECISION.md)). Se [E18_G0_RESEARCH_DECISION.md](E18_G0_RESEARCH_DECISION.md). Listan har nu ingen kandidat som kan prövas gratis. Den förmåga som skulle vidga urvalet mest är fortfarande överlevnadsfri nordisk prisdata med förfallna instrument.

@@ -1,0 +1,52 @@
+# E12-G3, E14-G1, E15-G1: frozen 2026-11-17 before any purchase and before any licensed data exists locally.
+# Human-readable protocol: docs/SHARADAR_GATES_PREREGISTRATION.md. Gates read no signal-event returns.
+# Code is built and tested on synthetic fixtures before purchase and added as a dated amendment before data.
+
+[common]
+research_end = "2022-12-30"           # rows after this date are dropped at ingestion and never written to the working store
+holdout = "2023-01-01 onward, untouched; a later holdout test needs a new subscription period"
+alpha_two_sided = 0.0166667           # 0.05 / 3 hypotheses
+power = 0.80
+z_total = 3.236
+mde_limit_annual = 0.05
+placebo_portfolios = 200
+bootstrap = { block_months = 12, draws = 2000 }
+factor_model = "Carhart four-factor, Ken French data library (free)"
+sample_seed = "sharadar-gates-20261117"  # fresh samples; the E12-G2 validation sample is not reused as evidence
+
+[coverage]  # C1-C3 on fresh seeded samples of 200 signal events per hypothesis, stratified active / later delisted
+link_min = 0.95                       # event CIK -> Sharadar permaticker with SEP row on the entry day
+delisted_gap_max_pp = 5.0             # coverage(active) - coverage(later delisted)
+actions_sample = 50                   # random ACTIONS rows (split, dividend, spinoff) 2010-2022
+actions_pass_min = 48                 # adjusted/unadjusted ratio consistent with the action within 0.5 %
+delisting_final_price_min = 0.90      # delisted names with a last SEP close within 5 sessions of the delisting date
+
+[E12]
+period = "2006-01 to 2022-12"
+months = 204
+sigma_m_upper80_max = 0.0182          # unchanged from docs/E12_G3_DECISION.md
+events = "SEC insider data sets, open-market purchase clusters as frozen in E12-G2 (config/edge_e12_g2*.toml); G2 decision unchanged"
+entry = "next regular open after the SEC filing date"
+holding_sessions = 63
+
+[E14]
+period = "2010-01 to 2022-12"
+months = 155
+sigma_m_upper80_max = 0.0160
+events = "first SC 13D (not /A) per subject CIK and filer CIK; subject maps to Sharadar common stock on NYSE, Nasdaq or NYSE MKT on the filing date; funds, SPACs and filer == subject excluded; no purpose or text classification"
+dedup = "one event per subject within 63 sessions (first filing wins)"
+entry = "next regular open after EDGAR acceptance time"
+holding_sessions = 63
+
+[E15]
+period = "2012-01 to 2022-12"
+months = 131
+sigma_m_upper80_max = 0.0147
+events = "10-Q and 10-K in SEC Financial Statement Data Sets with diluted EPS (basic if diluted missing) for the filing's own fiscal quarter, as first reported"
+signal = "SUE = (EPS_q - EPS_q-4) / sd of the previous 8 seasonal changes; long top decile of SUE among events of the same calendar month"
+entry = "next regular open after the filing's acceptance time"
+holding_sessions = 60
+
+[selection]
+rule = "among hypotheses passing C1-C3 and P1, the lowest measured MDE; tie -> E12"
+next_step = "a separate preregistration of a profitability test, run only after the user's explicit decision"

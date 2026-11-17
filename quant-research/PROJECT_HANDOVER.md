@@ -2,6 +2,15 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## Sharadar-beredskap 2026-11-17: villkorat GO, inget köpt
+**Dokument:** [SHARADAR_PURCHASE_READINESS.md](docs/SHARADAR_PURCHASE_READINESS.md) och [SHARADAR_GATES_PREREGISTRATION.md](docs/SHARADAR_GATES_PREREGISTRATION.md) (`config/sharadar_gates.toml`).
+- **Val:** Sharadar direkt, Prices med full historik, 39 dollar för en månad.
+- **Licens:** bara personligt bruk, radering inom 30 dagar, härledda resultat som inte kan återskapa data får sparas.
+- **Egen handel:** troligen tillåten men olöst. Fråga till Sharadar.
+- **AI:** rådata får aldrig nå Claude. Licensierad data ligger utanför repot, en hook stoppar åtkomst, och körningar skriver bara samlade värden.
+- **Före betalning:** svar från Sharadar, skydden på plats, och spärrkoden testad på syntetiska data (40–60 timmar).
+- **Inte gjort än:** kod för spärrarna och hooken.
+
 ## Datastrategi 2026-11-17: rekommendation A, inget köpt
 **Dokument:** [DATA_STRATEGY_REVIEW.md](docs/DATA_STRATEGY_REVIEW.md).
 - **Förslaget:** en månad Sharadar Core US Equities Bundle, cirka 69 dollar.
