@@ -332,3 +332,12 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Urval | Två vanliga emissioner handlas (Orexo, Xspray), inte 10–15. Orexos villkor är offentliga (0,80 kr, 9 rätter per aktie, en rätt per ny aktie). Xsprays är inte bekräftade. Inga kurser är insamlade och ingen rabatt är räknad |
 | Spärr | Belagt: 10–30 % spread i öresrätter, BTA:er utan avslut, bundet kapital. Ingen belagd rabatt. Frekvensen är 15–30 per år på Main Market |
 | **Beslut** | **C: E18 behålls som DATA-BLOCKED och lågprioriterad.** B är möjlig bara som användarens egen manuella observation enligt proceduren i `docs/E18_F1_ECONOMIC_FEASIBILITY.md` |
+
+## E18 stängd, rensning och datastrategi, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| E18 | Stängd som DATA-BLOCKED och lågprioriterad, enligt användaren. Inget mer arbete med E18 och ingen automatisk hämtning från Nasdaq |
+| Rensning | 284 filer från api.nasdaq.com (`data/raw/E18/chart`, `search`) raderades efter ett manifest med kontrollsummor (`reports/e18_raw_cleanup_manifest.json`). Nyhetsarkivet och börsmeddelandena behölls; deras värdar saknar robots.txt. Härledda rapporter i Git står kvar. Koden vägrar nu värden. G0 kan granskas men inte räknas om från rådata |
+| Flaskhalsar | Kurser för försvunna bolag med stabil identitet stoppar E4, E5, E10, E13, E14, E15 och E16. Avvisade på ekonomi och därför inte lösbara med köp: A, B, E1, E2, E8, E11, R1–R3 och E9 (styrka och ekonomi) |
+| Källor | Sharadar (USA, 96,1 % av försvunna bolag täckta [M], cirka 69 dollar per månad). Norgate Platinum (630 dollar per år). EODHD (19,99 dollar per månad, Stockholm obekräftat). Börsdata (villkoren förbjuder vinstdrivande bruk). HistoricalView (minst 436 euro). FinBas och WRDS kräver anknytning till ett lärosäte |
+| **Rekommendation** | **A:** en månad Sharadar Core US Equities Bundle förtjänar övervägande, för styrkespärrarna E12-G3, E14-G1 och E15-G1. De låses före köpet och läser ingen signalavkastning. Inget köpt. Licens och pris läses om först. Svenska frågor till Börsdata och SHoF kan skickas parallellt |

@@ -1,0 +1,2007 @@
+{
+ "created": "2026-11-17",
+ "reason": "api.nasdaq.com robots.txt is 'User-agent: * Disallow: /'; files were fetched by E18-G0 before this was checked. Deleted on the user's instruction.",
+ "deleted_files": 284,
+ "deleted_bytes": 253774,
+ "aggregate_sha256": "34148fba471970488d725ef20f5259f94c83c630e74f61b58d3a612876cb5649",
+ "kept": {
+  "data/raw/E18/news": "api.news.eu.nasdaq.com (no robots.txt, 404)",
+  "data/raw/E18/notices": "view.news.eu.nasdaq.com HTML (no robots.txt, 404)",
+  "data/raw/E18/releases": "view.news.eu.nasdaq.com HTML (no robots.txt, 404)",
+  "data/raw/NEXTCAND": "api.news.eu.nasdaq.com (no robots.txt, 404)"
+ },
+ "derived_reports_kept": {
+  "reports/e18_g0_sample.json": "contains instrument metadata (symbol, orderbookId, ISIN, name) returned by the api.nasdaq.com search; committed in f28d930",
+  "reports/e18_g0_check.json": "contains per-issue counts, status and three closing spreads derived from api.nasdaq.com chart files; committed in 7f488cf"
+ },
+ "files": [
+  {
+   "path": "data/raw/E18/chart/TX1551532_2019-06-03_2019-06-27.json",
+   "sha256": "1c44ccb4dc70cb668aef5b7bf30a2dda9b86026df47a6ffd65e76a70d65820cb",
+   "bytes": 4026,
+   "modified_utc": "2026-11-16T23:34:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX1724242_2018-10-12_2018-11-12.json",
+   "sha256": "5226f44b8297af10c60c745ba0e117096c213e79a6a375cd55fe4481e31a733c",
+   "bytes": 5386,
+   "modified_utc": "2026-11-16T23:33:44+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX183938_2017-01-02_2017-01-26.json",
+   "sha256": "0a98859dfc10eb02b534f25f1fd132b49c17dd6efc330c103eb4931753b628d9",
+   "bytes": 4304,
+   "modified_utc": "2026-11-16T23:32:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX187_2016-11-28_2016-12-22.json",
+   "sha256": "13ad44230a9bf2bb3f9cd30e761948b3ca86fbc0d5921fc5f2f9edb071c8ade7",
+   "bytes": 4664,
+   "modified_utc": "2026-11-16T23:31:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX187_2021-09-20_2021-10-13.json",
+   "sha256": "e43b5768167e638a11954cdd689b99e85d73cedf503a295081569b1f99fe808c",
+   "bytes": 4125,
+   "modified_utc": "2026-11-16T23:34:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX1933658_2019-03-04_2019-03-28.json",
+   "sha256": "52f3590a85c6ad283b5f1fb503604cb7caaf7d72d843cf9f407cbc05821dfbe7",
+   "bytes": 4423,
+   "modified_utc": "2026-11-16T23:34:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX2100146_2017-11-23_2017-12-19.json",
+   "sha256": "18705179a79d5eda2db142a418da39617a575ec3ed228ca4b391a81258d0858f",
+   "bytes": 4693,
+   "modified_utc": "2026-11-16T23:33:23+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX211528_2011-05-04_2011-05-30.json",
+   "sha256": "5198b16b13bc1e08e7440bc4220679521fdb3222db9026a0025917809db26a14",
+   "bytes": 515,
+   "modified_utc": "2026-11-16T23:29:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX228_2017-05-23_2017-06-20.json",
+   "sha256": "7ae6b2142ef609dc51ed461b8bb22f42d4bab00651c62d22af6b9fa8275199bc",
+   "bytes": 4349,
+   "modified_utc": "2026-11-16T23:33:00+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX287_2016-09-13_2016-10-10.json",
+   "sha256": "a2b2775ab24bbe95c4f75dbaa0017686e9dbd198bd9bee23f009ee35e882b464",
+   "bytes": 489,
+   "modified_utc": "2026-11-16T23:31:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX336_2012-09-12_2012-10-05.json",
+   "sha256": "2daa8f2fabd9a37d106859dbce02685e81c655cb20a66b11549a2be95ed561f1",
+   "bytes": 506,
+   "modified_utc": "2026-11-16T23:30:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX351_2014-03-21_2014-04-18.json",
+   "sha256": "3edfebdec0b1eaa78d09ee7d9121f69f475d82d17de134e60ac7653a07b50669",
+   "bytes": 509,
+   "modified_utc": "2026-11-16T23:30:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX4295850_2022-09-14_2022-10-07.json",
+   "sha256": "5b79aeaadd99248c28d2d06d48aced01f4c3ed12f4c175d151c0b00f8253bb20",
+   "bytes": 4275,
+   "modified_utc": "2026-11-16T23:35:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX868732_2022-04-26_2022-05-19.json",
+   "sha256": "669a978b8343da9d3c50e7a5ea2aa0a95719b014c3f97cbdbca7e1f603ef0c78",
+   "bytes": 4092,
+   "modified_utc": "2026-11-16T23:35:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/chart/TX913524_2022-11-08_2022-11-30.json",
+   "sha256": "6d7a9193dfd280fd42caed1e2cddbd12da13595dcdcc68f212d51ce8d2702f81",
+   "bytes": 3975,
+   "modified_utc": "2026-11-16T23:35:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/instruments/{id}/chart/download"
+  },
+  {
+   "path": "data/raw/E18/search/ACAD_BTA.json",
+   "sha256": "7e753cccbe5892611ea8ede5ee5174540a767711b8d494c347cc8d3d89f02669",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ACAD_TR.json",
+   "sha256": "790bf5716c206c829d987adc96bcc7ceee163a82bc424e96165acf53b9e04c3f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:25+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/BINV_BTA.json",
+   "sha256": "9852630d5be3e26760586021ddc487deb2cf7f874ad16a6c6630b249312397ef",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:03+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/BINV_TR.json",
+   "sha256": "ebd149217300e0be11ef36d88fbdea7ff9a568a545f979697765305ae1bac90b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/BOUL_BTA.json",
+   "sha256": "5fb43e91b7d4bbab42282db115a41a9c058d478a77441f603d704893999bda9a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/BOUL_TR.json",
+   "sha256": "0617d37b590fff4373c3c65ff0bb619d464702279fea59fe35eb7bc74b6bf0bf",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:51+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CAMX_BTA.json",
+   "sha256": "ed5b22a255929445a1307cada711d94dc38c22ad7af137a592b985e9fba41579",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:13+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CAMX_TR.json",
+   "sha256": "de073329cc9ded163e3422c11c075daa18ccedbd34bd8238de7a36bd618f04e6",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CDON_BTA.json",
+   "sha256": "e58ef93d5363aa700642de45e148f34701dec4e449cbaef602b019f22e2c7210",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CDON_TR.json",
+   "sha256": "32466fac7ed27b0efb8fe010ca2359e972b4c41e34c564c183ea197c95e32785",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CLX_BTA.json",
+   "sha256": "9b5d1847905b972905a60a8f814d63f6da39c968f78e0192cd5dc1d6eb47060b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:18+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/CLX_TR.json",
+   "sha256": "20c5e127b25fd5321dc6903888c30cd2c003e31a1046897db16d6943d12bce32",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:16+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/COLL_BTA.json",
+   "sha256": "8fcd21f27ec973bab3815b6335dd4c63276828a892eca7013f29db5fed4af246",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:38+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/COLL_TR.json",
+   "sha256": "14baf04a71b952a167abe166877ef4f5d77a05ec50337a60b41f6386783a8784",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/DIOS_BTA.json",
+   "sha256": "c723f4a3028d4e45bbf9fdaa6f6616ffc714ed277c2fc22983efa4642d719346",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/DIOS_TR.json",
+   "sha256": "e1dd2a3b7b8192e6fb2f5e7b5fcd17b5e9efd4eb7007f7b5b8e93f9bfc1a3905",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/DUST_BTA.json",
+   "sha256": "dcc3faf4de45cea439f7b0026743a738d92c89016af19b89141548885c85271f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:49+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/DUST_TR.json",
+   "sha256": "a71e624e4b016e706853fb5108cd534e0faf6e2ed3cf9e8929564b48fe2b26b9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:46+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/EGTX_BTA.json",
+   "sha256": "eefa84518a60e298a9aa4a20fef880e618ca492ffd892cbb0a8eaa6e7c83247b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/EGTX_TR.json",
+   "sha256": "cb2bfb04f645a5c4a43480ac48acb76a31538caec7f22d347b78e7bd68a215ba",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ITAB_TR_B.json",
+   "sha256": "1b73d776a2ae7b65f468c6ddfe2f095eb73ec4c61ea8c85d11cb94307ffc1f90",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:14+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/KAHL_BTA.json",
+   "sha256": "d2677fe446039cd7694a20aacea7acaae6c8609b17701113c34a7aef587aee63",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/KAHL_TR.json",
+   "sha256": "4e34ccf2008511fde30f2f7981f9d11ee040f853d36a15eeefb6f8540fb0d92b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/KARO_BTA.json",
+   "sha256": "6526acbca27119f56b309c6da4cd27934830e7f9e5185717bb20e9e884447cae",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/KARO_BTA_1.json",
+   "sha256": "bfbd575936e220c7326b0498846023eeacafca31a0a20d003d86f72bdf74bb5c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/KARO_TR.json",
+   "sha256": "59c23c8cf62dfd844aab9b5bd3ef9db0f43cf9712f87e1d282cfc1275be20a79",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/MSON_BTA_A.json",
+   "sha256": "5e465c19e0d73bda200e812727eabda56f216050331191df778792b0bd9f94be",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/MSON_TR_A.json",
+   "sha256": "4bd1a54a6968c4f408932be5b16b0b430368a7109c170a085f2c2db82f233289",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/NICA_BTA.json",
+   "sha256": "bef36022f8454656c5a5c2d5651236a76c493b3276021708c61f6b97bbc05f4d",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/NICA_TR.json",
+   "sha256": "1267519540527225f7d6c5c2559ba7d256946906741c04705e5f758e199af3f0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/NOMI_BTA1.json",
+   "sha256": "d91470751a408886669058797a377ea8e793fffcd0f4c7ae6d660e6822c818a1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:15+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/NOMI_TR.json",
+   "sha256": "fd39e66d8fb6e3cd9e34d747c8b0b50889f5989450873b051b9483dcff80cd03",
+   "bytes": 350,
+   "modified_utc": "2026-11-16T23:26:13+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/OASM_BTA.json",
+   "sha256": "ad924355272023a8e2218eb5c740af9554b527c795889c3c80be7c4d7203b749",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/OASM_TR.json",
+   "sha256": "0fa8f6efb36033f7c41e629c350f9bead01be717af4d9d48db5e119fe17ed799",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ODD_BTA.json",
+   "sha256": "33d130a00536078da86bd589e5049b442d8205e9eb49fe389099309bcf9568f9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ODD_TR.json",
+   "sha256": "8fe93c24992ec6cb1e020034252383b8b2e05adf67ce42e2e37eafa6ae06e392",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/OP_BTA.json",
+   "sha256": "1ea92b12516de1ee9b759de54027b7d396c86c3583f5179b54b66549f1fcb396",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/OP_TR.json",
+   "sha256": "90d0905f61ab9ee4d0825b07411c750aa77f470585e68976003c43c7f1d5bff9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:51+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ORTI_BTA_A.json",
+   "sha256": "7c0fbf87a918752deeb7905b6d6324c394f3eca8091c75315f0d8d87c382ebd1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ORTI_TR_A.json",
+   "sha256": "961bd54b9b9c3d064ec0779218eec36c9ed30f0a3a124d45894925d28a14e3d5",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/PREC_BTA.json",
+   "sha256": "656f6fe2e1fa6c356ab7ce1988d41393d38cc0049a9c3e6f60e7cbfe5588b731",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/PREC_TR.json",
+   "sha256": "1b56707fdae77b26c8c1f731bef61a4b92c4c6ffffe90705e54a1c2e6c07309f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:30+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/RECI_BTA_B.json",
+   "sha256": "2548a08cb579a3fc4cb6132ef7d9778da75f4d6228811de637880b5d860fb0f6",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:00+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/RECI_TR_B.json",
+   "sha256": "fcb18b5168fd68418c269804b8ae09b67d275c500536109b1a53277f2305b5b0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:58+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SANION_BTA.json",
+   "sha256": "64973528c6615ad6865e74550e52d3936bc582edf4ff6b5aaab1d5e291b857b4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SANION_TR.json",
+   "sha256": "f321dc6a8593077b7b3d173817ace48861ff635c851d5e55bc8ab14303c2f8ee",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SAS_BTA_1.json",
+   "sha256": "b99b29fd8675c0a5e0259c831f768fbbafb2d4fca829ca4d5a0d8cc7b2b26268",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:14+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SAS_TR.json",
+   "sha256": "613ae978a08633ff934cb54fe356660e4261389def696640c7d007a82eec51ff",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:11+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0003213479.json",
+   "sha256": "59f555564b1f4becb487bd613ffc17bea285e357d5c2706871717f2441c9dcd1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0003213487.json",
+   "sha256": "a7584f9283791b89d5c2b53c711c61d63da18acb9108040ffc35a97ffce51046",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0003950583.json",
+   "sha256": "1fd39b653cbb9c2492e2c5579684c7373309993644551713e3652a92a9b38188",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0003950591.json",
+   "sha256": "1cae4959140211cbe728a908503706f2d086943f333ff3b2153d3af6441f04a3",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004297240.json",
+   "sha256": "4c76fe94c42a18b8dddfecdd39682ea8fa28201562434dbe8b8a9c82aa38fd2b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004297257.json",
+   "sha256": "dc89784728e4cdb2f73b590e5acfd401435e268c98c0f590775cd961bf5d6bce",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004810117.json",
+   "sha256": "bce6033b37f22a5b6c5242ac7343b07d94728cba9a93797e96cd291d0f9a04c9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004810125.json",
+   "sha256": "a0ecb50b3a9a813835721b712c531da050f8a236a7c486a542e4c1bc7f0ab3a9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004926335.json",
+   "sha256": "2f93ef71140523265e5613d14ca143af2083818688dee78f41bc765facd6a8b3",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004926343.json",
+   "sha256": "9267cb6584d1e35436cf0132ce4ba8e2e7b02cca574d5bf27d2e9a8595394d8f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:25:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004977338.json",
+   "sha256": "af72bb84bb6d5884e9594be5de49c14c2cf88740d7bf0361920037126770758a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0004977346.json",
+   "sha256": "c3860f8a3dd813eaf84c7176911d0602bf2cb8e8c14154daf5c6b01cc50f10d5",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:14+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005191772.json",
+   "sha256": "e40f183b4b2d99963310ee24734baccfa6e5de5e5331df46b174f23eef0f677c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005191780.json",
+   "sha256": "b72ca6111dca441aa10542549af5389d33f7052467eefacba073510bc99b9683",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005798485.json",
+   "sha256": "02fa9d662d4c5a60864cb7c060bc1e748bffd4e3df1ab5749e4ae971540862bb",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:51+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005798493.json",
+   "sha256": "7b891a0ae63db8a275ec49b79803b0ca13f07cb40d4ff065e9f24967193b65b1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005849254.json",
+   "sha256": "a80a42fa3031f733b351fbc94a47514b2013ba28c68bd0656ffb0f8b12459b62",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:00+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0005849262.json",
+   "sha256": "9dee97d49840fa4c9efad561d620440a0f6c57fd6816dab531665c40a3fb30ba",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0006168712.json",
+   "sha256": "e044b6829ead85878e02f9fe92a6527d88d6ad49fc3995e563cb10c8810cb65f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:55+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0006168720.json",
+   "sha256": "c3b70432c94a1a6f7da587ffddabd4a24bee14f764b0495afa3c2ddeb6af43bf",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:57+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0008432041.json",
+   "sha256": "e62391cf31a68bf8d0700a1593a3ff2170f176205a084707104e8f98114c7900",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:15+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0008432058.json",
+   "sha256": "5b538dd587a1117d04a2e74a3dea5c72704ea464b5659fea6d99a4f3486cf8ea",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:17+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0008991962.json",
+   "sha256": "5b3819a4037c2508a3b814cdb535d97b42e1796e1bccea5a0cf25f8d080cc67a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0008991970.json",
+   "sha256": "619c38f5caf5f828386874e3f1a95c834692feb1cc2e3dce38b9038ceac0a9ea",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:31:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009382856.json",
+   "sha256": "82f96cf8dff359cfd38dd87b7d013e71d7341762c9e5c894370f1833e435426f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:00+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009382864.json",
+   "sha256": "34c7471e3f2f3173f943e2f2cb9edb02a461e7a89814f772ab36bbe974c8cafe",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009496391.json",
+   "sha256": "9b9d836bb150814e47775883dca829833f2d2bf17ad44972c4b21eab4cc7aca3",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:30+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009496409.json",
+   "sha256": "8a8e0666ebdeb69ceb73ff4aaee6e1c653f4d088b0c79f85126bf925fded0209",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009984040.json",
+   "sha256": "5923114586f81d362261d12279e3e42f9559ae1f5e03a0e2a3ee2b3b54acb9c7",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0009984057.json",
+   "sha256": "9d8bf48ea9ff10fd5a8eafe4cf2ecf9cfee80e88a70de2dcaf0ea222b8836edf",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:04+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0010520478.json",
+   "sha256": "5a3690bbc2a574365f3d6c14e74a3e1792a625d47419361507c908738ea98aff",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:24+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0010520486.json",
+   "sha256": "91d3b9abcd8e79c5f01b79f9ffd6e671caa6b8e6ca3373d12b77e5f73b6c3558",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:26+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0011788033.json",
+   "sha256": "06a025d90985ebf2d61e05cbc8fc4eaa925f324c10e2abf69b83a2d8458cd172",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:45+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0011788041.json",
+   "sha256": "1a164ba3e9d58ff8ba8ab795db1c2e45c2a203ab3f9b1440ca138934de9ebf93",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:33:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0012351732.json",
+   "sha256": "c857c9de7e7a446dff20870915ae9135815665fb262cb8c4e9f3cf62b45957cc",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0012351740.json",
+   "sha256": "a6b14f593b49e0c65156859e5d8f8feef82e73248d83372e4994b119fbea337d",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:11+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0012703635.json",
+   "sha256": "153d428e4d9988fc9a8b7c476d20ee6ce1bcaf9da4cff243b07ab080878560e2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0012703643.json",
+   "sha256": "c6df9c7b1f1ac00713058a798e69426a8d4d8d4880f514ea9c25ed8cdd399f8e",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0013888237.json",
+   "sha256": "96d1ffca6ad5cb01b9945ccd0c33e64a8502a90fc8f83fa6c81a68c44134a944",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0013888245.json",
+   "sha256": "9e612bf71205055ace4a44e8955bc5978e84f0785e7d18a6047d5615d4d041c5",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:37+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0014429569.json",
+   "sha256": "1798497996d6b1055c68c2d9d3a7ffc5b32c532ae775d658e67455e06987318b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0014429577.json",
+   "sha256": "7fd2db704067ae42a9ccdd898ce442483d6eb31eaabef12da971b749cb4c211e",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:27:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0014957031.json",
+   "sha256": "ba1f73a9b5a157d0266fd38bb58e0c9a2fd746459e4f5c150a84f9a705605b6a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:19+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0014957049.json",
+   "sha256": "800b459ef9d73cd6b49c8218e6a4d923fbcaf9eeb95bae1f2bfed1efd1805c5a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:20+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0015221304.json",
+   "sha256": "96fa4d04329afc967ce2e489a8b298cc355676c2a8d2120e54afd136e0a95903",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0015221312.json",
+   "sha256": "339b512f43c3c0a7e96099ff3fb733714a4685f1aba3b347e43dcba8fdcb3f32",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0015222047.json",
+   "sha256": "523a034a6d5895b8ed9d29f5c91756e0e00dfd465c3b3b711f314f632b5167b4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0015222054.json",
+   "sha256": "e7b83e5e14b1bce09799ca415f5459988cf6ddada1fbb9a8f5e433c0c8ca0c57",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:28:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0015556899.json",
+   "sha256": "0eb5113dcd3d4f7004e1d44110a6279e13c4145f363d9e7be78882f956a24321",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0016829022.json",
+   "sha256": "1d96800bc40aba7104eae17e3fdc531e91563dfd57a6306f42e3f2a894f55158",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0016829030.json",
+   "sha256": "d6fdd63316239460f4f94be8f30cc392c37bc97d9a25d842b77ff24f01443928",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:34:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0017564941.json",
+   "sha256": "e63c5225eb282a5a6a23ec3735d04aff061908c4fa06fa810c9a7b7fe98ff694",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:30+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0017564958.json",
+   "sha256": "7701eaa05d65a64a2b723dcfc94bd5fad7ea3d6569aab878e222688b411aec01",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:29:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0017770019.json",
+   "sha256": "a3cb65056e5dc4e50e360bf67d7ea26df2488cf8f32b67606dc337a20269ef3f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:06+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0017770027.json",
+   "sha256": "08cf500619b1ed5ffe52103b376398c18863fe6f5ab09121efb25f2ac3b14ec6",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0018689069.json",
+   "sha256": "277e1295d4c954f8f13310048c41beaa73708dabcbede041e5d2d20275de060c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0018689077.json",
+   "sha256": "28f4752385bc3f3fbb9606d8435f0a5772e19694bb8d688f09f2a6455f88b520",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0018768178.json",
+   "sha256": "5fe642475de78d417bf493c5b3e2235c56953322284cb328059d305232032ef2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SE0018768186.json",
+   "sha256": "ea0cef229f1d53aafce0abeeffed47a9e6829a8d6ef2e0085c48dc414287d142",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:35:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SOBI_BTA.json",
+   "sha256": "bdfbbbc07a4cceffe5943b4c5a0407ff08496806fb33d9bd2c9592cb6c46ab73",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/SOBI_TR.json",
+   "sha256": "a8ff088994f70626346bb9c6a64762fa5f0c4d50a13f1c64bb6e27c64a53ac2e",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:30:07+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/VRG_BTA_B.json",
+   "sha256": "6cadfcbb9014c3639df7f9960eb395e8ce0a99a19c1b868c10134d3ccf2135df",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:58+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/VRG_TR_B.json",
+   "sha256": "0118b0a7800018f31f99da9cc0414a0a007da30f81a634e012d08e421afdc3b2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:26:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/VSSAB_BTA_B.json",
+   "sha256": "3e21f2fa1d2d18f8410ad7043d21e602cf7f844420c5354cd1cd213038c0ecc2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:03+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/VSSAB_TR_B.json",
+   "sha256": "5905db1f0d42c2a3b9e3ea702ec268e7647c167ae1f235248355e22f9fc27464",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:32:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/_f_p_yry.json",
+   "sha256": "cfbe325b9a719461c473a0d6f9dfc7ecc57e9c72e0db012e9b2a27924b831e4c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:24+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/a_com.json",
+   "sha256": "593ceb2cf091c404c6b7981aa5ae1c7e4ef4703d9cc91865b089e471fc39d710",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/abliva.json",
+   "sha256": "adfc9cedc69c31f4bb6e3c3bc35c5f2d87ffa6b29b59a90dadc8a375bbd5fcf1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:18:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/academedia.json",
+   "sha256": "9f087fb6c26c78f0aac3ad116cea8df25ef1bd4aa642b988b8e1450e11e41a56",
+   "bytes": 306,
+   "modified_utc": "2026-11-16T23:13:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/actic_group.json",
+   "sha256": "c2bd1f225ce172ab1da810b71790e2477aedf86aa0edbd49f662266d73fce2be",
+   "bytes": 307,
+   "modified_utc": "2026-11-16T23:19:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/active_biotech.json",
+   "sha256": "4b2099bc34f4cfde92a6dd220dd9edfdbea57e5dda21b2ecdc5f40db67261fa4",
+   "bytes": 306,
+   "modified_utc": "2026-11-16T23:13:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/addlife.json",
+   "sha256": "1da722c386492c48aef599a893d7a4e81778a3da8e5eaddd9fde704d72b5657c",
+   "bytes": 2036,
+   "modified_utc": "2026-11-16T23:12:34+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/aerocrine.json",
+   "sha256": "b125a42af4cb65068cfe00d3cd563c4411711540443330fb8d7f93c2aa9176fa",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:21+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/aerocrine_aktiebolag.json",
+   "sha256": "063c47a2b391b3e6e4d2524eb91f630a4f69f3d1e0ba924816b0f6bb825572b2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:23:58+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ahlstrom_munksj_.json",
+   "sha256": "062d58551a4fb3fd729d86c566f861851e7a12cd38772e1b62e8ebcabe8e9607",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:46+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/alimak_group.json",
+   "sha256": "6760f0d1fab169290c28eb861583f3d5ecb067710114111cc1eac78666f9eaca",
+   "bytes": 308,
+   "modified_utc": "2026-11-16T23:13:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/allenex.json",
+   "sha256": "ef3a77e29cc332103bdcb9d49a51ead1dc64fd48549a890b4330c362d9bff340",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:07+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/alligator_bioscience.json",
+   "sha256": "20a99223dc91281354fb08e24a9a81cf73137767dce8966496dcb2ec0e945a3e",
+   "bytes": 662,
+   "modified_utc": "2026-11-16T23:19:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ambea.json",
+   "sha256": "e2763b3f8d664dafa21f3f3d8da02fc4f9f10ccd0a29b2f943d68fbca269edf8",
+   "bytes": 492,
+   "modified_utc": "2026-11-16T23:12:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/anoto_group.json",
+   "sha256": "d33dc012ec0c04dc018445d25d49102ac6c5426d161f1f486109bbd23f88a331",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/arcam.json",
+   "sha256": "e940f152b8c1d421bc864b39ce1ad516a96b733897c238d684a8296d2c4f0a9e",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:40+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/artimplant.json",
+   "sha256": "31c3e93d1bf8c9fb8f9906049afd9ac3b4517907af69779a6656813dc3b1d9ab",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/aspiro.json",
+   "sha256": "4e1de63a4a2cd03f5e472682905dc7455144112aeead0c3078ac7b6825d5b732",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:38+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/axfood.json",
+   "sha256": "7f0f984baa69ce6e748f3352707c0cbf264ea8537a7642133ce8fc7954c0a8ee",
+   "bytes": 13219,
+   "modified_utc": "2026-11-16T23:19:00+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/be_group.json",
+   "sha256": "806e93ddad74f2177fae6f9c54e16550a061a21c874ef399dec18afa3c883e65",
+   "bytes": 432,
+   "modified_utc": "2026-11-16T23:15:13+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/beijer_electronics_group.json",
+   "sha256": "51bbc12e049633db7c42ccb5cc1ff133d22b9f1fae0dfe1e1958ace46dea7019",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:47+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/bergs_timber.json",
+   "sha256": "72b09aab819b5c1c2690236a058fbf00533e9a07b8c322ecc13b91162e049431",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:38+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/billerudkorsn_s.json",
+   "sha256": "5e3fc8bb90667dbf27b2f2b5e2bc078b40e005c48da9a82acdb50da30ed61803",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/bioinvent_international.json",
+   "sha256": "0958c49a789768813f55cc8df158131b8edc4af008e801bea9fa402ffb10540b",
+   "bytes": 315,
+   "modified_utc": "2026-11-16T23:12:26+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/bioinvest_international.json",
+   "sha256": "7be48c1a6275acd67ad102e3869cb345c5844c4195c00e071a1df7e2807df5a0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:23:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/black_earth_farming.json",
+   "sha256": "0e06102857cbd0bd30e40a3680589ac52a31cffbe28b2ea59190a08b1dd2e240",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/bong.json",
+   "sha256": "391b1c1a40ab7e9829ef75152c9f669cd2025cc9aa7321e63c93b6d2ec6f13e9",
+   "bytes": 466,
+   "modified_utc": "2026-11-16T23:16:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/bor_s_w_fveri.json",
+   "sha256": "903d45f2729e4e3eb4180d2673487677fb740df11b33e99400593eb912900856",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/boule_diagnostics.json",
+   "sha256": "bc72c4761d62d5485e9e8c754220b56436ef00d96d1888a880de8c12c5601473",
+   "bytes": 312,
+   "modified_utc": "2026-11-16T23:18:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/c_rad.json",
+   "sha256": "0e67f25df8e0a7e102df9fefa8be960a0503f1571601aff4731fdf346f814cf7",
+   "bytes": 304,
+   "modified_utc": "2026-11-16T23:14:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/camurus.json",
+   "sha256": "279aed9b75d416442194b6c2dbd1b77624d43a00deb26707e90976616751efc5",
+   "bytes": 3462,
+   "modified_utc": "2026-11-16T23:12:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/castellum.json",
+   "sha256": "620f38136e23e811a47d834b87c08b2a38b79bc60dfdad7ea0b7913152bd8194",
+   "bytes": 5236,
+   "modified_utc": "2026-11-16T23:14:45+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/cavotec_sa.json",
+   "sha256": "6beae0ca22841bdd7c2cdf668f63ec6c2faf57b9be3fe0e41943cec3a7d69a5c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:39+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/cdon_group.json",
+   "sha256": "edf3c408614d2cae25ade1ab952563927da07ad71f1642c5dbeef4e6df56fa89",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:25+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/cision.json",
+   "sha256": "6e0ab8ccae66cbd846ce65a22135b4ffaefff7a77e72c2b15a375aa9ddc1320c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:58+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/cloetta.json",
+   "sha256": "ed3d855f21cb9918433e3c975f28918fa85238d6296d10064bc78db723e0996d",
+   "bytes": 815,
+   "modified_utc": "2026-11-16T23:24:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/clx_communications.json",
+   "sha256": "5bac20e8e05e1d845f43d4ab835c8af4f76dbe169a062dc9e6b7cae7b46f7294",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:38+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/collector.json",
+   "sha256": "e22f0f80e89f8d7d14f60c2676088a27e1190e174ad646592ae5dc52b3bf4c3e",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:32+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/corem_property_group.json",
+   "sha256": "cdcc96eadc515c417ad81ec39b258037313bbd0f3ec21510caa6798dc6bc702e",
+   "bytes": 753,
+   "modified_utc": "2026-11-16T23:24:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/cybercom_group.json",
+   "sha256": "b8e2a693412d15d3c98c84b542b1a0d9ec607d40efd0ceb85fa726e2e87b65d0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:44+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/d_carnegie_co.json",
+   "sha256": "33ccc9cbbafd45d23cc00a65290e29545b25a0b899817b5909ade617e7163e21",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:16+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/depository_receipts_of_millicom_international_cellular_s_a.json",
+   "sha256": "8d339c0ce0d33963f06703419426f7b454049eebe5225ae5a37045b61126f38d",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:18:58+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/di_s.json",
+   "sha256": "79ef5c0bba6c13168eec6d7e3463c5e57110068d680811c4cff890607dec498d",
+   "bytes": 312,
+   "modified_utc": "2026-11-16T23:17:30+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/di_s_fastigheter.json",
+   "sha256": "4328ddf5e68616f1d852c3424681c0e2bcfd26744897e0a14e5efc0f82965b45",
+   "bytes": 312,
+   "modified_utc": "2026-11-16T23:14:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/digital_vision.json",
+   "sha256": "3ddd905310b5a388722f65c82ca16e7e37220a24da138070340b16a50c2c9f9a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:42+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/dustin_group.json",
+   "sha256": "3a19022f094ed98e67679428ca3fbfb305b53827508ec1c891443fca8cbf2139",
+   "bytes": 308,
+   "modified_utc": "2026-11-16T23:12:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/egetis_therapeutics.json",
+   "sha256": "2d14385aa0e5e82221ce4669b514fdda9438599e361ac378e642f562ffbaec3e",
+   "bytes": 314,
+   "modified_utc": "2026-11-16T23:19:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/elanders.json",
+   "sha256": "63120767fb8ca934772cd09af522f71d9263c3c9e19e5b3cea077bd624e845bd",
+   "bytes": 304,
+   "modified_utc": "2026-11-16T23:14:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/elos_medtech.json",
+   "sha256": "d4b727b0f35e504fea4563947621cd977705b27b7f21abf6ae3bd8b6ff2019f3",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:18+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/eltel.json",
+   "sha256": "48835119a89f6baef92e8be01d07cb5edf4c7c2cdd6bdfc8014fed6e76c1febe",
+   "bytes": 620,
+   "modified_utc": "2026-11-16T23:13:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/empir_group.json",
+   "sha256": "bcb536bc06df314de8fe5de44378b87715f1d37ef14fb07752d1d53edfdd54ab",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:21+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/endomines.json",
+   "sha256": "d6d57f3b20175e31870ed82c1aa57a9f5e7a154bf9ab20e0e0f187144e587c9c",
+   "bytes": 320,
+   "modified_utc": "2026-11-16T23:11:14+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/eniro.json",
+   "sha256": "bd3ed24ee6c78551b6e49369aee69d40cc61a325b098b023de856809688bcc66",
+   "bytes": 303,
+   "modified_utc": "2026-11-16T23:13:38+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/enquest.json",
+   "sha256": "f673fad27e5c3169b247cc824bf9a189d535096aed7976daefeacabe08d63a85",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/episurf_medical.json",
+   "sha256": "7e0ac418d82625d6277a6fd33336eb9456ca565dd1fdcf80f16bf5a302f33b5a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:43+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/fagerhult.json",
+   "sha256": "a62edde47e5322bc42287714586d743deb6ad375e8a87372811f8e60fcade41c",
+   "bytes": 306,
+   "modified_utc": "2026-11-16T23:12:16+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/fastpartner.json",
+   "sha256": "63bb4c701a6b863103c0dfb82e1396d403e31125ed78993a11c8be47288e7fdd",
+   "bytes": 992,
+   "modified_utc": "2026-11-16T23:14:18+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/formpipe_software.json",
+   "sha256": "6ba6beca964300f2efb01928298da2493d99033697f7f280d413301fdb241aaa",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/getinge.json",
+   "sha256": "799c02a50aefc1d1899daada3a39f7540e43623cfdc9fc1631143d03985b0b56",
+   "bytes": 14304,
+   "modified_utc": "2026-11-16T23:13:49+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/geveko.json",
+   "sha256": "952370c9cd0f6f5b3cbcb98ea558af2479bc08e86374e2ee6e348a74523a877f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/gr_nges.json",
+   "sha256": "501fac86920a31a09fdc4b26d96a837395f5f3ef3b86bec3273ed7080d3a9a40",
+   "bytes": 304,
+   "modified_utc": "2026-11-16T23:19:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/green_landscaping_group.json",
+   "sha256": "22341d2f105b6a908089e185e4b84daa499c10d8efdf1cb2165530d5312dc243",
+   "bytes": 320,
+   "modified_utc": "2026-11-16T23:11:37+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/gunnebo.json",
+   "sha256": "0f664aae9d22885fbd3aa87d9ecadceb235549e6f5c867b6946044def80bc58d",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:02+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/hakon_invest.json",
+   "sha256": "7c907599bf93e5cb7f52bccc4464245b31371ddd3e419072f7a872ae11a881d5",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:15+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/hemfosa_fastigheter.json",
+   "sha256": "5bf35c28f99ef1e3160a8dc700c1e0dd5d227bb0e194314fb9ea3ca827211e6f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:57+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/hemtex.json",
+   "sha256": "7052ecb9de85d5d73e6ff4bd6f7f902ec7aac82f1a145b7300ae59450683ee73",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:24:21+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/hexagon.json",
+   "sha256": "3d7860fc4939530d2a219152f76813a1f8b91fa48ca9937ef3e2d60c0219fd34",
+   "bytes": 14561,
+   "modified_utc": "2026-11-16T23:17:25+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/hexpol.json",
+   "sha256": "e2c54b76ab55d5c16aaec6dd160446a13cf1c6f5240a488b0d59551435e8a763",
+   "bytes": 6166,
+   "modified_utc": "2026-11-16T23:24:22+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/icta.json",
+   "sha256": "305a0665a6573b8acaa7fa164b5fc9a87c2cc89e72e8c023a9c06553a2ecbeb2",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:23+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/image_systems.json",
+   "sha256": "6c57a225fc7cd6a68c40d8bf5be23f0c4ca1d1cf5bb28a7fb4d74af31d03ff78",
+   "bytes": 303,
+   "modified_utc": "2026-11-16T23:12:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/immunicum.json",
+   "sha256": "d27961c0113cb00ee9fbbee74cc07126f5f198b6f5cd729fba6b26b2e1442b59",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:43+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/irras.json",
+   "sha256": "efd37062e7b41f09cc127e6ccd6ac0117d5c0dc91ebf6b11ed57db11ae780358",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:18:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/itab_shop_concept.json",
+   "sha256": "afdbae1ba47d53a278278768e8fb5091b196b3c80027203e687a6b686cce5db3",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:23:57+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/kappahl.json",
+   "sha256": "8484a5c34230bb6774d611c1899f4ad5f4431fbf85dfb24a09231d7330595724",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/karo_bio.json",
+   "sha256": "6c0f8a32def188cf2a5c21ebc1af2c17f83acdb071b86dba715888bf3c89b23f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:10+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/karo_pharma.json",
+   "sha256": "90142ec19ebd678e2f903e3570405f4ee611c2e45b2dbaa69a1017262b187d6c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/karolinska_development.json",
+   "sha256": "26533cb2f1f14ae012452dc2345af9e807f79079430aa799bfcabfb977810d1a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/kl_vern.json",
+   "sha256": "5dc9ce0fce9a23c65450e542740dfb1238c5c5c2b53d50d910774eb3341e20a4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:15+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/kungsleden.json",
+   "sha256": "6d604389dc11c45d8138e1331df736349a25d9781964c18fa6481d2636cd8962",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/logistea.json",
+   "sha256": "4b711730372f665a22acb00394cf7cdf673dae30605f64749c0ec763bfc77201",
+   "bytes": 308,
+   "modified_utc": "2026-11-16T23:19:04+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/meda.json",
+   "sha256": "eeff72db705ebfef918329cdbb19e326406543fe2cf74b56c6b88bb7ac679fb0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:28+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/medivir.json",
+   "sha256": "c77882f7c5f056c8a8fac73a629529dcf3d6de14f0f69f4c078b10e78424ed5a",
+   "bytes": 299,
+   "modified_utc": "2026-11-16T23:11:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/mekonomen.json",
+   "sha256": "38af99d62071bb22ece5ebda0a3d8f50ac214ea8d3b194d476a11a32a99b1b19",
+   "bytes": 4102,
+   "modified_utc": "2026-11-16T23:12:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/micronic_mydata.json",
+   "sha256": "38fbd512a479ca54a0a467186094d1e0d5a20b1045141240ed8d2f86220aa6ea",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:45+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/midsona.json",
+   "sha256": "c5007cb65d8b98a311ccba873b420d5be55dabc2d5dc6d73857ffbe020ac5263",
+   "bytes": 429,
+   "modified_utc": "2026-11-16T23:11:57+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/moberg_pharma.json",
+   "sha256": "34f993c82bbc1d30bdffd733b2cecd26cce2a567f2e698b18f8e1fc753c38022",
+   "bytes": 307,
+   "modified_utc": "2026-11-16T23:18:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/mobyson.json",
+   "sha256": "ed1f27de2f1c79691c334987838786dfc1daba16d3636adec28a7d5925c7ec54",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:24:03+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/modern_times_group_mtg.json",
+   "sha256": "dc2a89da35fe14be32514d7117ba28f98409fa7da478a63d371d1651e6644ac4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/moment_group.json",
+   "sha256": "cac2d14afe0977898ba61c33bf7e6ba8f18a6c465dfae16aaa402989c73b621c",
+   "bytes": 309,
+   "modified_utc": "2026-11-16T23:12:14+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/mq_holding.json",
+   "sha256": "42b4c74e53d7b09e7cb3a7a5a644378dcf28c357cd5b4c9dbe65b72db4311792",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:19+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/msc_group.json",
+   "sha256": "a6b556cc43f043310cf1c5ee4142fbc8a4f1a78453c986e81472440fe89ec766",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:35+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/msc_konsult.json",
+   "sha256": "6a557e826cde2eff6232ccd0e69e181e5713c226317e2b683f90c05660f8620c",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:20+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/multiq_international.json",
+   "sha256": "b6f1e2f23aa27109da4fec54876419ef9e26e3d1bf5aedb9d8890ddb2d4162d6",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/nanologica.json",
+   "sha256": "11ee8089a0e675729e101b068ec249b1f9e1072d34faee13b53a9f9df9163059",
+   "bytes": 481,
+   "modified_utc": "2026-11-16T23:18:51+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/nasdaq.json",
+   "sha256": "6840957bcb7451fb20bd415f88c0ade62d2ac8317c95eaa82d67c383f45bebfc",
+   "bytes": 16761,
+   "modified_utc": "2026-11-16T23:10:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/neurovive_pharmaceutical.json",
+   "sha256": "9960e55a1569625bdbafe654bd6e394c1ae47f796a77d9d68b12d3dc6f36d862",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/nibe_industrier.json",
+   "sha256": "d8e7bac0ebe651d8dcbb3f6bef0e8f680c9baa537f35d7eb6be97aa3f08e45a2",
+   "bytes": 311,
+   "modified_utc": "2026-11-16T23:14:24+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/nordic_mines.json",
+   "sha256": "758483c3a23a80e8b93e2186b07493a8cfdc7dc2f9d6921830fa8aa38224d9ce",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/note.json",
+   "sha256": "4abb97d6977c4e5660ecf2278d8fa9dd18b5eda954f2e4e1b27040b8b3350899",
+   "bytes": 5882,
+   "modified_utc": "2026-11-16T23:17:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/np3_fastigheter.json",
+   "sha256": "e2e329931aca92d10ab3ef92d0426aecc02f9974775b1bd7ddf000a9f1b6869c",
+   "bytes": 1015,
+   "modified_utc": "2026-11-16T23:12:51+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/oasmia_pharmaceutical.json",
+   "sha256": "53f0b1d6711963b653d235ad60b863308eac5d21f57d29efa9d0ffa2c63715a9",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:52+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/oasmia_pharmaceuticals.json",
+   "sha256": "65e887c48f145e6f4ab2e147570961b83db33741589b78631737eadd19a9ed38",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/odd_molly.json",
+   "sha256": "247d1d92c528659e81c200e35bfe5d90fec0039469923331e81684b3278692e0",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:04+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/odd_molly_international.json",
+   "sha256": "80eb0f357386727f95df6f3ef4c72a5e130871fe2273ed0edb2395590b55a0aa",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/old_molly_international.json",
+   "sha256": "20cae9a7c6645a60d876a406aea46a051f9b8e690f7b9f9c2cdbb9105d1d5010",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:13+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/opcon.json",
+   "sha256": "52f5e0845d9547c28bd46bd8caf254798706067188880f154a725a952c190f73",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:40+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/opus_group.json",
+   "sha256": "9882d4f8a5dc79ad9e0bb7a8e1587766a432d39760c60d2c6372e589fb075413",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:19+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/orexo.json",
+   "sha256": "661a61864722bd2ce2bcbd82fbb9e6ba6597123249c60bdfc876fb55f70c5e33",
+   "bytes": 805,
+   "modified_utc": "2026-11-16T23:17:12+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ortivus.json",
+   "sha256": "a8f40b81cb4ed735376025192005f8b078762b26e010634d5d576f81b44f96ec",
+   "bytes": 429,
+   "modified_utc": "2026-11-16T23:12:31+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/oscar_properties_holding.json",
+   "sha256": "98e2236b954efb5c23d39dfc75c8fd9dbc5018da201d62b0ae794639b2dec758",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:47+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/pa_resources.json",
+   "sha256": "3a8d2024e89e5596ccdcd4363630342e03b0f5d6e440ea6c79e1aeefce03cf10",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:06+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/pierce_group.json",
+   "sha256": "e3180527b09c8c4a0f9f82dd9f9d5bb7445701f315efcb2e1316a67acabd45e8",
+   "bytes": 310,
+   "modified_utc": "2026-11-16T23:18:55+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/platzer_fastigheter_holding.json",
+   "sha256": "4943453b26e0a8ebb9c111eb66d439767e34f87cf3d3ce39be55ef425482eadb",
+   "bytes": 327,
+   "modified_utc": "2026-11-16T23:14:16+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/pledpharma.json",
+   "sha256": "467eec6b379fbd194252d5ab72f32a555db75ce7338906418af2c7bf415eb2df",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:16+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/precise_biometrics.json",
+   "sha256": "37776edaa2207b7dd0a1929d6c7be369d82892c0119fb83451a7962057bc5989",
+   "bytes": 310,
+   "modified_utc": "2026-11-16T23:16:17+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/probi.json",
+   "sha256": "59267503a6756e4f7e0e6b808e2699a97fa314911630fa7566099f019cf9f105",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/profilgruppen.json",
+   "sha256": "e1f549d061a45ca07707c991a800e6ceb66a55583155f494eb4925661ca9411c",
+   "bytes": 309,
+   "modified_utc": "2026-11-16T23:15:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/promore_pharma.json",
+   "sha256": "d1cc30ab760b31feb2739229d3cbd3042463ec45c1f546fc0f04e02bb23aac1d",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:23:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/psi_group.json",
+   "sha256": "04e041a0a9f9ffe57cadb13c080295d1adf7d9d90c13f09cf85847af254b83b4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:09+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/r_rvik_timber.json",
+   "sha256": "57a41c7c34a9ebbc5dcf8959e23f07ee066fb7c9536d6dece3e2fb1d78359700",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:19+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/recipharm.json",
+   "sha256": "26933b01adfb24d3e68ef494e23e2bab030997c40c0811bd2e8bf76e5ed05d4a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:43+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/rederi_transatlantic.json",
+   "sha256": "f02a39dc4fbe6803407d3e8cd9b733cebacdac8266b95dac3e8654f037dcfe01",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:42+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/rejlers.json",
+   "sha256": "93c5959bc10855b55a7bd831b98fb76bf5eaca971c27a0d18b2be94e8c97ea2a",
+   "bytes": 306,
+   "modified_utc": "2026-11-16T23:13:56+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/rezidor_hotel_group.json",
+   "sha256": "98787739ff9bd91c8f1962b521dac5897435dba5f9f04a519b63d8a12911afc1",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:48+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/rnb_retail_and_brands.json",
+   "sha256": "deddb903df07a19b1a76070904098ce4d25fb737fe7cd37d617e5f02eef04237",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:54+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/rnb_retail_brands.json",
+   "sha256": "934bb9fc3644076c5af26371594664acbb4aade786285b8b5b6ba37ccb005945",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:22+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/saab_aktiebolag.json",
+   "sha256": "4039b3b2408d5ee0ecfbcd105f66a1ac5b8d0b606f361c89db2fdef3b04f821a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:12:41+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/sagax.json",
+   "sha256": "744b251b28371e37b3517b03bd2b428b6e579a14af9f3ec48062445bb0b857c5",
+   "bytes": 16722,
+   "modified_utc": "2026-11-16T23:13:08+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/samh_llsbyggnadsbolaget_i_norden.json",
+   "sha256": "1cffa06d4d669a6e46364e07e167b3062514ce19c74f260b040a416e3dd6b83b",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:49+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/saniona.json",
+   "sha256": "c631a11be454f568e614d3fb9ae4ac0d8e381f73bfa8522e17aad8c17deee346",
+   "bytes": 305,
+   "modified_utc": "2026-11-16T23:12:05+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/sas.json",
+   "sha256": "e646a2aa0e804f87e3949b8b090f8684e29e25bd40091965f5ca5ed162dbcf4c",
+   "bytes": 315,
+   "modified_utc": "2026-11-16T23:11:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/scandic_hotels_group.json",
+   "sha256": "2d55b736d37693f7c69eee6b5157699b5157a8f8526945f2b34285a592a9e691",
+   "bytes": 316,
+   "modified_utc": "2026-11-16T23:19:18+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/seamless_distribution.json",
+   "sha256": "9c5b7f91b53ef0a05faf76a688baa3d81ef7bd2c05f76f26b5d94b29cdf59165",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:29+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/securitas.json",
+   "sha256": "840bada5c1b27bbb62e563565200c634470bbbd5f89f7c36b1cb9395e95191d6",
+   "bytes": 9517,
+   "modified_utc": "2026-11-16T23:18:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/sensys_gatso_group.json",
+   "sha256": "e4ebe0ba7274bf636e3d4de567efe5131768708b9b19bac6d21181b9bced4697",
+   "bytes": 309,
+   "modified_utc": "2026-11-16T23:13:43+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/sensys_traffic.json",
+   "sha256": "abf07856ef6bf7c6a7f50a740dc0e2cc654acc1f0528bdf2a73164ad0128013a",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:17:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/serneke_group.json",
+   "sha256": "0e31fe58094c1c324e32f1905e463547f2e6e606c2157191a27dafa69777708f",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:11+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ssab.json",
+   "sha256": "21629dbe674c8827c995a637e10fcf4e94ad307dc07da780bb37ebe79f683708",
+   "bytes": 14608,
+   "modified_utc": "2026-11-16T23:14:40+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/ssm_holding.json",
+   "sha256": "63b9e54ffc6289456bae6f72de2da4860a6aef73e1d594ad7552d3a75426e474",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:11:41+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/starbreeze.json",
+   "sha256": "cab09ebb029b81882dec0560e62515abb8b9d0bb7c2670fb23eba2943005aa04",
+   "bytes": 655,
+   "modified_utc": "2026-11-16T23:11:30+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/stillfront_group.json",
+   "sha256": "a9daff773d91d4809b9cbc8f8edb2c2a83014819bda7f9e5325605ff862827db",
+   "bytes": 310,
+   "modified_utc": "2026-11-16T23:19:06+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/stj_rnafyrkant.json",
+   "sha256": "1f91cd1a365eedba4386153a232f92b9f670fc4b54099fd2d23a9b4171e66d58",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:04+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/stockwik_forvaltning.json",
+   "sha256": "40b4cf892f12264ed3bb2bb1299d7e98a05a700adc3ed8101f1a44f019fed216",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:17+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/svedbergs_i_dalstorp.json",
+   "sha256": "6e36f478638b07687b12d4fb00ae550fe6b43133032f6c98781de9ea35b57056",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:19:07+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/swedish_orphan_biovitrum.json",
+   "sha256": "880f457156a5b658c8f827ef83d77fe3ac1a560d64841f59ea7cc0409a82e013",
+   "bytes": 319,
+   "modified_utc": "2026-11-16T23:24:20+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/swedol.json",
+   "sha256": "0ef2cdd3404ab364046191d46b1a4e69b276da47c0ac987585773bc30fe2cc24",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:36+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/tele2.json",
+   "sha256": "a1c7e03d4f8fd12fc982efa23c33b9b1543780738aea8b367b20ef51d9627cb6",
+   "bytes": 16361,
+   "modified_utc": "2026-11-16T23:14:21+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/tobii.json",
+   "sha256": "e860c117ab1a68ab2c35dead2f83780ece27184bfca20941558665e29166634a",
+   "bytes": 302,
+   "modified_utc": "2026-11-16T23:14:11+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/transcom_worldwide_s_a.json",
+   "sha256": "bae7a723f0487d76e3307ed4cd4d0e064d771c7a32c217f5d6e4d4014a4b21df",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:23:33+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/transom_worldwide_s_a.json",
+   "sha256": "ca31b8d90038a75c1df1b294b7734acb86b68d759237791aace941e71d6de012",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:16:59+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/tribona.json",
+   "sha256": "2edf02e79707bb937ed1c800620717fc427f09128c803c1f179f29f56ea7fedc",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:45+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/vbg_group.json",
+   "sha256": "91cf2985637b0cae302d5fa8bd1b733739343d0af8a6a0eae20226452b70d089",
+   "bytes": 2200,
+   "modified_utc": "2026-11-16T23:14:06+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/venue_retail_group.json",
+   "sha256": "3ebeda2644cf5f0b8f11a461e2287a98fe50f6f6103a672e37309360d819a6eb",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:14:50+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/victoria_park.json",
+   "sha256": "25ca679a65d8ddd282f3c159dd8e884bdc1534da435da221fe5fde6c8918aaf4",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:15:53+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/viking_supply_ships.json",
+   "sha256": "794e6cd5cc616d8a3e84026c793f33b95b001dc8147e0f95c971074a918b046e",
+   "bytes": 316,
+   "modified_utc": "2026-11-16T23:13:27+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  },
+  {
+   "path": "data/raw/E18/search/zetadisplay.json",
+   "sha256": "2c5d4727b2ee9fb29ff8f2347bb5ceb5fac82aa1524d92721df23801ba3cc574",
+   "bytes": 186,
+   "modified_utc": "2026-11-16T23:13:01+00:00",
+   "source": "https://api.nasdaq.com/api/nordic/search"
+  }
+ ]
+}

@@ -32,6 +32,7 @@ CONFIG = Path("config") / "edge_e18_g0.toml"
 NOTICES = Path("data") / "raw" / "NEXTCAND" / "nasdaq_rights_listing_notices_20261116.json"
 RAW = Path("data") / "raw" / "E18"
 CLIENT = "quant-research-feasibility/0.1"
+RESTRICTED_HOST = "api.nasdaq.com"
 NEWS = "https://api.news.eu.nasdaq.com/news/query.action"
 SEARCH = "https://api.nasdaq.com/api/nordic/search"
 CHART = "https://api.nasdaq.com/api/nordic/instruments/{identifier}/chart/download"
@@ -45,7 +46,9 @@ def _config(root: Path) -> dict[str, Any]:
 def _get(url: str, cache: Path | None = None) -> str:
     if cache is not None and cache.exists():
         return cache.read_text()
-    request = urllib.request.Request(url, headers={"User-Agent": CLIENT, "Accept": "application/json, text/html"})
+    if urllib.parse.urlparse(url).hostname == RESTRICTED_HOST:
+        raise PermissionError(f"{RESTRICTED_HOST} disallows automated access (robots.txt); see docs/E18_RAW_DATA_CLEANUP.md")
+    request =urllib.request.Request(url, headers={"User-Agent": CLIENT, "Accept": "application/json, text/html"})
     for attempt in range(4):
         try:
             with urllib.request.urlopen(request, timeout=60) as response:

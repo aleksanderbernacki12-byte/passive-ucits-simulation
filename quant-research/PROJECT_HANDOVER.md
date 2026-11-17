@@ -2,6 +2,16 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## Datastrategi 2026-11-17: rekommendation A, inget köpt
+**Dokument:** [DATA_STRATEGY_REVIEW.md](docs/DATA_STRATEGY_REVIEW.md).
+- **Förslaget:** en månad Sharadar Core US Equities Bundle, cirka 69 dollar.
+- **Varför:** den gör E12-G3, E14 och E15 prövbara. Kursdata för försvunna bolag var flaskhalsen, och Sharadar täckte 96,1 % i E12-G2.
+- **Första användningen:** bara frysta styrkespärrar, utan signalavkastning.
+- **Före köp, och köpet kräver ditt beslut:** läs licensen, särskilt om data får sparas efter uppsägning, bekräfta priset och lås spärrarna.
+- **Svensk data:** ingen billig bekräftad källa. Börsdatas villkor förbjuder vinstdrivande bruk, och FinBas kräver SWAMID.
+
+**E18 är stängd.** 284 filer från api.nasdaq.com är raderade; manifest i `reports/e18_raw_cleanup_manifest.json` och beskrivning i [E18_RAW_DATA_CLEANUP.md](docs/E18_RAW_DATA_CLEANUP.md).
+
 ## E18-F1: stoppad 2026-11-17, rekommendation C
 **Dokument:** [E18_F1_ECONOMIC_FEASIBILITY.md](docs/E18_F1_ECONOMIC_FEASIBILITY.md) och [E18_NEXT_DECISION.md](docs/E18_NEXT_DECISION.md).
 - **Ingen auktoriserad automatisk källa för kurser:** api.nasdaq.com robots.txt `Disallow: /`, Nordnet förbjuder skrapning, Avanza kräver skriftligt tillstånd.

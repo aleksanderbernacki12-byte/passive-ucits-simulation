@@ -1,4 +1,5 @@
 from datetime import date
+from pathlib import Path
 
 import pytest
 
@@ -12,6 +13,7 @@ from quant_research.edge.e18 import (
     series_status,
     stratified_sample,
 )
+from quant_research.research_edge_e18 import _get
 
 OLD = ("Listing of subscription rights and paid subscription Fake Konsult AB (187/10) With effect from December 8th, 2010, the subscription rights in "
        "Fake Konsult AB will be quoted on the list for Equity rights. Quotation will continue until December 17th, 2010. Instrument: Subscription "
@@ -104,3 +106,8 @@ def test_amendment_4_spaces_and_broken_ordinals_before_commas() -> None:
     parsed = parse_rights_notice(text)
     assert [(i.short_name, i.first_day, i.last_day) for i in parsed] == [
         ("HEMX TR", date(2011, 3, 25), date(2011, 4, 5)), ("OPUS TR", date(2013, 12, 5), date(2013, 12, 16))]
+
+
+def test_restricted_nasdaq_api_is_never_requested(tmp_path: Path) -> None:
+    with pytest.raises(PermissionError, match="api.nasdaq.com"):
+        _get("https://api.nasdaq.com/api/nordic/search?searchText=x", tmp_path / "missing.json")
