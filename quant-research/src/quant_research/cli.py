@@ -49,6 +49,8 @@ from quant_research.research_edge_e12_review import run_e12_cost_review, run_e12
 from quant_research.research_edge_e17_d2 import run_e17_d2_blind_compare, run_e17_d2_bundles, run_e17_d2_k4_amendment, run_e17_d2_rules, run_e17_d2_screen, run_e17_d2_timing, run_e17_d2_universe
 from quant_research.research_edge_e9 import run_e9_g1_data, run_e9_g1_sample
 from quant_research.research_edge_e18 import run_e18_g0_check, run_e18_g0_sample
+from quant_research.research_sharadar_events import run_e12_event_list, run_e14_event_list, run_e15_event_list
+from quant_research.research_sharadar_gates import run_schema_check, run_sharadar_gate
 from quant_research.research_edge_e17_d3 import run_e17_d3_bundles, run_e17_d3_compare, run_e17_d3_reconstruct, run_e17_d3_sample, run_e17_d3_universe
 from quant_research.research_edge_e17 import run_e17_analysis, run_e17_data_gate, run_e17_events, run_e17_execution, run_e17_recall_audit, run_e17_reclassify
 from quant_research.research_edge_e4 import run_e4_audit
@@ -157,6 +159,15 @@ def main() -> None:
     e9_data.add_argument("--cost-per-round-trip", type=float, default=None)
     commands.add_parser("edge-e18-g0-sample", help="E18-G0 frozen frame and stratified sample from Nasdaq Stockholm rights notices")
     commands.add_parser("edge-e18-g0-check", help="E18-G0 free coverage of rights, BTA, share series and terms; no returns or discounts")
+    commands.add_parser("sharadar-events-e12", help="E12-G3 public event list from the existing SEC insider ingestion")
+    e14_events = commands.add_parser("sharadar-events-e14", help="E14-G1 public event list: initial SC 13D from EDGAR indexes and headers")
+    e14_events.add_argument("--fetch-headers", action="store_true", help="fetch one EDGAR header per accession (slow, SEC rate limit)")
+    commands.add_parser("sharadar-events-e15", help="E15-G1 public event list: SUE top decile from SEC financial statement data sets")
+    commands.add_parser("sharadar-schema-check", help="Licensed account only: required column names in the bulk files (header rows only)")
+    gate = commands.add_parser("sharadar-gate", help="Licensed account only: C1-C3 and placebo power P1; writes an allowlisted export")
+    gate.add_argument("--hypothesis", choices=["E12", "E14", "E15"], required=True)
+    gate.add_argument("--export-dir", type=Path, required=True)
+    gate.add_argument("--section-8-approval", default=None, help="reference to Sharadar's written approval; without it evaluation fields stay inside")
     commands.add_parser("edge-e17-execution", help="E17 capital and cost feasibility from measured durations")
     commands.add_parser("edge-e12-cost-review", help="E12 trading cost from fee schedules and the first-come record, no returns")
     commands.add_parser("edge-e12-power-audit", help="E12 power from real position counts, analytic and simulated, no returns")
@@ -255,6 +266,16 @@ def main() -> None:
         print(run_e18_g0_sample(root))
     elif arguments.command == "edge-e18-g0-check":
         print(run_e18_g0_check(root))
+    elif arguments.command == "sharadar-events-e12":
+        print(run_e12_event_list(root))
+    elif arguments.command == "sharadar-events-e14":
+        print(run_e14_event_list(root, dict(os.environ), arguments.fetch_headers))
+    elif arguments.command == "sharadar-events-e15":
+        print(run_e15_event_list(root, dict(os.environ)))
+    elif arguments.command == "sharadar-schema-check":
+        raise SystemExit(0 if run_schema_check() else 1)
+    elif arguments.command == "sharadar-gate":
+        run_sharadar_gate(arguments.hypothesis, arguments.export_dir, arguments.section_8_approval)
     elif arguments.command == "edge-e17-d3-universe":
         print({key: value for key, value in run_e17_d3_universe(root).items() if key != "power_grid"})
     elif arguments.command == "edge-e17-d3-sample":

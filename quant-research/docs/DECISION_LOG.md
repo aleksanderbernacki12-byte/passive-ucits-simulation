@@ -350,3 +350,13 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Spärrar | E12-G3, E14-G1 och E15-G1 låsta i `config/sharadar_gates.toml` före köp. C1–C3 (täckning, justeringar, avnoteringar) och P1 (placebobaserad σ_m, MDE ≤ 5 % per år, α 0,05/3). Gränser för σ_m: 1,82 % (oförändrad), 1,60 % och 1,47 %. Ingen signalavkastning läses. G2:s prov används inte som belägg. Slutprovet från 2023 rörs inte |
 | Placebo | Mäter nollfördelningen för en portfölj med samma konstruktion, inte den oprövade strategins residual. Ett senare lönsamhetstest använder den högre skattningen |
 | **Utslag** | **Villkorat GO**, 39 dollar för en månad, efter (1) skriftligt svar om egen handel, (2) skydd för rådata mot Git och Claude, (3) kod testad på syntetiska data. Inget köpt |
+
+## Sharadar: förberedelse före köp, 2026-11-17
+| Beslut | Val och skäl |
+|---|---|
+| Licens | §8 förbjuder att slutsatser om datans värde eller lämplighet lämnas till utomstående utan skriftligt godkännande. C1–C3 räknas därför som utvärderingar och stannar i licenskontot. Mejl med fem frågor skrivet, inte skickat |
+| Arkitektur | Separat dolt macOS-konto `qrlicensed` (700) som enda plats för licensdata. Claude Code kan inte byta konto, eftersom sudo kräver lösenord (provat). Lager i Python (rot, symlänkar, nätverk, underprocesser, tvättade fel, tempfiler), en exportlista med §8-uppdelning och en pre-commit-hook. Isoleringen i det riktiga kontot är inte provad, eftersom kontot inte finns än |
+| Kod | Spärrarna E12-G3, E14-G1 och E15-G1 är implementerade enligt `config/sharadar_gates.toml` (oförändrad). Tillägg T1–T10 före data står i `docs/E12_E14_E15_GATE_READINESS.md` (bland annat storlek via dollaromsättning, E15-decil utan look-ahead och E14 utan börsfilter) |
+| Prov | 23 nya tester: gates och säkerhet med markördata. Hela sviten och `mypy --strict` gröna |
+| SEC-listor | E12: 11 059, exakt som frysta E12. E14: 18 878 första SC 13D 2010–2022 före börsfilter. E15 byggs ur SEC:s datamängder. Rättelse: EPS finns i 52–61 % av rapporterna, inte 90–93 % |
+| Status | Inget köpt, ingen data hämtad, ingen avkastning läst |

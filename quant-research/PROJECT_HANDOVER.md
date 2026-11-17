@@ -2,6 +2,17 @@
 
 **Status 2026-11-04: forskningen återupptogs efter beslut, som Edge Discovery.** Se [nästa steg](docs/EDGE_DISCOVERY_NEXT_STEPS.md) och [E1-rapporten](docs/EDGE_E1_REPORT.md). Texten nedan gäller avslutningen 2026-11-03 och är oförändrad i sak. All kod, alla tester och alla dokument är bevarade. Det finns ingen livehandel och ingen kod som når ett riktigt konto.
 
+## Sharadar: tekniskt förberett 2026-11-17, inget köpt
+**Slutlig köpspärr:** [SHARADAR_FINAL_PURCHASE_GATE.md](docs/SHARADAR_FINAL_PURCHASE_GATE.md). **Runbook:** [SHARADAR_SUBSCRIPTION_RUNBOOK.md](docs/SHARADAR_SUBSCRIPTION_RUNBOOK.md). **Arkitektur:** [SHARADAR_SECURE_ARCHITECTURE.md](docs/SHARADAR_SECURE_ARCHITECTURE.md). **Licensfrågor:** [SHARADAR_LICENSE_QUESTIONS.md](docs/SHARADAR_LICENSE_QUESTIONS.md). **Beredskap och tillägg T1–T10:** [E12_E14_E15_GATE_READINESS.md](docs/E12_E14_E15_GATE_READINESS.md).
+- **Kommandon:**
+    - `sharadar-events-e12/e14/e15` bygger offentliga SEC-listor i `data/raw/SHARADAR_EVENTS`.
+    - `sharadar-schema-check` och `sharadar-gate` körs **bara i licenskontot `qrlicensed`**.
+- **Regler:**
+    - Läs aldrig något under `/Users/qrlicensed`.
+    - C1–C3 får inte visas för Claude utan Sharadars godkännande (§8).
+    - Pre-commit-hooken (`audit/check_no_licensed_data.py`) måste vara på.
+- **Väntar på dig:** mejlet till Sharadar, installation av kontot och verifiering, sedan köpbeslut.
+
 ## Sharadar-beredskap 2026-11-17: villkorat GO, inget köpt
 **Dokument:** [SHARADAR_PURCHASE_READINESS.md](docs/SHARADAR_PURCHASE_READINESS.md) och [SHARADAR_GATES_PREREGISTRATION.md](docs/SHARADAR_GATES_PREREGISTRATION.md) (`config/sharadar_gates.toml`).
 - **Val:** Sharadar direkt, Prices med full historik, 39 dollar för en månad.
