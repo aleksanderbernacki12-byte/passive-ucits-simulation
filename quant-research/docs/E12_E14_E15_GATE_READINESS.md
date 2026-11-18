@@ -30,7 +30,7 @@
 | Hypotes | Resultat | Kommentar |
 |---|---|---|
 | E12 | **11 059** händelser 2006-01-01 till 2022-09-15 | Exakt den frysta varianten "usable and not routine" (`reports/e12_event_counts.json`). Första versionen gav 11 337 utan rutinfiltret och rättades före data |
-| E14 | **18 878** första SC 13D 2010–2022 (accessioner). **Inte klar:** 9 213 huvuden hämtade, `e14_events.csv` saknas | SEC begränsar hämtningen även vid ett anrop per sekund. Börsnoterat målbolag avgörs först med Sharadar |
+| E14 | **18 878** första SC 13D 2010–2022 (accessioner). **Uppskjuten 2026-11-18:** 9 213 huvuden hämtade, `e14_events.csv` saknas och spärren körs inte | SEC begränsar hämtningen även vid ett anrop per sekund. Börsnoterat målbolag avgörs först med Sharadar |
 | E15 | **6 586** händelser 2013-05-01 till 2022-12-28, från 2 356 emittenter, ur 168 254 först rapporterade EPS och 64 013 SUE | Ingen händelse 2012 och 80 under 2013, eftersom XBRL infördes stegvis och SUE kräver lång historik. Cirka 800 per år, inte 1 600 som antogs. 116 månader med positioner mot planerade 131 |
 
 ## Tillägg före data

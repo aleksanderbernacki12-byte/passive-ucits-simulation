@@ -17,7 +17,7 @@
    git status --short   # ska vara tomt
    git rev-parse HEAD   # skriv upp hashen i raderingsprotokollet
    .venv/bin/python -m pip wheel . --no-deps -w $EX/inbox
-   cp data/raw/SHARADAR_EVENTS/e1{2,4,5}_events.csv config/sharadar_gates.toml $EX/inbox/
+   cp data/raw/SHARADAR_EVENTS/e1{2,5}_events.csv config/sharadar_gates.toml $EX/inbox/
    curl -sL -o $EX/inbox/ff.zip https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip
    curl -sL -o $EX/inbox/mom.zip https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip
    ```
@@ -25,7 +25,7 @@
    ```bash
    sudo -u qrlicensed -i
    python3 -m venv ~/venv && ~/venv/bin/pip install pandas numpy /Users/Shared/qr-exchange/inbox/quant_research-*.whl
-   cd ~/licensed/inputs && cp /Users/Shared/qr-exchange/inbox/{e12_events.csv,e14_events.csv,e15_events.csv,sharadar_gates.toml} .
+   cd ~/licensed/inputs && cp /Users/Shared/qr-exchange/inbox/{e12_events.csv,e15_events.csv,sharadar_gates.toml} .
    unzip -o /Users/Shared/qr-exchange/inbox/ff.zip && unzip -o /Users/Shared/qr-exchange/inbox/mom.zip
    shasum -a 256 sharadar_gates.toml   # ska stämma med repots fil
    exit
@@ -50,7 +50,7 @@
 ## 3–4. Datakvalitet (C1–C3) och styrka (P1)
 Kör en hypotes i taget, i licenskontot. Kräver cirka 16 GB minne. Varje körning tar minuter till en timme.
 ```bash
-for H in E12 E14 E15; do
+for H in E12 E15; do   # E14 är uppskjuten; ta bort E15 om den stryks enligt hinder B4
   QR_LICENSED_ROOT=/Users/qrlicensed/licensed ~/venv/bin/quant-research --root ~/licensed sharadar-gate --hypothesis $H --export-dir /Users/Shared/qr-exchange/exports
 done
 ```
