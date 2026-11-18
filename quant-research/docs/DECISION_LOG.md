@@ -370,3 +370,4 @@ Forskningen återupptas efter användarens beslut. Se [EDGE_DISCOVERY_DECISIONS.
 | Export | Positionsantal flyttade till §8-fält, eftersom de med offentliga SEC-antal avslöjar täckningen |
 | Schema | Schemakontrollen provar kategorier, CIK i `secfilings` och åtgärdskoder. Ska köras på det fria provet före köp. Fråga 6 tillagd i mejlet |
 | SEC | E12 återskapad med samma SHA-256. E14-hämtningen begränsades av SEC efter 8 398 huvuden. Den återupptas från cachen med 0,5 s mellan anropen, utan ändrad identitet |
+| E15 och E14, 2026-11-18 | E15 klar: 6 586 händelser från 2013-05-01, 116 månader med positioner mot planerade 131. Tillägg T16 utesluter 11 rapporter utan räkenskapsperiod. E14 inte klar: 9 213 av 18 878 huvuden, SEC begränsar även vid ett anrop per sekund. Utslaget är fortfarande PURCHASE NOT READY |

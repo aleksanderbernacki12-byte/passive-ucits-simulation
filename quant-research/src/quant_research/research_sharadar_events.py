@@ -29,7 +29,8 @@ from quant_research.edge.insider_us import routine_issuers
 from quant_research.research_edge_e12 import _rules, _usable
 
 OUT = Path("data") / "raw" / "SHARADAR_EVENTS"
-BULK_INTERVAL_SECONDS = 0.5  # SEC throttled a long header run at 0.2 s on 2026-11-17; long runs use a slower pace
+BULK_INTERVAL_SECONDS = 1.0  # SEC throttled long header runs at 0.2 s and 0.5 s on 2026-11-17
+BULK_RETRIES = 0  # on 429/503 stop at once instead of retrying; the caller resumes from the cache after a long pause
 FSDS_URL = "https://www.sec.gov/files/dera/data/financial-statement-data-sets/{quarter}.zip"
 
 
@@ -61,7 +62,7 @@ def _form_index(root: Path, client: SecClient | None, year: int, quarter: int) -
 
 
 def run_e14_event_list(root: Path, environment: dict[str, str], fetch_headers: bool) -> dict[str, Any]:
-    client = SecClient(environment, min_interval=BULK_INTERVAL_SECONDS) if environment.get("SEC_USER_AGENT") else None
+    client = SecClient(environment, min_interval=BULK_INTERVAL_SECONDS, retries=BULK_RETRIES) if environment.get("SEC_USER_AGENT") else None
     candidates = pd.concat([initial_13d_candidates(parse_form_index(_form_index(root, client, year, quarter)))
                             for year in range(2010, 2023) for quarter in range(1, 5)], ignore_index=True).drop_duplicates("accession")
     summary: dict[str, Any] = {"initial_13d_accessions": len(candidates),
@@ -113,7 +114,7 @@ def _fsds_quarter(root: Path, client: SecClient | None, quarter: str) -> tuple[p
 
 
 def run_e15_event_list(root: Path, environment: dict[str, str]) -> dict[str, Any]:
-    client = SecClient(environment, min_interval=BULK_INTERVAL_SECONDS) if environment.get("SEC_USER_AGENT") else None
+    client = SecClient(environment, min_interval=BULK_INTERVAL_SECONDS, retries=BULK_RETRIES) if environment.get("SEC_USER_AGENT") else None
     quarters = [f"{year}q{quarter}" for year in range(2009, 2023) for quarter in range(1, 5) if (year, quarter) >= (2009, 2)]
     reported = []
     for quarter in quarters:
@@ -125,7 +126,8 @@ def run_e15_event_list(root: Path, environment: dict[str, str]) -> dict[str, Any
     selected = selected[(selected["accepted"] >= pd.Timestamp("2012-01-01")) & (selected["accepted"] <= pd.Timestamp("2022-12-30 23:59:59"))]
     (root / OUT).mkdir(parents=True, exist_ok=True)
     selected[["cik", "accepted", "sue"]].to_csv(root / OUT / "e15_events.csv", index=False)
-    return {"first_reported": len(first), "surprises": len(surprises), "events": len(selected),
+    return {"first_reported": len(first), "without_fiscal_period": int((pd.to_numeric(first["fy"], errors="coerce").isna() | first["fp"].isna()).sum()),
+            "surprises": len(surprises), "events": len(selected),
             "per_year": {str(k): int(v) for k, v in pd.DatetimeIndex(selected["accepted"]).year.value_counts().sort_index().items()}}
 
 

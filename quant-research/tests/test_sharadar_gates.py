@@ -267,6 +267,9 @@ def test_eps_is_first_reported_and_q4_is_derived() -> None:
     assert first.set_index("fp").loc["Q1", "eps"] == pytest.approx(0.10)
     quarterly = quarterly_eps(first)
     assert quarterly.set_index("fp").loc["FY", "eps"] == pytest.approx(0.4)
+    undated = first.copy()
+    undated.loc[undated["fp"] == "Q2", "fy"] = None
+    assert "Q2" not in set(quarterly_eps(undated)["fp"])
 
 
 def test_sue_needs_full_history_and_decile_uses_only_earlier_months() -> None:

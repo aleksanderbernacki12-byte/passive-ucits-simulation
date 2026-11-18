@@ -30,8 +30,8 @@
 | Hypotes | Resultat | Kommentar |
 |---|---|---|
 | E12 | **11 059** händelser 2006-01-01 till 2022-09-15 | Exakt den frysta varianten "usable and not routine" (`reports/e12_event_counts.json`). Första versionen gav 11 337 utan rutinfiltret och rättades före data |
-| E14 | **18 878** första SC 13D 2010–2022 (accessioner). Efter huvudhämtningen: se `e14_events.csv` | Börsnoterat målbolag avgörs först med Sharadar |
-| E15 | Byggs ur SEC:s Financial Statement Data Sets 2009q2–2022q4 | EPS-parsern prövad på riktiga 2019q1: 2 937 av 5 087 10-Q/10-K har EPS för egen period |
+| E14 | **18 878** första SC 13D 2010–2022 (accessioner). **Inte klar:** 9 213 huvuden hämtade, `e14_events.csv` saknas | SEC begränsar hämtningen även vid ett anrop per sekund. Börsnoterat målbolag avgörs först med Sharadar |
+| E15 | **6 586** händelser 2013-05-01 till 2022-12-28, från 2 356 emittenter, ur 168 254 först rapporterade EPS och 64 013 SUE | Ingen händelse 2012 och 80 under 2013, eftersom XBRL infördes stegvis och SUE kräver lång historik. Cirka 800 per år, inte 1 600 som antogs. 116 månader med positioner mot planerade 131 |
 
 ## Tillägg före data
 Alla gjordes efter frysningen `b6a1884` men innan någon Sharadar-data eller signalavkastning finns. Gränserna i konfigurationen är oförändrade.
@@ -51,6 +51,7 @@ Alla gjordes efter frysningen `b6a1884` men innan någon Sharadar-data eller sig
 | T12 | **Överlappande innehav och autokorrelation:** P1 jämför `sigma_m_adjusted` = övre gränsen × √(T_plan / T_eff), där T_eff = månader med positioner × (1−ρ)/(1+ρ) och ρ är placebornas medianautokorrelation. Negativ ρ räknas inte till godo | Gränsen 1,82/1,60/1,47 % härleddes ur MDE ≤ 5 % med T_plan oberoende månader. 63 dagars överlappande innehav kan ge positiv ρ, och då är månaderna inte oberoende. Villkoret är matematiskt detsamma som MDE_eff ≤ 5 % |
 | T13 | **Realistisk residualvolatilitet:** σ_m skalas med max(1, volatilitetskvot). Kvoten = signalaktiernas genomsnittliga dagliga standardavvikelse ÷ placeboaktiernas, mätt över 60 handelsdagar som slutar 2 handelsdagar före inträdet | Placebon matchas på storlek och bransch men inte på volatilitet. 13D-mål och resultatöverraskningar är ofta mer volatila. Signaldagen och allt efter den läses aldrig (test `test_volatility_window_ends_before_the_signal_day`). Det här är en approximation och mäter fortfarande inte strategins egen residual |
 | T14 | **C1:s nämnare:** okopplade händelser vars CIK Sharadar bara listar som annan värdepapperstyp (fond, ETF, ADR, preferensaktie) räknas som utanför universumet och rapporteras som `out_of_universe_share`. CIK som Sharadar inte listar alls räknas fortfarande mot C1 (`absent_share`) | Händelsedefinitionerna gäller stamaktier. E12-G2 visade cirka 6 % fonder och OTC bland E12-händelserna, så C1 hade underkänts av definitionen och inte av datakvaliteten. Gränsen 95 % är oförändrad |
+| T16 | **E15:** rapporter utan räkenskapsår eller period utesluts (11 av 168 254) | De går inte att placera i ett kvartal |
 | T15 | **Storlek:** dollaromsättning = `close × volume`, inte `closeunadj × volume` | Sharadars dokumentation (sharadar.com/prices) anger både `close` och `volume` som split-justerade. Den gamla formeln hade gett fel omsättning före varje split |
 
 ## Antaganden om Sharadars schema som inte är provade

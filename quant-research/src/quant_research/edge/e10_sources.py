@@ -123,9 +123,11 @@ class SecClient:
         clock: Callable[[], float] = time.monotonic,
         sleep: Callable[[float], None] = time.sleep,
         min_interval: float = SEC_MIN_INTERVAL_SECONDS,
+        retries: int = SEC_RETRIES,
     ) -> None:
         self._agent = sec_user_agent(environment)
         self._min_interval = max(min_interval, SEC_MIN_INTERVAL_SECONDS)
+        self._retries = max(retries, 0)
         self._transport = transport
         self._clock = clock
         self._sleep = sleep
@@ -142,7 +144,7 @@ class SecClient:
         if not url.startswith(SEC_HOSTS):
             raise ValueError(f"not an SEC address: {url}")
         headers = {"User-Agent": self._agent, "Accept-Encoding": "gzip, deflate"}
-        for attempt in range(SEC_RETRIES + 1):
+        for attempt in range(self._retries + 1):
             self._pace()
             answer = self._transport(url, headers)
             if answer.status == 200:
@@ -152,7 +154,7 @@ class SecClient:
                 raise SecAccessDenied(f"SEC refused {url}. Stop and read the fair access rules, do not change identity")
             if answer.status not in (429, 503):
                 raise SecError(f"SEC answered {answer.status} for {url}")
-            if attempt < SEC_RETRIES:
+            if attempt < self._retries:
                 self._sleep(2.0**attempt * 60.0)
         raise SecRateLimited(f"SEC kept limiting {url}")
 

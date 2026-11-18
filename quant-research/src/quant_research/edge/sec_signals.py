@@ -87,6 +87,8 @@ def first_reported_eps(submissions: pd.DataFrame, numbers: pd.DataFrame) -> pd.D
 def quarterly_eps(first_reported: pd.DataFrame) -> pd.DataFrame:
     """One EPS per fiscal quarter; Q4 = full year minus Q1-Q3 (all first reported), only when all three exist."""
     frame = first_reported.copy()
+    frame["fy"] = pd.to_numeric(frame["fy"], errors="coerce")
+    frame = frame[frame["fy"].notna() & frame["fp"].notna()].copy()  # no fiscal year or period: cannot be placed in a quarter
     frame["fy"] = frame["fy"].astype(int)
     quarters = frame[frame["fp"].isin(["Q1", "Q2", "Q3"])]
     annual = frame[frame["fp"] == "FY"]
